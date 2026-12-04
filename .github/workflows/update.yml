@@ -13,6 +13,10 @@ jobs:
   update-repo:
     runs-on: ubuntu-22.04
     steps:
+      # First, so that a failure of any later step can be reported
+      - name: Check out repository
+        uses: actions/checkout@v4
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -25,9 +29,6 @@ jobs:
         run: |
           git config --global user.email "team@dandiarchive.org"
           git config --global user.name "DANDI Bot"
-
-      - name: Check out repository
-        uses: actions/checkout@v4
 
       - name: Get dandisets-linkml-status-tools submodule content
         run: git submodule update --init --recursive --remote
@@ -51,6 +52,9 @@ jobs:
 
       # Update this repo with the latest validation reports
       - name: datalad run dandisets-linkml-status with con-duct
+        # Takes ~10 minutes.  Timing out, unlike hitting the timeout of the job,
+        # is a failure, and so gets reported
+        timeout-minutes: 120
         run: |
           datalad run -m "Get latest validation reports with a summary" duct dandisets-report-tools -l INFO linkml-translation --include-unpublished --dandi-instance dandi
           git push
@@ -79,3 +83,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: .github/scripts/failed-run report "$RUNNER_TEMP/failed-run-logs"
+
+      - name: Close the issue about failures, if open
+        if: success() && (github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch)
+        # The reports are updated by now: do not fail the run over this
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: .github/scripts/failed-run recovered
