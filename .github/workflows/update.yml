@@ -56,21 +56,12 @@ jobs:
           git push
           echo "The repository has been updated with the latest validation reports."
 
-      # The logs of a failed run are not committed, and the logs of the job (as
-      # the artifact below) expire, so keep the essentials of a failure somewhere
-      # lasting: an issue
+      # A failed run commits nothing -- its logs included -- and the logs of the
+      # job (as the artifact below) expire, so keep the essentials of a failure
+      # somewhere lasting: an issue.  See .github/scripts/failed-run
       - name: Collect the con-duct logs of the failed run
-        id: failed-logs
         if: failure()
-        run: |
-          mkdir -p "$RUNNER_TEMP/failed-run-logs"
-          python -m pip freeze > "$RUNNER_TEMP/failed-run-logs/pip-freeze.txt"
-          # Logs of the past successful runs are tracked; those of this run are not
-          git ls-files -z --others --exclude-standard -- .duct \
-            | xargs -0 -r cp -t "$RUNNER_TEMP/failed-run-logs"
-          ls -l "$RUNNER_TEMP/failed-run-logs"
-          stderr=$(ls "$RUNNER_TEMP"/failed-run-logs/*_stderr 2>/dev/null | tail -n1)
-          echo "stderr=$stderr" >> "$GITHUB_OUTPUT"
+        run: .github/scripts/failed-run collect "$RUNNER_TEMP/failed-run-logs"
 
       - name: Upload the con-duct logs of the failed run
         if: failure()
@@ -86,34 +77,5 @@ jobs:
         if: failure() && (github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch)
         env:
           GH_TOKEN: ${{ github.token }}
-          STDERR: ${{ steps.failed-logs.outputs.stderr }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          TITLE: Update repository workflow is failing
-        run: |
-          {
-            echo "[Run]($RUN_URL) of $(date -u +%F) failed."
-            echo
-            echo '```'
-            echo "tools: $(git -C tools describe --always)"
-            python -m pip freeze | grep -iE '^(dandi|dandischema|linkml|linkml-runtime|pydantic|pydantic2linkml)( @|==)' || true
-            echo '```'
-            if [ -n "$STDERR" ]; then
-              echo
-              echo '<details><summary>Tail of stderr</summary>'
-              echo
-              echo '~~~~'
-              # Stay well within the size limit of a comment (65536 chars)
-              tail -n 60 "$STDERR" | cut -c1-500
-              echo '~~~~'
-              echo '</details>'
-            else
-              echo
-              echo "No con-duct logs were left by this run; see the log of the job."
-            fi
-          } > "$RUNNER_TEMP/failure.md"
-          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "$TITLE in:title" --json number,title --jq "map(select(.title == env.TITLE))[0].number // empty")
-          if [ -n "$number" ]; then
-            gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/failure.md"
-          else
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file "$RUNNER_TEMP/failure.md"
-          fi
+        run: .github/scripts/failed-run report "$RUNNER_TEMP/failed-run-logs"
