@@ -56,8 +56,9 @@ jobs:
           git push
           echo "The repository has been updated with the latest validation reports."
 
-      # The logs of a failed run are not committed, and the logs of the job
-      # expire, so keep the essentials of a failure somewhere lasting: an issue
+      # The logs of a failed run are not committed, and the logs of the job (as
+      # the artifact below) expire, so keep the essentials of a failure somewhere
+      # lasting: an issue
       - name: Collect the con-duct logs of the failed run
         id: failed-logs
         if: failure()
@@ -75,12 +76,14 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: failed-run-logs
+          name: failed-run-logs-${{ github.run_attempt }}
           path: ${{ runner.temp }}/failed-run-logs
           retention-days: 90
 
       - name: Report the failure in an issue
-        if: failure() && github.ref_name == github.event.repository.default_branch
+        # Not for manual runs on other branches.  (The payload of a scheduled
+        # run, always on the default branch, may lack `default_branch`.)
+        if: failure() && (github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch)
         env:
           GH_TOKEN: ${{ github.token }}
           STDERR: ${{ steps.failed-logs.outputs.stderr }}
@@ -98,11 +101,14 @@ jobs:
               echo
               echo '<details><summary>Tail of stderr</summary>'
               echo
-              echo '```'
+              echo '~~~~'
               # Stay well within the size limit of a comment (65536 chars)
               tail -n 60 "$STDERR" | cut -c1-500
-              echo '```'
+              echo '~~~~'
               echo '</details>'
+            else
+              echo
+              echo "No con-duct logs were left by this run; see the log of the job."
             fi
           } > "$RUNNER_TEMP/failure.md"
           number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "$TITLE in:title" --json number,title --jq "map(select(.title == env.TITLE))[0].number // empty")
