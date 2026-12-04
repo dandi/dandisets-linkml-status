@@ -5,10 +5,18 @@ on:
     - cron: '51 6 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write  # to push the updated reports
+  issues: write  # to report a failure
+
 jobs:
   update-repo:
     runs-on: ubuntu-22.04
     steps:
+      # First, so that a failure of any later step can be reported
+      - name: Check out repository
+        uses: actions/checkout@v4
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -21,9 +29,6 @@ jobs:
         run: |
           git config --global user.email "team@dandiarchive.org"
           git config --global user.name "DANDI Bot"
-
-      - name: Check out repository
-        uses: actions/checkout@v4
 
       - name: Get dandisets-linkml-status-tools submodule content
         run: git submodule update --init --recursive --remote
@@ -47,9 +52,43 @@ jobs:
 
       # Update this repo with the latest validation reports
       - name: datalad run dandisets-linkml-status with con-duct
+        # Takes ~10 minutes.  Timing out, unlike hitting the timeout of the job,
+        # is a failure, and so gets reported
+        timeout-minutes: 120
         run: |
           datalad run -m "Get latest validation reports with a summary" duct dandisets-report-tools -l INFO linkml-translation --include-unpublished --dandi-instance dandi
           git push
           echo "The repository has been updated with the latest validation reports."
 
+      # A failed run commits nothing -- its logs included -- and the logs of the
+      # job (as the artifact below) expire, so keep the essentials of a failure
+      # somewhere lasting: an issue.  See .github/scripts/failed-run
+      - name: Collect the con-duct logs of the failed run
+        if: failure()
+        run: .github/scripts/failed-run collect "$RUNNER_TEMP/failed-run-logs"
 
+      - name: Upload the con-duct logs of the failed run
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: failed-run-logs-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/failed-run-logs
+          retention-days: 90
+
+      - name: Report the failure in an issue
+        # Not for manual runs on other branches.  (The payload of a scheduled
+        # run, always on the default branch, may lack `default_branch`.)
+        if: failure() && (github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: .github/scripts/failed-run report "$RUNNER_TEMP/failed-run-logs"
+
+      - name: Close the issue about failures, if open
+        if: success() && (github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch)
+        # The reports are updated by now: do not fail the run over this
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: .github/scripts/failed-run recovered
