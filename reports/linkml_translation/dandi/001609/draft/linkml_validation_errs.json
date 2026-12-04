@@ -2,29 +2,58 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected) in /",
+    "message": "{'name': 'antenna', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0000972'} is not of type 'string' in /about/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected)",
-      "absolute_path": [],
-      "absolute_schema_path": [
-        "additionalProperties"
+      "message": "{'name': 'antenna', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0000972'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        0
       ],
-      "validator": "additionalProperties",
-      "validator_value": false
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
     }
   },
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Capek, Matthew', 'email': 'matthewcapek2026@u.northwestern.edu', 'roleName': ['dcite:ContactPerson', 'dcite:DataCollector', 'dcite:DataManager', 'dcite:ProjectLeader'], 'schemaKey': 'Person', 'identifier': '0000-0002-5740-4079', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "message": "{'name': 'mushroom body', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0001058'} is not of type 'string' in /about/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Capek, Matthew', 'email': 'matthewcapek2026@u.northwestern.edu', 'roleName': ['dcite:ContactPerson', 'dcite:DataCollector', 'dcite:DataManager', 'dcite:ProjectLeader'], 'schemaKey': 'Person', 'identifier': '0000-0002-5740-4079', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'mushroom body', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0001058'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Capek, Matthew', 'email': 'matthewcapek2026@u.northwestern.edu', 'roleName': ['dcite:ContactPerson', 'dcite:DataCollector', 'dcite:DataManager', 'dcite:ProjectLeader'], 'schemaKey': 'Person', 'identifier': '0000-0002-5740-4079', 'affiliation': [{'name': 'Northwestern University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/000e0be47'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Capek, Matthew', 'email': 'matthewcapek2026@u.northwestern.edu', 'roleName': ['dcite:ContactPerson', 'dcite:DataCollector', 'dcite:DataManager', 'dcite:ProjectLeader'], 'schemaKey': 'Person', 'identifier': '0000-0002-5740-4079', 'affiliation': [{'name': 'Northwestern University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/000e0be47'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         0
@@ -42,12 +71,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Gallio, Marco', 'email': 'marco@northwestern.edu', 'roleName': ['dcite:Author', 'dcite:Supervision', 'dcite:Sponsor', 'dcite:ProjectLeader', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-2132-0639'} is not of type 'string' in /contributor/1",
+    "message": "{'name': 'Gallio, Marco', 'email': 'marco@northwestern.edu', 'roleName': ['dcite:Author', 'dcite:Supervision', 'dcite:Sponsor', 'dcite:ProjectLeader', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-2132-0639', 'affiliation': [{'name': 'Northwestern University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/000e0be47'}]} is not of type 'string' in /contributor/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Gallio, Marco', 'email': 'marco@northwestern.edu', 'roleName': ['dcite:Author', 'dcite:Supervision', 'dcite:Sponsor', 'dcite:ProjectLeader', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-2132-0639'} is not of type 'string'",
+      "message": "{'name': 'Gallio, Marco', 'email': 'marco@northwestern.edu', 'roleName': ['dcite:Author', 'dcite:Supervision', 'dcite:Sponsor', 'dcite:ProjectLeader', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-2132-0639', 'affiliation': [{'name': 'Northwestern University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/000e0be47'}]} is not of type 'string'",
       "absolute_path": [
         "contributor",
         1

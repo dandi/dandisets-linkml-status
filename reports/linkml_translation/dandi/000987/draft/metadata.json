@@ -2,7 +2,18 @@
   "id": "DANDI:000987/draft",
   "url": "https://dandiarchive.org/dandiset/000987/draft",
   "name": "Freely moving mouse retrosplenial cortex recordings",
-  "about": [],
+  "about": [
+    {
+      "name": "Retrosplenial area",
+      "schemaKey": "Anatomy",
+      "identifier": "https://purl.brain-bican.org/ontology/mbao/MBA_254"
+    },
+    {
+      "name": "sleep",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_5159c70d0e98e"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,7 +24,7 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Mehrotra, Dhruv ; Skromne Carrasco, Sofia; Peyrache, Adrien (2024) Freely moving mouse retrosplenial cortex recordings (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000987/draft",
+  "citation": "Mehrotra, Dhruv ; Skromne Carrasco, Sofia; Peyrache, Adrien (2026) Freely moving mouse retrosplenial cortex recordings (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000987/draft",
   "keywords": [
     "retrosplenial",
     "electrophysiology",
@@ -23,7 +34,6 @@
     "extracellular",
     "sleep"
   ],
-  "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000987",
   "repository": "https://dandiarchive.org",
@@ -35,19 +45,42 @@
         "dcite:ContactPerson"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0000-0001-5813-3218",
+      "affiliation": [
+        {
+          "name": "McGill University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01pxwe438"
+        }
+      ],
       "includeInCitation": true
     },
     {
       "name": "Skromne Carrasco, Sofia",
       "email": "sofia.skromnecarrasco@mail.mcgill.ca",
       "schemaKey": "Person",
+      "identifier": "0009-0007-2288-7203",
+      "affiliation": [
+        {
+          "name": "McGill University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01pxwe438"
+        }
+      ],
       "includeInCitation": true
     },
     {
       "name": "Peyrache, Adrien",
       "email": "adrien.peyrache@mcgill.ca",
       "schemaKey": "Person",
+      "identifier": "0000-0001-9708-309X",
+      "affiliation": [
+        {
+          "name": "Montreal Neurological Institute and Hospital",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/05ghs6f64"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -56,7 +89,8 @@
         "dcite:Sponsor"
       ],
       "schemaKey": "Organization",
-      "awardNumber": "",
+      "identifier": "https://ror.org/01gavpb45",
+      "awardNumber": "155957",
       "includeInCitation": false
     },
     {
@@ -65,12 +99,22 @@
         "dcite:Sponsor"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/01h531d29",
+      "awardNumber": "RGPIN-2018-04600",
       "includeInCitation": false
+    },
+    {
+      "name": "Canadian Institutes of Health Research",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01gavpb45",
+      "awardNumber": "180330"
     }
   ],
   "dateCreated": "2024-05-10T15:19:29.192835+00:00",
-  "description": "Data used in \"Hyperpolarization-Activated Currents Drive Neuronal Activation Sequences in Sleep\", available at https://www.biorxiv.org/content/10.1101/2023.09.12.557442v1. Dataset includes 14 recordings from 3 mice, with a total of 570 isolated units (31-71 units per recording). Collected by Sofia Skromne Carrasco in the Peyrache lab. Specifically, this data was used to generate Figure 5F.\n\nAll sessions include sleep epochs and open field exploration epochs. See the file metadata for more detailed information regarding each recording.\n\nEach NWB file contains: timestamps of detected units, LFP, animal position, head-direction, sleep scoring (REM/NREM) data as well as detected UP and DOWN states as used in the study.\n\nCode to reproduce figures in the article can be found at: https://github.com/PeyracheLab/MehrotraLevenstein_2023\n",
-  "studyTarget": [],
+  "description": "Data used in \"Hyperpolarization-activated currents drive neuronal activation sequences in sleep\", available at https://doi.org/10.1016/j.cub.2024.05.048. Dataset includes 14 recordings from 3 mice, with a total of 570 isolated units (31-71 units per recording). Collected by Sofia Skromne Carrasco in the Peyrache lab. Specifically, this data was used to generate Figure 5F. All sessions include sleep epochs and open field exploration epochs. See the file metadata for more detailed information regarding each recording. Each NWB file contains: timestamps of detected units, LFP, animal position, head-direction, sleep scoring (REM/NREM) data as well as detected UP and DOWN states as used in the study. Code to reproduce figures in the article can be found at: https://github.com/PeyracheLab/MehrotraLevenstein_2023",
   "assetsSummary": {
     "species": [
       {
@@ -127,10 +171,11 @@
   "wasGeneratedBy": [],
   "relatedResource": [
     {
+      "url": "https://doi.org/10.1016/j.cub.2024.05.048",
       "name": "Hyperpolarization-Activated Currents Drive Neuronal Activation Sequences in Sleep",
       "relation": "dcite:IsReferencedBy",
       "schemaKey": "Resource",
-      "identifier": "Source Publication",
+      "identifier": "doi:10.1016/j.cub.2024.05.048",
       "resourceType": "dcite:JournalArticle"
     },
     {

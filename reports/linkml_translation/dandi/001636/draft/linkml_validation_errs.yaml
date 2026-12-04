@@ -227,6 +227,26 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''pyramidal neuron'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/CL_0000598''} is not of type ''string'' in /about/11'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 11
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''pyramidal neuron'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/CL_0000598''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Turner, Robert'', ''email'': ''rturner@pitt.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0002-6074-4365'', ''affiliation'': [{''name'': ''University of Pittsburgh'',
@@ -257,9 +277,12 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Pasquereau, Benjamin'', ''roleName'': [''dcite:Author''],
-    ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2855-0672'', ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/1'
+  message: "{'name': 'Pasquereau, Benjamin', 'roleName': ['dcite:Author'], 'schemaKey':
+    'Person', 'identifier': '0000-0003-2855-0672', 'affiliation': [{'name': 'Institut
+    des Sciences Cognitives Marc Jeannerod', 'schemaKey': 'Affiliation', 'identifier':
+    'https://ror.org/02he5dz58'}, {'name': 'Universit\xE9 Claude Bernard Lyon 1',
+    'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/029brtt94'}], 'includeInCitation':
+    True} is not of type 'string' in /contributor/1"
   severity: ERROR
   source:
     absolute_path:
@@ -270,18 +293,23 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Pasquereau, Benjamin'', ''roleName'': [''dcite:Author''],
-      ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2855-0672'', ''includeInCitation'':
-      True} is not of type ''string'''
+    message: "{'name': 'Pasquereau, Benjamin', 'roleName': ['dcite:Author'], 'schemaKey':
+      'Person', 'identifier': '0000-0003-2855-0672', 'affiliation': [{'name': 'Institut
+      des Sciences Cognitives Marc Jeannerod', 'schemaKey': 'Affiliation', 'identifier':
+      'https://ror.org/02he5dz58'}, {'name': 'Universit\xE9 Claude Bernard Lyon 1',
+      'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/029brtt94'}], 'includeInCitation':
+      True} is not of type 'string'"
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Mayorquin, Heberto'', ''email'': ''h.mayorquin@gmail.com'',
-    ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''affiliation'':
-    [], ''includeInCitation'': False} is not of type ''string'' in /contributor/2'
+  message: '{''name'': ''DeLong, Mahlon R.'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9244-8088'', ''affiliation'':
+    [{''name'': ''Emory University'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/03czfpz43''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -292,30 +320,8 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Mayorquin, Heberto'', ''email'': ''h.mayorquin@gmail.com'',
-      ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': False} is not of type ''string'''
-    validator: type
-    validator_value: string
-  type: jsonschema validation
-- context: []
-  instance_index: 0
-  instantiates: Dandiset
-  message: '{''name'': ''DeLong, Mahlon R.'', ''schemaKey'': ''Person'', ''affiliation'':
-    [{''name'': ''Emory University'', ''schemaKey'': ''Affiliation'', ''identifier'':
-    ''https://ror.org/03czfpz43''}], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/3'
-  severity: ERROR
-  source:
-    absolute_path:
-    - contributor
-    - 3
-    absolute_schema_path:
-    - properties
-    - contributor
-    - items
-    - type
-    message: '{''name'': ''DeLong, Mahlon R.'', ''schemaKey'': ''Person'', ''affiliation'':
+    message: '{''name'': ''DeLong, Mahlon R.'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9244-8088'', ''affiliation'':
       [{''name'': ''Emory University'', ''schemaKey'': ''Affiliation'', ''identifier'':
       ''https://ror.org/03czfpz43''}], ''includeInCitation'': True} is not of type
       ''string'''
@@ -328,12 +334,12 @@
   message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
     ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
     ''https://ror.org/01s5ya894'', ''awardNumber'': ''NS044551''} is not of type ''string''
-    in /contributor/4'
+    in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
     - contributor
-    - 4
+    - 3
     absolute_schema_path:
     - properties
     - contributor
@@ -351,12 +357,12 @@
   instantiates: Dandiset
   message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
-    ''awardNumber'': ''NS044551''} is not of type ''string'' in /contributor/5'
+    ''awardNumber'': ''NS044551''} is not of type ''string'' in /contributor/4'
   severity: ERROR
   source:
     absolute_path:
     - contributor
-    - 5
+    - 4
     absolute_schema_path:
     - properties
     - contributor
@@ -372,8 +378,31 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': "Aligning Science Across Parkinson''s (ASAP)", ''roleName'':
-    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03zj4c476''}
-    is not of type ''string'' in /contributor/6'
+    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03zj4c476'',
+    ''awardNumber'': ''ASAP-020519''} is not of type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': "Aligning Science Across Parkinson''s (ASAP)", ''roleName'':
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03zj4c476'',
+      ''awardNumber'': ''ASAP-020519''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Mayorquin, Heberto'', ''roleName'': [''dcite:DataCurator''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5937-7537'', ''affiliation'':
+    [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/01d74sk53''}]} is not of type ''string'' in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
@@ -384,9 +413,148 @@
     - contributor
     - items
     - type
-    message: '{''name'': "Aligning Science Across Parkinson''s (ASAP)", ''roleName'':
-      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03zj4c476''}
-      is not of type ''string'''
+    message: '{''name'': ''Mayorquin, Heberto'', ''roleName'': [''dcite:DataCurator''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5937-7537'', ''affiliation'':
+      [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/01d74sk53''}]} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''NS070865''} is not of type ''string''
+    in /contributor/7'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 7
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''NS070865''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''NS070865''} is not of type ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''NS070865''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''NS055197''} is not of type ''string''
+    in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''NS055197''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''NS055197''} is not of type ''string'' in /contributor/10'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 10
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''NS055197''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''NS076405''} is not of type ''string''
+    in /contributor/11'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 11
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''NS076405''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''NS076405''} is not of type ''string'' in /contributor/12'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 12
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''NS076405''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

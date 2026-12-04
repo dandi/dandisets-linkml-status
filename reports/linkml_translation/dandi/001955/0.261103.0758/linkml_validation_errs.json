@@ -1,0 +1,80 @@
+[
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'id': 'urn:uuid:0b7cc936-f206-48ae-a741-8703553614a5', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:af88d5fd-e561-4b63-84c5-7c3f4432d315', 'name': 'DANDI publish', 'endDate': '2026-11-03T07:58:32.666324+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-11-03T07:58:32.666324+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:0b7cc936-f206-48ae-a741-8703553614a5', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:0b7cc936-f206-48ae-a741-8703553614a5', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:af88d5fd-e561-4b63-84c5-7c3f4432d315', 'name': 'DANDI publish', 'endDate': '2026-11-03T07:58:32.666324+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-11-03T07:58:32.666324+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:0b7cc936-f206-48ae-a741-8703553614a5', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
+    "source": {
+      "message": "{'id': 'urn:uuid:0b7cc936-f206-48ae-a741-8703553614a5', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "absolute_path": [
+        "publishedBy",
+        "wasAssociatedWith",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Gonzalez-Cabrera, Cristian', 'email': 'cristian.gonzalez@lin-magdeburg.de', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-0515-0254', 'affiliation': [{'name': 'Leibniz Institute for Neurobiology, Magdeburg, Germany', 'schemaKey': 'Affiliation'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Gonzalez-Cabrera, Cristian', 'email': 'cristian.gonzalez@lin-magdeburg.de', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-0515-0254', 'affiliation': [{'name': 'Leibniz Institute for Neurobiology, Magdeburg, Germany', 'schemaKey': 'Affiliation'}], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'url': 'https://parkinsonsroadmap.org/', 'name': \"Aligning Science Across Parkinson's\", 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'awardNumber': 'ASAP-020505'} is not of type 'string' in /contributor/1",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'url': 'https://parkinsonsroadmap.org/', 'name': \"Aligning Science Across Parkinson's\", 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'awardNumber': 'ASAP-020505'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  }
+]

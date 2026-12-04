@@ -1,6 +1,49 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''Nucleus accumbens'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_56''} is not of type ''string''
+    in /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Nucleus accumbens'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_56''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''pavlovian conditioning'', ''schemaKey'': ''GenericType'',
+    ''identifier'': ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0ab70''}
+    is not of type ''string'' in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''pavlovian conditioning'', ''schemaKey'': ''GenericType'',
+      ''identifier'': ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0ab70''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Jeong, Huijeong'', ''email'': ''huijeong.jeong@ucsf.edu'',
     ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0003-1219-4191'', ''affiliation'': [{''name'': ''University of California,
@@ -28,9 +71,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Taylor, Annie'', ''email'': ''Annie.Taylor@ucsf.edu'', ''roleName'':
-    [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University of California,
-    San Francisco'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True}
-    is not of type ''string'' in /contributor/1'
+    [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2496-9815'', ''affiliation'':
+    [{''name'': ''University of California, San Francisco'', ''schemaKey'': ''Affiliation''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -42,9 +85,9 @@
     - items
     - type
     message: '{''name'': ''Taylor, Annie'', ''email'': ''Annie.Taylor@ucsf.edu'',
-      ''roleName'': [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University
-      of California, San Francisco'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2496-9815'',
+      ''affiliation'': [{''name'': ''University of California, San Francisco'', ''schemaKey'':
+      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -52,9 +95,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Floeder, Joseph R '', ''email'': ''Joey.Floeder@ucsf.edu'',
-    ''roleName'': [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University
-    of California, San Francisco'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/2'
+    ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-6800-7730'',
+    ''affiliation'': [{''name'': ''University of California, San Francisco'', ''schemaKey'':
+    ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -66,9 +109,9 @@
     - items
     - type
     message: '{''name'': ''Floeder, Joseph R '', ''email'': ''Joey.Floeder@ucsf.edu'',
-      ''roleName'': [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University
-      of California, San Francisco'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-6800-7730'',
+      ''affiliation'': [{''name'': ''University of California, San Francisco'', ''schemaKey'':
+      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -100,9 +143,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Mihalas, Stefan'', ''email'': ''stefan.mihalas@gmail.com'',
-    ''roleName'': [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Allen
-    Institute for Brain Science'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/4'
+    ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2629-7100'',
+    ''affiliation'': [{''name'': ''Allen Institute for Brain Science'', ''schemaKey'':
+    ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'' in /contributor/4'
   severity: ERROR
   source:
     absolute_path:
@@ -114,9 +157,9 @@
     - items
     - type
     message: '{''name'': ''Mihalas, Stefan'', ''email'': ''stefan.mihalas@gmail.com'',
-      ''roleName'': [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Allen
-      Institute for Brain Science'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2629-7100'',
+      ''affiliation'': [{''name'': ''Allen Institute for Brain Science'', ''schemaKey'':
+      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -124,9 +167,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Wu, Brenda'', ''email'': ''Brenda.Wu@ucsf.edu'', ''roleName'':
-    [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University of California,
-    San Francisco'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True}
-    is not of type ''string'' in /contributor/5'
+    [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-4921-8628'', ''affiliation'':
+    [{''name'': ''University of California, San Francisco'', ''schemaKey'': ''Affiliation''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/5'
   severity: ERROR
   source:
     absolute_path:
@@ -138,9 +181,9 @@
     - items
     - type
     message: '{''name'': ''Wu, Brenda'', ''email'': ''Brenda.Wu@ucsf.edu'', ''roleName'':
-      [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University of
-      California, San Francisco'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-4921-8628'', ''affiliation'':
+      [{''name'': ''University of California, San Francisco'', ''schemaKey'': ''Affiliation''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -148,9 +191,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Zhou, Mingkang'', ''email'': ''Mingkang.Zhou@ucsf.edu'',
-    ''roleName'': [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University
-    of California, San Francisco'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/6'
+    ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-7551-7256'',
+    ''affiliation'': [{''name'': ''University of California, San Francisco'', ''schemaKey'':
+    ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'' in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
@@ -162,9 +205,9 @@
     - items
     - type
     message: '{''name'': ''Zhou, Mingkang'', ''email'': ''Mingkang.Zhou@ucsf.edu'',
-      ''roleName'': [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University
-      of California, San Francisco'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-7551-7256'',
+      ''affiliation'': [{''name'': ''University of California, San Francisco'', ''schemaKey'':
+      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -172,9 +215,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Burke, Dennis A'', ''email'': ''Dennis.Burke@ucsf.edu'',
-    ''roleName'': [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University
-    of California, San Francisco'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/7'
+    ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-7515-4093'',
+    ''affiliation'': [{''name'': ''University of California, San Francisco'', ''schemaKey'':
+    ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -186,9 +229,9 @@
     - items
     - type
     message: '{''name'': ''Burke, Dennis A'', ''email'': ''Dennis.Burke@ucsf.edu'',
-      ''roleName'': [], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University
-      of California, San Francisco'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-7515-4093'',
+      ''affiliation'': [{''name'': ''University of California, San Francisco'', ''schemaKey'':
+      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -222,9 +265,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
-    ''schemaKey'': ''Organization'', ''awardNumber'': ''R00MH118422, R01MH129582'',
-    ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''
-    in /contributor/9'
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+    ''awardNumber'': ''R00MH118422, R01MH129582'', ''contactPoint'': [], ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/9'
   severity: ERROR
   source:
     absolute_path:
@@ -236,8 +279,9 @@
     - items
     - type
     message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
-      ''schemaKey'': ''Organization'', ''awardNumber'': ''R00MH118422, R01MH129582'',
-      ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string'''
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+      ''awardNumber'': ''R00MH118422, R01MH129582'', ''contactPoint'': [], ''includeInCitation'':
+      False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -260,6 +304,30 @@
     message: '{''name'': ''Scott Alan Myers Endowed Professorship'', ''roleName'':
       [''dcite:Funder''], ''schemaKey'': ''Organization'', ''contactPoint'': [], ''includeInCitation'':
       False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''T32NS115706''} is not of type
+    ''string'' in /contributor/11'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 11
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''T32NS115706''} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

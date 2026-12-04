@@ -25,11 +25,12 @@ assetsSummary:
   - PlaneSegmentation
   - ProcessingModule
 citation: 'Yemini, Eviatar; Venkatachalam, Vivek; Lin, Albert; Varol, Erdem; Sprague,
-  Daniel; Paninski, Liam; Samuel, Arivinthan; Hobert, Oliver (2024) NeuroPAL: Atlas
+  Daniel; Paninski, Liam; Samuel, Arivinthan; Hobert, Oliver (2026) NeuroPAL: Atlas
   of C. elegans neuron locations and colors in NeuroPAL worm (Version draft) [Data
-  set]. DANDI archive. https://dandiarchive.org/dandiset/000715/draft'
+  set]. DANDI Archive. https://dandiarchive.org/dandiset/000715/draft'
 contributor:
 - email: eviatar.yemini@umassmed.edu
+  identifier: 0000-0003-1977-0761
   includeInCitation: true
   name: Yemini, Eviatar
   roleName:
@@ -39,13 +40,15 @@ contributor:
   - dcite:Methodology
   - dcite:ContactPerson
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0002-2414-7416
+  includeInCitation: true
   name: Venkatachalam, Vivek
   roleName:
   - dcite:ProjectMember
   - dcite:Researcher
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0002-4541-5889
+  includeInCitation: true
   name: Lin, Albert
   roleName:
   - dcite:ProjectMember
@@ -66,18 +69,31 @@ contributor:
   roleName:
   - dcite:ProjectMember
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0002-1672-8720
+  includeInCitation: true
   name: Samuel, Arivinthan
   roleName:
   - dcite:ProjectMember
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0002-7634-2854
+  includeInCitation: true
   name: Hobert, Oliver
   roleName:
   - dcite:Investigation
   schemaKey: Person
+- awardNumber: R01 NS113119
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01 EB022913
+  identifier: https://ror.org/00372qc85
+  name: National Institute of Biomedical Imaging and Bioengineering
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2023-11-20T22:09:13.916173+00:00'
-datePublished: '2024-10-09T15:14:13.133706+00:00'
 description: '10 original NeuroPAL datasets used to train the statistical atlas in
   ''Statistical Atlas of C. elegans Neurons'' and ''NeuroPAL: A Multicolor Atlas for
   Whole-Brain Neuronal Identification in C. elegans.
@@ -87,26 +103,35 @@ description: '10 original NeuroPAL datasets used to train the statistical atlas 
 ethicsApproval: []
 id: DANDI:000715/draft
 identifier: DANDI:000715
-keywords: []
+keywords:
+- NeuroPAL
+- neuron identification
+- statistical atlas
+- multicolor labeling
+- whole-brain imaging
+- neuron positions
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000715/versions/draft/assets/
 name: 'NeuroPAL: Atlas of C. elegans neuron locations and colors in NeuroPAL worm'
 protocol: []
-publishedBy:
-  endDate: '2024-10-09T15:14:13.133706+00:00'
-  id: urn:uuid:e54fe51c-1f4a-4fea-9056-06e49ad48646
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2024-10-09T15:14:13.133706+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:d892d560-3ffd-4fb2-829f-757c51d8e1f2
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
-relatedResource: []
+relatedResource:
+- identifier: doi:10.1016/j.cell.2020.12.012
+  name: 'NeuroPAL: A Multicolor Atlas for Whole-Brain Neuronal Identification in C.
+    elegans'
+  relation: dcite:IsDescribedBy
+  repository: Cell
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1016/j.cell.2020.12.012
+- identifier: doi:10.1007/978-3-030-59722-1_12
+  name: Statistical Atlas of C. elegans Neurons
+  relation: dcite:IsDescribedBy
+  repository: Lecture Notes in Computer Science
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1007/978-3-030-59722-1_12
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4

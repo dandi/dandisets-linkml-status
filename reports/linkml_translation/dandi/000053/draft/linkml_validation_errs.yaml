@@ -379,3 +379,28 @@
     validator: type
     validator_value: string
   type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Tauffer, Luiz'', ''roleName'': [''dcite:DataCurator''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0003-1147-2954'', ''affiliation'': [{''name'':
+    ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}],
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/15'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 15
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Tauffer, Luiz'', ''roleName'': [''dcite:DataCurator''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-1147-2954'', ''affiliation'':
+      [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/01d74sk53''}], ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

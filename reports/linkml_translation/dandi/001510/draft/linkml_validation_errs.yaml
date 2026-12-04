@@ -2,8 +2,10 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Hoang, Brandon'', ''email'': ''hoang392@umn.edu'', ''roleName'':
-    [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/0'
+    [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'': ''0009-0001-3990-3325'',
+    ''affiliation'': [{''name'': ''University of Minnesota'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/017zqws13''}], ''includeInCitation'': False}
+    is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -15,8 +17,64 @@
     - items
     - type
     message: '{''name'': ''Hoang, Brandon'', ''email'': ''hoang392@umn.edu'', ''roleName'':
-      [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
-      True} is not of type ''string'''
+      [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'': ''0009-0001-3990-3325'',
+      ''affiliation'': [{''name'': ''University of Minnesota'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/017zqws13''}], ''includeInCitation'': False}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.neuroscience.umn.edu/people/lauren-glassburn'',
+    ''name'': ''Glassburn, Lauren'', ''email'': ''glass233@umn.edu'', ''roleName'':
+    [''dcite:DataCollector'', ''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
+    [{''name'': ''University of Minnesota'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/017zqws13''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.neuroscience.umn.edu/people/lauren-glassburn'',
+      ''name'': ''Glassburn, Lauren'', ''email'': ''glass233@umn.edu'', ''roleName'':
+      [''dcite:DataCollector'', ''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
+      [{''name'': ''University of Minnesota'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/017zqws13''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://med.umn.edu/bio/esther-krook-magnuson'', ''name'':
+    ''Krook-Magnuson, Esther'', ''email'': ''ekrookma@umn.edu'', ''roleName'': [''dcite:ContactPerson'',
+    ''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University
+    of Minnesota'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/017zqws13''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://med.umn.edu/bio/esther-krook-magnuson'', ''name'':
+      ''Krook-Magnuson, Esther'', ''email'': ''ekrookma@umn.edu'', ''roleName'': [''dcite:ContactPerson'',
+      ''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University
+      of Minnesota'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/017zqws13''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

@@ -1,17 +1,66 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'doi', 'publishedBy'
-    were unexpected) in /
+  message: '{''name'': ''Lateral hypothalamic area'', ''schemaKey'': ''Anatomy'',
+    ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_194''} is not
+    of type ''string'' in /about/0'
   severity: ERROR
   source:
-    absolute_path: []
+    absolute_path:
+    - about
+    - 0
     absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'doi', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Lateral hypothalamic area'', ''schemaKey'': ''Anatomy'',
+      ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_194''} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Lateral habenula'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_186''} is not of type ''string''
+    in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Lateral habenula'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_186''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''prefrontal cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0000451''} is not of type ''string'' in
+    /about/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 2
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''prefrontal cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0000451''} is not of type ''string'''
+    validator: type
+    validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
@@ -90,8 +139,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Slashcheva, Marina'', ''email'': ''marina.slashcheva@ki.se'',
-    ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
-    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
+    ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-7918-8151'',
+    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
+    /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -103,8 +153,9 @@
     - items
     - type
     message: '{''name'': ''Slashcheva, Marina'', ''email'': ''marina.slashcheva@ki.se'',
-      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0002-7918-8151'', ''affiliation'': [], ''includeInCitation'': True} is
+      not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -112,8 +163,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Jung, Felix'', ''email'': ''felix.jung@ki.se'', ''roleName'':
-    [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/4'
+    [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-7565-977X'',
+    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
+    /contributor/4'
   severity: ERROR
   source:
     absolute_path:
@@ -125,8 +177,8 @@
     - items
     - type
     message: '{''name'': ''Jung, Felix'', ''email'': ''felix.jung@ki.se'', ''roleName'':
-      [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
-      True} is not of type ''string'''
+      [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-7565-977X'',
+      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -134,8 +186,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Ortiz, Cantin'', ''email'': ''cantin.ortiz@pasteur.fr'',
-    ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
-    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/5'
+    ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9564-0059'',
+    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
+    /contributor/5'
   severity: ERROR
   source:
     absolute_path:
@@ -147,8 +200,9 @@
     - items
     - type
     message: '{''name'': ''Ortiz, Cantin'', ''email'': ''cantin.ortiz@pasteur.fr'',
-      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-9564-0059'', ''affiliation'': [], ''includeInCitation'': True} is
+      not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -156,8 +210,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Lentini, Antonio'', ''email'': ''antonio.lentini@ki.se'',
-    ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
-    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/6'
+    ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-1239-5495'',
+    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
+    /contributor/6'
   severity: ERROR
   source:
     absolute_path:
@@ -169,8 +224,9 @@
     - items
     - type
     message: '{''name'': ''Lentini, Antonio'', ''email'': ''antonio.lentini@ki.se'',
-      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0003-1239-5495'', ''affiliation'': [], ''includeInCitation'': True} is
+      not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -200,8 +256,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Graziano, Marta'', ''email'': ''marta.graziano@ki.se'', ''roleName'':
-    [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/8'
+    [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9417-5212'',
+    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
+    /contributor/8'
   severity: ERROR
   source:
     absolute_path:
@@ -213,8 +270,9 @@
     - items
     - type
     message: '{''name'': ''Graziano, Marta'', ''email'': ''marta.graziano@ki.se'',
-      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-9417-5212'', ''affiliation'': [], ''includeInCitation'': True} is
+      not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -244,8 +302,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Weglage, Moritz'', ''email'': ''moritz.weglage@ki.se'', ''roleName'':
-    [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/10'
+    [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9173-7459'',
+    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
+    /contributor/10'
   severity: ERROR
   source:
     absolute_path:
@@ -257,8 +316,9 @@
     - items
     - type
     message: '{''name'': ''Weglage, Moritz'', ''email'': ''moritz.weglage@ki.se'',
-      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0002-9173-7459'', ''affiliation'': [], ''includeInCitation'': True} is
+      not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -417,6 +477,49 @@
       ''roleName'': [''dcite:Author'', ''dcite:Conceptualization''], ''schemaKey'':
       ''Person'', ''identifier'': ''0000-0001-5665-4781'', ''affiliation'': [], ''includeInCitation'':
       True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Vetenskapsr\xE5det', 'roleName': ['dcite:Funder'], 'schemaKey':
+    'Organization', 'identifier': 'https://ror.org/03zttf063'} is not of type 'string'
+    in /contributor/18"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 18
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Vetenskapsr\xE5det', 'roleName': ['dcite:Funder'], 'schemaKey':
+      'Organization', 'identifier': 'https://ror.org/03zttf063'} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Knut och Alice Wallenbergs Stiftelse'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/004hzzk67''}
+    is not of type ''string'' in /contributor/19'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 19
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Knut och Alice Wallenbergs Stiftelse'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/004hzzk67''}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

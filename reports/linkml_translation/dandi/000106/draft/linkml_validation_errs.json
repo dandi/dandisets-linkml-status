@@ -25,20 +25,20 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "'www.inb.unam.mx' does not match '^(?i:http|https)://[^\\\\s]+$' in /access/0/contactPoint/url",
+    "message": "{'url': 'www.inb.unam.mx', 'email': 'pradol@unam.mx', 'schemaKey': 'ContactPoint'} is not valid under any of the given schemas in /access/0/contactPoint",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [
+      "'www.inb.unam.mx' is not a 'uri'",
       "'www.inb.unam.mx' does not match '^(?i:http|https)://[^\\\\s]+$'",
       "{'url': 'www.inb.unam.mx', 'email': 'pradol@unam.mx', 'schemaKey': 'ContactPoint'} is not of type 'null'"
     ],
     "source": {
-      "message": "'www.inb.unam.mx' does not match '^(?i:http|https)://[^\\\\s]+$'",
+      "message": "{'url': 'www.inb.unam.mx', 'email': 'pradol@unam.mx', 'schemaKey': 'ContactPoint'} is not valid under any of the given schemas",
       "absolute_path": [
         "access",
         0,
-        "contactPoint",
-        "url"
+        "contactPoint"
       ],
       "absolute_schema_path": [
         "properties",
@@ -46,14 +46,17 @@
         "items",
         "properties",
         "contactPoint",
-        "anyOf",
-        0,
-        "properties",
-        "url",
-        "pattern"
+        "anyOf"
       ],
-      "validator": "pattern",
-      "validator_value": "^(?i:http|https)://[^\\s]+$"
+      "validator": "anyOf",
+      "validator_value": [
+        {
+          "$ref": "#/$defs/ContactPoint"
+        },
+        {
+          "type": "null"
+        }
+      ]
     }
   },
   {
@@ -82,20 +85,20 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "'www.inb.unam.mx' does not match '^(?i:http|https)://[^\\\\s]+$' in /ethicsApproval/0/contactPoint/url",
+    "message": "{'url': 'www.inb.unam.mx', 'email': 'pradol@unam.mx', 'schemaKey': 'ContactPoint'} is not valid under any of the given schemas in /ethicsApproval/0/contactPoint",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [
+      "'www.inb.unam.mx' is not a 'uri'",
       "'www.inb.unam.mx' does not match '^(?i:http|https)://[^\\\\s]+$'",
       "{'url': 'www.inb.unam.mx', 'email': 'pradol@unam.mx', 'schemaKey': 'ContactPoint'} is not of type 'null'"
     ],
     "source": {
-      "message": "'www.inb.unam.mx' does not match '^(?i:http|https)://[^\\\\s]+$'",
+      "message": "{'url': 'www.inb.unam.mx', 'email': 'pradol@unam.mx', 'schemaKey': 'ContactPoint'} is not valid under any of the given schemas",
       "absolute_path": [
         "ethicsApproval",
         0,
-        "contactPoint",
-        "url"
+        "contactPoint"
       ],
       "absolute_schema_path": [
         "properties",
@@ -103,25 +106,28 @@
         "items",
         "properties",
         "contactPoint",
-        "anyOf",
-        0,
-        "properties",
-        "url",
-        "pattern"
+        "anyOf"
       ],
-      "validator": "pattern",
-      "validator_value": "^(?i:http|https)://[^\\s]+$"
+      "validator": "anyOf",
+      "validator_value": [
+        {
+          "$ref": "#/$defs/ContactPoint"
+        },
+        {
+          "type": "null"
+        }
+      ]
     }
   },
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "'spdx:CC-BY-NC-4.0' is not one of ['spdx:CC0-1.0', 'spdx:CC-BY-4.0'] in /license/0",
+    "message": "'spdx:CC-BY-NC-4.0' is not one of ['spdx:CC-BY-4.0', 'spdx:CC0-1.0'] in /license/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "'spdx:CC-BY-NC-4.0' is not one of ['spdx:CC0-1.0', 'spdx:CC-BY-4.0']",
+      "message": "'spdx:CC-BY-NC-4.0' is not one of ['spdx:CC-BY-4.0', 'spdx:CC0-1.0']",
       "absolute_path": [
         "license",
         0
@@ -134,8 +140,8 @@
       ],
       "validator": "enum",
       "validator_value": [
-        "spdx:CC0-1.0",
-        "spdx:CC-BY-4.0"
+        "spdx:CC-BY-4.0",
+        "spdx:CC0-1.0"
       ]
     }
   }

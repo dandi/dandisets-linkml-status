@@ -1,0 +1,97 @@
+- context:
+  - '{''id'': ''urn:uuid:0db10d94-53cd-4b0b-a4c8-b73317fe26d8'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-05-20T16:52:26.974886+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-05-20T16:52:26.974886+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:41483691-0245-4a06-ad0b-0ba87f205650'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:41483691-0245-4a06-ad0b-0ba87f205650'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:0db10d94-53cd-4b0b-a4c8-b73317fe26d8'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-05-20T16:52:26.974886+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-05-20T16:52:26.974886+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:41483691-0245-4a06-ad0b-0ba87f205650'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:41483691-0245-4a06-ad0b-0ba87f205650'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:41483691-0245-4a06-ad0b-0ba87f205650'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Baker, Cody'', ''email'': ''info@dandiarchive.org'', ''roleName'':
+    [], ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string''
+    in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Baker, Cody'', ''email'': ''info@dandiarchive.org'', ''roleName'':
+      [], ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://centerforopenneuroscience.org/whoweare#yaroslav_o_halchenko_'',
+    ''name'': ''Halchenko, Yaroslav'', ''email'': ''debian@onerussian.com'', ''roleName'':
+    [''dcite:FundingAcquisition'', ''dcite:Maintainer'', ''dcite:ProjectMember'',
+    ''dcite:Supervision'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0003-3456-2493'', ''affiliation'': [{''name'': ''Center for Open Neuroscience'',
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/04tfhh831''},
+    {''name'': ''Dartmouth College'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/049s0rh22''}], ''awardNumber'': ''5R24MH117295-07'', ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://centerforopenneuroscience.org/whoweare#yaroslav_o_halchenko_'',
+      ''name'': ''Halchenko, Yaroslav'', ''email'': ''debian@onerussian.com'', ''roleName'':
+      [''dcite:FundingAcquisition'', ''dcite:Maintainer'', ''dcite:ProjectMember'',
+      ''dcite:Supervision'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0000-0003-3456-2493'', ''affiliation'': [{''name'': ''Center
+      for Open Neuroscience'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/04tfhh831''},
+      {''name'': ''Dartmouth College'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/049s0rh22''}], ''awardNumber'': ''5R24MH117295-07'', ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

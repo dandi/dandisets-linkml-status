@@ -1,4 +1,10 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0000956
+  name: cerebral cortex
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/GO_0097447
+  name: dendritic tree
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -42,9 +48,9 @@ assetsSummary:
   - TwoPhotonSeries
   - Units
 citation: Xue, Xiaohan; Buccino, Alessio; Kumar, Sreedhar Saseendran; Hierlemann,
-  Andreas; Bartram, Julian (2022) Inferring monosynaptic connections from paired spine
+  Andreas; Bartram, Julian (2026) Inferring monosynaptic connections from paired spine
   calcium imaging and large-scale recording of extracellular spiking (Version draft)
-  [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000223/draft
+  [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000223/draft
 contributor:
 - affiliation:
   - identifier: https://ror.org/05a28rw58
@@ -106,6 +112,27 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
+- awardNumber: 205320-188910
+  identifier: https://ror.org/00yjd3n13
+  includeInCitation: false
+  name: Swiss National Science Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: '694829'
+  identifier: https://ror.org/0472cxd90
+  includeInCitation: false
+  name: European Research Council
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: '201806290013'
+  identifier: https://ror.org/04atp4p48
+  includeInCitation: false
+  name: China Scholarship Council
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2022-02-15T13:41:48.719458+00:00'
 description: "This dataset contains paired calcium imaging and high-density microelectrode
   array (HD-MEA) recordings from cortical embryonic cell cultures. \nThe data is used
@@ -113,11 +140,18 @@ description: "This dataset contains paired calcium imaging and high-density micr
   spiking.\nEach file includes:\n- raw extracellular recordings \n- spike-sorted units\n-
   imaging series\n- segmentation ROIs (of the target spines and adjacent dendritic
   shaft)"
-ethicsApproval: []
+ethicsApproval:
+- identifier: Basel-Stadt veterinary office approved protocol
+  schemaKey: EthicsApproval
 id: DANDI:000223/draft
 identifier: DANDI:000223
 keywords:
-- calcium imaging; extracellular recordings; HD-MEA; spike sorting; dendritic spines
+- calcium imaging
+- extracellular recordings
+- HD-MEA
+- spike sorting
+- dendritic spines
+- cortical culture
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
@@ -125,13 +159,21 @@ manifestLocation:
 name: Inferring monosynaptic connections from paired spine calcium imaging and large-scale
   recording of extracellular spiking
 protocol: []
-relatedResource: []
+relatedResource:
+- identifier: 10.1088/1741-2552/ac8765
+  name: Inferring monosynaptic connections from paired dendritic spine Ca 2+ imaging
+    and large-scale recording of extracellular spiking
+  relation: dcite:IsDescribedBy
+  repository: Journal of Neural Engineering
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1088/1741-2552/ac8765
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.2
 studyTarget:
-- Inferring monosynaptic connections from paired spine calcium imaging and large-scale
-  recording of extracellular spiking
+- Inferring monosynaptic connections using dendritic spine calcium traces and extracellular
+  spiking.
 url: https://dandiarchive.org/dandiset/000223/draft
 version: draft
 wasGeneratedBy: []

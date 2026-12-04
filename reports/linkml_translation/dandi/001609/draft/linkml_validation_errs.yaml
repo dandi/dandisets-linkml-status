@@ -1,17 +1,43 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
+  message: '{''name'': ''antenna'', ''schemaKey'': ''Anatomy'', ''identifier'': ''http://purl.obolibrary.org/obo/UBERON_0000972''}
+    is not of type ''string'' in /about/0'
   severity: ERROR
   source:
-    absolute_path: []
+    absolute_path:
+    - about
+    - 0
     absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''antenna'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0000972''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''mushroom body'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0001058''} is not of type ''string'' in
+    /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''mushroom body'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0001058''} is not of type ''string'''
+    validator: type
+    validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
@@ -19,8 +45,9 @@
   message: '{''name'': ''Capek, Matthew'', ''email'': ''matthewcapek2026@u.northwestern.edu'',
     ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataManager'',
     ''dcite:ProjectLeader''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5740-4079'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/0'
+    ''affiliation'': [{''name'': ''Northwestern University'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/000e0be47''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -34,7 +61,9 @@
     message: '{''name'': ''Capek, Matthew'', ''email'': ''matthewcapek2026@u.northwestern.edu'',
       ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataManager'',
       ''dcite:ProjectLeader''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5740-4079'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''Northwestern University'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/000e0be47''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -43,8 +72,10 @@
   instantiates: Dandiset
   message: '{''name'': ''Gallio, Marco'', ''email'': ''marco@northwestern.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:Supervision'', ''dcite:Sponsor'', ''dcite:ProjectLeader'',
-    ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2132-0639''}
-    is not of type ''string'' in /contributor/1'
+    ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2132-0639'',
+    ''affiliation'': [{''name'': ''Northwestern University'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/000e0be47''}]} is not of type ''string'' in
+    /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -57,8 +88,9 @@
     - type
     message: '{''name'': ''Gallio, Marco'', ''email'': ''marco@northwestern.edu'',
       ''roleName'': [''dcite:Author'', ''dcite:Supervision'', ''dcite:Sponsor'', ''dcite:ProjectLeader'',
-      ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2132-0639''}
-      is not of type ''string'''
+      ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2132-0639'',
+      ''affiliation'': [{''name'': ''Northwestern University'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/000e0be47''}]} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

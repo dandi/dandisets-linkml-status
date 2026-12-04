@@ -57,6 +57,11 @@
       "name": "putamen",
       "schemaKey": "Anatomy",
       "identifier": "http://purl.obolibrary.org/obo/UBERON_0001874"
+    },
+    {
+      "name": "pyramidal neuron",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/CL_0000598"
     }
   ],
   "access": [
@@ -120,21 +125,28 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0003-2855-0672",
+      "affiliation": [
+        {
+          "name": "Institut des Sciences Cognitives Marc Jeannerod",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/02he5dz58"
+        },
+        {
+          "name": "Universit\u00e9 Claude Bernard Lyon 1",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/029brtt94"
+        }
+      ],
       "includeInCitation": true
     },
     {
-      "name": "Mayorquin, Heberto",
-      "email": "h.mayorquin@gmail.com",
+      "name": "DeLong, Mahlon R.",
       "roleName": [
-        "dcite:DataCurator"
+        "dcite:Author",
+        "dcite:DataCollector"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
-      "includeInCitation": false
-    },
-    {
-      "name": "DeLong, Mahlon R.",
-      "schemaKey": "Person",
+      "identifier": "0000-0001-9244-8088",
       "affiliation": [
         {
           "name": "Emory University",
@@ -168,11 +180,81 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
-      "identifier": "https://ror.org/03zj4c476"
+      "identifier": "https://ror.org/03zj4c476",
+      "awardNumber": "ASAP-020519"
+    },
+    {
+      "name": "Mayorquin, Heberto",
+      "roleName": [
+        "dcite:DataCurator"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-5937-7537",
+      "affiliation": [
+        {
+          "name": "CatalystNeuro",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01d74sk53"
+        }
+      ]
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "NS070865"
+    },
+    {
+      "name": "National Institutes of Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01cwqze88",
+      "awardNumber": "NS070865"
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "NS055197"
+    },
+    {
+      "name": "National Institutes of Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01cwqze88",
+      "awardNumber": "NS055197"
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "NS076405"
+    },
+    {
+      "name": "National Institutes of Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01cwqze88",
+      "awardNumber": "NS076405"
     }
   ],
   "dateCreated": "2025-11-11T15:48:24.913269+00:00",
-  "description": "Electrophysiology recordings from primary motor cortex (M1) of macaque monkeys (Macaca mulatta) during visuomotor step-tracking tasks, collected before and after MPTP-induced parkinsonism. Recorded neuron types: Pyramidal tract neurons (PTNs) and corticostriatal neurons (CSNs) identified through antidromic stimulation from chronically implanted electrodes in the cerebral peduncle and posterior putamen. Behavioral paradigm: Visuomotor step-tracking task requiring flexion or extension elbow movements to align a cursor with visual targets. Trials included center hold, target presentation, movement execution, target hold, and liquid reward delivery. Unexpected torque perturbations were applied during a subset of trials to elicit stretch reflexes.",
+  "description": "Longitudinal single-unit electrophysiology recordings from the primary motor cortex of two rhesus macaque monkeys (Macaca mulatta), acquired both before and after induction of hemiparkinsonism by infusion of MPTP (1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine) into the left internal carotid artery. Recordings span two subjects (Leu, recorded between August 1992 and December 1993; Venus, recorded between 1999 and 2000), covering both the healthy baseline state and the parkinsonian state, and support analyses of how dopaminergic lesion alters cortical motor encoding.\n\nWithin primary motor cortex, two classes of cortical projection neurons are distinguished by antidromic activation from chronically implanted stimulating electrodes: pyramidal tract neurons (identified by stimulation from the cerebral peduncle) and corticostriatal neurons (identified by stimulation from the posterior putamen). Each recording site is verified as primary motor cortex by intracortical microstimulation at thresholds below 30 microamperes.\n\nThe behavioral paradigm is a visuomotor step-tracking task in which the monkey produces flexion or extension movements of the elbow (Venus) or wrist (Leu) against a torque motor to align a cursor with visual targets, through a structured sequence of center hold, target presentation, movement execution, target hold, and liquid reward. In Venus, a subset of trials includes unexpected torque perturbations that elicit muscle-stretch reflexes, enabling analyses of sensory feedback in the parkinsonian state.\n\nOriginal analyses on subsets of these data appear in three peer-reviewed papers (Pasquereau and Turner 2011, Cerebral Cortex; Pasquereau and Turner 2013, Frontiers in Systems Neuroscience; Pasquereau, DeLong, and Turner 2016, Brain), linked in the related-resources section.\n\nSome properties of the files differ from the papers. The Leu files contain no perturbation times, so the Leu perturbation analyses of Pasquereau and Turner (2013) cannot be repeated from this dataset. The Leu analog signals are stored at 100 Hz, where the papers give 200 Hz. The Venus analog signals were digitized at 500 Hz and are stored interpolated to 1 kHz. In Venus, perturbations start about 1.7 s after the center target appears in most trials, where Pasquereau and Turner (2013) describe a random delay of 1 to 2 s after the monkey captures the center target. EMG, LFP and the torque command are in arbitrary units, because the amplifier gains are not in the MATLAB files the dataset was converted from.",
   "assetsSummary": {
     "species": [
       {
@@ -183,11 +265,11 @@
     ],
     "approach": [
       {
-        "name": "behavioral approach",
+        "name": "electrophysiological approach",
         "schemaKey": "ApproachType"
       },
       {
-        "name": "electrophysiological approach",
+        "name": "behavioral approach",
         "schemaKey": "ApproachType"
       }
     ],
@@ -199,19 +281,19 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 6194317506,
-    "numberOfFiles": 298,
-    "numberOfSubjects": 1,
+    "numberOfBytes": 2678722809,
+    "numberOfFiles": 439,
+    "numberOfSubjects": 2,
     "variableMeasured": [
-      "SpatialSeries",
       "ElectrodeGroup",
+      "SpatialSeries",
       "Units",
       "ProcessingModule",
       "ElectricalSeries"
     ],
     "measurementTechnique": [
       {
-        "name": "behavioral technique",
+        "name": "spike sorting technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -219,11 +301,11 @@
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "analytical technique",
+        "name": "behavioral technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "spike sorting technique",
+        "name": "analytical technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -259,6 +341,33 @@
       "identifier": "https://doi.org/10.1093/brain/awv312",
       "repository": "Brain A Journal of Neurology",
       "resourceType": "dcite:JournalArticle"
+    },
+    {
+      "url": "https://github.com/dandi/example-notebooks/tree/master/001636/TurnerLab/motor_cortex",
+      "name": "Example Notebooks for Turner Lab Motor Cortex Dataset",
+      "relation": "dcite:IsSupplementedBy",
+      "schemaKey": "Resource",
+      "identifier": "https://github.com/dandi/example-notebooks/tree/master/001636/TurnerLab/motor_cortex",
+      "repository": "GitHub (dandi/example-notebooks)",
+      "resourceType": "dcite:ComputationalNotebook"
+    },
+    {
+      "url": "https://github.com/catalystneuro/turner-lab-to-nwb/tree/main/notebooks",
+      "name": "Tutorial notebooks: data loading, PETH, GLM analysis, and antidromic spike detection",
+      "relation": "dcite:IsSupplementedBy",
+      "schemaKey": "Resource",
+      "identifier": "https://github.com/catalystneuro/turner-lab-to-nwb/tree/main/notebooks",
+      "repository": "GitHub",
+      "resourceType": "dcite:ComputationalNotebook"
+    },
+    {
+      "url": "https://github.com/catalystneuro/turner-lab-to-nwb",
+      "name": "NWB conversion code for the Turner Lab MPTP M1 dataset",
+      "relation": "dcite:IsCompiledBy",
+      "schemaKey": "Resource",
+      "identifier": "https://github.com/catalystneuro/turner-lab-to-nwb",
+      "repository": "GitHub",
+      "resourceType": "dcite:Software"
     }
   ],
   "manifestLocation": [

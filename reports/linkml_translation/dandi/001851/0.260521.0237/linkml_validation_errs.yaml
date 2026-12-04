@@ -1,0 +1,124 @@
+- context:
+  - '{''id'': ''urn:uuid:1fe8c951-e802-4258-b308-668ec9712b54'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-05-21T02:37:10.634767+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-05-21T02:37:10.634767+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:23123e98-3bd4-441d-89b8-7f0dafc07ced'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:23123e98-3bd4-441d-89b8-7f0dafc07ced'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:1fe8c951-e802-4258-b308-668ec9712b54'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-05-21T02:37:10.634767+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-05-21T02:37:10.634767+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:23123e98-3bd4-441d-89b8-7f0dafc07ced'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:23123e98-3bd4-441d-89b8-7f0dafc07ced'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:23123e98-3bd4-441d-89b8-7f0dafc07ced'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Ludlow, Brianna'', ''email'': ''bkl48@cornell.edu'', ''roleName'':
+    [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Ludlow, Brianna'', ''email'': ''bkl48@cornell.edu'', ''roleName'':
+      [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Whitehead, Samuel C'', ''schemaKey'': ''Person''} is not
+    of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Whitehead, Samuel C'', ''schemaKey'': ''Person''} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Teoh, Han Kheng'', ''schemaKey'': ''Person''} is not of type
+    ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Teoh, Han Kheng'', ''schemaKey'': ''Person''} is not of
+      type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Cohen, Itai'', ''schemaKey'': ''Person''} is not of type
+    ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Cohen, Itai'', ''schemaKey'': ''Person''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

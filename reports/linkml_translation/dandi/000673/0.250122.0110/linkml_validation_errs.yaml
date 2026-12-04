@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:9d905e9f-7f9a-4d67-a517-af211bd12dcb'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2025-01-22T01:10:49.085626+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2025-01-22T01:10:49.085626+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:8c448858-d0a0-48ac-9577-f7ec1b81c59b'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:8c448858-d0a0-48ac-9577-f7ec1b81c59b'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:9d905e9f-7f9a-4d67-a517-af211bd12dcb'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2025-01-22T01:10:49.085626+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2025-01-22T01:10:49.085626+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:8c448858-d0a0-48ac-9577-f7ec1b81c59b'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:9d905e9f-7f9a-4d67-a517-af211bd12dcb'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2025-01-22T01:10:49.085626+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2025-01-22T01:10:49.085626+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:8c448858-d0a0-48ac-9577-f7ec1b81c59b'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:8c448858-d0a0-48ac-9577-f7ec1b81c59b'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:9d905e9f-7f9a-4d67-a517-af211bd12dcb'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2025-01-22T01:10:49.085626+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2025-01-22T01:10:49.085626+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:8c448858-d0a0-48ac-9577-f7ec1b81c59b'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:8c448858-d0a0-48ac-9577-f7ec1b81c59b'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Medial Temporal Lobe'', ''schemaKey'': ''GenericType''} is
     not of type ''string'' in /about/0'
   severity: ERROR
@@ -46,7 +62,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Medial Frontal Cortex'', ''schemaKey'': ''GenericType''}
     is not of type ''string'' in /about/1'
   severity: ERROR
@@ -66,7 +82,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Daume, Jonathan'', ''email'': ''Jonathan.Daume@cshs.org'',
     ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'',
     ''dcite:DataCollector'', ''dcite:FormalAnalysis'', ''dcite:FundingAcquisition'',
@@ -102,7 +118,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kaminski, Jan'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
     ''dcite:FormalAnalysis'', ''dcite:DataCollector''], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0002-8663-7314'', ''affiliation'': [{''name'': ''Department
@@ -133,7 +149,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Schjetnan, Andrea G. P. '', ''roleName'': [''dcite:Author'',
     ''dcite:DataCollector''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-4319-7689'',
     ''affiliation'': [{''name'': ''Krembil Research Institute and Division of Neurosurgery,
@@ -159,7 +175,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Salimpour, Yousef'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-7546-004X'', ''affiliation'':
     [{''name'': ''Department of Neurosurgery, Johns Hopkins School of Medicine'',
@@ -185,7 +201,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Khan, Umais'', ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis''],
     ''schemaKey'': ''Person'', ''identifier'': ''0009-0005-5328-3977'', ''affiliation'':
     [{''name'': ''Department of Neurosurgery, Cedars-Sinai Medical Center'', ''schemaKey'':
@@ -209,7 +225,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kyzar, Michael'', ''email'': ''Michael.Kyzar@cshs.org'',
     ''roleName'': [''dcite:Author'', ''dcite:DataCurator'', ''dcite:DataManager'',
     ''dcite:Software'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
@@ -237,7 +253,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Reed, Chrystal M.'', ''roleName'': [''dcite:Author'', ''dcite:Methodology'',
     ''dcite:DataCollector'', ''dcite:ProjectAdministration''], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0002-7157-3645'', ''affiliation'': [{''name'': ''Department
@@ -263,7 +279,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Anderson, William S.'', ''roleName'': [''dcite:Author'',
     ''dcite:DataCollector'', ''dcite:Methodology'', ''dcite:ProjectAdministration''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0958-050X'', ''affiliation'':
@@ -291,7 +307,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Valiante, Taufik A.'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
     ''dcite:Methodology'', ''dcite:ProjectAdministration''], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0002-3443-3790'', ''affiliation'': [{''name'': ''Krembil
@@ -319,7 +335,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Mamelak, Adam N.'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
     ''dcite:Methodology'', ''dcite:ProjectAdministration''], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0002-4245-6431'', ''affiliation'': [{''name'': ''Department
@@ -345,7 +361,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Rutishauser, Ueli'', ''email'': ''ueli.rutishauser@cshs.org'',
     ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'',
     ''dcite:FormalAnalysis'', ''dcite:FundingAcquisition'', ''dcite:ProjectAdministration''],
@@ -383,7 +399,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
     ''awardNumber'': ''5 U01 NS 117839-04'', ''contactPoint'': [], ''includeInCitation'':
@@ -407,7 +423,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
     ''awardNumber'': ''U01NS117839'', ''contactPoint'': [], ''includeInCitation'':
@@ -431,7 +447,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Science Foundation (NSF)'', ''roleName'': [], ''schemaKey'':
     ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'', ''awardNumber'':
     ''BCS-2219800'', ''contactPoint'': [{''schemaKey'': ''ContactPoint''}], ''includeInCitation'':

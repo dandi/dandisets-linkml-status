@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:de43493a-14e4-46d0-8553-2d37a517f216'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-10-18T16:34:10.491088+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-10-18T16:34:10.491088+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:f1c046d2-d344-4daf-a3cd-e81ae4f96747'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:f1c046d2-d344-4daf-a3cd-e81ae4f96747'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:de43493a-14e4-46d0-8553-2d37a517f216'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-10-18T16:34:10.491088+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-10-18T16:34:10.491088+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:f1c046d2-d344-4daf-a3cd-e81ae4f96747'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:de43493a-14e4-46d0-8553-2d37a517f216'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2024-10-18T16:34:10.491088+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2024-10-18T16:34:10.491088+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:f1c046d2-d344-4daf-a3cd-e81ae4f96747'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:f1c046d2-d344-4daf-a3cd-e81ae4f96747'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:de43493a-14e4-46d0-8553-2d37a517f216'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2024-10-18T16:34:10.491088+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2024-10-18T16:34:10.491088+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:f1c046d2-d344-4daf-a3cd-e81ae4f96747'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:f1c046d2-d344-4daf-a3cd-e81ae4f96747'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Fitting, Sylvia '', ''email'': ''sfitting@email.unc.edu'',
     ''roleName'': [''dcite:ContactPerson'', ''dcite:Conceptualization'', ''dcite:FundingAcquisition'',
     ''dcite:Author'', ''dcite:Investigation'', ''dcite:ProjectLeader'', ''dcite:Sponsor''],
@@ -54,7 +70,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Yadav-Samudrala, Barkha'', ''email'': ''yadavb@email.unc.edu'',
     ''roleName'': [''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:DataCollector'',
     ''dcite:DataCurator'', ''dcite:DataManager'', ''dcite:FormalAnalysis'', ''dcite:Investigation'',

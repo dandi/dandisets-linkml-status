@@ -2,7 +2,18 @@
   "id": "DANDI:000773/draft",
   "url": "https://dandiarchive.org/dandiset/000773/draft",
   "name": "Age affects odor-evoked calcium responses in the ant antennal lobe",
-  "about": [],
+  "about": [
+    {
+      "name": "olfactory glomerulus",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0005387"
+    },
+    {
+      "name": "olfaction",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0aabc"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,8 +24,18 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Hart, Taylor (2024) Age affects odor-evoked calcium responses in the ant antennal lobe (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000773/draft",
-  "keywords": [],
+  "citation": "Hart, Taylor; Kronauer, Daniel J. C.; Frank, Dominic D. (2026) Age affects odor-evoked calcium responses in the ant antennal lobe (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000773/draft",
+  "keywords": [
+    "antennal lobe",
+    "alarm pheromone",
+    "odor coding",
+    "aging",
+    "Ooceraea biroi",
+    "GCaMP6s",
+    "Orco",
+    "volumetric calcium imaging",
+    "nurse and forager"
+  ],
   "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000773",
@@ -26,6 +47,7 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/01cwqze88",
       "awardNumber": "5 R01 NS 123899-02"
     },
     {
@@ -37,6 +59,45 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0001-9692-8150",
+      "affiliation": [
+        {
+          "name": "Rockefeller University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0420db125"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "Kronauer, Daniel J. C.",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-4103-7729",
+      "affiliation": [
+        {
+          "name": "Rockefeller University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0420db125"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "Frank, Dominic D.",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-9790-4051",
+      "affiliation": [
+        {
+          "name": "Rockefeller University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0420db125"
+        }
+      ],
       "includeInCitation": true
     }
   ],
@@ -87,7 +148,17 @@
   "schemaVersion": "0.6.4",
   "ethicsApproval": [],
   "wasGeneratedBy": [],
-  "relatedResource": [],
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1016/j.cub.2024.05.031",
+      "name": "Pheromone representation in the ant antennal lobe changes with age",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "doi:10.1016/j.cub.2024.05.031",
+      "repository": "Current Biology",
+      "resourceType": "dcite:JournalArticle"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/000773/versions/draft/assets/"
   ]

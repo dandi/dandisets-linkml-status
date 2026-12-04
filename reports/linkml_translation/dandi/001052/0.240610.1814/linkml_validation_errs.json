@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:127e8fe5-98fe-485c-8881-160bf33d5c3a', 'name': 'DANDI publish', 'endDate': '2024-06-10T18:14:34.321177+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-06-10T18:14:34.321177+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:4e196076-b1a3-40b7-818f-7e6e816afb05', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:4e196076-b1a3-40b7-818f-7e6e816afb05', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:127e8fe5-98fe-485c-8881-160bf33d5c3a', 'name': 'DANDI publish', 'endDate': '2024-06-10T18:14:34.321177+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-06-10T18:14:34.321177+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:4e196076-b1a3-40b7-818f-7e6e816afb05', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:4e196076-b1a3-40b7-818f-7e6e816afb05', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:127e8fe5-98fe-485c-8881-160bf33d5c3a', 'name': 'DANDI publish', 'endDate': '2024-06-10T18:14:34.321177+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-06-10T18:14:34.321177+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:4e196076-b1a3-40b7-818f-7e6e816afb05', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:127e8fe5-98fe-485c-8881-160bf33d5c3a', 'name': 'DANDI publish', 'endDate': '2024-06-10T18:14:34.321177+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-06-10T18:14:34.321177+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:4e196076-b1a3-40b7-818f-7e6e816afb05', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:4e196076-b1a3-40b7-818f-7e6e816afb05', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Cowen, Stephen', 'email': 'scowen@email.arizona.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Cowen, Stephen', 'email': 'scowen@email.arizona.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'name': 'BRAIN Initiative', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05h1kgg64', 'awardNumber': 'NS123424-01', 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'BRAIN Initiative', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05h1kgg64', 'awardNumber': 'NS123424-01', 'includeInCitation': True} is not of type 'string'",

@@ -1,0 +1,78 @@
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Feyerabend, Michael'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
+    ''dcite:DataCurator'', ''dcite:Researcher'', ''dcite:Conceptualization'', ''dcite:FormalAnalysis''],
+    ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Schulich School of Medicine
+    and Dentistry, Western University, London, Ontario, Canada'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/02grkyz14''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Feyerabend, Michael'', ''roleName'': [''dcite:Author'',
+      ''dcite:DataCollector'', ''dcite:DataCurator'', ''dcite:Researcher'', ''dcite:Conceptualization'',
+      ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
+      ''Schulich School of Medicine and Dentistry, Western University, London, Ontario,
+      Canada'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02grkyz14''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Pommer, Stefan', 'roleName': ['dcite:Author', 'dcite:Conceptualization',
+    'dcite:DataCollector', 'dcite:DataCurator', 'dcite:FormalAnalysis', 'dcite:Researcher'],
+    'schemaKey': 'Person', 'affiliation': [{'name': 'Institute for Neuroanatomy, University
+    Medical Center G\xF6ttingen, Georg-August University, G\xF6ttingen, Germany',
+    'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01y9bpm73'}], 'includeInCitation':
+    True} is not of type 'string' in /contributor/1"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Pommer, Stefan', 'roleName': ['dcite:Author', 'dcite:Conceptualization',
+      'dcite:DataCollector', 'dcite:DataCurator', 'dcite:FormalAnalysis', 'dcite:Researcher'],
+      'schemaKey': 'Person', 'affiliation': [{'name': 'Institute for Neuroanatomy,
+      University Medical Center G\xF6ttingen, Georg-August University, G\xF6ttingen,
+      Germany', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01y9bpm73'}],
+      'includeInCitation': True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Mestern, Samuel'', ''email'': ''smestern@gmail.com'', ''roleName'':
+    [''dcite:ContactPerson'', ''dcite:DataManager''], ''schemaKey'': ''Person'', ''affiliation'':
+    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Mestern, Samuel'', ''email'': ''smestern@gmail.com'', ''roleName'':
+      [''dcite:ContactPerson'', ''dcite:DataManager''], ''schemaKey'': ''Person'',
+      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

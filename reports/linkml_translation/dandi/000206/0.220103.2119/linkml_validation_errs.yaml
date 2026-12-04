@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:23f3761e-8c0e-452a-b4b8-c51047caf2a7'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-01-03T21:19:03.905652+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-01-03T21:19:03.905652+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c95ca03c-7591-46a5-9391-3913c8512076'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:c95ca03c-7591-46a5-9391-3913c8512076'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:23f3761e-8c0e-452a-b4b8-c51047caf2a7'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-01-03T21:19:03.905652+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-01-03T21:19:03.905652+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c95ca03c-7591-46a5-9391-3913c8512076'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:23f3761e-8c0e-452a-b4b8-c51047caf2a7'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2022-01-03T21:19:03.905652+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2022-01-03T21:19:03.905652+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:c95ca03c-7591-46a5-9391-3913c8512076'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:c95ca03c-7591-46a5-9391-3913c8512076'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:23f3761e-8c0e-452a-b4b8-c51047caf2a7'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2022-01-03T21:19:03.905652+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2022-01-03T21:19:03.905652+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:c95ca03c-7591-46a5-9391-3913c8512076'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:c95ca03c-7591-46a5-9391-3913c8512076'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Smith, Spencer'', ''email'': ''slabcloudcomp@gmail.com'',
     ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0002-2021-7034'', ''affiliation'': [{''name'': ''University
@@ -54,7 +70,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''McGreal, Ryan'', ''email'': ''ryanpmcgreal@ucsb.edu'', ''roleName'':
     [''dcite:ProjectManager''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-5849-4312'',
     ''affiliation'': [{''name'': ''University of California Santa Barbara'', ''schemaKey'':
@@ -80,7 +96,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Canzano, Joseph'', ''email'': ''jscanzano@ucsb.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:DataCollector'', ''dcite:DataCurator''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0002-5371-4846'', ''affiliation'': [{''name'':

@@ -2,18 +2,33 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "Additional properties are not allowed ('datePublished', 'doi', 'publishedBy' were unexpected) in /",
+    "message": "{'id': 'urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
-    "context": [],
+    "context": [
+      "{'id': 'urn:uuid:4e894d54-c6c7-4d2c-8f29-7ecdf1034b29', 'name': 'DANDI publish', 'endDate': '2024-02-09T16:23:24.565058+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-02-09T16:23:24.565058+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:4e894d54-c6c7-4d2c-8f29-7ecdf1034b29', 'name': 'DANDI publish', 'endDate': '2024-02-09T16:23:24.565058+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-02-09T16:23:24.565058+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "Additional properties are not allowed ('datePublished', 'doi', 'publishedBy' were unexpected)",
-      "absolute_path": [],
-      "absolute_schema_path": [
-        "additionalProperties"
+      "message": "{'id': 'urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "absolute_path": [
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
-      "validator": "additionalProperties",
-      "validator_value": false
+      "absolute_schema_path": [
+        "properties",
+        "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
     }
   },
   {

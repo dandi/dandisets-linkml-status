@@ -25,7 +25,7 @@
   instantiates: Dandiset
   message: '''Electrophysiology-Compatible Wearable Transcranial Focused Ultrasound
     Neuromodulation Array Probes (Ultrasound Characterizations: Computer Simulations)''
-    does not match ''^(?=.{,150}$)'' in /name'
+    does not match ''^[\\s\\S]{,150}\\Z'' in /name'
   severity: ERROR
   source:
     absolute_path:
@@ -33,10 +33,12 @@
     absolute_schema_path:
     - properties
     - name
+    - allOf
+    - 0
     - pattern
     message: '''Electrophysiology-Compatible Wearable Transcranial Focused Ultrasound
       Neuromodulation Array Probes (Ultrasound Characterizations: Computer Simulations)''
-      does not match ''^(?=.{,150}$)'''
+      does not match ''^[\\s\\S]{,150}\\Z'''
     validator: pattern
-    validator_value: ^(?=.{,150}$)
+    validator_value: ^[\s\S]{,150}\Z
   type: jsonschema validation

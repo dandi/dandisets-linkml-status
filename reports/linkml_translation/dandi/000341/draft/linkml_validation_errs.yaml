@@ -1,24 +1,52 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'doi', 'publishedBy'
-    were unexpected) in /
+  message: '{''name'': ''cortical layer I'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0005390''} is not of type ''string'' in
+    /about/0'
   severity: ERROR
   source:
-    absolute_path: []
+    absolute_path:
+    - about
+    - 0
     absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'doi', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''cortical layer I'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0005390''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''cortical interneuron'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/CL_0008031''} is not of type ''string'' in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''cortical interneuron'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/CL_0008031''} is not of type ''string'''
+    validator: type
+    validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
   message: "{'name': 'T\xF3th, Martin', 'email': 'toh.martin9502@gmail.com', 'roleName':
-    ['dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0001-5973-0401',
-    'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0"
+    ['dcite:ContactPerson', 'dcite:Author'], 'schemaKey': 'Person', 'identifier':
+    '0000-0001-5973-0401', 'affiliation': [{'name': 'University of Szeged', 'schemaKey':
+    'Affiliation', 'identifier': 'https://ror.org/01pnej532'}], 'includeInCitation':
+    True} is not of type 'string' in /contributor/0"
   severity: ERROR
   source:
     absolute_path:
@@ -30,8 +58,10 @@
     - items
     - type
     message: "{'name': 'T\xF3th, Martin', 'email': 'toh.martin9502@gmail.com', 'roleName':
-      ['dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0001-5973-0401',
-      'affiliation': [], 'includeInCitation': True} is not of type 'string'"
+      ['dcite:ContactPerson', 'dcite:Author'], 'schemaKey': 'Person', 'identifier':
+      '0000-0001-5973-0401', 'affiliation': [{'name': 'University of Szeged', 'schemaKey':
+      'Affiliation', 'identifier': 'https://ror.org/01pnej532'}], 'includeInCitation':
+      True} is not of type 'string'"
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -39,8 +69,10 @@
   instance_index: 0
   instantiates: Dandiset
   message: "{'name': 'R\xF3zsa, M\xE1rton', 'email': 'marton.rozsa@alleninstitute.org
-    ', 'roleName': [], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation':
-    True} is not of type 'string' in /contributor/1"
+    ', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-3547-0750',
+    'affiliation': [{'name': 'University of Szeged', 'schemaKey': 'Affiliation', 'identifier':
+    'https://ror.org/01pnej532'}], 'includeInCitation': True} is not of type 'string'
+    in /contributor/1"
   severity: ERROR
   source:
     absolute_path:
@@ -52,8 +84,10 @@
     - items
     - type
     message: "{'name': 'R\xF3zsa, M\xE1rton', 'email': 'marton.rozsa@alleninstitute.org
-      ', 'roleName': [], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation':
-      True} is not of type 'string'"
+      ', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-3547-0750',
+      'affiliation': [{'name': 'University of Szeged', 'schemaKey': 'Affiliation',
+      'identifier': 'https://ror.org/01pnej532'}], 'includeInCitation': True} is not
+      of type 'string'"
     validator: type
     validator_value: string
   type: jsonschema validation

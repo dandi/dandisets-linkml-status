@@ -1,0 +1,232 @@
+- context:
+  - '{''id'': ''urn:uuid:355fb9ef-ad07-4861-afc2-8b44e88e89c0'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-03T23:42:59.710296+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-03T23:42:59.710296+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c27806eb-6939-4751-9c2b-0566e320a626'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:c27806eb-6939-4751-9c2b-0566e320a626'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:355fb9ef-ad07-4861-afc2-8b44e88e89c0'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-03T23:42:59.710296+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-03T23:42:59.710296+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c27806eb-6939-4751-9c2b-0566e320a626'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:c27806eb-6939-4751-9c2b-0566e320a626'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:c27806eb-6939-4751-9c2b-0566e320a626'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Retrosplenial area'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_254''} is not of type ''string''
+    in /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Retrosplenial area'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_254''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''sleep'', ''schemaKey'': ''GenericType'', ''identifier'':
+    ''https://www.cognitiveatlas.org/concept/id/trm_5159c70d0e98e''} is not of type
+    ''string'' in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''sleep'', ''schemaKey'': ''GenericType'', ''identifier'':
+      ''https://www.cognitiveatlas.org/concept/id/trm_5159c70d0e98e''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Mehrotra, Dhruv '', ''email'': ''mdhruv.nov21@gmail.com'',
+    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0001-5813-3218'', ''affiliation'': [{''name'': ''McGill University'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/01pxwe438''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Mehrotra, Dhruv '', ''email'': ''mdhruv.nov21@gmail.com'',
+      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-5813-3218'', ''affiliation'': [{''name'': ''McGill University'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01pxwe438''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Skromne Carrasco, Sofia'', ''email'': ''sofia.skromnecarrasco@mail.mcgill.ca'',
+    ''schemaKey'': ''Person'', ''identifier'': ''0009-0007-2288-7203'', ''affiliation'':
+    [{''name'': ''McGill University'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/01pxwe438''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Skromne Carrasco, Sofia'', ''email'': ''sofia.skromnecarrasco@mail.mcgill.ca'',
+      ''schemaKey'': ''Person'', ''identifier'': ''0009-0007-2288-7203'', ''affiliation'':
+      [{''name'': ''McGill University'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/01pxwe438''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Peyrache, Adrien'', ''email'': ''adrien.peyrache@mcgill.ca'',
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9708-309X'', ''affiliation'':
+    [{''name'': ''Montreal Neurological Institute and Hospital'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/05ghs6f64''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Peyrache, Adrien'', ''email'': ''adrien.peyrache@mcgill.ca'',
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9708-309X'', ''affiliation'':
+      [{''name'': ''Montreal Neurological Institute and Hospital'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/05ghs6f64''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Canadian Institutes of Health Research'', ''roleName'': [''dcite:Sponsor''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01gavpb45'',
+    ''awardNumber'': ''155957'', ''includeInCitation'': False} is not of type ''string''
+    in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Canadian Institutes of Health Research'', ''roleName'':
+      [''dcite:Sponsor''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01gavpb45'',
+      ''awardNumber'': ''155957'', ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Natural Sciences and Engineering Research Council of Canada'',
+    ''roleName'': [''dcite:Sponsor''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01h531d29'', ''awardNumber'': ''RGPIN-2018-04600'', ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Natural Sciences and Engineering Research Council of Canada'',
+      ''roleName'': [''dcite:Sponsor''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01h531d29'', ''awardNumber'': ''RGPIN-2018-04600'', ''includeInCitation'':
+      False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Canadian Institutes of Health Research'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01gavpb45'',
+    ''awardNumber'': ''180330''} is not of type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Canadian Institutes of Health Research'', ''roleName'':
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01gavpb45'',
+      ''awardNumber'': ''180330''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:4956b3d7-5e9c-4fdf-b180-265ed4550724'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2021-11-18T15:26:09.602587+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2021-11-18T15:26:09.602587+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:1e1632d4-9034-4e8b-9ba1-70ac5608d84c'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:1e1632d4-9034-4e8b-9ba1-70ac5608d84c'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:4956b3d7-5e9c-4fdf-b180-265ed4550724'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2021-11-18T15:26:09.602587+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2021-11-18T15:26:09.602587+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:1e1632d4-9034-4e8b-9ba1-70ac5608d84c'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:4956b3d7-5e9c-4fdf-b180-265ed4550724'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2021-11-18T15:26:09.602587+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2021-11-18T15:26:09.602587+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:1e1632d4-9034-4e8b-9ba1-70ac5608d84c'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:1e1632d4-9034-4e8b-9ba1-70ac5608d84c'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:4956b3d7-5e9c-4fdf-b180-265ed4550724'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2021-11-18T15:26:09.602587+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2021-11-18T15:26:09.602587+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:1e1632d4-9034-4e8b-9ba1-70ac5608d84c'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:1e1632d4-9034-4e8b-9ba1-70ac5608d84c'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Hippocampus'', ''schemaKey'': ''Anatomy'', ''identifier'':
     ''UBERON:0002421''} is not of type ''string'' in /about/0'
   severity: ERROR
@@ -46,7 +62,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Aery Jones, Emily'', ''email'': ''emijones@stanford.edu'',
     ''roleName'': [''dcite:ContactPerson'', ''dcite:Author'', ''dcite:Conceptualization'',
     ''dcite:DataCollector'', ''dcite:FormalAnalysis'', ''dcite:FundingAcquisition'',
@@ -80,7 +96,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Rao, Antara'', ''email'': ''antara.rao@gladstone.ucsf.edu'',
     ''roleName'': [''dcite:Methodology'', ''dcite:Author'', ''dcite:DataCollector''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-1269-018X'', ''affiliation'':
@@ -110,7 +126,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Zilberter, Misha'', ''email'': ''misha.zilberter@gladstone.uscf.edu'',
     ''roleName'': [''dcite:Author'', ''dcite:Methodology''], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0001-7164-8312'', ''affiliation'': [{''name'': ''Gladstone
@@ -136,7 +152,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Djukic, Biljana'', ''email'': ''biljanadd@gmail.com'', ''roleName'':
     [''dcite:Methodology'', ''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
     [{''name'': ''Gladstone Institutes'', ''schemaKey'': ''Affiliation'', ''identifier'':
@@ -162,7 +178,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Gillespie, Anna K.'', ''email'': ''akgillespie8@gmail.com'',
     ''roleName'': [''dcite:Conceptualization'', ''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0003-0980-2408'', ''affiliation'': [{''name'':
@@ -190,7 +206,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Koutsodendris, Nicole'', ''email'': ''nicole.koutsodendris@gladstone.ucsf.edu'',
     ''roleName'': [''dcite:Methodology'', ''dcite:Author''], ''schemaKey'': ''Person'',
     ''affiliation'': [{''name'': ''Gladstone Institutes'', ''schemaKey'': ''Affiliation'',
@@ -218,7 +234,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Nelson, Maxine'', ''email'': ''maxine.nelson@gladstone.ucsf.edu'',
     ''roleName'': [''dcite:Methodology'', ''dcite:Author''], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0003-1990-5099'', ''affiliation'': [{''name'': ''Gladstone
@@ -248,7 +264,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Yoon, Seo Yeon'', ''email'': ''victoria.yoon@gladstone.ucsf.edu'',
     ''roleName'': [''dcite:Methodology'', ''dcite:Author''], ''schemaKey'': ''Person'',
     ''affiliation'': [{''name'': ''Gladstone Institutes'', ''schemaKey'': ''Affiliation'',
@@ -274,7 +290,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Huang, Ky'', ''email'': ''Kyliehuang312@gmail.com'', ''roleName'':
     [''dcite:Conceptualization'', ''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
     [{''name'': ''Gladstone Institutes'', ''schemaKey'': ''Affiliation'', ''identifier'':
@@ -300,7 +316,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Yuan, Heidi'', ''email'': ''heidiyuan96@gmail.com'', ''roleName'':
     [''dcite:Author'', ''dcite:Methodology''], ''schemaKey'': ''Person'', ''affiliation'':
     [{''name'': ''Gladstone Institutes'', ''schemaKey'': ''Affiliation'', ''identifier'':
@@ -326,7 +342,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Gill, Theodore M.'', ''email'': ''tmichaelg0015@gmail.com'',
     ''roleName'': [''dcite:Author'', ''dcite:Conceptualization''], ''schemaKey'':
     ''Person'', ''affiliation'': [{''name'': ''Gladstone Institutes'', ''schemaKey'':
@@ -352,7 +368,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Huang, Yadong'', ''email'': ''yadong.huang@gladstone.ucsf.edu'',
     ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'',
     ''dcite:DataManager'', ''dcite:FundingAcquisition'', ''dcite:Supervision''], ''schemaKey'':
@@ -384,7 +400,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Frank, Loren M.'', ''email'': ''loren@cin.ucsf.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:DataManager'',
     ''dcite:Supervision'', ''dcite:FundingAcquisition''], ''schemaKey'': ''Person'',
@@ -416,7 +432,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
     ''awardNumber'': ''1144247'', ''contactPoint'': [], ''includeInCitation'': False}
@@ -440,7 +456,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institute on Aging'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/049v75w11'',
     ''awardNumber'': ''F31AG057150, RF1AG047655, RF1AG055421, R01AG055682, and P01AG073082'',
@@ -465,7 +481,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Howard Hughes Medical Institutes'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/006w34k90'',
     ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''

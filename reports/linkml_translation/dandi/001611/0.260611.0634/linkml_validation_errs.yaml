@@ -1,0 +1,239 @@
+- context:
+  - '{''id'': ''urn:uuid:14d0b1f7-a936-4eab-819a-9540d624b9ed'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-06-11T06:34:02.261185+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-06-11T06:34:02.261185+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:01729461-d7c0-41ec-b40c-c71e5f49334c'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:01729461-d7c0-41ec-b40c-c71e5f49334c'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:14d0b1f7-a936-4eab-819a-9540d624b9ed'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-06-11T06:34:02.261185+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-06-11T06:34:02.261185+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:01729461-d7c0-41ec-b40c-c71e5f49334c'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:01729461-d7c0-41ec-b40c-c71e5f49334c'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:01729461-d7c0-41ec-b40c-c71e5f49334c'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Mayama, Teruki'', ''email'': ''mewnya91@gmail.com'', ''roleName'':
+    [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0009-0000-8618-7045'',
+    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
+    /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Mayama, Teruki'', ''email'': ''mewnya91@gmail.com'', ''roleName'':
+      [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0009-0000-8618-7045'',
+      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Shimizu, Sota'', ''schemaKey'': ''Person'', ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Shimizu, Sota'', ''schemaKey'': ''Person'', ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Takano, Yuki'', ''schemaKey'': ''Person'', ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Takano, Yuki'', ''schemaKey'': ''Person'', ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Akita, Dai'', ''schemaKey'': ''Person'', ''identifier'':
+    ''0009-0009-6445-2587'', ''includeInCitation'': True} is not of type ''string''
+    in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Akita, Dai'', ''schemaKey'': ''Person'', ''identifier'':
+      ''0009-0009-6445-2587'', ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Takahashi, Hirokazu'', ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0002-1834-3832'', ''includeInCitation'': True} is not of type ''string''
+    in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Takahashi, Hirokazu'', ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0002-1834-3832'', ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''http://www.jsps.go.jp/'', ''name'': ''Japan Society for the
+    Promotion of Science'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/00hhkn466'', ''awardNumber'': ''23H03023, 24K20854,
+    25H02600, 25K22825, 26H02517''} is not of type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''http://www.jsps.go.jp/'', ''name'': ''Japan Society for
+      the Promotion of Science'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+      ''Organization'', ''identifier'': ''https://ror.org/00hhkn466'', ''awardNumber'':
+      ''23H03023, 24K20854, 25H02600, 25K22825, 26H02517''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.amed.go.jp'', ''name'': ''Japan Agency for Medical
+    Research and Development'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/004rtk039'', ''awardNumber'': ''24wm0625401h0001''}
+    is not of type ''string'' in /contributor/6'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 6
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.amed.go.jp'', ''name'': ''Japan Agency for Medical
+      Research and Development'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+      ''Organization'', ''identifier'': ''https://ror.org/004rtk039'', ''awardNumber'':
+      ''24wm0625401h0001''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.af-info.or.jp/'', ''name'': ''Asahi Glass Foundation'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/05v54wa38''} is not of type ''string'' in /contributor/7'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 7
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.af-info.or.jp/'', ''name'': ''Asahi Glass Foundation'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/05v54wa38''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.secomzaidan.jp/'', ''name'': ''Secom Science and
+    Technology Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization''}
+    is not of type ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.secomzaidan.jp/'', ''name'': ''Secom Science
+      and Technology Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+      ''Organization''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

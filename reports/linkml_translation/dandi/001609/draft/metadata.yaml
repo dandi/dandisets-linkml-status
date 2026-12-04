@@ -1,4 +1,10 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0000972
+  name: antenna
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0001058
+  name: mushroom body
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -39,10 +45,13 @@ assetsSummary:
   - TwoPhotonSeries
   - OpticalChannel
   - ImagingPlane
-citation: Capek, Matthew (2025) Comparative anatomy of thermosensory projection neurons
+citation: Capek, Matthew (2026) Comparative anatomy of thermosensory projection neurons
   in Drosophila species (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001609/draft
 contributor:
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/000e0be47
+    name: Northwestern University
+    schemaKey: Affiliation
   email: matthewcapek2026@u.northwestern.edu
   identifier: 0000-0002-5740-4079
   includeInCitation: true
@@ -53,7 +62,11 @@ contributor:
   - dcite:DataManager
   - dcite:ProjectLeader
   schemaKey: Person
-- email: marco@northwestern.edu
+- affiliation:
+  - identifier: https://ror.org/000e0be47
+    name: Northwestern University
+    schemaKey: Affiliation
+  email: marco@northwestern.edu
   identifier: 0000-0003-2132-0639
   name: Gallio, Marco
   roleName:
@@ -94,7 +107,6 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2025-09-17T15:36:21.029992+00:00'
-datePublished: '2025-09-17T22:06:20.742228+00:00'
 description: 'Comparative neuron morphology dataset of thermosensory projection neurons
   (TPNs) from 2-photon microscopy data of dextran dye-filled neurons from Drosophila
   melanogaster, D. mojavensis, D. persimilis, and D. mettleri brains. In this project,
@@ -115,6 +127,11 @@ keywords:
 - evolution
 - behavior
 - drosophila
+- thermosensory projection neurons
+- TPN-V
+- dextran dye filling
+- comparative neuroanatomy
+- neuron morphology
 license:
 - spdx:CC0-1.0
 manifestLocation:
@@ -122,19 +139,14 @@ manifestLocation:
 name: Comparative anatomy of thermosensory projection neurons in Drosophila species
 protocol:
 - https://www.nature.com/articles/s41586-025-08682-z
-publishedBy:
-  endDate: '2025-09-17T22:06:20.742228+00:00'
-  id: urn:uuid:b1f1eaf6-18f3-4ec4-97cf-70a61f5da55f
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-09-17T22:06:20.742228+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:94fbc491-39d1-4f0b-b7df-a347242604be
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
-relatedResource: []
+relatedResource:
+- identifier: doi:10.1038/s41586-025-08682-z
+  name: Evolution of temperature preference in flies of the genus Drosophila
+  relation: dcite:IsDescribedBy
+  repository: Nature
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1038/s41586-025-08682-z
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.10

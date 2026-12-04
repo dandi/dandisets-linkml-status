@@ -1,0 +1,103 @@
+[
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'id': 'urn:uuid:efa840a3-23b9-44b1-8f27-2b4774633198', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:b765ce94-c388-4109-a26c-3bf8b9394774', 'name': 'DANDI publish', 'endDate': '2026-06-10T21:36:54.518528+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-06-10T21:36:54.518528+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:efa840a3-23b9-44b1-8f27-2b4774633198', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:efa840a3-23b9-44b1-8f27-2b4774633198', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:b765ce94-c388-4109-a26c-3bf8b9394774', 'name': 'DANDI publish', 'endDate': '2026-06-10T21:36:54.518528+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-06-10T21:36:54.518528+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:efa840a3-23b9-44b1-8f27-2b4774633198', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
+    "source": {
+      "message": "{'id': 'urn:uuid:efa840a3-23b9-44b1-8f27-2b4774633198', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "absolute_path": [
+        "publishedBy",
+        "wasAssociatedWith",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Reimer, Jacob', 'email': 'reimer@bcm.edu', 'roleName': ['dcite:Supervision', 'dcite:Author', 'dcite:Conceptualization', 'dcite:ContactPerson', 'dcite:FundingAcquisition'], 'schemaKey': 'Person', 'identifier': '0000-0003-4364-8846', 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Reimer, Jacob', 'email': 'reimer@bcm.edu', 'roleName': ['dcite:Supervision', 'dcite:Author', 'dcite:Conceptualization', 'dcite:ContactPerson', 'dcite:FundingAcquisition'], 'schemaKey': 'Person', 'identifier': '0000-0003-4364-8846', 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'NEYHART, ERIN ', 'email': 'erin.neyhart@bcm.edu', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:DataCollector', 'dcite:DataCurator', 'dcite:FormalAnalysis'], 'schemaKey': 'Person', 'identifier': '0000-0001-9164-0553', 'includeInCitation': True} is not of type 'string' in /contributor/1",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'NEYHART, ERIN ', 'email': 'erin.neyhart@bcm.edu', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:DataCollector', 'dcite:DataCurator', 'dcite:FormalAnalysis'], 'schemaKey': 'Person', 'identifier': '0000-0001-9164-0553', 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'NIH', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05h1kgg64', 'awardNumber': 'R01 NS128901, R34 NS137454'} is not of type 'string' in /contributor/2",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'NIH', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05h1kgg64', 'awardNumber': 'R01 NS128901, R34 NS137454'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        2
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  }
+]

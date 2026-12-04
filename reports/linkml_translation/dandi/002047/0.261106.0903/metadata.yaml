@@ -1,0 +1,214 @@
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0003881
+  name: CA1 field of hippocampus
+  schemaKey: Anatomy
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach:
+  - name: microscopy approach; cell population imaging
+    schemaKey: ApproachType
+  - name: behavioral approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: one-photon microscopy technique
+    schemaKey: MeasurementTechniqueType
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 123504187809
+  numberOfFiles: 3977
+  numberOfSubjects: 47
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - Position
+  - PlaneSegmentation
+  - ProcessingModule
+  - SpatialSeries
+  - BehavioralTimeSeries
+  - OnePhotonSeries
+  - OpticalChannel
+  - ImagingPlane
+citation: Plusnin, Viktor; Rogozhnikova, Olga; Sotskov, Vladimir; Pospelov, Nikita;
+  Ivanova, Anna; Savelev, Nikita; Toropova, Ksenia; Ivashkina, Olga; Anokhin, Konstantin
+  (2026) Hippocampal CA1 one-photon calcium imaging and pose-tracked behavior in wild-type
+  and 5xFAD mice across four behavioral paradigms (Version 0.261106.0903) [Data set].
+  DANDI Archive. https://doi.org/10.48324/dandi.002047/0.261106.0903
+contributor:
+- affiliation:
+  - identifier: https://ror.org/010pmpe69
+    name: Institute for Advanced Brain Studies, Lomonosov Moscow State University
+    schemaKey: Affiliation
+  email: witkax@mail.ru
+  identifier: 0000-0001-9784-8283
+  includeInCitation: true
+  name: Plusnin, Viktor
+  roleName:
+  - dcite:ContactPerson
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/010pmpe69
+    name: Institute for Advanced Brain Studies, Lomonosov Moscow State University
+    schemaKey: Affiliation
+  identifier: 0000-0002-2540-4402
+  includeInCitation: true
+  name: Rogozhnikova, Olga
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/01mvzn566
+    name: "Center for Interdisciplinary Research in Biology, Coll\xE8ge de France"
+    schemaKey: Affiliation
+  identifier: 0000-0002-1729-5744
+  includeInCitation: true
+  name: Sotskov, Vladimir
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/010pmpe69
+    name: Institute for Advanced Brain Studies, Lomonosov Moscow State University
+    schemaKey: Affiliation
+  identifier: 0000-0001-6637-2120
+  includeInCitation: true
+  name: Pospelov, Nikita
+  roleName:
+  - dcite:Author
+  - dcite:Software
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/010pmpe69
+    name: Institute for Advanced Brain Studies, Lomonosov Moscow State University
+    schemaKey: Affiliation
+  identifier: 0000-0002-2454-1288
+  includeInCitation: true
+  name: Ivanova, Anna
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/010pmpe69
+    name: Institute for Advanced Brain Studies, Lomonosov Moscow State University
+    schemaKey: Affiliation
+  identifier: 0009-0006-8084-735X
+  includeInCitation: true
+  name: Savelev, Nikita
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/010pmpe69
+    name: Institute for Advanced Brain Studies, Lomonosov Moscow State University
+    schemaKey: Affiliation
+  identifier: 0000-0003-3081-2133
+  includeInCitation: true
+  name: Toropova, Ksenia
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/010pmpe69
+    name: Institute for Advanced Brain Studies, Lomonosov Moscow State University
+    schemaKey: Affiliation
+  identifier: 0000-0002-1540-7677
+  includeInCitation: true
+  name: Ivashkina, Olga
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/010pmpe69
+    name: Institute for Advanced Brain Studies, Lomonosov Moscow State University
+    schemaKey: Affiliation
+  identifier: 0000-0003-4437-6002
+  includeInCitation: true
+  name: Anokhin, Konstantin
+  schemaKey: Person
+- name: Non-Commercial Foundation for Support of Science and Education "INTELLECT"
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2026-11-03T15:28:28.212273+00:00'
+datePublished: '2026-11-06T09:03:19.875313+00:00'
+description: "We present a one-photon miniscope calcium-imaging dataset from dorsal
+  hippocampal CA1 of mice (GCaMP6s, GRIN lens, UCLA Miniscope V4.4), comprising approximately
+  27,700 unique neurons recorded in 201 sessions from 47 mice during open field free
+  exploration and contextual fear learning. It covers three open-field paradigms \u2014
+  a standard open field, an open field with marked floor patterns and an open field
+  enriched with objects, and a context pre-exposure facilitation effect (CPFE) task,
+  with 12 to 25 mice in each. In the standard open field and the CPFE task, wild-type
+  and 5xFAD mice received saline or the NMDA-receptor antagonist MK-801. All sessions
+  were recorded with the same imaging system and processed with the same pipeline.
+  Every session includes synchronized behavioral video, DeepLabCut pose estimates
+  and annotated behavioral variables: spatial occupancy and locomotor state in all
+  paradigms, and rearing, freezing and object interaction where applicable. The dataset
+  holds each stage of processing in NWB format: raw miniscope movies, source-extraction
+  parameters, spatial footprints and traces of retained and rejected components, curation
+  decisions, detected calcium events, cross-session neuronal matches and INTENSE mutual-information
+  selectivity results."
+doi: 10.48324/dandi.002047/0.261106.0903
+ethicsApproval:
+- contactPoint:
+    schemaKey: ContactPoint
+  identifier: "application \u2116 159-a approved during the Bioethics Commission meeting
+    \u2116 154-d held 17.08.2023"
+  schemaKey: EthicsApproval
+id: DANDI:002047/0.261106.0903
+identifier: DANDI:002047
+keywords:
+- hippocampus
+- CA1
+- one-photon calcium imaging
+- miniscope
+- GCaMP6s
+- place cells
+- open field
+- contextual fear conditioning
+- context pre-exposure facilitation effect
+- 5xFAD
+- Alzheimer's disease model
+- MK-801
+- NMDA receptor
+- DeepLabCut
+- pose estimation
+- cross-session cell tracking
+- NWB
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://dandiarchive.s3.amazonaws.com/dandisets/002047/0.261106.0903/assets.yaml
+name: Hippocampal CA1 one-photon calcium imaging and pose-tracked behavior in wild-type
+  and 5xFAD mice across four behavioral paradigms
+publishedBy:
+  endDate: '2026-11-06T09:03:19.875313+00:00'
+  id: urn:uuid:ae352365-dfd4-4aa1-a084-42b6fe2a6f49
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-11-06T09:03:19.875313+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:82c0a05e-6f57-4148-b52c-8ae1d030e78e
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
+relatedResource:
+- name: DRIADA
+  relation: dcite:IsSupplementedBy
+  schemaKey: Resource
+  url: https://github.com/iabs-neuro/driada
+- name: BEARMIND
+  relation: dcite:IsCompiledBy
+  schemaKey: Resource
+  url: https://github.com/iabs-neuro/bearmind
+- name: SPHYNX
+  relation: dcite:IsCompiledBy
+  schemaKey: Resource
+  url: https://github.com/iabs-neuro/sphynx
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.7.0
+url: https://dandiarchive.org/dandiset/002047/0.261106.0903
+version: 0.261106.0903
+wasGeneratedBy: []

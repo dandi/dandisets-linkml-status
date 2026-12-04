@@ -161,9 +161,8 @@
   instantiates: Dandiset
   message: '{''url'': ''http://www.nih.gov/'', ''name'': ''National Institutes of
     Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
-    ''https://ror.org/01cwqze88'', ''awardNumber'': '' R01NS089652, 1R01NS104834-01,
-    P30NS050274'', ''contactPoint'': [], ''includeInCitation'': False} is not of type
-    ''string'' in /contributor/7'
+    ''https://ror.org/01cwqze88'', ''awardNumber'': ''R01NS089652'', ''contactPoint'':
+    [], ''includeInCitation'': False} is not of type ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -176,8 +175,78 @@
     - type
     message: '{''url'': ''http://www.nih.gov/'', ''name'': ''National Institutes of
       Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
-      ''identifier'': ''https://ror.org/01cwqze88'', ''awardNumber'': '' R01NS089652,
-      1R01NS104834-01, P30NS050274'', ''contactPoint'': [], ''includeInCitation'':
+      ''identifier'': ''https://ror.org/01cwqze88'', ''awardNumber'': ''R01NS089652'',
+      ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''http://www.nih.gov/'', ''name'': ''National Institutes of
+    Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''awardNumber'':
+    ''1R01NS104834-01'', ''includeInCitation'': False} is not of type ''string'' in
+    /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''http://www.nih.gov/'', ''name'': ''National Institutes of
+      Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''awardNumber'': ''1R01NS104834-01'', ''includeInCitation'': False} is not of
+      type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''http://www.nih.gov/'', ''name'': ''National Institutes of
+    Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''awardNumber'':
+    ''P30NS050274'', ''includeInCitation'': False} is not of type ''string'' in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''http://www.nih.gov/'', ''name'': ''National Institutes of
+      Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''awardNumber'': ''P30NS050274'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Tauffer, Luiz'', ''roleName'': [''dcite:DataCurator''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'': False}
+    is not of type ''string'' in /contributor/10'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 10
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Tauffer, Luiz'', ''roleName'': [''dcite:DataCurator''],
+      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'':
       False} is not of type ''string'''
     validator: type
     validator_value: string

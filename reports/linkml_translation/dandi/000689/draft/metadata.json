@@ -2,7 +2,28 @@
   "id": "DANDI:000689/draft",
   "url": "https://dandiarchive.org/dandiset/000689/draft",
   "name": "Data supporting Neurotensin orchestrates valence  assignment in the amygdala",
-  "about": [],
+  "about": [
+    {
+      "name": "Basolateral amygdalar nucleus",
+      "schemaKey": "Anatomy",
+      "identifier": "https://purl.brain-bican.org/ontology/mbao/MBA_295"
+    },
+    {
+      "name": "Paraventricular nucleus of the thalamus",
+      "schemaKey": "Anatomy",
+      "identifier": "https://purl.brain-bican.org/ontology/mbao/MBA_149"
+    },
+    {
+      "name": "valence",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b429"
+    },
+    {
+      "name": "pavlovian conditioning",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0ab70"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,7 +34,7 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Keyes, Laurel R.; Li, Hao; Namburi, Praneeth; Borio, Matilde; Lemieux, Mackenzie E. ; Beyeler, Anna; Calhoon, Gwendolyn G.; Hitora-Imamura, Natsuko; Coley, Austin A.; Libster, Avraham; Bal, Annesh; Jin, Xin; Wang, Huan; Jia, Caroline; Choudhury, Sourav R.; Shi, Xi; Felix-Ortiz, Ada C.; de la Fuente, Veronica; Barth, Vanessa P.; King, Hunter O. ; Izadmehr, Ehsan M. ; Revanna, Jasmin S.; Batra, Kanha; Fischer, Kyle B.; Padilla-Coreano, Nancy; Siciliano, Cody A. ; McCullough, Kenneth M. ; Wichmann, Romy; Ressler, Kerry J. ; Fiete, Ila R. ; Zhang, Feng; Li, Yulong; Tye, Kay M.  (2024) Data supporting Neurotensin orchestrates valence  assignment in the amygdala (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000689/draft",
+  "citation": "Keyes, Laurel R.; Li, Hao; Namburi, Praneeth; Borio, Matilde; Lemieux, Mackenzie E. ; Beyeler, Anna; Calhoon, Gwendolyn G.; Hitora-Imamura, Natsuko; Coley, Austin A.; Libster, Avraham; Bal, Annesh; Jin, Xin; Wang, Huan; Jia, Caroline; Choudhury, Sourav R.; Shi, Xi; Felix-Ortiz, Ada C.; de la Fuente, Veronica; Barth, Vanessa P.; King, Hunter O. ; Izadmehr, Ehsan M. ; Revanna, Jasmin S.; Batra, Kanha; Fischer, Kyle B.; Padilla-Coreano, Nancy; Siciliano, Cody A. ; McCullough, Kenneth M. ; Wichmann, Romy; Ressler, Kerry J. ; Fiete, Ila R. ; Zhang, Feng; Li, Yulong; Tye, Kay M.  (2026) Data supporting Neurotensin orchestrates valence  assignment in the amygdala (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000689/draft",
   "keywords": [
     "in vivo electrophysiology",
     "mouse",
@@ -22,7 +43,9 @@
     "basolateral amygdala (BLA)",
     "paraventricular nucleus of the thalamus (PVT)",
     "neutotensin",
-    "valence assignment"
+    "valence assignment",
+    "neurotensin",
+    "fiber photometry"
   ],
   "protocol": [
     "https://doi.org/10.1038/s41586-022-04964-y"
@@ -75,6 +98,7 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/003ghvj67",
       "includeInCitation": false
     },
     {
@@ -91,6 +115,7 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/00kztt736",
       "includeInCitation": false
     },
     {
@@ -143,6 +168,8 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/00fq5cm18",
+      "awardNumber": "K99 DA055111",
       "includeInCitation": false
     },
     {
@@ -233,6 +260,7 @@
         "dcite:FormalAnalysis"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0001-6351-3274",
       "includeInCitation": false
     },
     {
@@ -440,6 +468,7 @@
         "dcite:FormalAnalysis"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-4506-8813",
       "includeInCitation": true
     },
     {
@@ -476,6 +505,7 @@
     },
     {
       "name": "Tye, Kay M. ",
+      "email": "tye@salk.edu",
       "roleName": [
         "dcite:Conceptualization",
         "dcite:ContactPerson",
@@ -483,6 +513,7 @@
         "dcite:Author"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-2435-0182",
       "includeInCitation": true
     },
     {
@@ -520,22 +551,6 @@
   ],
   "dateCreated": "2023-10-23T20:27:48.564158+00:00",
   "description": "This dandiset contains the data used in the paper, Li, H., Namburi, P., Olson, J.M. et al. Neurotensin orchestrates valence assignment in the amygdala. Nature 608, 586\u2013592 (2022). https://doi.org/10.1038/s41586-022-04964-y.  It includes in vivo electrophysiology recordings of experiments for valence assignment in the amygdala, corresponding behavioral videos during Pavlovian discrimination tasks, and histology.  A second cohort includes fiber photometry data.",
-  "publishedBy": {
-    "id": "urn:uuid:f3d85fee-6c57-4935-b23c-4520df630ad0",
-    "name": "DANDI publish",
-    "endDate": "2024-05-30T19:23:45.674336+00:00",
-    "schemaKey": "PublishActivity",
-    "startDate": "2024-05-30T19:23:45.674336+00:00",
-    "wasAssociatedWith": [
-      {
-        "id": "urn:uuid:5c403132-f8f4-49b7-bbfd-ab13b4268f1e",
-        "name": "DANDI API",
-        "version": "0.1.0",
-        "schemaKey": "Software",
-        "identifier": "RRID:SCR_017571"
-      }
-    ]
-  },
   "studyTarget": [
     "how is valence-specific information routed to the BLA neurons with the appropriate  downstream projections?",
     "how to reconcile the sub-second timescales of synaptic plasticity with the longer timescales separating the predictive cues from their outcomes"
@@ -590,7 +605,6 @@
       }
     ]
   },
-  "datePublished": "2024-05-30T19:23:45.674336+00:00",
   "schemaVersion": "0.6.4",
   "ethicsApproval": [
     {
@@ -603,7 +617,17 @@
     }
   ],
   "wasGeneratedBy": [],
-  "relatedResource": [],
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1038/s41586-022-04964-y",
+      "name": "Li, H., Namburi, P., Olson, J.M. et al. Neurotensin orchestrates valence assignment in the amygdala. Nature 608, 586-592 (2022).",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "doi:10.1038/s41586-022-04964-y",
+      "repository": "Nature",
+      "resourceType": "dcite:JournalArticle"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/000689/versions/draft/assets/"
   ]

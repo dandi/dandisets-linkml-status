@@ -2,6 +2,9 @@ about:
 - identifier: UBERON:0002421
   name: hippocampus
   schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/CL_0000598
+  name: pyramidal neuron
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -11,27 +14,25 @@ assetsSummary:
     schemaKey: ApproachType
   - name: electrophysiological approach
     schemaKey: ApproachType
-  - name: optogenetic approach
-    schemaKey: ApproachType
   dataStandard:
   - identifier: RRID:SCR_015242
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: spike sorting technique
+  - name: analytical technique
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  - name: signal filtering technique
-    schemaKey: MeasurementTechniqueType
-  - name: analytical technique
-    schemaKey: MeasurementTechniqueType
-  - name: surgical technique
+  - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 904756915175
-  numberOfFiles: 138
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: signal filtering technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 1121565029299
+  numberOfFiles: 94
   numberOfSubjects: 4
   schemaKey: AssetsSummary
   species:
@@ -39,15 +40,14 @@ assetsSummary:
     name: Mus musculus - House mouse
     schemaKey: SpeciesType
   variableMeasured:
-  - LFP
   - Units
+  - LFP
+  - ProcessingModule
   - SpatialSeries
+  - Position
   - ElectrodeGroup
   - ElectricalSeries
-  - Position
-  - ProcessingModule
-  - OptogeneticSeries
-citation: "Valero, Manuel;  Zutshi, Ipshita; Yoon, Euisik; Buzs\xE1ki, Gy\xF6rgy (2026)
+citation: "Valero, Manuel; Zutshi, Ipshita; Yoon, Euisik; Buzs\xE1ki, Gy\xF6rgy (2026)
   Probing subthreshold dynamics of hippocampal neurons by pulsed optogenetics (Version
   draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000568/draft"
 contributor:
@@ -81,7 +81,7 @@ contributor:
     schemaKey: Affiliation
   identifier: 0000-0001-8180-0816
   includeInCitation: true
-  name: ' Zutshi, Ipshita'
+  name: Zutshi, Ipshita
   roleName:
   - dcite:Methodology
   - dcite:Author
@@ -182,6 +182,7 @@ contributor:
     name: CatalystNeuro
     schemaKey: Affiliation
   email: h.mayorquin@gmail.com
+  identifier: 0000-0002-5937-7537
   includeInCitation: false
   name: Mayorquin, Heberto
   roleName:
@@ -223,7 +224,29 @@ description: "Understanding how excitatory (E) and inhibitory (I) inputs are int
   of place fields of both place cells and unmasked preexisting place fields of non\u2013place
   cells during track running. Thus, indirect probing of subthreshold dynamics in neuronal
   populations permits the disclosing of preexisting assemblies and modes of neuronal
-  operations."
+  operations.\n\nThis dataset holds 27 recording sessions from four mice: fCamk1 (8
+  sessions), fCamk2 (3), fCamk3 (11) and fCamk5 (5). The sessions were chosen by the
+  lab for this dataset. The paper's unit counts (966 classified units, 822 putative
+  pyramidal cells and 144 putative interneurons) come from the fCamk1 and fCamk3 sessions.
+  The fCamk2 and fCamk5 sessions are further recordings from the same experiment,
+  and their units do not enter those counts.\n\nEach session follows the blocks of
+  the paper's Fig. S7D: a home-cage baseline, home-cage stimulation, the linear maze,
+  post-track stimulation and a post-track baseline. Every fCamk3 and fCamk5 session
+  then continues with a second half after an injection, with its own home-cage, stimulation
+  and maze blocks: 100 ul of DMSO in 7 sessions and 100 ul of CNO (5 mg/kg) in 9.
+  The paper does not analyse these blocks. In each file the epochs table names them
+  (behavioral_paradigm CNOPre to CNOPost, or DMSOPre to DMSOPost) and gives the injection
+  in its notes.\n\nThe fCamk2 sessions have no cell types, no identity of the stimulated
+  uLED for each pulse (only the pulse times), and no linearized position or trials.
+  Session fCamk5 210406_sess10 has no cell types or light-response labels, because
+  the lab's cell-type file describes a different spike sorting from the one in the
+  file.\n\nOne session of the earlier version is not included: fCamk2 201015_sess4.
+  In its first sub-session the amplifier, auxiliary and supply files hold twice as
+  many samples as the timing, digital and analog input files, so the electrophysiology
+  and the spike times after that point are offset by 3,955.456 s from the behavior
+  and the epochs. Which half of the recording is correct cannot be told from the files.
+  Version 0.230705.1633 still holds the earlier conversion of this session, which
+  has the same offset."
 ethicsApproval: []
 id: DANDI:000568/draft
 identifier: DANDI:000568
@@ -233,6 +256,11 @@ keywords:
 - Hippocampal formation
 - Place cells
 - Sharp-wave ripples
+- CA1
+- CA3
+- In vivo electrophysiology
+- Intracellular-like optogenetics
+- Excitability dynamics
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
@@ -247,6 +275,16 @@ relatedResource:
   resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://www.science.org/doi/10.1126/science.abm1891
+- name: Conversion code for Valero et al. (2022) data (Buzsaki Lab)
+  relation: dcite:IsCompiledBy
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/buzsaki-lab-to-nwb/tree/master/buzsaki_lab_to_nwb/valero
+- name: Widget demonstration notebook for DANDI:000568
+  relation: dcite:IsSupplementedBy
+  resourceType: dcite:ComputationalNotebook
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/buzsaki-lab-to-nwb/blob/master/buzsaki_lab_to_nwb/valero/widget_demostration.ipynb
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4

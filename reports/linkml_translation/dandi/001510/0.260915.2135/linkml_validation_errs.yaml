@@ -1,0 +1,122 @@
+- context:
+  - '{''id'': ''urn:uuid:9e72f164-281d-43ee-9649-561925f794a5'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-09-15T21:35:33.677840+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-09-15T21:35:33.677840+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:96bf6bfc-dd2f-4baa-be13-a515cea88507'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:96bf6bfc-dd2f-4baa-be13-a515cea88507'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:9e72f164-281d-43ee-9649-561925f794a5'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-09-15T21:35:33.677840+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-09-15T21:35:33.677840+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:96bf6bfc-dd2f-4baa-be13-a515cea88507'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:96bf6bfc-dd2f-4baa-be13-a515cea88507'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:96bf6bfc-dd2f-4baa-be13-a515cea88507'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Hoang, Brandon'', ''email'': ''hoang392@umn.edu'', ''roleName'':
+    [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'': ''0009-0001-3990-3325'',
+    ''affiliation'': [{''name'': ''University of Minnesota'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/017zqws13''}], ''includeInCitation'': False}
+    is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Hoang, Brandon'', ''email'': ''hoang392@umn.edu'', ''roleName'':
+      [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'': ''0009-0001-3990-3325'',
+      ''affiliation'': [{''name'': ''University of Minnesota'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/017zqws13''}], ''includeInCitation'': False}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.neuroscience.umn.edu/people/lauren-glassburn'',
+    ''name'': ''Glassburn, Lauren'', ''email'': ''glass233@umn.edu'', ''roleName'':
+    [''dcite:DataCollector'', ''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
+    [{''name'': ''University of Minnesota'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/017zqws13''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.neuroscience.umn.edu/people/lauren-glassburn'',
+      ''name'': ''Glassburn, Lauren'', ''email'': ''glass233@umn.edu'', ''roleName'':
+      [''dcite:DataCollector'', ''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'':
+      [{''name'': ''University of Minnesota'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/017zqws13''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://med.umn.edu/bio/esther-krook-magnuson'', ''name'':
+    ''Krook-Magnuson, Esther'', ''email'': ''ekrookma@umn.edu'', ''roleName'': [''dcite:ContactPerson'',
+    ''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University
+    of Minnesota'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/017zqws13''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://med.umn.edu/bio/esther-krook-magnuson'', ''name'':
+      ''Krook-Magnuson, Esther'', ''email'': ''ekrookma@umn.edu'', ''roleName'': [''dcite:ContactPerson'',
+      ''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University
+      of Minnesota'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/017zqws13''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

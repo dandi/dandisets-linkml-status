@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:c113fa93-e66e-46b9-b966-fda34dbb8c88'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-12-05T09:59:43.760426+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-12-05T09:59:43.760426+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:a6a8efcd-ff55-4d07-a58c-170196c62ef6'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:a6a8efcd-ff55-4d07-a58c-170196c62ef6'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:c113fa93-e66e-46b9-b966-fda34dbb8c88'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-12-05T09:59:43.760426+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-12-05T09:59:43.760426+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:a6a8efcd-ff55-4d07-a58c-170196c62ef6'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:c113fa93-e66e-46b9-b966-fda34dbb8c88'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2024-12-05T09:59:43.760426+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2024-12-05T09:59:43.760426+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:a6a8efcd-ff55-4d07-a58c-170196c62ef6'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:a6a8efcd-ff55-4d07-a58c-170196c62ef6'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:c113fa93-e66e-46b9-b966-fda34dbb8c88'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2024-12-05T09:59:43.760426+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2024-12-05T09:59:43.760426+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:a6a8efcd-ff55-4d07-a58c-170196c62ef6'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:a6a8efcd-ff55-4d07-a58c-170196c62ef6'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Age-related hearing loss'', ''schemaKey'': ''Disorder''}
     is not of type ''string'' in /about/0'
   severity: ERROR
@@ -46,7 +62,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''schemaKey'': ''Anatomy'', ''identifier'': ''UBERON:0004727''} is not
     of type ''string'' in /about/1'
   severity: ERROR
@@ -66,7 +82,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Heeringa, Amarins'', ''email'': ''amarinsheeringa@gmail.com'',
     ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
     [], ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
@@ -88,7 +104,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: "{'name': 'Deutsche Forschungsgemeinschaft', 'roleName': ['dcite:Funder'],
     'schemaKey': 'Organization', 'identifier': 'https://ror.org/018mejw64', 'awardNumber':
     'EXC 2177/1 \u2013 Project ID 390895286', 'includeInCitation': False} is not of

@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:082cafd7-9984-4b87-905d-b5508b052afa'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2023-05-15T05:30:11.452626+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2023-05-15T05:30:11.452626+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:478e72a2-d5b7-4975-8aa5-59986b537cfd'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:478e72a2-d5b7-4975-8aa5-59986b537cfd'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:082cafd7-9984-4b87-905d-b5508b052afa'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2023-05-15T05:30:11.452626+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2023-05-15T05:30:11.452626+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:478e72a2-d5b7-4975-8aa5-59986b537cfd'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:082cafd7-9984-4b87-905d-b5508b052afa'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2023-05-15T05:30:11.452626+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2023-05-15T05:30:11.452626+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:478e72a2-d5b7-4975-8aa5-59986b537cfd'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:478e72a2-d5b7-4975-8aa5-59986b537cfd'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:082cafd7-9984-4b87-905d-b5508b052afa'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2023-05-15T05:30:11.452626+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2023-05-15T05:30:11.452626+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:478e72a2-d5b7-4975-8aa5-59986b537cfd'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:478e72a2-d5b7-4975-8aa5-59986b537cfd'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Liao, Song-Mao'', ''email'': ''soliao@ucsd.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
     [], ''awardNumber'': ''GSSA'', ''includeInCitation'': True} is not of type ''string''
@@ -49,7 +65,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''https://neurophysics.ucsd.edu/'', ''name'': ''Kleinfeld, David'',
     ''email'': ''dk@physics.ucsd.edu'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
@@ -73,7 +89,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Rinehart, Duane'', ''email'': ''drinehart@physics.ucsd.edu'',
     ''roleName'': [''dcite:Software''], ''schemaKey'': ''Person'', ''affiliation'':
     [], ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
@@ -95,7 +111,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''https://ucsd.edu/'', ''name'': ''University of California
     San Diego'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
     ''identifier'': ''https://ror.org/0168r3w48'', ''awardNumber'': ''R01 NS058668;

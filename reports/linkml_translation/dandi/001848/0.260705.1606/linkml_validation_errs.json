@@ -1,0 +1,57 @@
+[
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'id': 'urn:uuid:87228559-d093-4a3a-a381-3947a3704593', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:c698551b-2460-4ad4-8e1c-bb14465451a6', 'name': 'DANDI publish', 'endDate': '2026-07-05T16:06:28.013774+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-07-05T16:06:28.013774+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:87228559-d093-4a3a-a381-3947a3704593', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:87228559-d093-4a3a-a381-3947a3704593', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:c698551b-2460-4ad4-8e1c-bb14465451a6', 'name': 'DANDI publish', 'endDate': '2026-07-05T16:06:28.013774+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-07-05T16:06:28.013774+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:87228559-d093-4a3a-a381-3947a3704593', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
+    "source": {
+      "message": "{'id': 'urn:uuid:87228559-d093-4a3a-a381-3947a3704593', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "absolute_path": [
+        "publishedBy",
+        "wasAssociatedWith",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Inagaki, Hidehiko', 'email': 'hidehiko.inagaki@mpfi.org', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Inagaki, Hidehiko', 'email': 'hidehiko.inagaki@mpfi.org', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  }
+]

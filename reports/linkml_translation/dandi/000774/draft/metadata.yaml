@@ -15,9 +15,9 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 1358542068
+  numberOfBytes: 1570541636
   numberOfFiles: 10
-  numberOfSubjects: 10
+  numberOfSubjects: 9
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
@@ -26,9 +26,9 @@ assetsSummary:
   variableMeasured:
   - Units
   - ElectrodeGroup
-citation: Denman, Daniel; Jordan Hickman (2024) Spatial and temporal propagation of
-  spiking activity in response to electrical stimulation in visual cortex (Version
-  draft) [Data set]. DANDI archive. https://doi.org/10.80507/dandi.123456/0.123456.1234
+citation: Denman, Daniel; Hickman, Jordan (2026) Spatial and temporal propagation
+  of spiking activity in response to electrical stimulation in visual cortex (Version
+  draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000774/draft
 contributor:
 - awardNumber: 1 R01 NS 120850-01
   name: National Institutes of Health (NIH)
@@ -57,7 +57,7 @@ contributor:
   - dcite:Validation
   - dcite:Software
   schemaKey: Person
-  url: denmanlab.github.io
+  url: https://denmanlab.github.io
 - affiliation:
   - identifier: https://ror.org/03wmf1y16
     name: University of Colorado Anschutz Medical Campus
@@ -65,7 +65,7 @@ contributor:
   email: jordan.hickman@cuanschutz.edu
   identifier: 0000-0002-9048-2247
   includeInCitation: true
-  name: Jordan Hickman
+  name: Hickman, Jordan
   roleName:
   - dcite:Author
   - dcite:Conceptualization
@@ -81,7 +81,6 @@ contributor:
   - dcite:Visualization
   schemaKey: Person
 dateCreated: '2024-01-09T05:13:50.004252+00:00'
-datePublished: '2024-01-09T16:30:55.684730+00:00'
 description: 'Three dimensional measurement of electrical activity around a point
   source of electrical stimulation in neocortex. Electrical stimuli are single pulses
   with varying  amplitude and polarity. Stimuli are delivered near the middle layers
@@ -92,11 +91,16 @@ description: 'Three dimensional measurement of electrical activity around a poin
   site. CCF coordinated for each electrode are also provided. Sampling covers at least
   one millimeter in all directions around stimulation, including across cortical area
   boundaries and across boundaries to deeper brain structures including hippocampus. '
-doi: 10.80507/dandi.123456/0.123456.1234
-ethicsApproval: []
+ethicsApproval:
+- identifier: 00905
+  schemaKey: EthicsApproval
 id: DANDI:000774/draft
 identifier: DANDI:000774
-keywords: []
+keywords:
+- electrical stimulation
+- neuromodulation
+- visual cortex
+- Neuropixels
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
@@ -104,19 +108,13 @@ manifestLocation:
 name: Spatial and temporal propagation of spiking activity in response to electrical
   stimulation in visual cortex
 protocol: []
-publishedBy:
-  endDate: '2024-01-09T16:30:55.684730+00:00'
-  id: urn:uuid:4aaa1923-7cae-4355-b9c2-115ec8313a6d
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2024-01-09T16:30:55.684730+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:464c5825-a3be-4f61-a377-7f5dbcc05393
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
-relatedResource: []
+relatedResource:
+- name: Neural population dynamics of direct electrical stimulation of neocortex
+  relation: dcite:IsDescribedBy
+  repository: Cell Reports
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1016/j.celrep.2026.117420
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4

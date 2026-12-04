@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:59c6a3e1-d124-42ac-9435-a9bd5b7745c7'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-05-10T22:11:16.460019+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-05-10T22:11:16.460019+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:59c6a3e1-d124-42ac-9435-a9bd5b7745c7'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-05-10T22:11:16.460019+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-05-10T22:11:16.460019+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:59c6a3e1-d124-42ac-9435-a9bd5b7745c7'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2024-05-10T22:11:16.460019+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2024-05-10T22:11:16.460019+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:59c6a3e1-d124-42ac-9435-a9bd5b7745c7'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2024-05-10T22:11:16.460019+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2024-05-10T22:11:16.460019+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''medial globus pallidus'', ''schemaKey'': ''Anatomy'', ''identifier'':
     ''http://purl.obolibrary.org/obo/UBERON_0002477''} is not of type ''string'' in
     /about/0'
@@ -47,7 +63,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''primary motor cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
     ''http://purl.obolibrary.org/obo/UBERON_0001384''} is not of type ''string'' in
     /about/1'
@@ -68,7 +84,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''ventral lateral nucleus of thalamus'', ''schemaKey'': ''Anatomy'',
     ''identifier'': ''http://purl.obolibrary.org/obo/UBERON_0001925''} is not of type
     ''string'' in /about/2'
@@ -90,7 +106,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kase, Daisuke'', ''email'': ''daisuke.kase@pitt.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:DataCollector''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0002-3837-162X'', ''includeInCitation'': True} is not of type ''string''
@@ -114,7 +130,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Han, Yan'', ''roleName'': [''dcite:DataCollector''], ''schemaKey'':
     ''Person'', ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
   severity: ERROR
@@ -134,7 +150,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Zimnik, Andrew'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector''],
     ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string''
     in /contributor/2'
@@ -155,7 +171,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Cox, Karin'', ''email'': ''kmc51@pitt.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:DataCollector''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0002-5418-0508'', ''includeInCitation'': True} is not of type ''string''
@@ -178,7 +194,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Turner, Robert'', ''email'': ''rturner@pitt.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0002-6074-4365'', ''includeInCitation'': True} is not of type ''string''
@@ -201,7 +217,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': "Aligning Science Across Parkinson''s (ASAP)", ''roleName'':
     [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03zj4c476'',
     ''awardNumber'': ''ASAP-020519'', ''includeInCitation'': False} is not of type
@@ -225,7 +241,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
     ''awardNumber'': ''1 R01 NS 117058-01'', ''includeInCitation'': False} is not
@@ -249,7 +265,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
     ''awardNumber'': ''1 R01 NS 070865-01A1'', ''includeInCitation'': False} is not

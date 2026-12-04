@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:d2f172eb-f785-42f4-9d9b-e6138aa35517', 'name': 'DANDI publish', 'endDate': '2025-08-15T12:03:36.707525+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-08-15T12:03:36.707525+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:7a6d048c-3b8a-44d8-8570-b71316c04880', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:7a6d048c-3b8a-44d8-8570-b71316c04880', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:d2f172eb-f785-42f4-9d9b-e6138aa35517', 'name': 'DANDI publish', 'endDate': '2025-08-15T12:03:36.707525+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-08-15T12:03:36.707525+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:7a6d048c-3b8a-44d8-8570-b71316c04880', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:7a6d048c-3b8a-44d8-8570-b71316c04880', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:d2f172eb-f785-42f4-9d9b-e6138aa35517', 'name': 'DANDI publish', 'endDate': '2025-08-15T12:03:36.707525+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-08-15T12:03:36.707525+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:7a6d048c-3b8a-44d8-8570-b71316c04880', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:d2f172eb-f785-42f4-9d9b-e6138aa35517', 'name': 'DANDI publish', 'endDate': '2025-08-15T12:03:36.707525+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-08-15T12:03:36.707525+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:7a6d048c-3b8a-44d8-8570-b71316c04880', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:7a6d048c-3b8a-44d8-8570-b71316c04880', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Symanski, Claire', 'schemaKey': 'Person'} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Symanski, Claire', 'schemaKey': 'Person'} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Shin, Justin', 'email': 'jdshin@brandeis.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Shin, Justin', 'email': 'jdshin@brandeis.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -71,7 +82,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': 'R01MH120228'} is not of type 'string' in /contributor/2",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': 'R01MH120228'} is not of type 'string'",

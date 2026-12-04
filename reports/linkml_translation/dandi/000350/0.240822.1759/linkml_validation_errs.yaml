@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:19088d33-db8c-40f1-8af5-e554b0a852ad'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-08-22T17:59:27.040376+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-08-22T17:59:27.040376+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:19088d33-db8c-40f1-8af5-e554b0a852ad'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-08-22T17:59:27.040376+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-08-22T17:59:27.040376+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:19088d33-db8c-40f1-8af5-e554b0a852ad'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2024-08-22T17:59:27.040376+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2024-08-22T17:59:27.040376+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:19088d33-db8c-40f1-8af5-e554b0a852ad'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2024-08-22T17:59:27.040376+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2024-08-22T17:59:27.040376+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Mu, Yu'', ''email'': ''muy@janelia.hhmi.org'', ''roleName'':
     [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:DataCollector'',
     ''dcite:DataManager''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9297-4854'',
@@ -54,7 +70,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Bennett, Davis V.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0002-5056-407X'', ''affiliation'': [{''name'':
     ''Janelia Research Campus'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/013sk6x84''},
@@ -82,7 +98,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Rubinov, Mikail'', ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-4787-7075'', ''affiliation'':
     [{''name'': ''Janelia Research Campus'', ''schemaKey'': ''Affiliation'', ''identifier'':
@@ -110,7 +126,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Lim, Jing-Xuan'', ''roleName'': [''dcite:DataManager''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5983-9164'', ''affiliation'':
     [{''name'': ''Howard Hughes Medical Institute'', ''schemaKey'': ''Affiliation'',
@@ -136,7 +152,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Yang, Chao-Tsung'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''affiliation'': [{''name'': ''Janelia Research Campus'', ''schemaKey'':
     ''Affiliation'', ''identifier'': ''https://ror.org/013sk6x84''}], ''includeInCitation'':
@@ -160,7 +176,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Tanimoto, Masashi'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0002-7653-1081'', ''affiliation'': [{''name'':
     ''Janelia Research Campus'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/013sk6x84''}],
@@ -185,7 +201,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Mensh, Brett D. '', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0003-2288-054X'', ''affiliation'': [{''name'':
     ''Janelia Research Campus'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/013sk6x84''}],
@@ -210,7 +226,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Looger, Loren L.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0002-7531-1757'', ''affiliation'': [{''name'':
     ''Janelia Research Campus'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/013sk6x84''}],
@@ -235,7 +251,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Narayan, Sujatha'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0002-3741-1319'', ''affiliation'': [{''name'':
     ''Janelia Research Campus'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/013sk6x84''}],
@@ -260,7 +276,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''https://www.janelia.org/lab/ahrens-lab'', ''name'': ''Ahrens,
     Misha B.'', ''email'': ''ahrensm@janelia.hhmi.org'', ''roleName'': [''dcite:Author'',
     ''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:Investigation'',
@@ -292,7 +308,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''http://www.hhmi.org/'', ''name'': ''Howard Hughes Medical
     Institute'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
     ''identifier'': ''https://ror.org/006w34k90'', ''awardNumber'': ''325171'', ''contactPoint'':
@@ -316,7 +332,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''https://www.simonsfoundation.org'', ''name'': ''Simons Collaboration
     on the Global Brain Awards'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
     ''Organization'', ''identifier'': ''https://ror.org/01cmst727'', ''awardNumber'':
@@ -342,7 +358,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''https://www.catalystneuro.com/team/'', ''name'': ''Baker,
     Cody'', ''email'': ''cody.c.baker.phd@gmail.com'', ''roleName'': [''dcite:Software'',
     ''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-0829-4790'',

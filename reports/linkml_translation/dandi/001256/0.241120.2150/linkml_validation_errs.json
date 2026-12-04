@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:184ff9bd-638d-4b02-a5e2-2d18d51788a1', 'name': 'DANDI publish', 'endDate': '2024-11-20T21:50:01.339790+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-11-20T21:50:01.339790+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:4f735d59-1c1a-4c56-8173-eb6cfd41d35e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:4f735d59-1c1a-4c56-8173-eb6cfd41d35e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:184ff9bd-638d-4b02-a5e2-2d18d51788a1', 'name': 'DANDI publish', 'endDate': '2024-11-20T21:50:01.339790+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-11-20T21:50:01.339790+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:4f735d59-1c1a-4c56-8173-eb6cfd41d35e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:4f735d59-1c1a-4c56-8173-eb6cfd41d35e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:184ff9bd-638d-4b02-a5e2-2d18d51788a1', 'name': 'DANDI publish', 'endDate': '2024-11-20T21:50:01.339790+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-11-20T21:50:01.339790+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:4f735d59-1c1a-4c56-8173-eb6cfd41d35e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:184ff9bd-638d-4b02-a5e2-2d18d51788a1', 'name': 'DANDI publish', 'endDate': '2024-11-20T21:50:01.339790+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-11-20T21:50:01.339790+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:4f735d59-1c1a-4c56-8173-eb6cfd41d35e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:4f735d59-1c1a-4c56-8173-eb6cfd41d35e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'primary auditory cortex', 'schemaKey': 'Anatomy', 'identifier': 'UBERON:0034751'} is not of type 'string' in /about/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'primary auditory cortex', 'schemaKey': 'Anatomy', 'identifier': 'UBERON:0034751'} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Cody, Patrick', 'email': 'pcody1@gmail.com', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Cody, Patrick', 'email': 'pcody1@gmail.com', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -71,7 +82,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Kumar, Manoj', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Kumar, Manoj', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
@@ -94,7 +105,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Tzounopoulos, Thanos', 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/2",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Tzounopoulos, Thanos', 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
@@ -117,7 +128,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Institutes of Health ', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01cwqze88', 'awardNumber': 'T32-DC011499, R01-DC019618, R01-EB033172, R01-DC020923', 'includeInCitation': False} is not of type 'string' in /contributor/3",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Institutes of Health ', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01cwqze88', 'awardNumber': 'T32-DC011499, R01-DC019618, R01-EB033172, R01-DC020923', 'includeInCitation': False} is not of type 'string'",

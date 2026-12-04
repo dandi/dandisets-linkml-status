@@ -22,30 +22,35 @@ assetsSummary:
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: multi electrode extracellular electrophysiology recording technique
+  - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  - name: signal filtering technique
-    schemaKey: MeasurementTechniqueType
-  - name: spike sorting technique
+  - name: surgical technique
     schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 207733008367
-  numberOfFiles: 40
+  - name: signal filtering technique
+    schemaKey: MeasurementTechniqueType
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 122819652077
+  numberOfFiles: 42
   numberOfSubjects: 7
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
-    name: House mouse
+    name: Mus musculus - House mouse
     schemaKey: SpeciesType
   variableMeasured:
-  - ElectricalSeries
-  - Units
-  - LFP
   - Position
+  - LFP
   - ProcessingModule
+  - ElectricalSeries
+  - CompassDirection
+  - SpatialSeries
+  - Units
+  - ElectrodeGroup
 citation: "Peyrache, Adrien; Lacroix, Marie M; Petersen, Peter; Buzs\xE1ki, Gy\xF6rgy
   (2026) Internally organized mechanisms of the head direction sense (Version draft)
   [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000056/draft"
@@ -101,11 +106,58 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- identifier: 0000-0002-0829-4790
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0002-0829-4790
+  includeInCitation: false
   name: Baker, Cody
   roleName:
   - dcite:DataCurator
   schemaKey: Person
+- awardNumber: R01MH054671
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01MH102840
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: U01NS090526
+  identifier: https://ror.org/01s5ya894
+  includeInCitation: false
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: K99NS086915
+  identifier: https://ror.org/01s5ya894
+  includeInCitation: false
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01NS034994
+  identifier: https://ror.org/01s5ya894
+  includeInCitation: false
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01NS074015
+  identifier: https://ror.org/01s5ya894
+  includeInCitation: false
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2021-01-25T20:20:10.836000+00:00'
 description: "The head-direction (HD) system functions as a compass, with member neurons
   robustly increasing their firing rates when the animal's head points in a specific
@@ -144,9 +196,15 @@ relatedResource:
   resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://www.nature.com/articles/nn.3968
+- name: Conversion code (catalystneuro/buzsaki-lab-to-nwb)
+  relation: dcite:IsSupplementedBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/buzsaki-lab-to-nwb
 repository: https://dandiarchive.org
 schemaKey: Dandiset
-schemaVersion: 0.4.4
+schemaVersion: 0.7.0
 url: https://dandiarchive.org/dandiset/000056/draft
 version: draft
 wasGeneratedBy: []

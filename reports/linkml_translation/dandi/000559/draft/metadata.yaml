@@ -1,4 +1,10 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0005382
+  name: dorsal striatum
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/CL_0000700
+  name: dopaminergic neuron
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -37,8 +43,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 14753252327642
-  numberOfFiles: 4425
+  numberOfBytes: 14754200069345
+  numberOfFiles: 4823
   numberOfSubjects: 69
   schemaKey: AssetsSummary
   species:
@@ -51,22 +57,28 @@ assetsSummary:
   variableMeasured:
   - ImagingPlane
   - OpticalChannel
-  - OptogeneticSeries
   - ProcessingModule
+  - RoiResponseSeries
+  - OptogeneticStimulusSite
   - Position
-  - SpatialSeries
+  - OptogeneticSeries
   - CompassDirection
+  - SpatialSeries
 citation: Markowitz, Jeffrey E.; Gillis, Winthrop; Jay, Maya; Wood, Jeffrey; Harris,
   Ryley W.; Cieszkowski, Robert; Scott, Rebecca; Brann, David; Koveal, Dorothy; Kula,
   Tomasz; Weinreb, Caleb; Osman, Mohammed Abdal Monium ; Pinto, Sandra Romero ; Uchida,
-  Naoshige ; Linderman, Scott W.; Sabatini, Bernardo; Datta, Sandeep Robert  (2024)
+  Naoshige ; Linderman, Scott W.; Sabatini, Bernardo; Datta, Sandeep Robert  (2026)
   Spontaneous behaviour is structured by reinforcement without explicit reward (Version
-  draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000559/draft
+  draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000559/draft
 contributor:
 - affiliation:
   - identifier: https://ror.org/03vek6s52
     name: Harvard Medical School
     schemaKey: Affiliation
+  - identifier: https://ror.org/01zkghx44
+    name: Georgia Institute of Technology
+    schemaKey: Affiliation
+  identifier: 0000-0003-2362-1937
   includeInCitation: true
   name: Markowitz, Jeffrey E.
   roleName:
@@ -133,6 +145,7 @@ contributor:
   - identifier: https://ror.org/03vek6s52
     name: Harvard Medical School
     schemaKey: Affiliation
+  identifier: 0000-0001-8844-8886
   includeInCitation: true
   name: Brann, David
   roleName:
@@ -152,6 +165,7 @@ contributor:
   - identifier: https://ror.org/03vek6s52
     name: Harvard Medical School
     schemaKey: Affiliation
+  identifier: 0000-0002-6458-9833
   includeInCitation: true
   name: Kula, Tomasz
   roleName:
@@ -161,6 +175,7 @@ contributor:
   - identifier: https://ror.org/03vek6s52
     name: Harvard Medical School
     schemaKey: Affiliation
+  identifier: 0000-0001-6100-6084
   includeInCitation: true
   name: Weinreb, Caleb
   roleName:
@@ -180,6 +195,7 @@ contributor:
   - identifier: https://ror.org/03vek6s52
     name: Harvard University
     schemaKey: Affiliation
+  identifier: 0000-0003-0194-1198
   includeInCitation: true
   name: 'Pinto, Sandra Romero '
   roleName:
@@ -349,9 +365,11 @@ contributor:
   roleName:
   - dcite:Resources
   schemaKey: Organization
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
   email: paul.adkisson@catalystneuro.com
-  identifier: 0009-0005-8943-5450
   includeInCitation: false
   name: Adkisson, Paul
   roleName:
@@ -367,38 +385,37 @@ contributor:
   schemaKey: Person
 - awardNumber: R01NS114020
   contactPoint: []
-  identifier: https://ror.org/03f394x19
+  identifier: https://ror.org/01cwqze88
   includeInCitation: false
-  name: National Institute of Health
+  name: National Institutes of Health
   roleName:
   - dcite:Funder
   schemaKey: Organization
 - awardNumber: U19NS113201
   contactPoint: []
-  identifier: https://ror.org/03f394x19
+  identifier: https://ror.org/01cwqze88
   includeInCitation: false
-  name: National Institute of Health
+  name: National Institutes of Health
   roleName:
   - dcite:Funder
   schemaKey: Organization
 - awardNumber: F31NS113385
   contactPoint: []
-  identifier: https://ror.org/03f394x19
+  identifier: https://ror.org/01cwqze88
   includeInCitation: false
-  name: National Institute of Health
+  name: National Institutes of Health
   roleName:
   - dcite:Funder
   schemaKey: Organization
 - awardNumber: F31NS122155
   contactPoint: []
-  identifier: https://ror.org/03f394x19
+  identifier: https://ror.org/01cwqze88
   includeInCitation: false
-  name: National Institute of Health
+  name: National Institutes of Health
   roleName:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2023-06-09T17:30:08.811501+00:00'
-datePublished: '2024-05-02T04:56:05.784047+00:00'
 description: Spontaneous animal behaviour is built from action modules that are concatenated
   by the brain into sequences. However, the neural mechanisms that guide the composition
   of naturalistic, self-motivated behaviour remain unknown. Here we show that dopamine
@@ -434,29 +451,34 @@ manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000559/versions/draft/assets/
 name: Spontaneous behaviour is structured by reinforcement without explicit reward
 protocol: []
-publishedBy:
-  endDate: '2024-05-02T04:56:05.784047+00:00'
-  id: urn:uuid:a46bd2a9-52f4-4267-a198-5d759f48b59f
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2024-05-02T04:56:05.784047+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:755ab796-d8ac-4818-8c90-e902e012b192
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
 relatedResource:
 - identifier: https://doi.org/10.1038/s41586-022-05611-2
   name: Spontaneous behaviour is structured by reinforcement without explicit reward
   relation: dcite:IsDescribedBy
   repository: Nature
+  resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://www.nature.com/articles/s41586-022-05611-2
+- name: datta-lab-to-nwb
+  relation: dcite:IsCompiledBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/datta-lab-to-nwb
+- name: Dandiset 000559 Example Notebook
+  relation: dcite:IsSupplementedBy
+  repository: DANDI Archive
+  resourceType: dcite:ComputationalNotebook
+  schemaKey: Resource
+  url: https://dandi.github.io/example-notebooks/#dandiset-000559
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4
-studyTarget: []
+studyTarget:
+- To determine the neural mechanisms that guide the composition of naturalistic, self-motivated
+  spontaneous behavior.
+- To investigate how dopamine systematically fluctuates in the dorsolateral striatum
+  (DLS) during the expression of sub-second behavioral modules.
 url: https://dandiarchive.org/dandiset/000559/draft
 version: draft
 wasGeneratedBy: []

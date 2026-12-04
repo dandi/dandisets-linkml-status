@@ -26,28 +26,36 @@
   "version": "draft",
   "citation": "Lohani, Sweyta; Moberly, Andrew H.; Benisty, Hadas; Landa, Boris; Jing, Miao; Li, Yulong; Higley, Michael J.; Cardin, Jessica A. (2026) Dual-color mesoscopic imaging of both ACh and calcium across the neocortex of awake mice (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001172/draft",
   "keywords": [
+    "acetylcholine",
+    "ACh3.0",
+    "jRCaMP1b",
     "calcium imaging",
-    "ACh imaging",
-    "Cholinergic network activity",
-    "Dual-color mesoscopic imaging"
+    "dual-color mesoscopic imaging",
+    "widefield imaging",
+    "neocortex",
+    "cholinergic modulation",
+    "behavioral state",
+    "arousal",
+    "locomotion",
+    "pupil",
+    "facial movement",
+    "cortical networks",
+    "Allen CCF parcellation",
+    "mouse"
   ],
-  "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:001172",
   "repository": "https://dandiarchive.org",
   "contributor": [
     {
-      "name": "National Institutes of Health (NIH)",
-      "roleName": [
-        "dcite:Funder"
-      ],
-      "schemaKey": "Organization",
-      "awardNumber": "5 R01 MH 099045-10"
-    },
-    {
       "name": "Lohani, Sweyta",
       "roleName": [
-        "dcite:Author"
+        "dcite:Author",
+        "dcite:Conceptualization",
+        "dcite:Methodology",
+        "dcite:DataCollector",
+        "dcite:FormalAnalysis",
+        "dcite:FundingAcquisition"
       ],
       "schemaKey": "Person",
       "identifier": "0000-0001-8209-5303",
@@ -63,10 +71,15 @@
     {
       "name": "Moberly, Andrew H.",
       "roleName": [
-        "dcite:Author"
+        "dcite:Author",
+        "dcite:Conceptualization",
+        "dcite:Methodology",
+        "dcite:DataCollector",
+        "dcite:FormalAnalysis",
+        "dcite:FundingAcquisition"
       ],
       "schemaKey": "Person",
-      "identifier": "0000-0001-8209-5303",
+      "identifier": "0000-0003-0198-3355",
       "affiliation": [
         {
           "name": "Yale University",
@@ -79,7 +92,9 @@
     {
       "name": "Benisty, Hadas",
       "roleName": [
-        "dcite:Author"
+        "dcite:Author",
+        "dcite:FormalAnalysis",
+        "dcite:FundingAcquisition"
       ],
       "schemaKey": "Person",
       "identifier": "0000-0001-6308-2267",
@@ -95,19 +110,16 @@
     {
       "name": "Landa, Boris",
       "roleName": [
-        "dcite:Author"
+        "dcite:Author",
+        "dcite:FormalAnalysis"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0003-3472-8828",
       "affiliation": [
         {
           "name": "Yale University",
           "schemaKey": "Affiliation",
           "identifier": "https://ror.org/03v76x132"
-        },
-        {
-          "name": "Applied Mathematics (United States)",
-          "schemaKey": "Affiliation",
-          "identifier": "https://ror.org/03seew607"
         }
       ],
       "includeInCitation": true
@@ -115,7 +127,9 @@
     {
       "name": "Jing, Miao",
       "roleName": [
-        "dcite:Author"
+        "dcite:Author",
+        "dcite:Conceptualization",
+        "dcite:Methodology"
       ],
       "schemaKey": "Person",
       "identifier": "0000-0002-7782-5065",
@@ -131,7 +145,9 @@
     {
       "name": "Li, Yulong",
       "roleName": [
-        "dcite:Author"
+        "dcite:Author",
+        "dcite:Conceptualization",
+        "dcite:Methodology"
       ],
       "schemaKey": "Person",
       "identifier": "0000-0002-9166-9919",
@@ -159,6 +175,9 @@
       "email": "michael.higley@yale.edu",
       "roleName": [
         "dcite:Author",
+        "dcite:Conceptualization",
+        "dcite:Methodology",
+        "dcite:FundingAcquisition",
         "dcite:ContactPerson"
       ],
       "schemaKey": "Person",
@@ -176,7 +195,11 @@
       "name": "Cardin, Jessica A.",
       "email": "jess.cardin@yale.edu",
       "roleName": [
-        "dcite:Author"
+        "dcite:Author",
+        "dcite:Conceptualization",
+        "dcite:Methodology",
+        "dcite:FundingAcquisition",
+        "dcite:ContactPerson"
       ],
       "schemaKey": "Person",
       "identifier": "0000-0002-8209-5466",
@@ -190,20 +213,20 @@
       "includeInCitation": true
     },
     {
-      "name": "Brain and Behavior Research Foundation",
+      "name": "Trapani, Alessandra",
       "roleName": [
-        "dcite:Funder"
+        "dcite:DataCurator"
       ],
-      "schemaKey": "Organization",
-      "identifier": "https://ror.org/03a63f080"
-    },
-    {
-      "name": "Simons Foundation",
-      "roleName": [
-        "dcite:Funder"
+      "schemaKey": "Person",
+      "identifier": "0000-0001-5182-0541",
+      "affiliation": [
+        {
+          "name": "CatalystNeuro",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01d74sk53"
+        }
       ],
-      "schemaKey": "Organization",
-      "identifier": "https://ror.org/01cmst727"
+      "includeInCitation": false
     },
     {
       "name": "National Institute of Mental Health",
@@ -211,7 +234,29 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
-      "identifier": "https://ror.org/04xeg9z08"
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R01MH099045",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R21MH121841",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R01MH113852",
+      "includeInCitation": false
     },
     {
       "name": "National Eye Institute",
@@ -219,12 +264,105 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
-      "identifier": "https://ror.org/03wkg3b53"
+      "identifier": "https://ror.org/03wkg3b53",
+      "awardNumber": "DP1EY033975",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Eye Institute",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/03wkg3b53",
+      "awardNumber": "R01EY022951",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Eye Institute",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/03wkg3b53",
+      "awardNumber": "EY031133",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Eye Institute",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/03wkg3b53",
+      "awardNumber": "EY026878",
+      "includeInCitation": false
+    },
+    {
+      "name": "Kavli Institute of Neuroscience",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "includeInCitation": false
+    },
+    {
+      "name": "Simons Foundation",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01cmst727",
+      "awardNumber": "SFARI Research Grant",
+      "includeInCitation": false
+    },
+    {
+      "name": "Swebilius Foundation",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "includeInCitation": false
+    },
+    {
+      "name": "Aligning Science Across Parkinson's",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/03zj4c476",
+      "includeInCitation": false
+    },
+    {
+      "name": "Ludwig Foundation",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "includeInCitation": false
+    },
+    {
+      "name": "Brain and Behavior Research Foundation",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/03a63f080",
+      "awardNumber": "Young Investigator Grant",
+      "includeInCitation": false
+    },
+    {
+      "name": "Swartz Foundation",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04eqn7j88",
+      "includeInCitation": false
     }
   ],
   "dateCreated": "2024-08-14T12:41:51.861328+00:00",
-  "description": "Dual-color mesoscopic imaging of both ACh and calcium across the neocortex of awake mice to investigate their relationships with behavioral variables. We find that higher arousal, categorized by different motor behaviors, is associated with spatiotemporally dynamic patterns of cholinergic modulation and enhanced large-scale network correlations. Overall, our findings demonstrate that ACh provides a highly dynamic and spatially heterogeneous signal that links fluctuations in behavior to the functional reorganization of cortical networks.\n",
-  "studyTarget": [],
+  "description": "Dual-color mesoscopic imaging of acetylcholine (ACh) and calcium across the dorsal neocortex of awake mice, with simultaneous measures of behavioral state. Mice expressed the ACh sensor ACh3.0 and the red calcium indicator jRCaMP1b throughout the brain after neonatal viral injections, and were imaged through the intact skull while head-fixed and free to run on a wheel. Each session interleaves three excitation wavelengths frame by frame: 470 nm for ACh3.0, 575 nm for jRCaMP1b, and 395 nm, a control channel used to correct both signals for hemodynamic changes. Behavior includes wheel speed and locomotion epochs, pupil diameter and facial movement from a face camera analysed with FaceMap. Sessions are spontaneous activity, visual stimulation with drifting gratings of varying contrast, or air puffs to the back.\n\nEach NWB file contains the raw imaging of the three channels, the hemodynamically corrected DF/F movies, the DF/F averaged over 56 Allen CCFv3 parcels, a data-driven parcellation (LSSC) of the calcium signal with its traces, the behavioral measures and stimulus times, and the face video as a linked file.\n\nThe paper finds that higher arousal, seen in different motor behaviors, is associated with spatiotemporally dynamic patterns of cholinergic modulation and stronger large-scale correlations between cortical areas, and that ACh provides a dynamic and spatially heterogeneous signal linking fluctuations in behavior to the functional reorganization of cortical networks.",
   "assetsSummary": {
     "species": [
       {
@@ -235,11 +373,11 @@
     ],
     "approach": [
       {
-        "name": "microscopy approach; cell population imaging",
+        "name": "behavioral approach",
         "schemaKey": "ApproachType"
       },
       {
-        "name": "behavioral approach",
+        "name": "microscopy approach; cell population imaging",
         "schemaKey": "ApproachType"
       }
     ],
@@ -251,21 +389,28 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 700010422936,
-    "numberOfFiles": 32,
+    "numberOfBytes": 430958030962,
+    "numberOfFiles": 31,
+    "numberOfSamples": 1,
     "numberOfSubjects": 4,
     "variableMeasured": [
-      "PupilTracking",
-      "PlaneSegmentation",
-      "OpticalChannel",
-      "SpatialSeries",
       "ProcessingModule",
+      "PupilTracking",
       "ImagingPlane",
-      "EyeTracking"
+      "OnePhotonSeries",
+      "SpatialSeries",
+      "PlaneSegmentation",
+      "EyeTracking",
+      "RoiResponseSeries",
+      "OpticalChannel"
     ],
     "measurementTechnique": [
       {
-        "name": "analytical technique",
+        "name": "one-photon microscopy technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "surgical technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -273,7 +418,7 @@
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "surgical technique",
+        "name": "analytical technique",
         "schemaKey": "MeasurementTechniqueType"
       }
     ]
@@ -284,10 +429,11 @@
   "relatedResource": [
     {
       "url": "https://doi.org/10.1038/s41593-022-01202-6",
-      "name": "Dual color mesoscopic imaging reveals spatiotemporally heterogeneous coordination of cholinergic and neocortical activity",
+      "name": "Spatiotemporally heterogeneous coordination of cholinergic and neocortical activity",
       "relation": "dcite:IsDescribedBy",
       "schemaKey": "Resource",
       "identifier": "https://doi.org/10.1038/s41593-022-01202-6",
+      "repository": "Nature Neuroscience",
       "resourceType": "dcite:JournalArticle"
     },
     {

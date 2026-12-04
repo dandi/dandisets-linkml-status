@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:b2e29d91-5a0b-4390-af5a-21bf336546b9', 'name': 'DANDI publish', 'endDate': '2025-10-31T17:25:25.302668+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-10-31T17:25:25.302668+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:545423df-fac3-40da-9d34-46319c871ecc', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:545423df-fac3-40da-9d34-46319c871ecc', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:b2e29d91-5a0b-4390-af5a-21bf336546b9', 'name': 'DANDI publish', 'endDate': '2025-10-31T17:25:25.302668+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-10-31T17:25:25.302668+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:545423df-fac3-40da-9d34-46319c871ecc', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:545423df-fac3-40da-9d34-46319c871ecc', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:b2e29d91-5a0b-4390-af5a-21bf336546b9', 'name': 'DANDI publish', 'endDate': '2025-10-31T17:25:25.302668+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-10-31T17:25:25.302668+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:545423df-fac3-40da-9d34-46319c871ecc', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:b2e29d91-5a0b-4390-af5a-21bf336546b9', 'name': 'DANDI publish', 'endDate': '2025-10-31T17:25:25.302668+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-10-31T17:25:25.302668+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:545423df-fac3-40da-9d34-46319c871ecc', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:545423df-fac3-40da-9d34-46319c871ecc', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Porniece, Marta', 'email': 'mporniec@bidmc.harvard.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Porniece, Marta', 'email': 'mporniec@bidmc.harvard.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Andermann, Mark', 'email': 'manderma@bidmc.harvard.edu', 'roleName': ['dcite:ContactPerson', 'dcite:ProjectLeader', 'dcite:Supervision', 'dcite:Author'], 'schemaKey': 'Person', 'awardNumber': '1DP1DK139958-01'} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Andermann, Mark', 'email': 'manderma@bidmc.harvard.edu', 'roleName': ['dcite:ContactPerson', 'dcite:ProjectLeader', 'dcite:Supervision', 'dcite:Author'], 'schemaKey': 'Person', 'awardNumber': '1DP1DK139958-01'} is not of type 'string'",

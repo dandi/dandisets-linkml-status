@@ -1,0 +1,128 @@
+{
+  "id": "DANDI:002101/draft",
+  "url": "https://dandiarchive.org/dandiset/002101/draft",
+  "name": "Targeted cannabinoid receptor knockdown enhances the efficacy of GABAergic inhibition for closed-loop optogenetic seizure control",
+  "about": [],
+  "access": [
+    {
+      "status": "dandi:OpenAccess",
+      "schemaKey": "AccessRequirements"
+    }
+  ],
+  "license": [
+    "spdx:CC-BY-4.0"
+  ],
+  "version": "draft",
+  "citation": "Dudok, Barna (2026) Targeted cannabinoid receptor knockdown enhances the efficacy of GABAergic inhibition for closed-loop optogenetic seizure control (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002101/draft",
+  "schemaKey": "Dandiset",
+  "identifier": "DANDI:002101",
+  "repository": "https://dandiarchive.org",
+  "contributor": [
+    {
+      "name": "Dudok, Barna",
+      "email": "barna.dudok@gmail.com",
+      "roleName": [
+        "dcite:ContactPerson"
+      ],
+      "schemaKey": "Person",
+      "affiliation": [],
+      "includeInCitation": true
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "R00NS117795"
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "R01NS146728"
+    }
+  ],
+  "dateCreated": "2026-11-30T16:52:45.295688+00:00",
+  "description": "In vivo two-photon imaging data from mouse hippocampal CA1 for Malhotra et al. 2026, \"Targeted cannabinoid receptor deletion reveals an untapped inhibitory reserve for seizure control\". \n\n1. Calcium imaging during seizures (Fig.\u00a01): two-photon calcium imaging with LFP in the intrahippocampal kainate model. CCK/CB1 basket cells were imaged with GCaMP6s, and PV interneurons or pyramidal cells with jRGECO1a.\n2. Endocannabinoid imaging in TLE (Fig.\u00a03): dual-color two-photon imaging of the endocannabinoid sensor GRAB-eCB and the red calcium indicator jRGECO1a in CA1 of kainate-injected mice, with contralateral CA1 LFP.\n3. Voltage imaging of CCK/CB1 basket cell IPSPs (Fig.\u00a04): two-photon voltage imaging (JEDI3hyp) of CA1 pyramidal cells in Cnr1 CRISPR (and Rosa26  control) mice. IPSPs were evoked by optogenetic stimulation of CCK/CB1 basket cells (ChRmine), with or without i.p. injection of a CB1 agonist.\n\nEach NWB file holds the ROI traces (raw fluorescence, DF/F, z-scored DF/F), the LFP and the treadmill position and speed. The Fig. 4 files also hold the photostimulation times. The analysis code, and the results it produces from these files, are at https://github.com/bdudok/pub_2026_malhotra_Sncg-IHK and Zenodo: 10.5281/zenodo.24662756. Each figure result there lists its sessions in sessions.feather.",
+  "assetsSummary": {
+    "species": [
+      {
+        "name": "Mus musculus - House mouse",
+        "schemaKey": "SpeciesType",
+        "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_10090"
+      }
+    ],
+    "approach": [
+      {
+        "name": "electrophysiological approach",
+        "schemaKey": "ApproachType"
+      },
+      {
+        "name": "microscopy approach; cell population imaging",
+        "schemaKey": "ApproachType"
+      },
+      {
+        "name": "behavioral approach",
+        "schemaKey": "ApproachType"
+      },
+      {
+        "name": "optogenetic approach",
+        "schemaKey": "ApproachType"
+      }
+    ],
+    "schemaKey": "AssetsSummary",
+    "dataStandard": [
+      {
+        "name": "Neurodata Without Borders (NWB)",
+        "schemaKey": "StandardsType",
+        "identifier": "RRID:SCR_015242"
+      }
+    ],
+    "numberOfBytes": 24936957401,
+    "numberOfFiles": 111,
+    "numberOfSamples": 1,
+    "numberOfSubjects": 15,
+    "variableMeasured": [
+      "OpticalChannel",
+      "BehavioralTimeSeries",
+      "RoiResponseSeries",
+      "PlaneSegmentation",
+      "ProcessingModule",
+      "ElectrodeGroup",
+      "ElectricalSeries",
+      "ImagingPlane",
+      "OptogeneticStimulusSite",
+      "OptogeneticSeries"
+    ],
+    "measurementTechnique": [
+      {
+        "name": "analytical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "surgical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "multi electrode extracellular electrophysiology recording technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "behavioral technique",
+        "schemaKey": "MeasurementTechniqueType"
+      }
+    ]
+  },
+  "schemaVersion": "0.7.0",
+  "ethicsApproval": [],
+  "wasGeneratedBy": [],
+  "relatedResource": [],
+  "manifestLocation": [
+    "https://api.dandiarchive.org/api/dandisets/002101/versions/draft/assets/"
+  ]
+}

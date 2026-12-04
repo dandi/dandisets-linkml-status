@@ -2,12 +2,35 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Rauscher, Bradley', 'email': 'bcraus@bu.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "message": "{'name': 'Isocortex', 'schemaKey': 'Anatomy', 'identifier': 'https://purl.brain-bican.org/ontology/mbao/MBA_315'} is not of type 'string' in /about/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Rauscher, Bradley', 'email': 'bcraus@bu.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Isocortex', 'schemaKey': 'Anatomy', 'identifier': 'https://purl.brain-bican.org/ontology/mbao/MBA_315'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Rauscher, Bradley', 'email': 'bcraus@bu.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0009-0008-1737-059X', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Rauscher, Bradley', 'email': 'bcraus@bu.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0009-0008-1737-059X', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         0
@@ -25,12 +48,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Fomin-Thunemann, Natalie', 'schemaKey': 'Person'} is not of type 'string' in /contributor/1",
+    "message": "{'name': 'Fomin-Thunemann, Natalie', 'schemaKey': 'Person', 'identifier': '0000-0003-0449-4645'} is not of type 'string' in /contributor/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Fomin-Thunemann, Natalie', 'schemaKey': 'Person'} is not of type 'string'",
+      "message": "{'name': 'Fomin-Thunemann, Natalie', 'schemaKey': 'Person', 'identifier': '0000-0003-0449-4645'} is not of type 'string'",
       "absolute_path": [
         "contributor",
         1
@@ -577,12 +600,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Thunemann, Martin', 'schemaKey': 'Person'} is not of type 'string' in /contributor/25",
+    "message": "{'name': 'Thunemann, Martin', 'schemaKey': 'Person', 'identifier': '0000-0003-4139-079X'} is not of type 'string' in /contributor/25",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Thunemann, Martin', 'schemaKey': 'Person'} is not of type 'string'",
+      "message": "{'name': 'Thunemann, Martin', 'schemaKey': 'Person', 'identifier': '0000-0003-4139-079X'} is not of type 'string'",
       "absolute_path": [
         "contributor",
         25
@@ -600,12 +623,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Boas, David', 'schemaKey': 'Person'} is not of type 'string' in /contributor/26",
+    "message": "{'name': 'Boas, David', 'schemaKey': 'Person', 'identifier': '0000-0002-6709-7711'} is not of type 'string' in /contributor/26",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Boas, David', 'schemaKey': 'Person'} is not of type 'string'",
+      "message": "{'name': 'Boas, David', 'schemaKey': 'Person', 'identifier': '0000-0002-6709-7711'} is not of type 'string'",
       "absolute_path": [
         "contributor",
         26
@@ -623,15 +646,84 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Devor, Anna', 'schemaKey': 'Person'} is not of type 'string' in /contributor/27",
+    "message": "{'name': 'Devor, Anna', 'schemaKey': 'Person', 'identifier': '0000-0002-5143-3960'} is not of type 'string' in /contributor/27",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Devor, Anna', 'schemaKey': 'Person'} is not of type 'string'",
+      "message": "{'name': 'Devor, Anna', 'schemaKey': 'Person', 'identifier': '0000-0002-5143-3960'} is not of type 'string'",
       "absolute_path": [
         "contributor",
         27
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'National Institute on Drug Abuse', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/00fq5cm18', 'awardNumber': 'R01DA050159'} is not of type 'string' in /contributor/28",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'National Institute on Drug Abuse', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/00fq5cm18', 'awardNumber': 'R01DA050159'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        28
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'National Science Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/021nxhr62', 'awardNumber': '2234657'} is not of type 'string' in /contributor/29",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'National Science Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/021nxhr62', 'awardNumber': '2234657'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        29
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'National Institute of Neurological Disorders and Stroke', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01s5ya894', 'awardNumber': 'U19NS123717'} is not of type 'string' in /contributor/30",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'National Institute of Neurological Disorders and Stroke', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01s5ya894', 'awardNumber': 'U19NS123717'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        30
       ],
       "absolute_schema_path": [
         "properties",

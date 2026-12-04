@@ -2,6 +2,13 @@
   "id": "DANDI:001290/draft",
   "url": "https://dandiarchive.org/dandiset/001290/draft",
   "name": "Neuropixels pulsation datasets",
+  "about": [
+    {
+      "name": "brain",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0000955"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -12,7 +19,13 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Windolf, Charlie (2025) Neuropixels pulsation datasets (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001290/draft",
+  "citation": "Windolf, Charlie; Raghavan, Ramanujan T. (2026) Neuropixels pulsation datasets (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001290/draft",
+  "keywords": [
+    "Neuropixels",
+    "motion correction",
+    "non-human primate",
+    "DREDge"
+  ],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:001290",
   "repository": "https://dandiarchive.org",
@@ -21,21 +34,90 @@
       "name": "Windolf, Charlie",
       "email": "charliexwindolf@gmail.com",
       "roleName": [
-        "dcite:ContactPerson"
+        "dcite:ContactPerson",
+        "dcite:Author"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0000-0002-8360-7726",
+      "affiliation": [
+        {
+          "name": "Columbia University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/00hj8s172"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "Raghavan, Ramanujan T.",
+      "roleName": [
+        "dcite:DataCollector"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-5729-0032",
+      "affiliation": [
+        {
+          "name": "New York University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0190ak572"
+        }
+      ],
       "includeInCitation": true
     }
   ],
   "dateCreated": "2025-01-16T22:47:57.183118+00:00",
-  "description": "Neuropixels datasets recorded in non-human primates by RT Raghavan in the Movshon lab at NYU. Studied in Supp. Fig. 3 of Windolf et al., \"DREDge: robust motion correction for high-density extracellular recordings across species\", to appear in Nature Methods.",
+  "description": "Neuropixels datasets recorded in non-human primates (Macaca nemestrina) by Ramanujan T. Raghavan in the Movshov laboratory at New York University. These high-density extracellular recordings were studied in Supplementary Fig. 3 of Windolf et al., 'DREDge: robust motion correction for high-density extracellular recordings across species' (Nature Methods). The data consist of raw Neuropixels electrical series and electrode group recordings, captured using multi-electrode extracellular electrophysiology.",
   "assetsSummary": {
+    "species": [
+      {
+        "name": "Macaca nemestrina",
+        "schemaKey": "SpeciesType",
+        "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_9545"
+      }
+    ],
+    "approach": [
+      {
+        "name": "electrophysiological approach",
+        "schemaKey": "ApproachType"
+      }
+    ],
     "schemaKey": "AssetsSummary",
-    "numberOfBytes": 0,
-    "numberOfFiles": 0
+    "dataStandard": [
+      {
+        "name": "Neurodata Without Borders (NWB)",
+        "schemaKey": "StandardsType",
+        "identifier": "RRID:SCR_015242"
+      }
+    ],
+    "numberOfBytes": 7378434120,
+    "numberOfFiles": 1,
+    "numberOfSubjects": 1,
+    "variableMeasured": [
+      "ElectricalSeries",
+      "ElectrodeGroup"
+    ],
+    "measurementTechnique": [
+      {
+        "name": "multi electrode extracellular electrophysiology recording technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "surgical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      }
+    ]
   },
   "schemaVersion": "0.6.8",
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1038/s41592-025-02614-5",
+      "name": "DREDge: robust motion correction for high-density extracellular recordings across species",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "repository": "Nature Methods",
+      "resourceType": "dcite:JournalArticle"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/001290/versions/draft/assets/"
   ]

@@ -1,0 +1,118 @@
+{
+  "id": "DANDI:002102/draft",
+  "url": "https://dandiarchive.org/dandiset/002102/draft",
+  "name": "Accuracy contour plots and impedance spectra of a SIROF ultramicroelectrode array for neural stimulation",
+  "about": [],
+  "access": [
+    {
+      "status": "dandi:OpenAccess",
+      "schemaKey": "AccessRequirements"
+    }
+  ],
+  "license": [
+    "spdx:CC-BY-4.0"
+  ],
+  "version": "draft",
+  "citation": "Dong, QiWei; Orazem, Mark; Cogan, Stuart; Otto, Kevin; Eluagu, Cynthia (2026) Accuracy contour plots and impedance spectra of a SIROF ultramicroelectrode array for neural stimulation (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002102/draft",
+  "schemaKey": "Dandiset",
+  "identifier": "DANDI:002102",
+  "repository": "https://dandiarchive.org",
+  "contributor": [
+    {
+      "name": "Dong, QiWei",
+      "email": "dongqiweialexander@gmail.com",
+      "roleName": [
+        "dcite:ContactPerson"
+      ],
+      "schemaKey": "Person",
+      "affiliation": [],
+      "includeInCitation": true
+    },
+    {
+      "name": "Orazem, Mark",
+      "email": "morazem@che.ufl.edu",
+      "schemaKey": "Person",
+      "identifier": "0000-0003-3668-7767",
+      "includeInCitation": true
+    },
+    {
+      "name": "Cogan, Stuart",
+      "email": "stuart.cogan@utdallas.edu",
+      "schemaKey": "Person",
+      "identifier": "0000-0001-6316-3032",
+      "includeInCitation": true
+    },
+    {
+      "name": "Otto, Kevin",
+      "email": "kevin.otto@bme.ufl.edu",
+      "roleName": [
+        "dcite:ContactPerson"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-2317-6194",
+      "includeInCitation": true
+    },
+    {
+      "name": "National Institutes of Health (NIH)",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/02qwkrw10"
+    },
+    {
+      "name": "Eluagu, Cynthia",
+      "email": "cynthia.ezeh@ufl.edu",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0009-0006-3857-8336",
+      "includeInCitation": true
+    }
+  ],
+  "dateCreated": "2026-12-02T02:01:32.713542+00:00",
+  "description": "This dataset contains electrochemical impedance spectroscopy (EIS) measurements used to construct accuracy contour plots, which define the usable impedance and frequency range of an EIS measurement system. Measurements were taken on a Gamry Reference 600+ potentiostat, both on its own and when connected to a silicon-based ultramicroelectrode array for neural stimulation. These data support the manuscript \"Accuracy Contour Plots to Assess the Usable Frequency Range for Neural Stimulation Devices\" (Eluagu, Dong, Cogan, Otto, Orazem; submitted to Journal of Neural Engineering).\n\nDevice: The custom 4-shank array (Otto/Orazem G2 design, fabricated by NeuroNexus) is built on a 15 \u00b5m silicon substrate with an amorphous silicon carbide (a-SiC) dielectric. Its electrode sites are coated with sputtered iridium oxide film (SIROF) and come in three sizes: 5 \u00b5m diameter (20 \u00b5m\u00b2), 10 \u00b5m diameter (80 \u00b5m\u00b2) and 4000 \u00b5m\u00b2. The device also has built-in terminated traces, used to measure the high-impedance limit (open circuit), and looped traces, used to measure the low-impedance limit (closed circuit).\n\nContents:\n- Gamry Reference 600+ with 0.6 m cables alone, in air: open-lead measurement (potentiostatic, 50 mV rms) and shorted-lead measurement (galvanostatic, 400 mA rms).\n- G2 device connected through a custom junction box with a Tucker-Davis Technologies (TDT) Zif-Clip connector: terminal and loop traces, each measured in air and in phosphate-buffered saline (PBS).\n- G2 device connected through a NeuroNexus connector: terminal and loop traces, each measured in air and in PBS.\n\nMethods: Spectra were recorded from 1 MHz to 10 mHz at 10 points per decade. Most device measurements used a 25 mV rms perturbation. Exceptions were the terminal measurement in air through the NeuroNexus connector (50 mV rms) and the loop measurement in air through the NeuroNexus connector, which used Gamry's Hybrid EIS mode because of current-range limitations. Device measurements used a three-electrode cell with an Ag|AgCl reference electrode and a platinum-mesh counter electrode. All measurements were made inside a grounded Faraday cage. The PBS contained 0.01 M phosphate buffer, 0.0027 M KCl and 0.137 M NaCl, at pH 7.45 and 25 \u00b0C.\n\nThe manuscript analyzed the data with the measurement model program (Watson & Orazem) to assess stochastic error structure and consistency with the Kramers\u2013Kronig relations.\n\nFunding: NIH U01 grant 1U01NS126052-01.",
+  "assetsSummary": {
+    "species": [
+      {
+        "name": "Unidentified",
+        "schemaKey": "SpeciesType",
+        "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_32644"
+      }
+    ],
+    "approach": [
+      {
+        "name": "electrophysiological approach",
+        "schemaKey": "ApproachType"
+      }
+    ],
+    "schemaKey": "AssetsSummary",
+    "dataStandard": [
+      {
+        "name": "Neurodata Without Borders (NWB)",
+        "schemaKey": "StandardsType",
+        "identifier": "RRID:SCR_015242"
+      }
+    ],
+    "numberOfBytes": 2058504,
+    "numberOfFiles": 10,
+    "numberOfSubjects": 10,
+    "variableMeasured": [
+      "ElectrodeGroup"
+    ],
+    "measurementTechnique": [
+      {
+        "name": "surgical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      }
+    ]
+  },
+  "schemaVersion": "0.7.0",
+  "ethicsApproval": [],
+  "wasGeneratedBy": [],
+  "relatedResource": [],
+  "manifestLocation": [
+    "https://api.dandiarchive.org/api/dandisets/002102/versions/draft/assets/"
+  ]
+}

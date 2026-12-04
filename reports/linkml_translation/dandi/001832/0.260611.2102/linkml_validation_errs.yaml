@@ -1,0 +1,469 @@
+- context:
+  - '{''id'': ''urn:uuid:158b17b3-9a0f-4ba5-9c04-6cd1f2d5ac8a'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-06-11T21:02:40.238822+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-06-11T21:02:40.238822+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:36e2a32c-8b01-4e8d-902d-d5c4b6913be9'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:36e2a32c-8b01-4e8d-902d-d5c4b6913be9'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:158b17b3-9a0f-4ba5-9c04-6cd1f2d5ac8a'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-06-11T21:02:40.238822+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-06-11T21:02:40.238822+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:36e2a32c-8b01-4e8d-902d-d5c4b6913be9'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:36e2a32c-8b01-4e8d-902d-d5c4b6913be9'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:36e2a32c-8b01-4e8d-902d-d5c4b6913be9'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Clarke, Vernon R.J.'', ''email'': ''vernon.clarke@northwestern.edu'',
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCurator'', ''dcite:DataCollector'',
+    ''dcite:DataManager'', ''dcite:FormalAnalysis'', ''dcite:Investigation'', ''dcite:Methodology'',
+    ''dcite:Researcher'', ''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0002-6154-6555'', ''affiliation'': [{''name'': ''Department of Neuroscience,
+    Feinberg School of Medicine, Northwestern University, Chicago, IL USA'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/000e0be47''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Clarke, Vernon R.J.'', ''email'': ''vernon.clarke@northwestern.edu'',
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCurator'', ''dcite:DataCollector'',
+      ''dcite:DataManager'', ''dcite:FormalAnalysis'', ''dcite:Investigation'', ''dcite:Methodology'',
+      ''dcite:Researcher'', ''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0002-6154-6555'', ''affiliation'': [{''name'': ''Department of Neuroscience,
+      Feinberg School of Medicine, Northwestern University, Chicago, IL USA'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/000e0be47''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Belal, Marziyeh'', ''email'': ''marziyeh.belal@nih.gov'',
+    ''roleName'': [''dcite:Author'', ''dcite:Researcher''], ''schemaKey'': ''Person'',
+    ''identifier'': ''0000-0001-8778-0617'', ''includeInCitation'': True} is not of
+    type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Belal, Marziyeh'', ''email'': ''marziyeh.belal@nih.gov'',
+      ''roleName'': [''dcite:Author'', ''dcite:Researcher''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0000-0001-8778-0617'', ''includeInCitation'': True} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Perez-Rosello, Tamara'', ''roleName'': [''dcite:Author'',
+    ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'': ''0009-0007-8952-2276'',
+    ''affiliation'': [{''name'': ''Department of Neuroscience, Feinberg School of
+    Medicine, Northwestern University, Chicago, IL USA'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/000e0be47''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Perez-Rosello, Tamara'', ''roleName'': [''dcite:Author'',
+      ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'': ''0009-0007-8952-2276'',
+      ''affiliation'': [{''name'': ''Department of Neuroscience, Feinberg School of
+      Medicine, Northwestern University, Chicago, IL USA'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/000e0be47''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Guven, Elif B.'', ''roleName'': [''dcite:Author'', ''dcite:Researcher''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9634-0485'', ''affiliation'':
+    [{''name'': ''Rutgers University Newark: Newark, NJ, US '', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/05vt9qd57''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Guven, Elif B.'', ''roleName'': [''dcite:Author'', ''dcite:Researcher''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9634-0485'', ''affiliation'':
+      [{''name'': ''Rutgers University Newark: Newark, NJ, US '', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/05vt9qd57''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Kocaturk, Samet'', ''roleName'': [''dcite:Researcher''],
+    ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Cardiff University,
+    Cardiff, Wales, GB'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03kk7td41''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Kocaturk, Samet'', ''roleName'': [''dcite:Researcher''],
+      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Cardiff University,
+      Cardiff, Wales, GB'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03kk7td41''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Xie, Zhong'', ''roleName'': [''dcite:Author'', ''dcite:Researcher''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8348-4455'', ''affiliation'':
+    [{''name'': ''Department of Neuroscience, Feinberg School of Medicine, Northwestern
+    University, Chicago, IL USA'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/000e0be47''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Xie, Zhong'', ''roleName'': [''dcite:Author'', ''dcite:Researcher''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8348-4455'', ''affiliation'':
+      [{''name'': ''Department of Neuroscience, Feinberg School of Medicine, Northwestern
+      University, Chicago, IL USA'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/000e0be47''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Ilijic, Ema'', ''roleName'': [''dcite:Researcher''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-7112-4401'', ''affiliation'': [{''name'':
+    ''Department of Neuroscience, Feinberg School of Medicine, Northwestern University,
+    Chicago, IL USA'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/000e0be47''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/6'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 6
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Ilijic, Ema'', ''roleName'': [''dcite:Researcher''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-7112-4401'', ''affiliation'': [{''name'':
+      ''Department of Neuroscience, Feinberg School of Medicine, Northwestern University,
+      Chicago, IL USA'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/000e0be47''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Tkatch, Tatiana'', ''roleName'': [''dcite:Author'', ''dcite:Researcher''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6626-7435'', ''affiliation'':
+    [{''name'': ''Department of Neuroscience, Feinberg School of Medicine, Northwestern
+    University, Chicago, IL USA'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/000e0be47''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/7'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 7
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Tkatch, Tatiana'', ''roleName'': [''dcite:Author'', ''dcite:Researcher''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6626-7435'', ''affiliation'':
+      [{''name'': ''Department of Neuroscience, Feinberg School of Medicine, Northwestern
+      University, Chicago, IL USA'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/000e0be47''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Li, Jay'', ''roleName'': [''dcite:Researcher''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''Department of Internal Medicine, University
+    of Michigan Medical School. Ann Arbor, MI, USA'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/00jmfr291''}, {''name'': ''Department of Internal
+    Medicine, University of Michigan Medical School. Ann Arbor, MI, USA'', ''schemaKey'':
+    ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Li, Jay'', ''roleName'': [''dcite:Researcher''], ''schemaKey'':
+      ''Person'', ''affiliation'': [{''name'': ''Department of Internal Medicine,
+      University of Michigan Medical School. Ann Arbor, MI, USA'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/00jmfr291''}, {''name'':
+      ''Department of Internal Medicine, University of Michigan Medical School. Ann
+      Arbor, MI, USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Dauer, William'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0003-1775-7504'', ''affiliation'': [{''name'':
+    ''University of Texas Southwestern Medical Center: Dallas, TX, US '', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/05byvp690''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Dauer, William'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0003-1775-7504'', ''affiliation'': [{''name'':
+      ''University of Texas Southwestern Medical Center: Dallas, TX, US '', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/05byvp690''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Assous, Maxime'', ''roleName'': [''dcite:Author'', ''dcite:Supervision''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6039-816X'', ''affiliation'':
+    [{''name'': ''Cardiff University: Cardiff, Wales, GB '', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/03kk7td41''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/10'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 10
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Assous, Maxime'', ''roleName'': [''dcite:Author'', ''dcite:Supervision''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6039-816X'', ''affiliation'':
+      [{''name'': ''Cardiff University: Cardiff, Wales, GB '', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/03kk7td41''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Tepper, James'', ''roleName'': [''dcite:Author'', ''dcite:Supervision''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8643-4082'', ''affiliation'':
+    [{''name'': ''Rutgers University Newark: Newark, NJ, US '', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/05vt9qd57''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/11'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 11
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Tepper, James'', ''roleName'': [''dcite:Author'', ''dcite:Supervision''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8643-4082'', ''affiliation'':
+      [{''name'': ''Rutgers University Newark: Newark, NJ, US '', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/05vt9qd57''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Surmeier, D. James'', ''email'': ''j-surmeier@northwestern.edu'',
+    ''roleName'': [''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:FundingAcquisition'',
+    ''dcite:Investigation'', ''dcite:ProjectLeader'', ''dcite:ProjectManager'', ''dcite:Supervision''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-6376-5225'', ''affiliation'':
+    [{''name'': ''Department of Neuroscience, Feinberg School of Medicine, Northwestern
+    University, Chicago, IL USA'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/000e0be47''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/12'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 12
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Surmeier, D. James'', ''email'': ''j-surmeier@northwestern.edu'',
+      ''roleName'': [''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:FundingAcquisition'',
+      ''dcite:Investigation'', ''dcite:ProjectLeader'', ''dcite:ProjectManager'',
+      ''dcite:Supervision''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-6376-5225'',
+      ''affiliation'': [{''name'': ''Department of Neuroscience, Feinberg School of
+      Medicine, Northwestern University, Chicago, IL USA'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/000e0be47''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.ninds.nih.gov;'', ''name'': ''National Institutes
+    of Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/01cwqze88'', ''awardNumber'': ''R37NS034696''}
+    is not of type ''string'' in /contributor/13'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 13
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.ninds.nih.gov;'', ''name'': ''National Institutes
+      of Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/01cwqze88'', ''awardNumber'': ''R37NS034696''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://parkinsonsroadmap.org'', ''name'': "Aligning Science
+    Across Parkinson''s", ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/03zj4c476'', ''awardNumber'': ''ASAP020551''}
+    is not of type ''string'' in /contributor/14'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 14
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://parkinsonsroadmap.org'', ''name'': "Aligning Science
+      Across Parkinson''s", ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/03zj4c476'', ''awardNumber'': ''ASAP020551''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.jpbfoundation.org'', ''name'': ''Freedom Together
+    Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/05nzwyq50'', ''awardNumber'': ''GR- 2021-2960''}
+    is not of type ''string'' in /contributor/15'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 15
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.jpbfoundation.org'', ''name'': ''Freedom Together
+      Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/05nzwyq50'', ''awardNumber'': ''GR- 2021-2960''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

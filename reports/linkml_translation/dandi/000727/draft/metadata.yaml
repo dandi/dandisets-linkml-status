@@ -14,6 +14,12 @@ about:
 - identifier: https://ontobee.org/ontology/NBO?iri=http://purl.obolibrary.org/obo/NBO_0000449
   name: spontaneous movement behavior
   schemaKey: GenericType
+- identifier: http://purl.obolibrary.org/obo/UBERON_0001058
+  name: mushroom body
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/CL_0000673
+  name: Kenyon cell
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -51,33 +57,42 @@ assetsSummary:
   - ProcessingModule
   - TwoPhotonSeries
   - SpatialSeries
-citation: Brezovec, Luke; Berger, Andrew; Druckmann, Shaul ; Clandinin, Thomas (2026)
-  Mapping the Neural Dynamics of Locomotion across the Drosophila Brain (Version draft)
-  [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000727/draft
+citation: Brezovec, Luke E.; Berger, Andrew B.; Druckmann, Shaul ; Clandinin, Thomas
+  (2026) Mapping the Neural Dynamics of Locomotion across the Drosophila Brain (Version
+  draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000727/draft
 contributor:
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/03mtd9a03
+    name: Stanford Medicine
+    schemaKey: Affiliation
+  email: brezovec@stanford.edu
   identifier: 0000-0001-9341-3565
   includeInCitation: true
-  name: Brezovec, Luke
+  name: Brezovec, Luke E.
   roleName:
   - dcite:Author
   - dcite:Researcher
   - dcite:Software
   - dcite:Visualization
-  - dcite:ContactPerson
-  - dcite:Conceptualization
   - dcite:DataCollector
+  - dcite:ContactPerson
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/03mtd9a03
+    name: Stanford Medicine
+    schemaKey: Affiliation
   identifier: 0000-0003-4880-1264
   includeInCitation: true
-  name: Berger, Andrew
+  name: Berger, Andrew B.
   roleName:
   - dcite:Author
   - dcite:DataManager
   - dcite:Software
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/03mtd9a03
+    name: Stanford Medicine
+    schemaKey: Affiliation
   identifier: 0000-0003-0068-3377
   includeInCitation: true
   name: 'Druckmann, Shaul '
@@ -86,7 +101,10 @@ contributor:
   - dcite:FormalAnalysis
   - dcite:Researcher
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/03mtd9a03
+    name: Stanford Medicine
+    schemaKey: Affiliation
   email: trc@stanford.edu
   identifier: 0000-0001-6277-6849
   includeInCitation: true
@@ -120,6 +138,7 @@ contributor:
   - identifier: https://ror.org/01d74sk53
     name: CatalystNeuro
     schemaKey: Affiliation
+  identifier: 0000-0002-5937-7537
   includeInCitation: false
   name: Mayorquin, Heberto
   roleName:
@@ -129,11 +148,18 @@ contributor:
   - identifier: https://ror.org/01d74sk53
     name: CatalystNeuro
     schemaKey: Affiliation
+  identifier: 0000-0001-5182-0541
   includeInCitation: false
   name: Trapani, Alessandra
   roleName:
   - dcite:DataCurator
   schemaKey: Person
+- identifier: https://ror.org/021nxhr62
+  includeInCitation: false
+  name: National Science Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2023-12-10T10:22:46.518636+00:00'
 description: Walking is a fundamental mode of locomotion, yet its neural correlates
   are unknown at brain-wide scale in any animal. We use volumetric two-photon imaging
@@ -151,7 +177,12 @@ description: Walking is a fundamental mode of locomotion, yet its neural correla
 ethicsApproval: []
 id: DANDI:000727/draft
 identifier: DANDI:000727
-keywords: []
+keywords:
+- Drosophila melanogaster
+- two-photon imaging
+- locomotion
+- neural dynamics
+- brain-wide mapping
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
@@ -172,6 +203,11 @@ relatedResource:
   resourceType: dcite:Software
   schemaKey: Resource
   url: https://github.com/catalystneuro/clandinin-lab-to-nwb
+- name: Dandiset 000727 Example Notebook
+  relation: dcite:IsSupplementedBy
+  resourceType: dcite:ComputationalNotebook
+  schemaKey: Resource
+  url: https://github.com/dandi/example-notebooks/tree/master/000727/clandinin/simple_data_access
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4

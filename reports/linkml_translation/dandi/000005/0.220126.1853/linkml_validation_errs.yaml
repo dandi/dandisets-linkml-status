@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:2d3f280e-e2ec-412d-a645-a6068b39edc6'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-01-26T18:53:25.564691+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-01-26T18:53:25.564691+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:d97e4246-aa84-4b17-a7ed-15ae6c6ec912'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:d97e4246-aa84-4b17-a7ed-15ae6c6ec912'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:2d3f280e-e2ec-412d-a645-a6068b39edc6'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-01-26T18:53:25.564691+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-01-26T18:53:25.564691+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:d97e4246-aa84-4b17-a7ed-15ae6c6ec912'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:2d3f280e-e2ec-412d-a645-a6068b39edc6'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2022-01-26T18:53:25.564691+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2022-01-26T18:53:25.564691+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:d97e4246-aa84-4b17-a7ed-15ae6c6ec912'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:d97e4246-aa84-4b17-a7ed-15ae6c6ec912'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:2d3f280e-e2ec-412d-a645-a6068b39edc6'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2022-01-26T18:53:25.564691+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2022-01-26T18:53:25.564691+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:d97e4246-aa84-4b17-a7ed-15ae6c6ec912'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:d97e4246-aa84-4b17-a7ed-15ae6c6ec912'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''dorsal plus ventral thalamus'', ''schemaKey'': ''Anatomy'',
     ''identifier'': ''UBERON:0001897''} is not of type ''string'' in /about/0'
   severity: ERROR
@@ -46,7 +62,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Yu, Jianing'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''affiliation'': [{''name'': ''Janelia Research Campus, Howard Hughes
     Medical Institute'', ''schemaKey'': ''Affiliation'', ''includeInCitation'': False}],
@@ -70,7 +86,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Gutnisky, Diego A'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''affiliation'': [{''name'': ''Janelia Research Campus, Howard Hughes
     Medical Institute'', ''schemaKey'': ''Affiliation'', ''includeInCitation'': False}],
@@ -94,7 +110,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Hires, S Andrew'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''affiliation'': [{''name'': ''Janelia Research Campus, Howard Hughes
     Medical Institute'', ''schemaKey'': ''Affiliation'', ''includeInCitation'': False}],
@@ -118,7 +134,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Svoboda, Karel'', ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-6670-7362'', ''affiliation'':
     [{''name'': ''Janelia Research Campus, Howard Hughes Medical Institute'', ''roleName'':

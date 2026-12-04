@@ -1,0 +1,223 @@
+- context:
+  - '{''id'': ''urn:uuid:e664af15-10c7-4159-9791-918ceb489003'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-08-25T02:22:49.845647+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-08-25T02:22:49.845647+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:1f6393e1-42ca-4513-bbc0-fcde5d70b555'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:1f6393e1-42ca-4513-bbc0-fcde5d70b555'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:e664af15-10c7-4159-9791-918ceb489003'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-08-25T02:22:49.845647+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-08-25T02:22:49.845647+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:1f6393e1-42ca-4513-bbc0-fcde5d70b555'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:1f6393e1-42ca-4513-bbc0-fcde5d70b555'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:1f6393e1-42ca-4513-bbc0-fcde5d70b555'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Macaca fascicularis'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/NCBITaxon_9541''} is not of type ''string'' in
+    /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Macaca fascicularis'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/NCBITaxon_9541''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Jing, Junzhan'', ''email'': ''junzhan.jing@bcm.edu'', ''roleName'':
+    [], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Jing, Junzhan'', ''email'': ''junzhan.jing@bcm.edu'', ''roleName'':
+      [], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Liu, Rui-Feng'', ''email'': ''rfengliu@gmail.com'', ''roleName'':
+    [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:DataCollector'', ''dcite:DataCurator'',
+    ''dcite:DataManager'', ''dcite:Producer'', ''dcite:Investigation'', ''dcite:FundingAcquisition'',
+    ''dcite:Researcher'', ''dcite:Software'', ''dcite:ContactPerson''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-3319-9939'', ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Liu, Rui-Feng'', ''email'': ''rfengliu@gmail.com'', ''roleName'':
+      [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:DataCollector'', ''dcite:DataCurator'',
+      ''dcite:DataManager'', ''dcite:Producer'', ''dcite:Investigation'', ''dcite:FundingAcquisition'',
+      ''dcite:Researcher'', ''dcite:Software'', ''dcite:ContactPerson''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-3319-9939'', ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Mental Health '', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''awardNumber'': ''R01MH122169, R01MH120404''}
+    is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Mental Health '', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''awardNumber'': ''R01MH122169, R01MH120404''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Natural Science Foundation of China'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''awardNumber'': ''82425016, 82371095, 81961128021,
+    82301254''} is not of type ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Natural Science Foundation of China'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''awardNumber'': ''82425016, 82371095, 81961128021,
+      82301254''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Key R&D Program of China'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''awardNumber'': ''2022YEF0203200''} is not of
+    type ''string'' in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Key R&D Program of China'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''awardNumber'': ''2022YEF0203200''} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Science and Technology Innovation 2030 Major Program
+    of China'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''awardNumber'': ''2021ZD0200100''} is not of type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Science and Technology Innovation 2030 Major Program
+      of China'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''awardNumber'': ''2021ZD0200100''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''The Key Science and Technology Project of Guangdong Province,
+    China'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''awardNumber'':
+    ''2023B0303020002''} is not of type ''string'' in /contributor/6'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 6
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''The Key Science and Technology Project of Guangdong Province,
+      China'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''awardNumber'': ''2023B0303020002''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

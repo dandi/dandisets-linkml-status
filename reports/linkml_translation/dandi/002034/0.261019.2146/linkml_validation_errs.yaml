@@ -1,0 +1,147 @@
+- context:
+  - '{''id'': ''urn:uuid:f3b984c1-a026-4691-a7bb-37b2640b8128'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-19T21:46:44.496806+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-19T21:46:44.496806+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:b21a15f4-c3e7-4995-9ede-f7c2e2b364ab'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:b21a15f4-c3e7-4995-9ede-f7c2e2b364ab'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:f3b984c1-a026-4691-a7bb-37b2640b8128'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-19T21:46:44.496806+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-19T21:46:44.496806+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:b21a15f4-c3e7-4995-9ede-f7c2e2b364ab'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:b21a15f4-c3e7-4995-9ede-f7c2e2b364ab'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:b21a15f4-c3e7-4995-9ede-f7c2e2b364ab'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''locus ceruleus'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0002148''} is not of type ''string'' in
+    /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''locus ceruleus'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0002148''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Thompson, Lowell'', ''email'': ''lowell.thompson@pennmedicine.upenn.edu'',
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:Author'', ''dcite:Conceptualization'',
+    ''dcite:Software'', ''dcite:FormalAnalysis'', ''dcite:Visualization''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-8453-7002'', ''affiliation'': [{''name'':
+    ''University of Pennsylvania'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/00b30xv10''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Thompson, Lowell'', ''email'': ''lowell.thompson@pennmedicine.upenn.edu'',
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:Author'', ''dcite:Conceptualization'',
+      ''dcite:Software'', ''dcite:FormalAnalysis'', ''dcite:Visualization''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-8453-7002'', ''affiliation'': [{''name'':
+      ''University of Pennsylvania'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/00b30xv10''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Joshi, Siddhartha'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-0529-9430'', ''affiliation'':
+    [{''name'': ''Stanford University'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/00f54p054''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Joshi, Siddhartha'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-0529-9430'', ''affiliation'':
+      [{''name'': ''Stanford University'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/00f54p054''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Gold, Joshua I.'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
+    ''dcite:Software'', ''dcite:FormalAnalysis'', ''dcite:FundingAcquisition'', ''dcite:Visualization''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-6018-0483'', ''affiliation'':
+    [{''name'': ''University of Pennsylvania'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/00b30xv10''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Gold, Joshua I.'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
+      ''dcite:Software'', ''dcite:FormalAnalysis'', ''dcite:FundingAcquisition'',
+      ''dcite:Visualization''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-6018-0483'',
+      ''affiliation'': [{''name'': ''University of Pennsylvania'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/00b30xv10''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

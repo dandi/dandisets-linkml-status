@@ -1,0 +1,108 @@
+- context:
+  - '{''id'': ''urn:uuid:fc1a7721-3a86-4234-86e3-be354d596aa1'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-06-08T06:17:36.613068+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-06-08T06:17:36.613068+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:6cc0aa77-27f8-4bfc-9d5b-2732d7b287d1'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:6cc0aa77-27f8-4bfc-9d5b-2732d7b287d1'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:fc1a7721-3a86-4234-86e3-be354d596aa1'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-06-08T06:17:36.613068+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-06-08T06:17:36.613068+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:6cc0aa77-27f8-4bfc-9d5b-2732d7b287d1'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:6cc0aa77-27f8-4bfc-9d5b-2732d7b287d1'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:6cc0aa77-27f8-4bfc-9d5b-2732d7b287d1'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Natraj, Nikhilesh'', ''email'': ''nikhilesh.natraj@ucsf.edu'',
+    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
+    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Natraj, Nikhilesh'', ''email'': ''nikhilesh.natraj@ucsf.edu'',
+      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
+      [], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''NIH'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/05h1kgg64'', ''awardNumber'': ''R01HD111562'',
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''NIH'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+      ''Organization'', ''identifier'': ''https://ror.org/05h1kgg64'', ''awardNumber'':
+      ''R01HD111562'', ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Ganguly, Karunesh'', ''email'': ''karunesh.ganguly@ucsf.edu'',
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2570-9943'', ''affiliation'':
+    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Ganguly, Karunesh'', ''email'': ''karunesh.ganguly@ucsf.edu'',
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2570-9943'', ''affiliation'':
+      [], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

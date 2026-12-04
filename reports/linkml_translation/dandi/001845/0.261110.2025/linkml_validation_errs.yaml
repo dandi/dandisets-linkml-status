@@ -1,0 +1,223 @@
+- context:
+  - '{''id'': ''urn:uuid:f5ba8500-5976-4c95-9ea3-af40cae75755'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-11-10T20:25:46.642843+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-11-10T20:25:46.642843+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:daa74b92-aa73-49df-be25-5476bbba0845'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:daa74b92-aa73-49df-be25-5476bbba0845'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:f5ba8500-5976-4c95-9ea3-af40cae75755'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-11-10T20:25:46.642843+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-11-10T20:25:46.642843+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:daa74b92-aa73-49df-be25-5476bbba0845'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:daa74b92-aa73-49df-be25-5476bbba0845'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:daa74b92-aa73-49df-be25-5476bbba0845'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''fragile X syndrome'', ''schemaKey'': ''Disorder'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/DOID_14261''} is not of type ''string'' in /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''fragile X syndrome'', ''schemaKey'': ''Disorder'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/DOID_14261''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''social cognition'', ''schemaKey'': ''GenericType'', ''identifier'':
+    ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b13d''} is not of type
+    ''string'' in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''social cognition'', ''schemaKey'': ''GenericType'', ''identifier'':
+      ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b13d''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Rivera, Edward'', ''email'': ''edwardr@brandeis.edu'', ''roleName'':
+    [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataCurator'', ''dcite:DataManager'',
+    ''dcite:FormalAnalysis'', ''dcite:Investigation'', ''dcite:ProjectMember'', ''dcite:Researcher''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0830-2102'', ''affiliation'':
+    [{''name'': ''Brandeis University'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/05abbep66''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Rivera, Edward'', ''email'': ''edwardr@brandeis.edu'',
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataCurator'',
+      ''dcite:DataManager'', ''dcite:FormalAnalysis'', ''dcite:Investigation'', ''dcite:ProjectMember'',
+      ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0830-2102'',
+      ''affiliation'': [{''name'': ''Brandeis University'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/05abbep66''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Shukla, Ashutosh '', ''email'': ''ashutoshshukla@brandeis.edu'',
+    ''roleName'': [''dcite:Author'', ''dcite:ContactPerson'', ''dcite:DataCollector'',
+    ''dcite:DataCurator'', ''dcite:DataManager'', ''dcite:Conceptualization''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-1939-9010'', ''affiliation'': [{''name'':
+    ''Brandeis University '', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05abbep66''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Shukla, Ashutosh '', ''email'': ''ashutoshshukla@brandeis.edu'',
+      ''roleName'': [''dcite:Author'', ''dcite:ContactPerson'', ''dcite:DataCollector'',
+      ''dcite:DataCurator'', ''dcite:DataManager'', ''dcite:Conceptualization''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-1939-9010'', ''affiliation'':
+      [{''name'': ''Brandeis University '', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/05abbep66''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Jadhav, Shantanu P. '', ''email'': ''shantanu@brandeis.edu'',
+    ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'',
+    ''dcite:Supervision'', ''dcite:Researcher'', ''dcite:ProjectLeader''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0001-5821-0551'', ''affiliation'': [{''name'':
+    ''Brandeis University '', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05abbep66''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Jadhav, Shantanu P. '', ''email'': ''shantanu@brandeis.edu'',
+      ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'',
+      ''dcite:Supervision'', ''dcite:Researcher'', ''dcite:ProjectLeader''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0001-5821-0551'', ''affiliation'': [{''name'':
+      ''Brandeis University '', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05abbep66''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.sfari.org'', ''name'': ''Simons Foundation Autism
+    Research Initiative (SFARI)'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+    ''Organization'', ''identifier'': ''https://ror.org/01cmst727'', ''awardNumber'':
+    ''SFA-AN-AR-Rat Models-00012700'', ''contactPoint'': [{''url'': ''https://www.sfari.org'',
+    ''email'': ''info@sfari.org'', ''schemaKey'': ''ContactPoint''}], ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.sfari.org'', ''name'': ''Simons Foundation Autism
+      Research Initiative (SFARI)'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+      ''Organization'', ''identifier'': ''https://ror.org/01cmst727'', ''awardNumber'':
+      ''SFA-AN-AR-Rat Models-00012700'', ''contactPoint'': [{''url'': ''https://www.sfari.org'',
+      ''email'': ''info@sfari.org'', ''schemaKey'': ''ContactPoint''}], ''includeInCitation'':
+      False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Bladon, John H.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0001-8993-9898'', ''affiliation'': [{''name'':
+    ''Brandeis University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05abbep66''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Bladon, John H.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0001-8993-9898'', ''affiliation'': [{''name'':
+      ''Brandeis University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05abbep66''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

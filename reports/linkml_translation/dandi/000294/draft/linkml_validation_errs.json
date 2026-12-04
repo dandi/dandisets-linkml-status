@@ -2,6 +2,52 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
+    "message": "{'name': 'neocortex', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0001950'} is not of type 'string' in /about/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'neocortex', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0001950'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Rattus norvegicus', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/NCBITaxon_10116'} is not of type 'string' in /about/1",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Rattus norvegicus', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/NCBITaxon_10116'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
     "message": "{'name': 'Buccino, Alessio Paolo', 'email': 'alessiop.buccino@gmail.com', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-3661-527X', 'affiliation': [{'name': 'ETH Zurich', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05a28rw58'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
@@ -163,12 +209,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Jaquier, Aurelien', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': 'EPFL - Blue Brain Project', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}], 'includeInCitation': True} is not of type 'string' in /contributor/7",
+    "message": "{'name': 'Jaquier, Aurelien', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-6202-6175', 'affiliation': [{'name': 'EPFL - Blue Brain Project', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}], 'includeInCitation': True} is not of type 'string' in /contributor/7",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Jaquier, Aurelien', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': 'EPFL - Blue Brain Project', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Jaquier, Aurelien', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-6202-6175', 'affiliation': [{'name': 'EPFL - Blue Brain Project', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         7
@@ -278,15 +324,84 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{} is not of type 'string' in /contributor/12",
+    "message": "{'name': 'ETH Zurich', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05a28rw58', 'awardNumber': '19-2 FEL-17', 'includeInCitation': False} is not of type 'string' in /contributor/12",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{} is not of type 'string'",
+      "message": "{'name': 'ETH Zurich', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05a28rw58', 'awardNumber': '19-2 FEL-17', 'includeInCitation': False} is not of type 'string'",
       "absolute_path": [
         "contributor",
         12
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'European Research Council', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/0472cxd90', 'awardNumber': '694829', 'includeInCitation': False} is not of type 'string' in /contributor/13",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'European Research Council', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/0472cxd90', 'awardNumber': '694829', 'includeInCitation': False} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        13
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'China Scholarship Council', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04atp4p48', 'includeInCitation': False} is not of type 'string' in /contributor/14",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'China Scholarship Council', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04atp4p48', 'includeInCitation': False} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        14
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Ecole Polytechnique F\u00e9d\u00e9rale de Lausanne', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/02s376052', 'includeInCitation': False} is not of type 'string' in /contributor/15",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Ecole Polytechnique F\u00e9d\u00e9rale de Lausanne', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/02s376052', 'includeInCitation': False} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        15
       ],
       "absolute_schema_path": [
         "properties",

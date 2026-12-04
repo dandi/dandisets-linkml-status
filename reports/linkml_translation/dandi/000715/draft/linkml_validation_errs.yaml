@@ -1,25 +1,11 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
-  severity: ERROR
-  source:
-    absolute_path: []
-    absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
-  type: jsonschema validation
-- context: []
-  instance_index: 0
-  instantiates: Dandiset
   message: '{''name'': ''Yemini, Eviatar'', ''email'': ''eviatar.yemini@umassmed.edu'',
     ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:DataCollector'',
-    ''dcite:Methodology'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/0'
+    ''dcite:Methodology'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0003-1977-0761'', ''includeInCitation'': True} is not of type ''string''
+    in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -33,7 +19,8 @@
     message: '{''name'': ''Yemini, Eviatar'', ''email'': ''eviatar.yemini@umassmed.edu'',
       ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:DataCollector'',
       ''dcite:Methodology'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
-      ''includeInCitation'': True} is not of type ''string'''
+      ''identifier'': ''0000-0003-1977-0761'', ''includeInCitation'': True} is not
+      of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -41,8 +28,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Venkatachalam, Vivek'', ''roleName'': [''dcite:ProjectMember'',
-    ''dcite:Researcher''], ''schemaKey'': ''Person'', ''includeInCitation'': True}
-    is not of type ''string'' in /contributor/1'
+    ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2414-7416'',
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -54,8 +41,8 @@
     - items
     - type
     message: '{''name'': ''Venkatachalam, Vivek'', ''roleName'': [''dcite:ProjectMember'',
-      ''dcite:Researcher''], ''schemaKey'': ''Person'', ''includeInCitation'': True}
-      is not of type ''string'''
+      ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2414-7416'',
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -63,7 +50,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Lin, Albert'', ''roleName'': [''dcite:ProjectMember''], ''schemaKey'':
-    ''Person'', ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+    ''Person'', ''identifier'': ''0000-0002-4541-5889'', ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -75,7 +63,8 @@
     - items
     - type
     message: '{''name'': ''Lin, Albert'', ''roleName'': [''dcite:ProjectMember''],
-      ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string'''
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-4541-5889'', ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -147,8 +136,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Samuel, Arivinthan'', ''roleName'': [''dcite:ProjectMember''],
-    ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string''
-    in /contributor/6'
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-1672-8720'', ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
@@ -160,7 +149,8 @@
     - items
     - type
     message: '{''name'': ''Samuel, Arivinthan'', ''roleName'': [''dcite:ProjectMember''],
-      ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string'''
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-1672-8720'', ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -168,8 +158,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Hobert, Oliver'', ''roleName'': [''dcite:Investigation''],
-    ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string''
-    in /contributor/7'
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-7634-2854'', ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -181,7 +171,56 @@
     - items
     - type
     message: '{''name'': ''Hobert, Oliver'', ''roleName'': [''dcite:Investigation''],
-      ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string'''
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-7634-2854'', ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''R01 NS113119''} is not of type
+    ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''R01 NS113119''} is not of
+      type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Biomedical Imaging and Bioengineering'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/00372qc85'', ''awardNumber'': ''R01 EB022913''} is not of type
+    ''string'' in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Biomedical Imaging and Bioengineering'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/00372qc85'', ''awardNumber'': ''R01 EB022913''} is not of
+      type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

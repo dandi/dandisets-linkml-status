@@ -1,0 +1,126 @@
+- context:
+  - '{''id'': ''urn:uuid:eb453fe0-534a-4f11-8d2e-5886d3f2884a'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-11-19T21:20:14.290465+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-11-19T21:20:14.290465+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:d3cbc3e3-49df-4a50-a753-b97ba8ffa694'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:d3cbc3e3-49df-4a50-a753-b97ba8ffa694'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:eb453fe0-534a-4f11-8d2e-5886d3f2884a'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-11-19T21:20:14.290465+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-11-19T21:20:14.290465+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:d3cbc3e3-49df-4a50-a753-b97ba8ffa694'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:d3cbc3e3-49df-4a50-a753-b97ba8ffa694'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:d3cbc3e3-49df-4a50-a753-b97ba8ffa694'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Tuna, Tugce'', ''email'': ''tugcet@illinois.edu'', ''roleName'':
+    [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataCurator'', ''dcite:DataManager'',
+    ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2072-587X'',
+    ''affiliation'': [{''name'': ''University of Illinois Urbana-Champaign'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/047426m28''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Tuna, Tugce'', ''email'': ''tugcet@illinois.edu'', ''roleName'':
+      [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataCurator'', ''dcite:DataManager'',
+      ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2072-587X'',
+      ''affiliation'': [{''name'': ''University of Illinois Urbana-Champaign'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/047426m28''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Mour\xE3o, Fl\xE1vio', 'email': 'mourao.fg@gmail.com', 'roleName':
+    ['dcite:Author', 'dcite:Conceptualization', 'dcite:ContactPerson', 'dcite:DataCollector',
+    'dcite:DataCurator', 'dcite:DataManager', 'dcite:FormalAnalysis'], 'schemaKey':
+    'Person', 'identifier': '0000-0002-4519-3585', 'affiliation': [{'name': 'University
+    of Illinois Urbana-Champaign', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/047426m28'}],
+    'includeInCitation': True} is not of type 'string' in /contributor/1"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Mour\xE3o, Fl\xE1vio', 'email': 'mourao.fg@gmail.com', 'roleName':
+      ['dcite:Author', 'dcite:Conceptualization', 'dcite:ContactPerson', 'dcite:DataCollector',
+      'dcite:DataCurator', 'dcite:DataManager', 'dcite:FormalAnalysis'], 'schemaKey':
+      'Person', 'identifier': '0000-0002-4519-3585', 'affiliation': [{'name': 'University
+      of Illinois Urbana-Champaign', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/047426m28'}],
+      'includeInCitation': True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Maren, Stephen'', ''email'': ''smaren@illinois.edu'', ''roleName'':
+    [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:FundingAcquisition''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9342-7411'', ''affiliation'':
+    [{''name'': ''University of Illinois Urbana-Champaign'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/047426m28''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Maren, Stephen'', ''email'': ''smaren@illinois.edu'', ''roleName'':
+      [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:FundingAcquisition''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9342-7411'', ''affiliation'':
+      [{''name'': ''University of Illinois Urbana-Champaign'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/047426m28''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

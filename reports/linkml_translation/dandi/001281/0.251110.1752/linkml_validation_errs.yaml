@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:1b659c20-b3f4-4e95-9ad8-1edca0ec48a9'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2025-11-10T17:52:16.787994+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2025-11-10T17:52:16.787994+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:0ded5cbe-d152-4f90-ae71-95df716e8284'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:0ded5cbe-d152-4f90-ae71-95df716e8284'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:1b659c20-b3f4-4e95-9ad8-1edca0ec48a9'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2025-11-10T17:52:16.787994+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2025-11-10T17:52:16.787994+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:0ded5cbe-d152-4f90-ae71-95df716e8284'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:1b659c20-b3f4-4e95-9ad8-1edca0ec48a9'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2025-11-10T17:52:16.787994+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2025-11-10T17:52:16.787994+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:0ded5cbe-d152-4f90-ae71-95df716e8284'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:0ded5cbe-d152-4f90-ae71-95df716e8284'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:1b659c20-b3f4-4e95-9ad8-1edca0ec48a9'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2025-11-10T17:52:16.787994+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2025-11-10T17:52:16.787994+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:0ded5cbe-d152-4f90-ae71-95df716e8284'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:0ded5cbe-d152-4f90-ae71-95df716e8284'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Cerebral cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
     ''http://purl.obolibrary.org/obo/UBERON_0000956''} is not of type ''string'' in
     /about/0'
@@ -47,7 +63,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: "{'name': 'T\xF3th, Martin', 'email': 'toh.martin9502@gmail.com', 'roleName':
     ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation':
     True} is not of type 'string' in /contributor/0"
@@ -69,7 +85,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: "{'name': 'Sz\xF6ts, Ildik\xF3', 'email': 'szots.ildiko@szte.hu', 'roleName':
     ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': True} is not of
     type 'string' in /contributor/1"

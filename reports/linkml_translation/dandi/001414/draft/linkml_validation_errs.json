@@ -2,29 +2,58 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected) in /",
+    "message": "{'name': 'astrocyte', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/CL_0000127'} is not of type 'string' in /about/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected)",
-      "absolute_path": [],
-      "absolute_schema_path": [
-        "additionalProperties"
+      "message": "{'name': 'astrocyte', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/CL_0000127'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        0
       ],
-      "validator": "additionalProperties",
-      "validator_value": false
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
     }
   },
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Vittani, Marta', 'email': 'marta.vittani@sund.ku.dk', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': 'University of Copenhagen', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/035b05819'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "message": "{'name': 'Cerebral cortex', 'schemaKey': 'Anatomy', 'identifier': 'https://purl.brain-bican.org/ontology/mbao/MBA_688'} is not of type 'string' in /about/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Vittani, Marta', 'email': 'marta.vittani@sund.ku.dk', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': 'University of Copenhagen', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/035b05819'}], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Cerebral cortex', 'schemaKey': 'Anatomy', 'identifier': 'https://purl.brain-bican.org/ontology/mbao/MBA_688'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Vittani, Marta', 'email': 'marta.vittani@sund.ku.dk', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-5155-5917', 'affiliation': [{'name': 'University of Copenhagen', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/035b05819'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Vittani, Marta', 'email': 'marta.vittani@sund.ku.dk', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-5155-5917', 'affiliation': [{'name': 'University of Copenhagen', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/035b05819'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         0
@@ -180,12 +209,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Konno, Ayumu', 'email': 'konnoa@gunma-u.ac.jp', 'roleName': ['dcite:Researcher', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [{'name': 'Gunma University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/046fm7598'}], 'includeInCitation': True} is not of type 'string' in /contributor/7",
+    "message": "{'name': 'Konno, Ayumu', 'email': 'konnoa@gunma-u.ac.jp', 'roleName': ['dcite:Researcher', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0001-9382-396X', 'affiliation': [{'name': 'Gunma University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/046fm7598'}], 'includeInCitation': True} is not of type 'string' in /contributor/7",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Konno, Ayumu', 'email': 'konnoa@gunma-u.ac.jp', 'roleName': ['dcite:Researcher', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [{'name': 'Gunma University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/046fm7598'}], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Konno, Ayumu', 'email': 'konnoa@gunma-u.ac.jp', 'roleName': ['dcite:Researcher', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0001-9382-396X', 'affiliation': [{'name': 'Gunma University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/046fm7598'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         7
@@ -272,12 +301,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Kjaerby, Celia', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/11",
+    "message": "{'name': 'Kjaerby, Celia', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0003-1106-9217', 'includeInCitation': True} is not of type 'string' in /contributor/11",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Kjaerby, Celia', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Kjaerby, Celia', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0003-1106-9217', 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         11
@@ -295,12 +324,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Asiminas, Antonis', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/12",
+    "message": "{'name': 'Asiminas, Antonis', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0002-6492-0960', 'includeInCitation': True} is not of type 'string' in /contributor/12",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Asiminas, Antonis', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Asiminas, Antonis', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0002-6492-0960', 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         12
@@ -364,12 +393,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Nedergaard, Maiken', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/15",
+    "message": "{'name': 'Nedergaard, Maiken', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0001-6502-6031', 'includeInCitation': True} is not of type 'string' in /contributor/15",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Nedergaard, Maiken', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Nedergaard, Maiken', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0001-6502-6031', 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         15
@@ -387,12 +416,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Hirase, Hajime', 'email': 'hirase@sund.ku.dk', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/16",
+    "message": "{'name': 'Hirase, Hajime', 'email': 'hirase@sund.ku.dk', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-3806-6905', 'affiliation': [{'name': 'University of Copenhagen', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/035b05819'}], 'includeInCitation': True} is not of type 'string' in /contributor/16",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Hirase, Hajime', 'email': 'hirase@sund.ku.dk', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Hirase, Hajime', 'email': 'hirase@sund.ku.dk', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-3806-6905', 'affiliation': [{'name': 'University of Copenhagen', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/035b05819'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         16
@@ -456,12 +485,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Danmarks Frie Forskningsfond', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05svhj534'} is not of type 'string' in /contributor/19",
+    "message": "{'name': 'Danmarks Frie Forskningsfond', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05svhj534', 'awardNumber': '0134-00107B'} is not of type 'string' in /contributor/19",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Danmarks Frie Forskningsfond', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05svhj534'} is not of type 'string'",
+      "message": "{'name': 'Danmarks Frie Forskningsfond', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05svhj534', 'awardNumber': '0134-00107B'} is not of type 'string'",
       "absolute_path": [
         "contributor",
         19

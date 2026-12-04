@@ -1,21 +1,6 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
-  severity: ERROR
-  source:
-    absolute_path: []
-    absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
-  type: jsonschema validation
-- context: []
-  instance_index: 0
-  instantiates: Dandiset
   message: '{''name'': ''Natraj, Nikhilesh'', ''email'': ''nikhilesh.natraj@ucsf.edu'',
     ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
     [], ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
@@ -54,6 +39,28 @@
     message: '{''name'': ''NIH'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
       ''Organization'', ''identifier'': ''https://ror.org/05h1kgg64'', ''awardNumber'':
       ''R01HD111562'', ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Ganguly, Karunesh'', ''email'': ''karunesh.ganguly@ucsf.edu'',
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2570-9943'', ''affiliation'':
+    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Ganguly, Karunesh'', ''email'': ''karunesh.ganguly@ucsf.edu'',
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2570-9943'', ''affiliation'':
+      [], ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

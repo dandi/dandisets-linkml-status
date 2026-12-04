@@ -1,0 +1,104 @@
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  - name: microscopy approach; cell population imaging
+    schemaKey: ApproachType
+  - name: behavioral approach
+    schemaKey: ApproachType
+  - name: optogenetic approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 24936957401
+  numberOfFiles: 111
+  numberOfSamples: 1
+  numberOfSubjects: 15
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - OpticalChannel
+  - BehavioralTimeSeries
+  - RoiResponseSeries
+  - PlaneSegmentation
+  - ProcessingModule
+  - ElectrodeGroup
+  - ElectricalSeries
+  - ImagingPlane
+  - OptogeneticStimulusSite
+  - OptogeneticSeries
+citation: Dudok, Barna (2026) Targeted cannabinoid receptor knockdown enhances the
+  efficacy of GABAergic inhibition for closed-loop optogenetic seizure control (Version
+  draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002101/draft
+contributor:
+- affiliation: []
+  email: barna.dudok@gmail.com
+  includeInCitation: true
+  name: Dudok, Barna
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+- awardNumber: R00NS117795
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01NS146728
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2026-11-30T16:52:45.295688+00:00'
+description: "In vivo two-photon imaging data from mouse hippocampal CA1 for Malhotra
+  et al. 2026, \"Targeted cannabinoid receptor deletion reveals an untapped inhibitory
+  reserve for seizure control\". \n\n1. Calcium imaging during seizures (Fig.\_1):
+  two-photon calcium imaging with LFP in the intrahippocampal kainate model. CCK/CB1
+  basket cells were imaged with GCaMP6s, and PV interneurons or pyramidal cells with
+  jRGECO1a.\n2. Endocannabinoid imaging in TLE (Fig.\_3): dual-color two-photon imaging
+  of the endocannabinoid sensor GRAB-eCB and the red calcium indicator jRGECO1a in
+  CA1 of kainate-injected mice, with contralateral CA1 LFP.\n3. Voltage imaging of
+  CCK/CB1 basket cell IPSPs (Fig.\_4): two-photon voltage imaging (JEDI3hyp) of CA1
+  pyramidal cells in Cnr1 CRISPR (and Rosa26  control) mice. IPSPs were evoked by
+  optogenetic stimulation of CCK/CB1 basket cells (ChRmine), with or without i.p.
+  injection of a CB1 agonist.\n\nEach NWB file holds the ROI traces (raw fluorescence,
+  DF/F, z-scored DF/F), the LFP and the treadmill position and speed. The Fig. 4 files
+  also hold the photostimulation times. The analysis code, and the results it produces
+  from these files, are at https://github.com/bdudok/pub_2026_malhotra_Sncg-IHK and
+  Zenodo: 10.5281/zenodo.24662756. Each figure result there lists its sessions in
+  sessions.feather."
+ethicsApproval: []
+id: DANDI:002101/draft
+identifier: DANDI:002101
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/002101/versions/draft/assets/
+name: Targeted cannabinoid receptor knockdown enhances the efficacy of GABAergic inhibition
+  for closed-loop optogenetic seizure control
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.7.0
+url: https://dandiarchive.org/dandiset/002101/draft
+version: draft
+wasGeneratedBy: []

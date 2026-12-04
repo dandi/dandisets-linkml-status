@@ -2,29 +2,58 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected) in /",
+    "message": "{'name': 'Auditory areas', 'schemaKey': 'Anatomy', 'identifier': 'https://purl.brain-bican.org/ontology/mbao/MBA_247'} is not of type 'string' in /about/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected)",
-      "absolute_path": [],
-      "absolute_schema_path": [
-        "additionalProperties"
+      "message": "{'name': 'Auditory areas', 'schemaKey': 'Anatomy', 'identifier': 'https://purl.brain-bican.org/ontology/mbao/MBA_247'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        0
       ],
-      "validator": "additionalProperties",
-      "validator_value": false
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
     }
   },
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Papadopoulos, Lia', 'email': 'liap@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:FormalAnalysis', 'dcite:Investigation', 'dcite:Methodology', 'dcite:Software'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "message": "{'name': 'arousal (physical)', 'schemaKey': 'GenericType', 'identifier': 'https://www.cognitiveatlas.org/concept/id/trm_59d184d0980bf'} is not of type 'string' in /about/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Papadopoulos, Lia', 'email': 'liap@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:FormalAnalysis', 'dcite:Investigation', 'dcite:Methodology', 'dcite:Software'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'arousal (physical)', 'schemaKey': 'GenericType', 'identifier': 'https://www.cognitiveatlas.org/concept/id/trm_59d184d0980bf'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Papadopoulos, Lia', 'email': 'liap@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:FormalAnalysis', 'dcite:Investigation', 'dcite:Methodology', 'dcite:Software'], 'schemaKey': 'Person', 'identifier': '0000-0001-9961-2055', 'affiliation': [{'name': 'University of Oregon', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0293rh119'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Papadopoulos, Lia', 'email': 'liap@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:FormalAnalysis', 'dcite:Investigation', 'dcite:Methodology', 'dcite:Software'], 'schemaKey': 'Person', 'identifier': '0000-0001-9961-2055', 'affiliation': [{'name': 'University of Oregon', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0293rh119'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         0
@@ -42,12 +71,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Jo, Suhyun ', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:DataCurator', 'dcite:Investigation', 'dcite:Methodology'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/1",
+    "message": "{'name': 'Jo, Suhyun ', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:DataCurator', 'dcite:Investigation', 'dcite:Methodology'], 'schemaKey': 'Person', 'affiliation': [{'name': 'University of Oregon', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0293rh119'}], 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Jo, Suhyun ', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:DataCurator', 'dcite:Investigation', 'dcite:Methodology'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Jo, Suhyun ', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:DataCurator', 'dcite:Investigation', 'dcite:Methodology'], 'schemaKey': 'Person', 'affiliation': [{'name': 'University of Oregon', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0293rh119'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         1
@@ -65,12 +94,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Zumwalt, Kevin', 'email': 'kzumwalt@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:DataCurator'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/2",
+    "message": "{'name': 'Zumwalt, Kevin', 'email': 'kzumwalt@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:DataCurator'], 'schemaKey': 'Person', 'identifier': '0009-0006-2928-4651', 'affiliation': [{'name': 'University of Oregon', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0293rh119'}], 'includeInCitation': True} is not of type 'string' in /contributor/2",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Zumwalt, Kevin', 'email': 'kzumwalt@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:DataCurator'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Zumwalt, Kevin', 'email': 'kzumwalt@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:DataCurator'], 'schemaKey': 'Person', 'identifier': '0009-0006-2928-4651', 'affiliation': [{'name': 'University of Oregon', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0293rh119'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         2
@@ -88,12 +117,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Wehr, Michael', 'email': 'wehr@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:Supervision', 'dcite:FundingAcquisition'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/3",
+    "message": "{'name': 'Wehr, Michael', 'email': 'wehr@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:Supervision', 'dcite:FundingAcquisition'], 'schemaKey': 'Person', 'identifier': '0000-0003-3485-7697', 'affiliation': [{'name': 'University of Oregon', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0293rh119'}], 'includeInCitation': True} is not of type 'string' in /contributor/3",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Wehr, Michael', 'email': 'wehr@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:Supervision', 'dcite:FundingAcquisition'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Wehr, Michael', 'email': 'wehr@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:Supervision', 'dcite:FundingAcquisition'], 'schemaKey': 'Person', 'identifier': '0000-0003-3485-7697', 'affiliation': [{'name': 'University of Oregon', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0293rh119'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         3
@@ -134,12 +163,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'McCormick, David A.', 'email': 'davidmc@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:FundingAcquisition', 'dcite:Supervision', 'dcite:Conceptualization', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/5",
+    "message": "{'name': 'McCormick, David A.', 'email': 'davidmc@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:FundingAcquisition', 'dcite:Supervision', 'dcite:Conceptualization', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-9803-8335', 'includeInCitation': True} is not of type 'string' in /contributor/5",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'McCormick, David A.', 'email': 'davidmc@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:FundingAcquisition', 'dcite:Supervision', 'dcite:Conceptualization', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'McCormick, David A.', 'email': 'davidmc@uoregon.edu', 'roleName': ['dcite:Author', 'dcite:FundingAcquisition', 'dcite:Supervision', 'dcite:Conceptualization', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-9803-8335', 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         5
@@ -318,12 +347,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'National Science Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/021nxhr62', 'awardNumber': 'CAREER Award 2238247'} is not of type 'string' in /contributor/13",
+    "message": "{'name': 'National Science Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/021nxhr62', 'awardNumber': '2238247'} is not of type 'string' in /contributor/13",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'National Science Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/021nxhr62', 'awardNumber': 'CAREER Award 2238247'} is not of type 'string'",
+      "message": "{'name': 'National Science Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/021nxhr62', 'awardNumber': '2238247'} is not of type 'string'",
       "absolute_path": [
         "contributor",
         13

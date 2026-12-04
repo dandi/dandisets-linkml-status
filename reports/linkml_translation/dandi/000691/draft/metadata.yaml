@@ -1,42 +1,34 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0000411
+  name: visual cortex
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0008930
+  name: somatosensory cortex
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0000956
+  name: cerebral cortex
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
-  approach:
-  - name: microscopy approach; cell population imaging
-    schemaKey: ApproachType
-  dataStandard:
-  - identifier: RRID:SCR_015242
-    name: Neurodata Without Borders (NWB)
-    schemaKey: StandardsType
-  measurementTechnique:
-  - name: analytical technique
-    schemaKey: MeasurementTechniqueType
-  - name: two-photon microscopy technique
-    schemaKey: MeasurementTechniqueType
-  - name: surgical technique
-    schemaKey: MeasurementTechniqueType
-  numberOfBytes: 15338089927
-  numberOfFiles: 2
-  numberOfSubjects: 1
+  approach: []
+  dataStandard: []
+  measurementTechnique: []
+  numberOfBytes: 105329192
+  numberOfFiles: 1
   schemaKey: AssetsSummary
-  species:
-  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
-    name: Mus musculus - House mouse
-    schemaKey: SpeciesType
-  variableMeasured:
-  - TwoPhotonSeries
-  - ImagingPlane
-  - ProcessingModule
-  - PlaneSegmentation
-  - OpticalChannel
-citation: Scherrer, Joseph R.; Lynch, Galen F.; Zhang, Jie J.; Fee, Michale S. (2024)
+  species: []
+  variableMeasured: []
+citation: Scherrer, Joseph R.; Lynch, Galen F.; Zhang, Jie J.; Fee, Michale S. (2026)
   An optical design enabling lightweight and large field-of-view head-mounted microscopes
-  (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000691/draft
+  (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000691/draft
 contributor:
-- affiliation: []
-  email: fee@mit.edu
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  email: joebob@mit.edu
   identifier: 0000-0003-0424-3483
   includeInCitation: true
   name: Scherrer, Joseph R.
@@ -44,19 +36,30 @@ contributor:
   - dcite:Author
   - dcite:ContactPerson
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  identifier: 0000-0003-4307-0247
   includeInCitation: true
   name: Lynch, Galen F.
   roleName:
   - dcite:Author
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  identifier: 0000-0002-9089-1462
   includeInCitation: true
   name: Zhang, Jie J.
   roleName:
   - dcite:Author
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
   email: fee@mit.edu
   identifier: 0000-0001-7539-1745
   includeInCitation: true
@@ -81,6 +84,7 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 - contactPoint: []
+  identifier: https://ror.org/003ghvj67
   includeInCitation: false
   name: McKnight Foundation
   roleName:
@@ -92,6 +96,16 @@ contributor:
   roleName:
   - dcite:Funder
   schemaKey: Organization
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0001-6615-1360
+  includeInCitation: false
+  name: Weigl, Szonja
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
 dateCreated: '2023-10-30T15:17:41.803046+00:00'
 description: "Here we present a fluorescence microscope light path that enables imaging,
   during free behavior, of thousands of neurons in mice and hundreds of neurons in
@@ -99,14 +113,14 @@ description: "Here we present a fluorescence microscope light path that enables 
   for head-mounted microscopes that have both a lower weight and a larger field of
   view (FOV) than previously possible. Using this light path, we designed two microscopes:
   one optimized for FOV (~4 mm FOV; 1.4 g), and the other optimized for weight (1.0
-  mm FOV; 1.0 g). \nThis dataset includes the calcium imaging data from our microscope
-  optimized for weight. For this experiment, we stereotactically located a region
-  of the mouse brain at coordinates associatied with primary visual and somatosensory
-  regions, performed approximately 20 viral injections of GCaMP7f across a 4-mm-diameter
-  region of cortex, and then implanted a 4-mm-diameter glass window in the skull.
-  After letting each mouse recover, we installed our head-mounted microscope and allowed
-  it to freely explore a circular maze while recording calcium activity for several
-  minutes."
+  mm FOV; 1.0 g). \nThis dataset includes the calcium imaging data from one mouse
+  recorded with our microscope optimized for FOV (Kiloscope). For this experiment,
+  we stereotactically located a region of the mouse brain at coordinates associated
+  with primary visual and somatosensory regions, performed approximately 20 viral
+  injections of GCaMP7f across a 4-mm-diameter region of cortex, and then implanted
+  a 4-mm-diameter glass window in the skull. After letting each mouse recover, we
+  installed our head-mounted microscope and allowed it to freely explore a circular
+  maze while recording calcium activity for several minutes."
 ethicsApproval: []
 id: DANDI:000691/draft
 identifier: DANDI:000691
@@ -117,7 +131,6 @@ manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000691/versions/draft/assets/
 name: An optical design enabling lightweight and large field-of-view head-mounted
   microscopes
-protocol: []
 relatedResource:
 - identifier: An optical design enabling lightweight and large field-of-view head-mounted
     microscopes
@@ -128,10 +141,15 @@ relatedResource:
   resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://doi.org/10.1038/s41592-023-01806-1
+- name: fee-lab-to-nwb
+  relation: dcite:IsSupplementedBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/fee-lab-to-nwb
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4
-studyTarget: []
 url: https://dandiarchive.org/dandiset/000691/draft
 version: draft
 wasGeneratedBy: []

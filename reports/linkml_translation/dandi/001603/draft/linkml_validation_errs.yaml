@@ -88,8 +88,9 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Kaurala, Gregory'', ''schemaKey'': ''Person'', ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/4'
+  message: '{''name'': ''Kaurala, Gregory'', ''schemaKey'': ''Person'', ''identifier'':
+    ''0009-0007-7605-889X'', ''includeInCitation'': True} is not of type ''string''
+    in /contributor/4'
   severity: ERROR
   source:
     absolute_path:
@@ -100,8 +101,8 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Kaurala, Gregory'', ''schemaKey'': ''Person'', ''includeInCitation'':
-      True} is not of type ''string'''
+    message: '{''name'': ''Kaurala, Gregory'', ''schemaKey'': ''Person'', ''identifier'':
+      ''0009-0007-7605-889X'', ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -336,8 +337,9 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Harder, Cole'', ''schemaKey'': ''Person'', ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/16'
+  message: '{''name'': ''Harder, Cole'', ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0002-8967-9114'', ''includeInCitation'': True} is not of type ''string''
+    in /contributor/16'
   severity: ERROR
   source:
     absolute_path:
@@ -348,8 +350,8 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Harder, Cole'', ''schemaKey'': ''Person'', ''includeInCitation'':
-      True} is not of type ''string'''
+    message: '{''name'': ''Harder, Cole'', ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0002-8967-9114'', ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -398,8 +400,9 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Laird, Jason'', ''schemaKey'': ''Person'', ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/19'
+  message: '{''name'': ''Laird, Jason'', ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0001-7769-5697'', ''includeInCitation'': True} is not of type ''string''
+    in /contributor/19'
   severity: ERROR
   source:
     absolute_path:
@@ -410,16 +413,17 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Laird, Jason'', ''schemaKey'': ''Person'', ''includeInCitation'':
-      True} is not of type ''string'''
+    message: '{''name'': ''Laird, Jason'', ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-7769-5697'', ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Schenke, Maren'', ''schemaKey'': ''Person'', ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/20'
+  message: '{''name'': ''Schenke, Maren'', ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0001-5649-591X'', ''includeInCitation'': True} is not of type ''string''
+    in /contributor/20'
   severity: ERROR
   source:
     absolute_path:
@@ -430,8 +434,8 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Schenke, Maren'', ''schemaKey'': ''Person'', ''includeInCitation'':
-      True} is not of type ''string'''
+    message: '{''name'': ''Schenke, Maren'', ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-5649-591X'', ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -642,6 +646,72 @@
     - type
     message: '{''name'': ''Sharf, Tal'', ''schemaKey'': ''Person'', ''identifier'':
       ''0000-0002-7899-2818'', ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62''}
+    is not of type ''string'' in /contributor/31'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 31
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Deutsche Forschungsgemeinschaft'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/018mejw64'',
+    ''awardNumber'': ''437610067''} is not of type ''string'' in /contributor/32'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 32
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Deutsche Forschungsgemeinschaft'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/018mejw64'',
+      ''awardNumber'': ''437610067''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Swiss National Science Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00yjd3n13'',
+    ''awardNumber'': ''205320_188910/1''} is not of type ''string'' in /contributor/33'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 33
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Swiss National Science Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00yjd3n13'',
+      ''awardNumber'': ''205320_188910/1''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

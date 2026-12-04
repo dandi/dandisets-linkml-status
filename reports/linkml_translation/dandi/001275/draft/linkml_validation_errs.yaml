@@ -2,7 +2,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Neupane, Sujaya'', ''email'': ''sujayanyaupane@gmail.com'',
-    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:ProjectLeader'',
+    ''dcite:Producer'', ''dcite:Author'', ''dcite:Conceptualization'', ''dcite:DataCurator'',
+    ''dcite:DataManager'', ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''affiliation'':
     [], ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
@@ -15,8 +17,56 @@
     - items
     - type
     message: '{''name'': ''Neupane, Sujaya'', ''email'': ''sujayanyaupane@gmail.com'',
-      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:ProjectLeader'',
+      ''dcite:Producer'', ''dcite:Author'', ''dcite:Conceptualization'', ''dcite:DataCurator'',
+      ''dcite:DataManager'', ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'',
+      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Jazayeri, Mehrdad'', ''email'': ''mjaz@mit.edu'', ''roleName'':
+    [''dcite:Supervision'', ''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'',
+    ''dcite:ProjectLeader'', ''dcite:FundingAcquisition''], ''schemaKey'': ''Person''}
+    is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Jazayeri, Mehrdad'', ''email'': ''mjaz@mit.edu'', ''roleName'':
+      [''dcite:Supervision'', ''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'',
+      ''dcite:ProjectLeader'', ''dcite:FundingAcquisition''], ''schemaKey'': ''Person''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05xj56w78'',
+    ''awardNumber'': ''NIMH-MH129046''} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05xj56w78'',
+      ''awardNumber'': ''NIMH-MH129046''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

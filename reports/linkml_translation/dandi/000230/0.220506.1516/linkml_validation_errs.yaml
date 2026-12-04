@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:e741a728-53f2-4c69-97f3-460e1ca6c2d7'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-05-06T15:16:15.603593+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-05-06T15:16:15.603593+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:3526a40f-e6fc-4d88-9339-8a0652823c2a'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:3526a40f-e6fc-4d88-9339-8a0652823c2a'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:e741a728-53f2-4c69-97f3-460e1ca6c2d7'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-05-06T15:16:15.603593+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-05-06T15:16:15.603593+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:3526a40f-e6fc-4d88-9339-8a0652823c2a'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:e741a728-53f2-4c69-97f3-460e1ca6c2d7'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2022-05-06T15:16:15.603593+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2022-05-06T15:16:15.603593+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:3526a40f-e6fc-4d88-9339-8a0652823c2a'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:3526a40f-e6fc-4d88-9339-8a0652823c2a'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:e741a728-53f2-4c69-97f3-460e1ca6c2d7'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2022-05-06T15:16:15.603593+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2022-05-06T15:16:15.603593+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:3526a40f-e6fc-4d88-9339-8a0652823c2a'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:3526a40f-e6fc-4d88-9339-8a0652823c2a'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Jacobsen, R Irene'', ''email'': ''ragnhild.i.jacobsen@ntnu.no'',
     ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9521-5044'',
     ''affiliation'': [{''name'': ''NTNU'', ''schemaKey'': ''Affiliation'', ''identifier'':
@@ -52,7 +68,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Nair, Rajeevkumar R'', ''email'': ''rajeevkumar.r.nair@ntnu.no'',
     ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9755-0874'',
     ''affiliation'': [{''name'': ''NTNU'', ''schemaKey'': ''Affiliation'', ''identifier'':
@@ -78,7 +94,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Obenhaus, Horst A'', ''email'': ''horst.obenhaus@ntnu.no'',
     ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-7670-4827'',
     ''affiliation'': [{''name'': ''NTNU'', ''schemaKey'': ''Affiliation'', ''identifier'':
@@ -104,7 +120,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: "{'name': 'Donato, Flavio', 'roleName': ['dcite:Author'], 'schemaKey':
     'Person', 'identifier': '0000-0002-0732-1654', 'affiliation': [{'name': 'Universit\xE4t
     Basel', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s6k3f65'}],
@@ -128,7 +144,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Slettmoen, Torstein'', ''roleName'': [''dcite:Author''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-0959-7304'', ''affiliation'':
     [{''name'': ''NTNU'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05xg72x27''}],
@@ -152,7 +168,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Moser, May-Britt'', ''email'': ''may-britt.moser@ntnu.no'',
     ''roleName'': [''dcite:Author'', ''dcite:ProjectLeader''], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0001-7884-3049'', ''affiliation'': [{''name'': ''NTNU'',
@@ -178,7 +194,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Moser, Edvard I'', ''email'': ''edvard.moser@ntnu.no'', ''roleName'':
     [''dcite:Author'', ''dcite:ProjectLeader'', ''dcite:ContactPerson''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0003-0226-5566'', ''affiliation'': [{''name'':
@@ -204,7 +220,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Ball, Simon'', ''email'': ''simon.ball@ntnu.no'', ''roleName'':
     [''dcite:Maintainer''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
     ''NTNU'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05xg72x27''}],
@@ -228,7 +244,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Waade, Haagen'', ''roleName'': [''dcite:Maintainer''], ''schemaKey'':
     ''Person'', ''affiliation'': [{''name'': ''NTNU'', ''schemaKey'': ''Affiliation'',
     ''identifier'': ''https://ror.org/05xg72x27''}], ''includeInCitation'': False}
@@ -252,7 +268,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''European Research Council'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/0472cxd90'',
     ''awardNumber'': ''338865'', ''contactPoint'': [], ''includeInCitation'': False}
@@ -276,7 +292,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Research Council of Norway'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00epmv149'',
     ''awardNumber'': ''223262'', ''contactPoint'': [], ''includeInCitation'': False}
@@ -300,7 +316,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Research Council of Norway'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00epmv149'',
     ''awardNumber'': ''295721'', ''contactPoint'': [], ''includeInCitation'': False}
@@ -324,7 +340,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''The Kavli Foundation'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00kztt736'',
     ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''

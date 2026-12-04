@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:88d7cfee-4aee-41e4-87ed-5ed9bf63e896', 'name': 'DANDI publish', 'endDate': '2024-10-23T20:11:48.114699+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-10-23T20:11:48.114699+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:88d7cfee-4aee-41e4-87ed-5ed9bf63e896', 'name': 'DANDI publish', 'endDate': '2024-10-23T20:11:48.114699+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-10-23T20:11:48.114699+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:88d7cfee-4aee-41e4-87ed-5ed9bf63e896', 'name': 'DANDI publish', 'endDate': '2024-10-23T20:11:48.114699+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-10-23T20:11:48.114699+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:88d7cfee-4aee-41e4-87ed-5ed9bf63e896', 'name': 'DANDI publish', 'endDate': '2024-10-23T20:11:48.114699+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-10-23T20:11:48.114699+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'striatum', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0002435'} is not of type 'string' in /about/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'striatum', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0002435'} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'name': 'dopamine', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/CHEBI_18243'} is not of type 'string' in /about/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'dopamine', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/CHEBI_18243'} is not of type 'string'",
@@ -71,7 +82,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Vu, Mai-Anh T.', 'email': 'maianhvu@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-4766-1159', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Vu, Mai-Anh T.', 'email': 'maianhvu@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-4766-1159', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -94,7 +105,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Brown, Eleanor H.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Brown, Eleanor H.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -117,7 +128,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Wen, Michelle J.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/2",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Wen, Michelle J.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -140,7 +151,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Noggle, Christian A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/3",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Noggle, Christian A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -163,7 +174,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Zhang, Zicheng', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/4",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Zhang, Zicheng', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -186,7 +197,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Monk, Kevin J.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/5",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Monk, Kevin J.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -209,7 +220,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Bouabid, Safa', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/6",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Bouabid, Safa', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -232,7 +243,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Mroz, Lydia', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/7",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Mroz, Lydia', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -255,7 +266,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Graham, Benjamin M.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/8",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Graham, Benjamin M.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -278,7 +289,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Zhuo, Yizhou', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/9",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Zhuo, Yizhou', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -301,7 +312,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Li, Yulong', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/10",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Li, Yulong', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -324,7 +335,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Otchy, Timothy M.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/11",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Otchy, Timothy M.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -347,7 +358,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Tian, Lin', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/12",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Tian, Lin', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -370,7 +381,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Davison, Ian G.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/13",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Davison, Ian G.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -393,7 +404,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Boas, David A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/14",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Boas, David A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -416,7 +427,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Howe, Mark W.', 'email': 'mwhowe@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-6865-5084', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/15",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Howe, Mark W.', 'email': 'mwhowe@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-6865-5084', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -439,7 +450,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Michael J. Fox Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/03arq3225', 'awardNumber': 'ASAP-020370', 'includeInCitation': False} is not of type 'string' in /contributor/16",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Michael J. Fox Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/03arq3225', 'awardNumber': 'ASAP-020370', 'includeInCitation': False} is not of type 'string'",
@@ -462,7 +473,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': 'R01 MH125835', 'includeInCitation': False} is not of type 'string' in /contributor/17",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': 'R01 MH125835', 'includeInCitation': False} is not of type 'string'",
@@ -485,7 +496,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Parkinson\u2019s Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05mx85j86', 'awardNumber': 'PF-SF-JFA-836662', 'includeInCitation': False} is not of type 'string' in /contributor/18",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Parkinson\u2019s Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05mx85j86', 'awardNumber': 'PF-SF-JFA-836662', 'includeInCitation': False} is not of type 'string'",
@@ -508,7 +519,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': 'F32MH120894', 'includeInCitation': False} is not of type 'string' in /contributor/19",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': 'F32MH120894', 'includeInCitation': False} is not of type 'string'",
@@ -531,7 +542,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': '1F31NS127536', 'includeInCitation': False} is not of type 'string' in /contributor/20",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': '1F31NS127536', 'includeInCitation': False} is not of type 'string'",
@@ -554,7 +565,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Institute on Deafness and Other Communication Disorders', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04mhx6838', 'awardNumber': ' F32DC020665', 'includeInCitation': False} is not of type 'string' in /contributor/21",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Institute on Deafness and Other Communication Disorders', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04mhx6838', 'awardNumber': ' F32DC020665', 'includeInCitation': False} is not of type 'string'",
@@ -577,7 +588,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Institute of Neurological Disorders and Stroke\\u200b', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01s5ya894', 'awardNumber': ' RF1NS128975', 'includeInCitation': False} is not of type 'string' in /contributor/22",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Institute of Neurological Disorders and Stroke\\u200b', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01s5ya894', 'awardNumber': ' RF1NS128975', 'includeInCitation': False} is not of type 'string'",

@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:514a3f5c-4caa-420b-8ad1-e05700b6c239'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-10-23T09:31:35.456661+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-10-23T09:31:35.456661+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:a23c14ca-88a2-42ca-8f62-0ee56ce7ff7f'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:a23c14ca-88a2-42ca-8f62-0ee56ce7ff7f'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:514a3f5c-4caa-420b-8ad1-e05700b6c239'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-10-23T09:31:35.456661+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-10-23T09:31:35.456661+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:a23c14ca-88a2-42ca-8f62-0ee56ce7ff7f'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:514a3f5c-4caa-420b-8ad1-e05700b6c239'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2024-10-23T09:31:35.456661+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2024-10-23T09:31:35.456661+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:a23c14ca-88a2-42ca-8f62-0ee56ce7ff7f'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:a23c14ca-88a2-42ca-8f62-0ee56ce7ff7f'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:514a3f5c-4caa-420b-8ad1-e05700b6c239'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2024-10-23T09:31:35.456661+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2024-10-23T09:31:35.456661+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:a23c14ca-88a2-42ca-8f62-0ee56ce7ff7f'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:a23c14ca-88a2-42ca-8f62-0ee56ce7ff7f'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Sprague-Dawley'', ''schemaKey'': ''GenericType''} is not
     of type ''string'' in /about/0'
   severity: ERROR
@@ -46,7 +62,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''dentate gyrus (DG)'', ''schemaKey'': ''Anatomy''} is not
     of type ''string'' in /about/1'
   severity: ERROR
@@ -66,7 +82,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''CA1 subfield of the hippocampus (CA1)'', ''schemaKey'': ''Anatomy''}
     is not of type ''string'' in /about/2'
   severity: ERROR
@@ -86,7 +102,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''CA3 subfield of the hippocampus (CA3)'', ''schemaKey'': ''Anatomy''}
     is not of type ''string'' in /about/3'
   severity: ERROR
@@ -106,7 +122,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''anterior nucleus of the thalamus (ANT)'', ''schemaKey'':
     ''Anatomy''} is not of type ''string'' in /about/4'
   severity: ERROR
@@ -126,7 +142,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Yufang, Yang'', ''email'': ''yufang_yangy@163.com'', ''roleName'':
     [''dcite:Author'', ''dcite:DataCollector'', ''dcite:Researcher''], ''schemaKey'':
     ''Person'', ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
@@ -148,7 +164,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Yuting, Sun'', ''roleName'': [''dcite:DataCollector'', ''dcite:Researcher''],
     ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string''
     in /contributor/1'
@@ -170,7 +186,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Yanjie, Xing'', ''roleName'': [''dcite:DataCollector'', ''dcite:Researcher''],
     ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string''
     in /contributor/2'
@@ -192,7 +208,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Haoqi, Ni'', ''roleName'': [''dcite:DataCollector'', ''dcite:Researcher''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9059-3860'', ''includeInCitation'':
     True} is not of type ''string'' in /contributor/3'
@@ -214,7 +230,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Chang, Wang'', ''roleName'': [''dcite:DataCollector'', ''dcite:Researcher''],
     ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string''
     in /contributor/4'
@@ -236,7 +252,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Jianmin, Zhang'', ''roleName'': [''dcite:Supervision'', ''dcite:Validation''],
     ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string''
     in /contributor/5'
@@ -258,7 +274,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Junming, Zhu'', ''roleName'': [''dcite:Supervision'', ''dcite:Validation''],
     ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string''
     in /contributor/6'
@@ -279,7 +295,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kedi, Xu'', ''email'': ''xukd@zju.edu.cn'', ''roleName'':
     [''dcite:ContactPerson'', ''dcite:ProjectAdministration'', ''dcite:Supervision''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9059-3860'', ''includeInCitation'':
@@ -303,7 +319,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: "{'name': 'STI 2030\u2014Major Projects', 'roleName': ['dcite:Funder'],
     'schemaKey': 'Organization', 'awardNumber': '2021ZD0200405', 'includeInCitation':
     False} is not of type 'string' in /contributor/8"
@@ -325,7 +341,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Natural Science Foundation of China '', ''roleName'':
     [''dcite:Funder''], ''schemaKey'': ''Organization'', ''awardNumber'': ''82272112'',
     ''includeInCitation'': False} is not of type ''string'' in /contributor/9'
@@ -347,7 +363,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Outstanding Youth Program of Zhejiang Natural Science Foundation
     '', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''awardNumber'':
     ''LR23H180002'', ''includeInCitation'': False} is not of type ''string'' in /contributor/10'
@@ -369,7 +385,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Key R&D Program of Zhejiang'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''awardNumber'': ''2023C03078'', ''includeInCitation'':
     False} is not of type ''string'' in /contributor/11'
@@ -391,7 +407,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''5510 Project of the second affliated hospital of Zhejiang
     Univeristy'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
     ''awardNumber'': ''551001852022'', ''includeInCitation'': False} is not of type
@@ -415,7 +431,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''the Starry Night Science Fund of Zhejiang University Shanghai
     Institute for Advanced Study '', ''roleName'': [''dcite:Funder''], ''schemaKey'':
     ''Organization'', ''awardNumber'': ''SN-ZJU-SIAS-002'', ''includeInCitation'':

@@ -128,7 +128,75 @@
         "dcite:DataCurator"
       ],
       "schemaKey": "Person",
-      "identifier": "0000-0002-0829-4790"
+      "identifier": "0000-0002-0829-4790",
+      "affiliation": [
+        {
+          "name": "CatalystNeuro",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01d74sk53"
+        }
+      ],
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R01MH054671",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R01MH102840",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "U01NS090526",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "K99NS086915",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "R01NS034994",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "R01NS074015",
+      "includeInCitation": false
     }
   ],
   "dateCreated": "2021-01-25T20:20:10.836000+00:00",
@@ -136,7 +204,7 @@
   "assetsSummary": {
     "species": [
       {
-        "name": "House mouse",
+        "name": "Mus musculus - House mouse",
         "schemaKey": "SpeciesType",
         "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_10090"
       }
@@ -159,19 +227,22 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 207733008367,
-    "numberOfFiles": 40,
+    "numberOfBytes": 122819652077,
+    "numberOfFiles": 42,
     "numberOfSubjects": 7,
     "variableMeasured": [
-      "ElectricalSeries",
-      "Units",
-      "LFP",
       "Position",
-      "ProcessingModule"
+      "LFP",
+      "ProcessingModule",
+      "ElectricalSeries",
+      "CompassDirection",
+      "SpatialSeries",
+      "Units",
+      "ElectrodeGroup"
     ],
     "measurementTechnique": [
       {
-        "name": "multi electrode extracellular electrophysiology recording technique",
+        "name": "spike sorting technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -179,20 +250,24 @@
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "signal filtering technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
-      {
-        "name": "spike sorting technique",
+        "name": "surgical technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
         "name": "analytical technique",
         "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "signal filtering technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "multi electrode extracellular electrophysiology recording technique",
+        "schemaKey": "MeasurementTechniqueType"
       }
     ]
   },
-  "schemaVersion": "0.4.4",
+  "schemaVersion": "0.7.0",
   "ethicsApproval": [],
   "wasGeneratedBy": [],
   "relatedResource": [
@@ -204,6 +279,14 @@
       "identifier": "doi:10.1038/nn.3968",
       "repository": "Nature Neuroscience",
       "resourceType": "dcite:JournalArticle"
+    },
+    {
+      "url": "https://github.com/catalystneuro/buzsaki-lab-to-nwb",
+      "name": "Conversion code (catalystneuro/buzsaki-lab-to-nwb)",
+      "relation": "dcite:IsSupplementedBy",
+      "schemaKey": "Resource",
+      "repository": "GitHub",
+      "resourceType": "dcite:Software"
     }
   ],
   "manifestLocation": [

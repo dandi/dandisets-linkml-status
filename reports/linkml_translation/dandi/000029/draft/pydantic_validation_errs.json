@@ -1,16 +1,19 @@
 [
   {
-    "type": "too_short",
+    "type": "value_error",
     "loc": [
       "contributor"
     ],
-    "msg": "List should have at least 1 item after validation, not 0",
-    "input": [],
+    "msg": "Value error, At least one contributor must have role ContactPerson",
+    "input": [
+      {
+        "name": "Halchenko, Yaroslav",
+        "schemaKey": "Person"
+      }
+    ],
     "ctx": {
-      "field_type": "List",
-      "min_length": 1,
-      "actual_length": 0
+      "error": "At least one contributor must have role ContactPerson"
     },
-    "url": "https://errors.pydantic.dev/2.10/v/too_short"
+    "url": "https://errors.pydantic.dev/2.10/v/value_error"
   }
 ]

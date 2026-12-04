@@ -1,17 +1,65 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
+  message: '{''name'': ''Isocortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_315''} is not of type ''string''
+    in /about/0'
   severity: ERROR
   source:
-    absolute_path: []
+    absolute_path:
+    - about
+    - 0
     absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Isocortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_315''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Thalamus'', ''schemaKey'': ''Anatomy'', ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_549''}
+    is not of type ''string'' in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Thalamus'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_549''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''consciousness'', ''schemaKey'': ''GenericType'', ''identifier'':
+    ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d09e35''} is not of type
+    ''string'' in /about/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 2
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''consciousness'', ''schemaKey'': ''GenericType'', ''identifier'':
+      ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d09e35''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
@@ -44,9 +92,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Rembado, Irene'', ''email'': ''irene.rembado@alleninstitute.org'',
     ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
-    ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'': ''Affiliation'',
-    ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'': True}
-    is not of type ''string'' in /contributor/1'
+    ''identifier'': ''0000-0001-7121-4442'', ''affiliation'': [{''name'': ''Allen
+    Institute'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -59,9 +107,9 @@
     - type
     message: '{''name'': ''Rembado, Irene'', ''email'': ''irene.rembado@alleninstitute.org'',
       ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
-      ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'': ''Affiliation'',
-      ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'': True}
-      is not of type ''string'''
+      ''identifier'': ''0000-0001-7121-4442'', ''affiliation'': [{''name'': ''Allen
+      Institute'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -93,9 +141,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Russo, Simone'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'': ''Affiliation'',
-    ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'': True}
-    is not of type ''string'' in /contributor/3'
+    ''Person'', ''identifier'': ''0000-0002-7762-1900'', ''affiliation'': [{''name'':
+    ''Allen Institute'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -107,9 +155,9 @@
     - items
     - type
     message: '{''name'': ''Russo, Simone'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'':
-      ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''Person'', ''identifier'': ''0000-0002-7762-1900'', ''affiliation'': [{''name'':
+      ''Allen Institute'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -117,9 +165,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Marks, Lydia C'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'': ''Affiliation'',
-    ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'': True}
-    is not of type ''string'' in /contributor/4'
+    ''Person'', ''identifier'': ''0000-0002-7270-2680'', ''affiliation'': [{''name'':
+    ''Allen Institute'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/4'
   severity: ERROR
   source:
     absolute_path:
@@ -131,9 +179,9 @@
     - items
     - type
     message: '{''name'': ''Marks, Lydia C'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'':
-      ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''Person'', ''identifier'': ''0000-0002-7270-2680'', ''affiliation'': [{''name'':
+      ''Allen Institute'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -141,9 +189,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Olsen, Shawn R'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'': ''Affiliation'',
-    ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'': True}
-    is not of type ''string'' in /contributor/5'
+    ''Person'', ''identifier'': ''0000-0002-9568-7057'', ''affiliation'': [{''name'':
+    ''Allen Institute'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/5'
   severity: ERROR
   source:
     absolute_path:
@@ -155,9 +203,9 @@
     - items
     - type
     message: '{''name'': ''Olsen, Shawn R'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'':
-      ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''Person'', ''identifier'': ''0000-0002-9568-7057'', ''affiliation'': [{''name'':
+      ''Allen Institute'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -165,9 +213,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Koch, Christof'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'': ''Affiliation'',
-    ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'': True}
-    is not of type ''string'' in /contributor/6'
+    ''Person'', ''identifier'': ''0000-0001-6482-8067'', ''affiliation'': [{''name'':
+    ''Allen Institute'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
@@ -179,9 +227,9 @@
     - items
     - type
     message: '{''name'': ''Koch, Christof'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'':
-      ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''Person'', ''identifier'': ''0000-0001-6482-8067'', ''affiliation'': [{''name'':
+      ''Allen Institute'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -190,8 +238,8 @@
   instantiates: Dandiset
   message: '{''url'': ''https://www.tinybluedotfoundation.org/'', ''name'': ''Tiny
     Blue Dot Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
-    ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''
-    in /contributor/7'
+    ''identifier'': ''https://ror.org/01a4es322'', ''contactPoint'': [], ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -204,7 +252,8 @@
     - type
     message: '{''url'': ''https://www.tinybluedotfoundation.org/'', ''name'': ''Tiny
       Blue Dot Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
-      ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string'''
+      ''identifier'': ''https://ror.org/01a4es322'', ''contactPoint'': [], ''includeInCitation'':
+      False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

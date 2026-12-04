@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:f796c118-3bda-424e-b956-e679ac7704e8'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-01-26T19:03:00.255692+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-01-26T19:03:00.255692+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c994ce5c-24fd-4cab-b36a-e3ab8f6cfc59'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:c994ce5c-24fd-4cab-b36a-e3ab8f6cfc59'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:f796c118-3bda-424e-b956-e679ac7704e8'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-01-26T19:03:00.255692+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-01-26T19:03:00.255692+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c994ce5c-24fd-4cab-b36a-e3ab8f6cfc59'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:f796c118-3bda-424e-b956-e679ac7704e8'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2022-01-26T19:03:00.255692+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2022-01-26T19:03:00.255692+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:c994ce5c-24fd-4cab-b36a-e3ab8f6cfc59'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:c994ce5c-24fd-4cab-b36a-e3ab8f6cfc59'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:f796c118-3bda-424e-b956-e679ac7704e8'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2022-01-26T19:03:00.255692+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2022-01-26T19:03:00.255692+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:c994ce5c-24fd-4cab-b36a-e3ab8f6cfc59'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:c994ce5c-24fd-4cab-b36a-e3ab8f6cfc59'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Gao, Zhenyu'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
     in /contributor/0'
@@ -48,7 +64,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Davis, Courtney'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
     in /contributor/1'
@@ -70,7 +86,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Thomas, Alyse M.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0002-6070-4769'', ''affiliation'': [], ''includeInCitation'':
     True} is not of type ''string'' in /contributor/2'
@@ -92,7 +108,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Economo, Michael N.'', ''roleName'': [''dcite:Author''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9893-1505'', ''affiliation'':
     [], ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
@@ -114,7 +130,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Abrego, Amada M.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0003-0311-5244'', ''affiliation'': [], ''includeInCitation'':
     True} is not of type ''string'' in /contributor/4'
@@ -136,7 +152,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Svoboda, Karel'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
     in /contributor/5'
@@ -158,7 +174,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Zeeuw, Chris I. De'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0001-5628-8187'', ''affiliation'': [], ''includeInCitation'':
     True} is not of type ''string'' in /contributor/6'
@@ -180,7 +196,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Li, Nuo'', ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-6613-5018'', ''affiliation'':
     [], ''includeInCitation'': True} is not of type ''string'' in /contributor/7'

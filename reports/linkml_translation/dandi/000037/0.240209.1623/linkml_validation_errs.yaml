@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:4e894d54-c6c7-4d2c-8f29-7ecdf1034b29'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-02-09T16:23:24.565058+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-02-09T16:23:24.565058+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:4e894d54-c6c7-4d2c-8f29-7ecdf1034b29'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-02-09T16:23:24.565058+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-02-09T16:23:24.565058+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:4e894d54-c6c7-4d2c-8f29-7ecdf1034b29'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2024-02-09T16:23:24.565058+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2024-02-09T16:23:24.565058+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:4e894d54-c6c7-4d2c-8f29-7ecdf1034b29'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2024-02-09T16:23:24.565058+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2024-02-09T16:23:24.565058+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:415bdd6b-87c1-41b9-ad67-71a99ecfbd5e'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''https://colleenjg.github.io/'', ''name'': ''Gillon, Colleen
     J.'', ''email'': ''colleen.gillon@mail.utoronto.ca'', ''roleName'': [''dcite:Author'',
     ''dcite:ContactPerson'', ''dcite:DataCurator'', ''dcite:FormalAnalysis''], ''schemaKey'':
@@ -54,7 +70,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: "{'name': 'Lecoq, J\xE9r\xF4me A.', 'email': 'jeromel@alleninstitute.org',
     'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:ContactPerson',
     'dcite:DataCollector', 'dcite:DataCurator', 'dcite:FundingAcquisition', 'dcite:Resources',
@@ -83,7 +99,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Pina, Jason E.'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
     ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-1385-8762'',
     ''affiliation'': [{''name'': ''York University'', ''schemaKey'': ''Affiliation'',
@@ -109,7 +125,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Zylberberg, Joel'', ''email'': ''joelzy@yorku.ca'', ''roleName'':
     [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:FormalAnalysis'', ''dcite:Supervision''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8208-5698'', ''affiliation'':
@@ -137,7 +153,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Richards, Blake A.'', ''email'': ''blake.richards@mcgill.ca'',
     ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:FormalAnalysis'',
     ''dcite:Supervision''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9662-2151'',
@@ -167,7 +183,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''https://alleninstitute.org/'', ''name'': ''Allen Institute'',
     ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
     ''https://ror.org/03cpe7c52'', ''contactPoint'': [], ''includeInCitation'': False}
@@ -191,7 +207,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Falconwood Foundation'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''contactPoint'': [], ''includeInCitation'':
     False} is not of type ''string'' in /contributor/6'
@@ -213,7 +229,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''http://www.nserc-crsng.gc.ca/index_eng.asp'', ''name'': ''Natural
     Sciences and Engineering Research Council'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01h531d29'',
@@ -238,7 +254,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''http://www.cifar.ca/'', ''name'': ''Canadian Institute for
     Advanced Research'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
     ''identifier'': ''https://ror.org/01sdtdd95'', ''contactPoint'': [], ''includeInCitation'':
@@ -262,7 +278,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''http://www.sloan.org/'', ''name'': ''Alfred P. Sloan Foundation'',
     ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
     ''https://ror.org/052csg198'', ''contactPoint'': [], ''includeInCitation'': False}
@@ -286,7 +302,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''http://www.chairs-chaires.gc.ca/home-accueil-eng.aspx'', ''name'':
     ''Canada Research Chairs'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
     ''identifier'': ''https://ror.org/0517h6h17'', ''contactPoint'': [], ''includeInCitation'':
@@ -310,7 +326,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''https://www.ontario.ca/page/government'', ''name'': ''Government
     of Ontario'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
     ''identifier'': ''https://ror.org/015pzp858'', ''contactPoint'': [], ''includeInCitation'':

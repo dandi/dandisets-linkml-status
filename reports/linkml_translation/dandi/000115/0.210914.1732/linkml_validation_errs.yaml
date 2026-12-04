@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:fd736f73-0395-49c5-8aa6-428b08b5980b'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2021-09-14T17:32:35.958060+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2021-09-14T17:32:35.958060+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c5c8fb01-44ca-4b8b-b6c0-ed319b7034db'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:c5c8fb01-44ca-4b8b-b6c0-ed319b7034db'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:fd736f73-0395-49c5-8aa6-428b08b5980b'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2021-09-14T17:32:35.958060+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2021-09-14T17:32:35.958060+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c5c8fb01-44ca-4b8b-b6c0-ed319b7034db'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:fd736f73-0395-49c5-8aa6-428b08b5980b'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2021-09-14T17:32:35.958060+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2021-09-14T17:32:35.958060+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:c5c8fb01-44ca-4b8b-b6c0-ed319b7034db'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:c5c8fb01-44ca-4b8b-b6c0-ed319b7034db'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:fd736f73-0395-49c5-8aa6-428b08b5980b'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2021-09-14T17:32:35.958060+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2021-09-14T17:32:35.958060+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:c5c8fb01-44ca-4b8b-b6c0-ed319b7034db'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:c5c8fb01-44ca-4b8b-b6c0-ed319b7034db'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Gillespie, Anna'', ''email'': ''akgillespie8@gmail.com'',
     ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0003-0980-2408'', ''affiliation'': [{''name'': ''University of California,
@@ -54,7 +70,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Astudillo Maya, Daniela'', ''email'': ''daniela.astudillo@ucsf.edu'',
     ''roleName'': [''dcite:DataCollector''], ''schemaKey'': ''Person'', ''affiliation'':
     [{''name'': ''University of California, San Francisco'', ''schemaKey'': ''Affiliation'',
@@ -80,7 +96,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Denovellis, Eric'', ''email'': ''eric.denovellis@ucsf.edu'',
     ''roleName'': [''dcite:Methodology'', ''dcite:FormalAnalysis''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0003-4606-087X'', ''affiliation'': [{''name'':
@@ -108,7 +124,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Liu, Daniel'', ''email'': ''daniel.liu@ucsf.edu'', ''roleName'':
     [''dcite:Methodology''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
     ''University of California, San Francisco'', ''schemaKey'': ''Affiliation'', ''identifier'':
@@ -134,7 +150,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kastner, David'', ''email'': ''david.kastner2@ucsf.edu'',
     ''roleName'': [''dcite:Methodology''], ''schemaKey'': ''Person'', ''affiliation'':
     [{''name'': ''University of California, San Francisco'', ''schemaKey'': ''Affiliation'',
@@ -160,7 +176,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Coulter, Michael'', ''email'': ''michael.coulter@ucsf.edu'',
     ''roleName'': [''dcite:Methodology''], ''schemaKey'': ''Person'', ''affiliation'':
     [{''name'': ''University of California, San Francisco'', ''schemaKey'': ''Affiliation'',
@@ -186,7 +202,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Roumis, Demetris'', ''email'': ''roumis.d@gmail.com'', ''roleName'':
     [''dcite:Methodology''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
     ''University of California, San Francisco'', ''schemaKey'': ''Affiliation'', ''identifier'':
@@ -212,7 +228,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Frank, Loren'', ''email'': ''loren@phy.ucsf.edu'', ''roleName'':
     [''dcite:DataManager'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
     [{''name'': ''HHMI'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/006w34k90''}],

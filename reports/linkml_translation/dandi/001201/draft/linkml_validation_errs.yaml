@@ -1,23 +1,9 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
-  severity: ERROR
-  source:
-    absolute_path: []
-    absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
-  type: jsonschema validation
-- context: []
-  instance_index: 0
-  instantiates: Dandiset
-  message: '{''name'': ''Motor Cortex'', ''schemaKey'': ''Anatomy''} is not of type
-    ''string'' in /about/0'
+  message: '{''name'': ''primary motor cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0001384''} is not of type ''string'' in
+    /about/0'
   severity: ERROR
   source:
     absolute_path:
@@ -28,8 +14,8 @@
     - about
     - items
     - type
-    message: '{''name'': ''Motor Cortex'', ''schemaKey'': ''Anatomy''} is not of type
-      ''string'''
+    message: '{''name'': ''primary motor cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0001384''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -39,8 +25,8 @@
   message: '{''name'': ''Temmar, Hisham'', ''email'': ''htemmar@umich.edu'', ''roleName'':
     [''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0002-4464-4911'', ''affiliation'': [{''name'': ''University of Michigan'',
-    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
-    ''string'' in /contributor/0'
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00jmfr291''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -54,8 +40,8 @@
     message: '{''name'': ''Temmar, Hisham'', ''email'': ''htemmar@umich.edu'', ''roleName'':
       [''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
       ''0000-0002-4464-4911'', ''affiliation'': [{''name'': ''University of Michigan'',
-      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
-      ''string'''
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00jmfr291''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -114,9 +100,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Mellon, Nicholas B.'', ''email'': ''nbmellon@umich.edu'',
     ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis'', ''dcite:Methodology''],
-    ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University of Michigan'',
-    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
-    ''string'' in /contributor/3'
+    ''schemaKey'': ''Person'', ''identifier'': ''0009-0004-5714-7609'', ''affiliation'':
+    [{''name'': ''University of Michigan'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -129,9 +115,9 @@
     - type
     message: '{''name'': ''Mellon, Nicholas B.'', ''email'': ''nbmellon@umich.edu'',
       ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis'', ''dcite:Methodology''],
-      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University of Michigan'',
-      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
-      ''string'''
+      ''schemaKey'': ''Person'', ''identifier'': ''0009-0004-5714-7609'', ''affiliation'':
+      [{''name'': ''University of Michigan'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -165,8 +151,9 @@
   message: '{''name'': ''Cubillos, Luis Hernan'', ''email'': ''lhcubill@umich.edu'',
     ''roleName'': [''dcite:DataCollector'', ''dcite:DataManager'', ''dcite:Methodology'',
     ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9876-6204'',
-    ''affiliation'': [{''name'': ''University of Michigan'', ''schemaKey'': ''Affiliation''}],
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/5'
+    ''affiliation'': [{''name'': ''University of Michigan'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/00jmfr291''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/5'
   severity: ERROR
   source:
     absolute_path:
@@ -180,8 +167,9 @@
     message: '{''name'': ''Cubillos, Luis Hernan'', ''email'': ''lhcubill@umich.edu'',
       ''roleName'': [''dcite:DataCollector'', ''dcite:DataManager'', ''dcite:Methodology'',
       ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9876-6204'',
-      ''affiliation'': [{''name'': ''University of Michigan'', ''schemaKey'': ''Affiliation''}],
-      ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''University of Michigan'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/00jmfr291''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -218,8 +206,8 @@
     ''roleName'': [''dcite:DataCollector'', ''dcite:DataManager'', ''dcite:Methodology'',
     ''dcite:Author'', ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0001-7608-0885'', ''affiliation'': [{''name'': ''University of Michigan'',
-    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
-    ''string'' in /contributor/7'
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00jmfr291''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -234,8 +222,8 @@
       ''roleName'': [''dcite:DataCollector'', ''dcite:DataManager'', ''dcite:Methodology'',
       ''dcite:Author'', ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'':
       ''0000-0001-7608-0885'', ''affiliation'': [{''name'': ''University of Michigan'',
-      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
-      ''string'''
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00jmfr291''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -244,8 +232,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Ceradini, Matteo'', ''email'': ''mceradin@umich.edu'', ''roleName'':
     [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-8062-4689'',
-    ''affiliation'': [{''name'': "Sant''Anna School of Advanced Studies", ''schemaKey'':
-    ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'' in /contributor/8'
+    ''affiliation'': [{''name'': "Scuola Superiore Sant''Anna", ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/025602r80''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/8'
   severity: ERROR
   source:
     absolute_path:
@@ -258,9 +247,9 @@
     - type
     message: '{''name'': ''Ceradini, Matteo'', ''email'': ''mceradin@umich.edu'',
       ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
-      ''0000-0001-8062-4689'', ''affiliation'': [{''name'': "Sant''Anna School of
-      Advanced Studies", ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''0000-0001-8062-4689'', ''affiliation'': [{''name'': "Scuola Superiore Sant''Anna",
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/025602r80''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -500,7 +489,8 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''NSF'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+  message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
     ''awardNumber'': ''2223822''} is not of type ''string'' in /contributor/18'
   severity: ERROR
   source:
@@ -512,15 +502,17 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''NSF'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
-      ''Organization'', ''awardNumber'': ''2223822''} is not of type ''string'''
+    message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+      ''awardNumber'': ''2223822''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''NSF'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+  message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
     ''awardNumber'': ''1926576''} is not of type ''string'' in /contributor/19'
   severity: ERROR
   source:
@@ -532,8 +524,9 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''NSF'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
-      ''Organization'', ''awardNumber'': ''1926576''} is not of type ''string'''
+    message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+      ''awardNumber'': ''1926576''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -563,8 +556,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Agencia Nacional de Investigacion y Desarrollo (ANID) of
-    Chile'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization''} is
-    not of type ''string'' in /contributor/21'
+    Chile'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/05btm5233''} is not of type ''string'' in /contributor/21'
   severity: ERROR
   source:
     absolute_path:
@@ -576,8 +569,8 @@
     - items
     - type
     message: '{''name'': ''Agencia Nacional de Investigacion y Desarrollo (ANID) of
-      Chile'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization''}
-      is not of type ''string'''
+      Chile'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/05btm5233''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -585,8 +578,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Burroughs Wellcome Fund'', ''roleName'': [''dcite:Funder''],
-    ''schemaKey'': ''Organization'', ''awardNumber'': ''CASI Award #1021865.01''}
-    is not of type ''string'' in /contributor/22'
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01d35cw23'',
+    ''awardNumber'': ''1021865.01''} is not of type ''string'' in /contributor/22'
   severity: ERROR
   source:
     absolute_path:
@@ -598,8 +591,8 @@
     - items
     - type
     message: '{''name'': ''Burroughs Wellcome Fund'', ''roleName'': [''dcite:Funder''],
-      ''schemaKey'': ''Organization'', ''awardNumber'': ''CASI Award #1021865.01''}
-      is not of type ''string'''
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01d35cw23'',
+      ''awardNumber'': ''1021865.01''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

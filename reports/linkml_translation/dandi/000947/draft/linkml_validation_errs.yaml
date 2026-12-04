@@ -245,3 +245,29 @@
     validator: type
     validator_value: string
   type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Mayorquin, Heberto'', ''roleName'': [''dcite:DataCurator''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5937-7537'', ''affiliation'':
+    [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/01d74sk53''}], ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Mayorquin, Heberto'', ''roleName'': [''dcite:DataCurator''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5937-7537'', ''affiliation'':
+      [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/01d74sk53''}], ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

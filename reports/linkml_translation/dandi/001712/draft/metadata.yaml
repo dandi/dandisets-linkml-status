@@ -1,4 +1,10 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/NCIT_C88412
+  name: Autism Spectrum Disorder
+  schemaKey: Disorder
+- identifier: http://purl.obolibrary.org/obo/UBERON_0001851
+  name: cortex
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -6,29 +12,40 @@ assetsSummary:
   approach:
   - name: microscopy approach; cell population imaging
     schemaKey: ApproachType
+  - name: behavioral approach
+    schemaKey: ApproachType
   dataStandard:
   - identifier: RRID:SCR_015242
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: one-photon microscopy technique
+  - name: behavioral technique
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 94317216093
-  numberOfFiles: 8
-  numberOfSubjects: 2
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: one-photon microscopy technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 39601954363
+  numberOfFiles: 5
+  numberOfSubjects: 1
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
     name: Mus musculus - House mouse
     schemaKey: SpeciesType
   variableMeasured:
-  - ImagingPlane
   - OpticalChannel
+  - SpatialSeries
+  - PlaneSegmentation
+  - ImagingPlane
+  - ProcessingModule
   - OnePhotonSeries
-citation: International Brain Laboratory (2026) IBL - Widefield Imaging Data (Version
-  draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001712/draft
+citation: "International Brain Laboratory; Davatolhagh, M. Felicia; Couto, Jo\xE3o;
+  Melin, Maxwell D.; Oesch, Lukas T.; Findling, Charles; Morales, P. Zitlali; Hong,
+  Isabelle; Churchland, Anne K. (2026) IBL Widefield (Version draft) [Data set]. DANDI
+  Archive. https://dandiarchive.org/dandiset/001712/draft"
 contributor:
 - affiliation: []
   email: info@internationalbrainlab.org
@@ -38,17 +55,151 @@ contributor:
   - dcite:ContactPerson
   schemaKey: Organization
   url: https://www.internationalbrainlab.com/
+- affiliation:
+  - identifier: https://ror.org/046rm7j60
+    name: University of California, Los Angeles
+    schemaKey: Affiliation
+  identifier: 0000-0002-0607-5164
+  includeInCitation: true
+  name: Davatolhagh, M. Felicia
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/046rm7j60
+    name: University of California, Los Angeles
+    schemaKey: Affiliation
+  identifier: 0000-0002-5580-6947
+  includeInCitation: true
+  name: "Couto, Jo\xE3o"
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/046rm7j60
+    name: University of California, Los Angeles
+    schemaKey: Affiliation
+  identifier: 0000-0001-5623-5966
+  includeInCitation: true
+  name: Melin, Maxwell D.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/046rm7j60
+    name: University of California, Los Angeles
+    schemaKey: Affiliation
+  identifier: 0009-0005-1159-3619
+  includeInCitation: true
+  name: Oesch, Lukas T.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/01swzsf04
+    name: University of Geneva
+    schemaKey: Affiliation
+  identifier: 0009-0000-4274-7127
+  includeInCitation: true
+  name: Findling, Charles
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/046rm7j60
+    name: University of California, Los Angeles
+    schemaKey: Affiliation
+  identifier: 0000-0003-3692-8137
+  includeInCitation: true
+  name: Morales, P. Zitlali
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/046rm7j60
+    name: University of California, Los Angeles
+    schemaKey: Affiliation
+  identifier: 0000-0002-7246-9233
+  includeInCitation: true
+  name: Hong, Isabelle
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/046rm7j60
+    name: University of California, Los Angeles
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Churchland, Anne K.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- awardNumber: U19NS123716
+  identifier: https://ror.org/01cwqze88
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0001-6615-1360
+  includeInCitation: false
+  name: Weigl, Szonja
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0001-5182-0541
+  includeInCitation: false
+  name: Trapani, Alessandra
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
 dateCreated: '2026-02-09T12:17:08.388995+00:00'
-description: Work in progress examples for Widefield data collected by IBL.
+description: This dataset contains widefield calcium imaging and behavioral data from
+  mice, investigating how prior expectations and neural dynamics are modified in the
+  CNTNALP2 knockout mouse model of autism. The study employs a decision-making task
+  involving sensory perception to understand the neural basis of altered prior utilization.
 ethicsApproval: []
 id: DANDI:001712/draft
 identifier: DANDI:001712
+keywords:
+- CNTNALP2
+- widefield imaging
+- decision-making
+- prior expectations
+- sensory perception
+- calcium imaging
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001712/versions/draft/assets/
-name: IBL - Widefield Imaging Data
-relatedResource: []
+name: IBL Widefield
+relatedResource:
+- name: Altered Use of Prior Expectations and Modified Neural Dynamics in a Mouse
+    Model of Autism
+  relation: dcite:IsDescribedBy
+  repository: bioRxiv
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://doi.org/10.1101/2025.09.12.675910
+- name: IBL widefield to nwb conversion code
+  relation: dcite:IsCompiledBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/IBL-widefield-to-nwb
+- name: Dandiset 001712 example notebook
+  relation: dcite:IsSupplementedBy
+  repository: GitHub
+  resourceType: dcite:ComputationalNotebook
+  schemaKey: Resource
+  url: https://github.com/dandi/example-notebooks/blob/master/nb/001712.ipynb
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0

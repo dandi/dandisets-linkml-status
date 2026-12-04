@@ -2,7 +2,23 @@
   "id": "DANDI:001435/draft",
   "url": "https://dandiarchive.org/dandiset/001435/draft",
   "name": "Evidence accumulation from experience and observation in the cingulate cortex",
-  "about": [],
+  "about": [
+    {
+      "name": "anterior cingulate cortex",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0009835"
+    },
+    {
+      "name": "decision making",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a038"
+    },
+    {
+      "name": "social cognition",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b13d"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,7 +29,15 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Chen, Ruidong (2025) Evidence accumulation from experience and observation in the cingulate cortex (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001435/draft",
+  "citation": "Chen, Ruidong; Radkani, Setayesh; Yoo, Seng Bum Michael; Jazayeri, Mehrdad (2026) Evidence accumulation from experience and observation in the cingulate cortex (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001435/draft",
+  "keywords": [
+    "evidence accumulation",
+    "belief updating",
+    "observational learning",
+    "two-player game",
+    "volatile hidden states",
+    "neural population geometry"
+  ],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:001435",
   "repository": "https://dandiarchive.org",
@@ -22,10 +46,71 @@
       "name": "Chen, Ruidong",
       "email": "chenruidong9@gmail.com",
       "roleName": [
-        "dcite:ContactPerson"
+        "dcite:ContactPerson",
+        "dcite:Author"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0000-0003-0163-979X",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/042nb2s44"
+        },
+        {
+          "name": "McGovern Institute for Brain Research",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/05ymca674"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "Radkani, Setayesh",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0003-1619-2177",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/042nb2s44"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "Yoo, Seng Bum Michael",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0003-0625-1874",
+      "affiliation": [
+        {
+          "name": "Sungkyunkwan University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/04q78tk20"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "Jazayeri, Mehrdad",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-9764-6961",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/042nb2s44"
+        }
+      ],
       "includeInCitation": true
     }
   ],
@@ -41,11 +126,11 @@
     ],
     "approach": [
       {
-        "name": "behavioral approach",
+        "name": "electrophysiological approach",
         "schemaKey": "ApproachType"
       },
       {
-        "name": "electrophysiological approach",
+        "name": "behavioral approach",
         "schemaKey": "ApproachType"
       }
     ],
@@ -57,27 +142,23 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 863672254859,
+    "numberOfBytes": 864290760126,
     "numberOfFiles": 101,
     "numberOfSubjects": 2,
     "variableMeasured": [
       "ProcessingModule",
-      "SpatialSeries",
       "Units",
       "ElectricalSeries",
-      "ElectrodeGroup"
+      "ElectrodeGroup",
+      "SpatialSeries"
     ],
     "measurementTechnique": [
-      {
-        "name": "analytical technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
       {
         "name": "spike sorting technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "behavioral technique",
+        "name": "analytical technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -86,6 +167,10 @@
       },
       {
         "name": "multi electrode extracellular electrophysiology recording technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "behavioral technique",
         "schemaKey": "MeasurementTechniqueType"
       }
     ]

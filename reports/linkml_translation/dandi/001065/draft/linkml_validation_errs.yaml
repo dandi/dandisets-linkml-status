@@ -1,17 +1,66 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
+  message: '{''name'': ''temporal cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0016538''} is not of type ''string'' in
+    /about/0'
   severity: ERROR
   source:
-    absolute_path: []
+    absolute_path:
+    - about
+    - 0
     absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''temporal cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0016538''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''primary motor cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0001384''} is not of type ''string'' in
+    /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''primary motor cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0001384''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''L5 extratelencephalic projecting glutamatergic cortical neuron'',
+    ''schemaKey'': ''Anatomy'', ''identifier'': ''http://purl.obolibrary.org/obo/CL_4023041''}
+    is not of type ''string'' in /about/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 2
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''L5 extratelencephalic projecting glutamatergic cortical
+      neuron'', ''schemaKey'': ''Anatomy'', ''identifier'': ''http://purl.obolibrary.org/obo/CL_4023041''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
@@ -19,8 +68,10 @@
   message: '{''name'': ''Sawchuk, Scott'', ''email'': ''scott.sawchuk@alleninstitute.org'',
     ''roleName'': [''dcite:ContactPerson'', ''dcite:Author'', ''dcite:DataCollector'',
     ''dcite:DataCurator'', ''dcite:DataManager'', ''dcite:FormalAnalysis'', ''dcite:Maintainer'',
-    ''dcite:ProjectMember'', ''dcite:Researcher''], ''schemaKey'': ''Person'', ''affiliation'':
-    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+    ''dcite:ProjectMember'', ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0009-0001-2557-4321'', ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -34,8 +85,10 @@
     message: '{''name'': ''Sawchuk, Scott'', ''email'': ''scott.sawchuk@alleninstitute.org'',
       ''roleName'': [''dcite:ContactPerson'', ''dcite:Author'', ''dcite:DataCollector'',
       ''dcite:DataCurator'', ''dcite:DataManager'', ''dcite:FormalAnalysis'', ''dcite:Maintainer'',
-      ''dcite:ProjectMember'', ''dcite:Researcher''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      ''dcite:ProjectMember'', ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0009-0001-2557-4321'', ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -46,7 +99,9 @@
     ''roleName'': [''dcite:Author'', ''dcite:ContactPerson'', ''dcite:DataCollector'',
     ''dcite:Conceptualization'', ''dcite:DataCurator'', ''dcite:DataManager'', ''dcite:FormalAnalysis'',
     ''dcite:FundingAcquisition'', ''dcite:Investigation'', ''dcite:Maintainer'', ''dcite:Methodology'',
-    ''dcite:ProjectLeader'', ''dcite:Producer''], ''schemaKey'': ''Person'', ''includeInCitation'':
+    ''dcite:ProjectLeader'', ''dcite:Producer''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0003-3136-8097'', ''affiliation'': [{''name'': ''Allen Institute'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}], ''includeInCitation'':
     True} is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
@@ -63,7 +118,79 @@
       ''dcite:Conceptualization'', ''dcite:DataCurator'', ''dcite:DataManager'', ''dcite:FormalAnalysis'',
       ''dcite:FundingAcquisition'', ''dcite:Investigation'', ''dcite:Maintainer'',
       ''dcite:Methodology'', ''dcite:ProjectLeader'', ''dcite:Producer''], ''schemaKey'':
-      ''Person'', ''includeInCitation'': True} is not of type ''string'''
+      ''Person'', ''identifier'': ''0000-0003-3136-8097'', ''affiliation'': [{''name'':
+      ''Allen Institute'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03cpe7c52''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+    ''awardNumber'': ''UG3MH120095''} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+      ''awardNumber'': ''UG3MH120095''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''R01NS123959''} is not of type
+    ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''R01NS123959''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Office of Research Infrastructure Programs, National Institutes
+    of Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/01jdyfj45'', ''awardNumber'': ''P51OD010425''}
+    is not of type ''string'' in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Office of Research Infrastructure Programs, National Institutes
+      of Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/01jdyfj45'', ''awardNumber'': ''P51OD010425''}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

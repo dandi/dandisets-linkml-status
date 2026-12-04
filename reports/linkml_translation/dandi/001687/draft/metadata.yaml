@@ -1,0 +1,220 @@
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0002597
+  name: principal sensory nucleus of trigeminal nerve
+  schemaKey: Anatomy
+access:
+- embargoedUntil: '2026-06-18'
+  schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+acknowledgement: Lisa Yang
+assetsSummary:
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: signal filtering technique
+    schemaKey: MeasurementTechniqueType
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 2076971826461
+  numberOfFiles: 191
+  numberOfSubjects: 36
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - ProcessingModule
+  - Units
+  - LFP
+  - ElectrodeGroup
+  - ElectricalSeries
+citation: Xiao, Wenxi; Severson, Kyle; Prevosto, Vincent; Wang, Fan (2026) Data related
+  to "Xiao, Severson, et al. (2026) Peri-Head Distance Coding in the Mouse Brainstem"
+  (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001687/draft
+contributor:
+- email: wenxi_x@mit.edu
+  identifier: 0009-0004-9839-5289
+  includeInCitation: true
+  name: Xiao, Wenxi
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:ContactPerson
+  - dcite:DataCollector
+  - dcite:DataCurator
+  - dcite:Methodology
+  - dcite:Producer
+  - dcite:ProjectLeader
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - identifier: https://ror.org/05ymca674
+    name: McGovern Institute for Brain Research
+    schemaKey: Affiliation
+  email: kyleseve@mit.edu
+  identifier: 0000-0002-7910-6304
+  includeInCitation: true
+  name: Severson, Kyle
+  roleName:
+  - dcite:Author
+  - dcite:DataManager
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - identifier: https://ror.org/05ymca674
+    name: McGovern Institute for Brain Research
+    schemaKey: Affiliation
+  email: prevosto@mit.edu
+  identifier: 0000-0001-8803-5918
+  includeInCitation: true
+  name: Prevosto, Vincent
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  - dcite:DataManager
+  - dcite:Maintainer
+  - dcite:Methodology
+  - dcite:Software
+  - dcite:Supervision
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - identifier: https://ror.org/05ymca674
+    name: McGovern Institute for Brain Research
+    schemaKey: Affiliation
+  - name: Yang Tan Collective
+    schemaKey: Affiliation
+  email: fan_wang@mit.edu
+  identifier: 0000-0003-2988-0614
+  includeInCitation: true
+  name: Wang, Fan
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:FundingAcquisition
+  - dcite:Supervision
+  schemaKey: Person
+  url: https://www.wanglab-neuro.org/
+- awardNumber: R01 NS077986
+  identifier: https://ror.org/01cwqze88
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://www.nih.gov/
+- awardNumber: DP1 NS137188
+  identifier: https://ror.org/01cwqze88
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://www.nih.gov/
+- awardNumber: U19 NS137920
+  identifier: https://ror.org/01cwqze88
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://www.nih.gov/
+- name: Yang Tan Collective
+  roleName:
+  - dcite:Sponsor
+  schemaKey: Organization
+  url: https://yangtan.mit.edu/
+dateCreated: '2025-12-17T16:21:07.513949+00:00'
+description: 'This Dandiset contains raw and processed data of in vivo extracellular
+  recordings from second-order neurons in the mouse whisker brainstem (principal trigeminal
+  nucleus - PrV), collected in awake animals during a naturalistic wall-passing paradigm,
+  designed to probe peri-head distance sensing.  The dataset supports analysis of
+  two distance-coding schemes observed in the brainstem: (1) a proximity code, in
+  which firing rates increase monotonically as an object approaches the face, and
+  (2) a map code, in which neurons exhibit peak tuning at specific peri-head distances,
+  collectively tiling peri-personal space. Population-level analyses of these recordings
+  can be used to compare decoding performance between coding schemes. In addition
+  to baseline recordings, the dataset includes perturbation conditions intended to
+  test circuit mechanisms underlying map-like tuning, including multi-whisker integration,
+  local inhibition, and long-range internuclear inhibition.  Data are organized in
+  NWB format and include extracellular electrophysiology and associated stimulus annotations
+  needed to relate neural activity to peri-head distance during wall-passing (e.g.,
+  wall/object position relative to the head and temporal alignment to ephys recording).  Note
+  that processed data (of the form "...session-X.nwb") is light-weight, while raw
+  data (of the form "...session-X_ecephys+image.nwb") that sits next to it is much
+  heavier. Figure reproduction assets are available in the associated Github repository
+  (https://github.com/wanglab-neuro/2026_Xiao-Severson_Peri-head-distance), under
+  "Manuscript figures". Experimental notes are available at https://www.brainstem.org/public/stem/project/1ae87b47-5c85-42fd-9341-919aa220d647/.'
+ethicsApproval:
+- contactPoint:
+    email: cacpo@mit.edu
+    schemaKey: ContactPoint
+    url: https://cac.mit.edu
+  identifier: '2309000575'
+  schemaKey: EthicsApproval
+id: DANDI:001687/draft
+identifier: DANDI:001687
+keywords:
+- peri-personal space
+- distance coding
+- whisker system
+- trigeminal brainstem
+- spinal trigeminal nucleus
+- extracellular electrophysiology
+- in vivo
+- awake mouse
+- wall-passing
+- population decoding
+- inhibition
+- disinhibition
+- multi-whisker integration
+- somatosensation
+- touch
+- tactile sensation
+- sensory computation
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001687/versions/draft/assets/
+name: Data related to "Xiao, Severson, et al. (2026) Peri-Head Distance Coding in
+  the Mouse Brainstem"
+relatedResource:
+- name: Electronic lab notebook (brainstem.org)
+  relation: dcite:IsDescribedBy
+  resourceType: dcite:Other
+  schemaKey: Resource
+  url: https://www.brainstem.org/public/stem/project/1ae87b47-5c85-42fd-9341-919aa220d647/
+- name: Analysis and figure reproduction code (GitHub)
+  relation: dcite:IsDescribedBy
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/wanglab-neuro/2026_Xiao-Severson_Peri-head-distance
+- identifier: https://doi.org/10.1016/j.neuron.2026.05.027
+  name: Peri-head distance coding in the mouse brainstem
+  relation: dcite:IsPublishedIn
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0896627326004198
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.10
+studyTarget:
+- mouse trigeminal system
+url: https://dandiarchive.org/dandiset/001687/draft
+version: draft
+wasGeneratedBy: []

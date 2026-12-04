@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:92c7635b-1643-44da-9662-5ef8311c181f', 'name': 'DANDI publish', 'endDate': '2024-03-17T01:01:00.291537+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-03-17T01:01:00.291537+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:cc5b3dac-14d3-4471-b94e-5f4bdb6b456c', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:cc5b3dac-14d3-4471-b94e-5f4bdb6b456c', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:92c7635b-1643-44da-9662-5ef8311c181f', 'name': 'DANDI publish', 'endDate': '2024-03-17T01:01:00.291537+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-03-17T01:01:00.291537+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:cc5b3dac-14d3-4471-b94e-5f4bdb6b456c', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:cc5b3dac-14d3-4471-b94e-5f4bdb6b456c', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:92c7635b-1643-44da-9662-5ef8311c181f', 'name': 'DANDI publish', 'endDate': '2024-03-17T01:01:00.291537+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-03-17T01:01:00.291537+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:cc5b3dac-14d3-4471-b94e-5f4bdb6b456c', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:92c7635b-1643-44da-9662-5ef8311c181f', 'name': 'DANDI publish', 'endDate': '2024-03-17T01:01:00.291537+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-03-17T01:01:00.291537+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:cc5b3dac-14d3-4471-b94e-5f4bdb6b456c', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:cc5b3dac-14d3-4471-b94e-5f4bdb6b456c', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Tchoe, Youngbin', 'email': 'ybtchoe@gmail.com', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Tchoe, Youngbin', 'email': 'ybtchoe@gmail.com', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",

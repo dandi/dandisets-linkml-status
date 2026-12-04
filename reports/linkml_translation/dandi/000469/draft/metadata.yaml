@@ -3,6 +3,18 @@ about:
   schemaKey: GenericType
 - name: Medial Frontal Cortex
   schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0001876
+  name: amygdala
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0009835
+  name: anterior cingulate cortex
+  schemaKey: Anatomy
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b5a7
+  name: working memory
+  schemaKey: GenericType
+- identifier: http://purl.obolibrary.org/obo/DOID_1826
+  name: epilepsy
+  schemaKey: Disorder
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -31,9 +43,9 @@ assetsSummary:
   - Units
   - ElectrodeGroup
 citation: Kyzar, Michael; Kaminski, Jan; Brzezicka, Aneta; Reed, Chrystal M.; Chung,
-  Jeffrey M. ; Mamelak, Adam M.; Rutishauser, Ueli (2024) Dataset of human-single
+  Jeffrey M. ; Mamelak, Adam M.; Rutishauser, Ueli (2026) Dataset of human-single
   neuron activity during a Sternberg working memory task (Version draft) [Data set].
-  DANDI archive. https://doi.org/10.80507/dandi.123456/0.123456.1234
+  DANDI Archive. https://dandiarchive.org/dandiset/000469/draft
 contributor:
 - affiliation:
   - name: Department of Neurosurgery, Cedars-Sinai Medical Center, Los Angeles, CA,
@@ -60,13 +72,19 @@ contributor:
   - dcite:Validation
   - dcite:Visualization
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/02pammg90
+    name: Cedars-Sinai Medical Center
+    schemaKey: Affiliation
   identifier: 0000-0002-8663-7314
   includeInCitation: true
   name: Kaminski, Jan
   roleName: []
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/0407f1r36
+    name: Uniwersytet SWPS
+    schemaKey: Affiliation
   identifier: 0000-0003-1950-4180
   includeInCitation: true
   name: Brzezicka, Aneta
@@ -74,19 +92,28 @@ contributor:
   - dcite:Author
   - dcite:DataCollector
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/02pammg90
+    name: Cedars-Sinai Medical Center
+    schemaKey: Affiliation
   identifier: 0000-0002-7157-3645
   includeInCitation: true
   name: Reed, Chrystal M.
   roleName: []
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/02pammg90
+    name: Cedars-Sinai Medical Center
+    schemaKey: Affiliation
   identifier: 0000-0002-4989-0994
   includeInCitation: true
   name: 'Chung, Jeffrey M. '
   roleName: []
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/02pammg90
+    name: Cedars-Sinai Medical Center
+    schemaKey: Affiliation
   identifier: 0000-0002-4245-6431
   includeInCitation: true
   name: Mamelak, Adam M.
@@ -125,6 +152,7 @@ contributor:
   schemaKey: Person
 - awardNumber: R01MH110831
   contactPoint: []
+  identifier: https://ror.org/04xeg9z08
   includeInCitation: false
   name: National Institute of Mental Health
   roleName:
@@ -140,13 +168,13 @@ contributor:
   schemaKey: Person
 - awardNumber: U01NS117839, U01NS098961
   contactPoint: []
+  identifier: https://ror.org/01s5ya894
   includeInCitation: false
   name: National Insitute of Neurological Disorders and Stroke
   roleName:
   - dcite:Sponsor
   schemaKey: Organization
 dateCreated: '2023-03-30T17:37:36.429935+00:00'
-datePublished: '2024-01-30T21:00:18.804347+00:00'
 description: "We present a dataset of 1809 single neurons recorded from the human
   medial temporal lobe (amygdala and hippocampus) and medial frontal lobe (anterior
   cingulate cortex, pre-supplementary motor area, ventral medial prefrontal cortex)
@@ -168,7 +196,6 @@ description: "We present a dataset of 1809 single neurons recorded from the huma
   Sci Data. 2024 Jan 18;11(1):89. doi: 10.1038/s41597-024-02943-8. PMID: 38238342;
   PMCID: PMC10796636.\n  [Link to Paper](https://pubmed.ncbi.nlm.nih.gov/38238342/)\n*
   Sample code to access and analyze this dataset has been provided: https://github.com/rutishauserlab/workingmem-release-NWB\n"
-doi: 10.80507/dandi.123456/0.123456.1234
 ethicsApproval: []
 id: DANDI:000469/draft
 identifier: DANDI:000469
@@ -178,27 +205,18 @@ keywords:
 - working memory
 - neurophysiology
 - neurosurgery
-- NWB
 - open source
 - single-neurons
+- Sternberg task
+- concept cells
+- persistent activity
+- human single-neuron recordings
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000469/versions/draft/assets/
 name: Dataset of human-single neuron activity during a Sternberg working memory task.
 protocol: []
-publishedBy:
-  endDate: '2024-01-30T21:00:18.804347+00:00'
-  id: urn:uuid:e396a1dd-ae2d-4f8e-a945-8c5a0cd008ae
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2024-01-30T21:00:18.804347+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:d80a7229-5933-4fe1-a842-adc5ee749df5
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
 relatedResource:
 - identifier: doi.org/10.1038/s41597-024-02943-8
   name: Dataset of human-single neuron activity during a Sternberg working memory

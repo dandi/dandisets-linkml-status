@@ -1,9 +1,31 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''brain'', ''schemaKey'': ''Anatomy'', ''identifier'': ''http://purl.obolibrary.org/obo/UBERON_0000955''}
+    is not of type ''string'' in /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''brain'', ''schemaKey'': ''Anatomy'', ''identifier'': ''http://purl.obolibrary.org/obo/UBERON_0000955''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Windolf, Charlie'', ''email'': ''charliexwindolf@gmail.com'',
-    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
-    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'',
+    ''identifier'': ''0000-0002-8360-7726'', ''affiliation'': [{''name'': ''Columbia
+    University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00hj8s172''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -15,8 +37,36 @@
     - items
     - type
     message: '{''name'': ''Windolf, Charlie'', ''email'': ''charliexwindolf@gmail.com'',
-      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0000-0002-8360-7726'', ''affiliation'': [{''name'': ''Columbia
+      University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00hj8s172''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Raghavan, Ramanujan T.'', ''roleName'': [''dcite:DataCollector''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5729-0032'', ''affiliation'':
+    [{''name'': ''New York University'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/0190ak572''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Raghavan, Ramanujan T.'', ''roleName'': [''dcite:DataCollector''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5729-0032'', ''affiliation'':
+      [{''name'': ''New York University'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/0190ak572''}], ''includeInCitation'': True} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

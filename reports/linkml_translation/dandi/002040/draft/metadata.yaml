@@ -1,0 +1,63 @@
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach: []
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 9403906284
+  numberOfFiles: 6
+  numberOfSubjects: 2
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - ProcessingModule
+citation: 'Sheng, Kaiwen (2026) BrainStateDiff: widefield calcium imaging responses
+  to natural images in two mice (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002040/draft'
+contributor:
+- affiliation: []
+  email: kwsheng@stanford.edu
+  includeInCitation: true
+  name: Sheng, Kaiwen
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2026-10-27T08:47:11.634645+00:00'
+description: 'Preprocessed widefield calcium imaging trial clips from two mice, identified
+  as mouse1 (male) and mouse2 (female), viewing 78 natural images. Each clip contains
+  the first 28 frames: 20 prestimulus frames and eight response frames, at 96 by 96
+  spatial resolution. The frame interval is 0.024 seconds (approximately 41.67 Hz).
+  The existing training, validation, and test partitions are preserved, with 64, eight,
+  and eight trials per image per mouse, respectively. The release contains 12,480
+  trials and accompanies the BrainStateDiff modeling code. The supplied recording
+  date is April 24, 2025, and both mice were three months old. Original trial-to-session
+  assignments and recording time of day are unspecified. NWB stores trial movies in
+  a processing table with within-trial relative frame times, preserving the source
+  values and split assignments without inventing intertrial chronology.'
+id: DANDI:002040/draft
+identifier: DANDI:002040
+keywords:
+- widefield calcium imaging
+- visual cortex
+- natural images
+- diffusion models
+- BrainStateDiff
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/002040/versions/draft/assets/
+name: 'BrainStateDiff: widefield calcium imaging responses to natural images in two
+  mice'
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.7.0
+url: https://dandiarchive.org/dandiset/002040/draft
+version: draft

@@ -1,4 +1,10 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/CL_0000127
+  name: astrocyte
+  schemaKey: Anatomy
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_688
+  name: Cerebral cortex
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -34,7 +40,7 @@ assetsSummary:
 citation: Vittani, Marta; Herlo, Rasmus; Wang, Xiaowen; Christensen, Michala Daniela
   ; Vo, Camilla Trang; Mishima, Tsuneko; Kusk, Peter; Konno, Ayumu; Hirai, Hirokazu;
   Tsuboi, Takashi; Kitaguchi, Tetsuya; Kjaerby, Celia; Asiminas, Antonis; Sakamoto,
-  Masayuki; Yokoyawa, Tatsushi; Nedergaard, Maiken; Hirase, Hajime (2025) Cerebral
+  Masayuki; Yokoyawa, Tatsushi; Nedergaard, Maiken; Hirase, Hajime (2026) Cerebral
   Blood Flow is Modulated by Astrocytic cAMP Elevation Independently of IP3R2-Mediated
   Ca2+ Signaling in Mice (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001414/draft
 contributor:
@@ -43,6 +49,7 @@ contributor:
     name: University of Copenhagen
     schemaKey: Affiliation
   email: marta.vittani@sund.ku.dk
+  identifier: 0000-0002-5155-5917
   includeInCitation: true
   name: Vittani, Marta
   roleName:
@@ -83,6 +90,7 @@ contributor:
     name: Gunma University
     schemaKey: Affiliation
   email: konnoa@gunma-u.ac.jp
+  identifier: 0000-0001-9382-396X
   includeInCitation: true
   name: Konno, Ayumu
   roleName:
@@ -104,12 +112,14 @@ contributor:
   roleName:
   - dcite:Researcher
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0003-1106-9217
+  includeInCitation: true
   name: Kjaerby, Celia
   roleName:
   - dcite:Researcher
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0002-6492-0960
+  includeInCitation: true
   name: Asiminas, Antonis
   roleName:
   - dcite:Researcher
@@ -122,12 +132,18 @@ contributor:
   roleName:
   - dcite:Researcher
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0001-6502-6031
+  includeInCitation: true
   name: Nedergaard, Maiken
   roleName:
   - dcite:Researcher
   schemaKey: Person
-- email: hirase@sund.ku.dk
+- affiliation:
+  - identifier: https://ror.org/035b05819
+    name: University of Copenhagen
+    schemaKey: Affiliation
+  email: hirase@sund.ku.dk
+  identifier: 0000-0003-3806-6905
   includeInCitation: true
   name: Hirase, Hajime
   roleName:
@@ -145,7 +161,8 @@ contributor:
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- identifier: https://ror.org/05svhj534
+- awardNumber: 0134-00107B
+  identifier: https://ror.org/05svhj534
   name: Danmarks Frie Forskningsfond
   roleName:
   - dcite:Funder
@@ -157,7 +174,6 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2025-04-14T14:45:02.029407+00:00'
-datePublished: '2025-06-03T13:24:33.553864+00:00'
 description: Dataset accompanying the paper "Cerebral Blood Flow is Modulated by Astrocytic
   cAMP Elevation Independently of IP3R2-Mediated Ca2+ Signaling in Mice" by Vittani
   et al., 2024
@@ -179,19 +195,15 @@ manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001414/versions/draft/assets/
 name: Cerebral Blood Flow is Modulated by Astrocytic cAMP Elevation Independently
   of IP3R2-Mediated Ca2+ Signaling in Mice
-publishedBy:
-  endDate: '2025-06-03T13:24:33.553864+00:00'
-  id: urn:uuid:8fa37236-290d-4a28-8a5e-ab6cf34f6f34
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-06-03T13:24:33.553864+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:d779e3db-fff9-437f-9796-3c196ce668f0
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
-relatedResource: []
+relatedResource:
+- identifier: doi:10.1073/pnas.2422069122
+  name: Cerebral blood flow is modulated by astrocytic cAMP elevation independently
+    of IP3R2-mediated Ca2+ signaling in mice
+  relation: dcite:IsDescribedBy
+  repository: Proceedings of the National Academy of Sciences
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1073/pnas.2422069122
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.9

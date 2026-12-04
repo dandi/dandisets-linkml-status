@@ -82,12 +82,12 @@ enums:
   LicenseType:
     name: LicenseType
     permissible_values:
-      spdx:CC0-1.0:
-        text: spdx:CC0-1.0
-        meaning: spdx:CC0-1.0
       spdx:CC-BY-4.0:
         text: spdx:CC-BY-4.0
         meaning: spdx:CC-BY-4.0
+      spdx:CC0-1.0:
+        text: spdx:CC0-1.0
+        meaning: spdx:CC0-1.0
   ParticipantRelationType:
     name: ParticipantRelationType
     description: An enumeration of participant relations
@@ -398,6 +398,8 @@ enums:
 slots:
   about:
     name: about
+    description: The subject matter of the content, such as disorders, brain anatomy.
+    title: Subject matter of the dataset
     notes:
     - 'pydantic2linkml: Warning: The translation is incomplete. Tagged union types
       are yet to be supported.'
@@ -405,29 +407,31 @@ slots:
     multivalued: true
   access:
     name: access
-    notes:
-    - 'pydantic2linkml: Unable to express the default factory, <function CommonModel.<lambda>
-      at 0x7f16405002c0>, in LinkML.'
-    - 'pydantic2linkml: Unable to translate the logic contained in the after validation
-      function, <function AccessRequirements.open_or_embargoed at 0x7f1640395300>.'
+    title: Access information
+    readonly: Read-only for clients; managed by server
     range: AccessRequirements
     required: false
     multivalued: true
   acknowledgement:
     name: acknowledgement
+    description: Any acknowledgments not covered by contributors or external resources.
     range: string
     required: false
   affiliation:
     name: affiliation
+    description: An organization that this person is affiliated with.
     range: Affiliation
     required: false
     multivalued: true
   age:
     name: age
+    description: A representation of age using ISO 8601 duration. This should include
+      a valueReference if anything other than date of birth is used.
     range: PropertyValue
     required: false
   alleles:
     name: alleles
+    description: Information about alleles at the locus.
     range: Allele
     required: true
     multivalued: true
@@ -446,40 +450,47 @@ slots:
     multivalued: true
   anatomy:
     name: anatomy
+    description: Identifier for what organ the sample belongs to. Use the most specific
+      descriptor from sources such as UBERON.
     range: Anatomy
     required: false
     multivalued: true
   approach:
     name: approach
+    readonly: Read-only for clients; managed by server
     range: ApproachType
     required: false
     multivalued: true
   assayType:
     name: assayType
+    description: Identifier for the assay(s) used (e.g., OBI).
     range: AssayType
     required: false
     multivalued: true
   assetsSummary:
     name: assetsSummary
+    readonly: Read-only for clients; managed by server
     range: AssetsSummary
     required: true
   awardNumber:
     name: awardNumber
+    description: Identifier associated with a sponsored or gift award.
+    title: Identifier for an award
     range: string
     required: false
   blobDateModified:
     name: blobDateModified
-    notes:
-    - 'pydantic2linkml: Unable to express the microseconds precision constraint of
-      truncate. LinkML lacks direct support for this restriction.'
+    title: Asset file modification date and time.
     range: datetime
     required: false
   cellLine:
     name: cellLine
+    description: Cell line associated with the participant or subject.
     range: string
     required: false
   citation:
     name: citation
+    readonly: Read-only for clients; managed by server
     range: string
     required: true
   contactPoint:
@@ -491,32 +502,30 @@ slots:
     notes:
     - 'pydantic2linkml: Unable to translate the logic contained in the after validation
       function, <bound method ByteSize._validate of <class ''pydantic.types.ByteSize''>>.'
-    - 'pydantic2linkml: Warning: The translation is incomplete. The union core schema
-      contains a choice of type str. The choice type is yet to be supported. (core
-      schema: {''type'': ''union'', ''choices'': [{''type'': ''str'', ''pattern'':
-      ''^\\s*(\\d*\\.?\\d+)\\s*(\\w+)?''}, {''type'': ''int'', ''ge'': 0}], ''custom_error_type'':
-      ''byte_size'', ''custom_error_message'': ''could not parse value and unit from
-      byte string''}).'
+    range: Any
     required: true
+    any_of:
+    - range: string
+      pattern: ^\s*(\d*\.?\d+)\s*(\w+)?
+    - range: integer
+      minimum_value: 0
   contentUrl:
     name: contentUrl
     notes:
     - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
       function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f16403956c0>.'
+      at 0x7f333908b2e0>.'
+    readonly: Read-only for clients; managed by server
     range: uri
     required: true
     multivalued: true
     pattern: ^(?i:http|https)://[^\s]+$
   contributor:
     name: contributor
-    notes:
-    - 'pydantic2linkml: Warning: The translation is incomplete. Tagged union types
-      are yet to be supported.'
-    required: false
     multivalued: true
   dataStandard:
     name: dataStandard
+    readonly: Read-only for clients; managed by server
     range: StandardsType
     required: false
     multivalued: true
@@ -525,37 +534,31 @@ slots:
     notes:
     - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
       function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f16403951c0>.'
+      at 0x7f333907b240>.'
     range: uri
     required: false
     pattern: ^(?i:http|https)://[^\s]+$
   dateCreated:
     name: dateCreated
-    notes:
-    - 'pydantic2linkml: Unable to express the microseconds precision constraint of
-      truncate. LinkML lacks direct support for this restriction.'
+    title: Dandiset creation date and time.
+    readonly: Read-only for clients; managed by server
     range: datetime
     required: false
   dateModified:
     name: dateModified
-    notes:
-    - 'pydantic2linkml: Unable to express the microseconds precision constraint of
-      truncate. LinkML lacks direct support for this restriction.'
     range: datetime
     required: false
   datePublished:
     name: datePublished
-    notes:
-    - 'pydantic2linkml: Unable to express the microseconds precision constraint of
-      truncate. LinkML lacks direct support for this restriction.'
+    readonly: Read-only for clients; managed by server
     range: datetime
-    required: true
+    required: false
   description:
     name: description
     range: string
-    required: false
   digest:
     name: digest
+    title: A map of dandi digests to their values
     notes:
     - 'pydantic2linkml: Unable to translate the logic contained in the after validation
       function, <bound method BareAsset.digest_check of <class ''dandischema.models.BareAsset''>>.'
@@ -564,24 +567,28 @@ slots:
     required: true
   disorder:
     name: disorder
+    description: Any current diagnosed disease or disorder associated with the participant
+      or subject.
     range: Disorder
     required: false
     multivalued: true
   doi:
     name: doi
-    ifabsent: string()
+    title: DOI
+    readonly: Read-only for clients; managed by server
     range: string
     required: false
     pattern: ^(10\.\d{4,}/[a-z][-a-z]*\.\d{6}/\d+\.\d+\.\d+|)$
   dxdate:
     name: dxdate
-    notes:
-    - 'pydantic2linkml: Warning: The translation is incomplete. The union core schema
-      contains a choice of type date. The choice type is yet to be supported. (core
-      schema: {''type'': ''union'', ''choices'': [{''type'': ''date''}, {''type'':
-      ''datetime'', ''microseconds_precision'': ''truncate''}]}).'
+    description: Dates of diagnosis
+    title: Dates of diagnosis
+    range: Any
     required: false
     multivalued: true
+    any_of:
+    - range: date
+    - range: datetime
   email:
     name: email
     notes:
@@ -591,322 +598,43 @@ slots:
     required: false
   embargoedUntil:
     name: embargoedUntil
+    description: Date on which embargo ends.
+    title: Embargo end date
+    readonly: Read-only for clients; managed by server
     range: date
     required: false
   encodingFormat:
     name: encodingFormat
-    notes:
-    - 'pydantic2linkml: Warning: The translation is incomplete. The union core schema
-      contains a choice of type function-wrap. The choice type is yet to be supported.
-      (core schema: {''type'': ''union'', ''choices'': [{''type'': ''function-wrap'',
-      ''function'': {''type'': ''no-info'', ''function'': <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f1640395580>}, ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'',
-      ''https'']}, ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-      ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of <class
-      ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}, {''type'': ''str''}]}).'
+    title: File encoding format
+    range: Any
     required: true
+    any_of:
+    - notes:
+      - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
+        function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
+        at 0x7f333907a980>.'
+      range: uri
+      pattern: ^(?i:http|https)://[^\s]+$
+    - range: string
   endDate:
     name: endDate
-    notes:
-    - 'pydantic2linkml: Unable to express the microseconds precision constraint of
-      truncate. LinkML lacks direct support for this restriction.'
     range: datetime
     required: false
   ethicsApproval:
     name: ethicsApproval
+    title: Ethics approvals
     range: EthicsApproval
     required: false
     multivalued: true
   genotype:
     name: genotype
-    notes:
-    - 'pydantic2linkml: Warning: The translation is incomplete. The union core schema
-      contains a choice of type list. The choice type is yet to be supported. (core
-      schema: {''type'': ''union'', ''choices'': [{''type'': ''list'', ''items_schema'':
-      {''type'': ''model'', ''cls'': <class ''dandischema.models.GenotypeInfo''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.GenotypeInfo''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''GenotypeInfo'']}, ''type'':
-      ''function-after''}, ''default'': ''GenotypeInfo'', ''validate_default'': True},
-      ''metadata'': {''pydantic_js_extra'': {''readOnly'': True}}}, ''locus'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''model'', ''cls'': <class ''dandischema.models.Locus''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Locus''>>}, ''schema'':
-      {''type'': ''literal'', ''expected'': [''Locus'']}, ''type'': ''function-after''},
-      ''default'': ''Locus'', ''validate_default'': True}, ''metadata'': {''pydantic_js_extra'':
-      {''readOnly'': True}}}, ''identifier'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''union'', ''choices'': [{''type'': ''str''}, {''type'': ''list'',
-      ''items_schema'': {''type'': ''str''}}]}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Identifier for genotyping locus.''}, ''pydantic_js_extra'':
-      {''nskey'': ''schema''}}}, ''locusType'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''str''}}, ''default'': None}, ''metadata'': {}}}, ''model_name'': ''Locus'',
-      ''computed_fields'': []}, ''custom_init'': False, ''root_model'': False, ''post_init'':
-      ''model_post_init'', ''config'': {''title'': ''Locus''}, ''ref'': ''dandischema.models.Locus:94094176860960'',
-      ''metadata'': {''pydantic_js_functions'': [<bound method DandiBaseModel.__get_pydantic_json_schema__
-      of <class ''dandischema.models.Locus''>>]}}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Locus at which information was extracted.''}}}, ''alleles'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''list'', ''items_schema'':
-      {''type'': ''model'', ''cls'': <class ''dandischema.models.Allele''>, ''schema'':
-      {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Allele''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''Allele'']}, ''type'': ''function-after''},
-      ''default'': ''Allele'', ''validate_default'': True}, ''metadata'': {''pydantic_js_extra'':
-      {''readOnly'': True}}}, ''identifier'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''union'', ''choices'': [{''type'': ''str''}, {''type'': ''list'',
-      ''items_schema'': {''type'': ''str''}}]}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Identifier for genotyping allele.''}, ''pydantic_js_extra'':
-      {''nskey'': ''schema''}}}, ''alleleSymbol'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''str''}}, ''default'': None}, ''metadata'': {}}, ''alleleType'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''default'', ''schema'': {''type'':
-      ''nullable'', ''schema'': {''type'': ''str''}}, ''default'': None}, ''metadata'':
-      {}}}, ''model_name'': ''Allele'', ''computed_fields'': []}, ''custom_init'':
-      False, ''root_model'': False, ''post_init'': ''model_post_init'', ''config'':
-      {''title'': ''Allele''}, ''ref'': ''dandischema.models.Allele:94094176880448'',
-      ''metadata'': {''pydantic_js_functions'': [<bound method DandiBaseModel.__get_pydantic_json_schema__
-      of <class ''dandischema.models.Allele''>>]}}}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Information about alleles at the locus.''}}}, ''wasGeneratedBy'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''list'', ''items_schema'':
-      {''type'': ''model'', ''cls'': <class ''dandischema.models.Session''>, ''schema'':
-      {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Session''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''Session'']}, ''type'':
-      ''function-after''}, ''default'': ''Session'', ''validate_default'': True},
-      ''metadata'': {''pydantic_js_extra'': {''readOnly'': True}}}, ''identifier'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str''}}, ''default'': None},
-      ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''name'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''str'', ''max_length'': 150}, ''metadata'':
-      {''pydantic_js_updates'': {''title'': ''Name of session'', ''description'':
-      ''The name of the logical session associated with the asset.''}, ''pydantic_js_extra'':
-      {''nskey'': ''schema''}}}, ''description'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''description'':
-      ''A brief description of the session.''}, ''pydantic_js_extra'': {''nskey'':
-      ''schema''}}}, ''startDate'': {''type'': ''model-field'', ''schema'': {''type'':
-      ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'': ''datetime'',
-      ''microseconds_precision'': ''truncate''}}, ''default'': None}, ''metadata'':
-      {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''endDate'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''datetime'', ''microseconds_precision'': ''truncate''}}, ''default'':
-      None}, ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''wasAssociatedWith'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''list'', ''items_schema'':
-      {''type'': ''tagged-union'', ''choices'': {''Person'': {''function'': {''type'':
-      ''no-info'', ''function'': <function Contributor.ensure_contact_person_has_email
-      at 0x7f1640394400>}, ''schema'': {''type'': ''model'', ''cls'': <class ''dandischema.models.Person''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Person''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''Person'']}, ''type'': ''function-after''},
-      ''default'': ''Person'', ''validate_default'': True}, ''metadata'': {''pydantic_js_extra'':
-      {''readOnly'': True}}}, ''identifier'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''str'', ''pattern'': ''^\\d{4}-\\d{4}-\\d{4}-(\\d{3}X|\\d{4})$''}}, ''default'':
-      None}, ''metadata'': {''pydantic_js_updates'': {''title'': ''An ORCID identifier'',
-      ''description'': ''An ORCID (orcid.org) identifier for an individual.''}, ''pydantic_js_extra'':
-      {''nskey'': ''schema''}}}, ''name'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''str'', ''pattern'': "^([\\w\\s\\-\\.'']+),\\s+([\\w\\s\\-\\.'']+)$"},
-      ''metadata'': {''pydantic_js_updates'': {''title'': ''Use Last, First. Example:
-      Lovelace, Augusta Ada'', ''description'': ''Use the format: familyname, given
-      names ...''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''email'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''default'', ''schema'': {''type'':
-      ''nullable'', ''schema'': {''function'': {''type'': ''no-info'', ''function'':
-      <bound method EmailStr._validate of <class ''pydantic.networks.EmailStr''>>},
-      ''schema'': {''type'': ''str''}, ''metadata'': {''pydantic_js_functions'': [<bound
-      method EmailStr.__get_pydantic_json_schema__ of <class ''pydantic.networks.EmailStr''>>]},
-      ''type'': ''function-after''}}, ''default'': None}, ''metadata'': {''pydantic_js_extra'':
-      {''nskey'': ''schema''}}}, ''url'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''function-wrap'', ''function'': {''type'': ''no-info'', ''function'': <function
-      _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x7f1640394860>},
-      ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'', ''https'']},
-      ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-      ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of <class
-      ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}}, ''default'': None},
-      ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''roleName'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''list'', ''items_schema'':
-      {''type'': ''definition-ref'', ''schema_ref'': ''dandischema.models.RoleType:94094173627264''}}},
-      ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''title'': ''Role'',
-      ''description'': ''Role(s) of the contributor. Multiple roles can be selected.''},
-      ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''includeInCitation'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''default'', ''schema'': {''type'':
-      ''bool''}, ''default'': True}, ''metadata'': {''pydantic_js_updates'': {''title'':
-      ''Include contributor in citation'', ''description'': ''A flag to indicate whether
-      a contributor should be included when generating a citation for the item.''},
-      ''pydantic_js_extra'': {''nskey'': ''dandi''}}}, ''awardNumber'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''default'', ''schema'': {''type'':
-      ''nullable'', ''schema'': {''type'': ''str''}}, ''default'': None}, ''metadata'':
-      {''pydantic_js_updates'': {''title'': ''Identifier for an award'', ''description'':
-      ''Identifier associated with a sponsored or gift award.''}, ''pydantic_js_extra'':
-      {''nskey'': ''dandi''}}}, ''affiliation'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''list'', ''items_schema'': {''type'': ''model'', ''cls'': <class ''dandischema.models.Affiliation''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Affiliation''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''Affiliation'']}, ''type'':
-      ''function-after''}, ''default'': ''Affiliation'', ''validate_default'': True},
-      ''metadata'': {''pydantic_js_extra'': {''readOnly'': True}}}, ''identifier'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str'', ''pattern'': ''^https://ror.org/[a-z0-9]+$''}},
-      ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''title'': ''A
-      ror.org identifier'', ''description'': ''Use an ror.org identifier for institutions.''},
-      ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''name'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''str''}, ''metadata'': {''pydantic_js_updates'': {''description'':
-      ''Name of organization''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}},
-      ''model_name'': ''Affiliation'', ''computed_fields'': []}, ''custom_init'':
-      False, ''root_model'': False, ''post_init'': ''model_post_init'', ''config'':
-      {''title'': ''Affiliation''}, ''ref'': ''dandischema.models.Affiliation:94094174274544'',
-      ''metadata'': {''pydantic_js_functions'': [<bound method DandiBaseModel.__get_pydantic_json_schema__
-      of <class ''dandischema.models.Affiliation''>>]}}}}, ''default'': None}, ''metadata'':
-      {''pydantic_js_updates'': {''description'': ''An organization that this person
-      is affiliated with.''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}}, ''model_name'':
-      ''Person'', ''computed_fields'': []}, ''custom_init'': False, ''root_model'':
-      False, ''post_init'': ''model_post_init'', ''config'': {''title'': ''Person''}},
-      ''ref'': ''dandischema.models.Person:94094174297168'', ''metadata'': {''pydantic_js_functions'':
-      [<bound method DandiBaseModel.__get_pydantic_json_schema__ of <class ''dandischema.models.Person''>>]},
-      ''type'': ''function-after''}, ''Organization'': {''type'': ''definition-ref'',
-      ''schema_ref'': ''dandischema.models.Organization:94094174204752''}, ''Software'':
-      {''type'': ''model'', ''cls'': <class ''dandischema.models.Software''>, ''schema'':
-      {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Software''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''Software'']}, ''type'':
-      ''function-after''}, ''default'': ''Software'', ''validate_default'': True},
-      ''metadata'': {''pydantic_js_extra'': {''readOnly'': True}}}, ''identifier'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str'', ''pattern'': ''^RRID:.*''}},
-      ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''title'': ''Research
-      resource identifier'', ''description'': ''RRID of the software from scicrunch.org.''},
-      ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''name'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''str''}, ''metadata'': {''pydantic_js_extra'': {''nskey'':
-      ''schema''}}}, ''version'': {''type'': ''model-field'', ''schema'': {''type'':
-      ''str''}, ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''url'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''function-wrap'', ''function'':
-      {''type'': ''no-info'', ''function'': <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f1640394b80>}, ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'',
-      ''https'']}, ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-      ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of <class
-      ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}}, ''default'': None},
-      ''metadata'': {''pydantic_js_updates'': {''description'': ''Web page for the
-      software.''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}}, ''model_name'':
-      ''Software'', ''computed_fields'': []}, ''custom_init'': False, ''root_model'':
-      False, ''post_init'': ''model_post_init'', ''config'': {''title'': ''Software''},
-      ''ref'': ''dandischema.models.Software:94094174351584'', ''metadata'': {''pydantic_js_functions'':
-      [<bound method DandiBaseModel.__get_pydantic_json_schema__ of <class ''dandischema.models.Software''>>]}},
-      ''Agent'': {''type'': ''model'', ''cls'': <class ''dandischema.models.Agent''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Agent''>>}, ''schema'':
-      {''type'': ''literal'', ''expected'': [''Agent'']}, ''type'': ''function-after''},
-      ''default'': ''Agent'', ''validate_default'': True}, ''metadata'': {''pydantic_js_extra'':
-      {''readOnly'': True}}}, ''identifier'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''title'':
-      ''Identifier'', ''description'': ''Identifier for an agent.''}, ''pydantic_js_extra'':
-      {''nskey'': ''schema''}}}, ''name'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''str''}, ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}},
-      ''url'': {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''function-wrap'', ''function'':
-      {''type'': ''no-info'', ''function'': <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f1640394f40>}, ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'',
-      ''https'']}, ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-      ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of <class
-      ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}}, ''default'': None},
-      ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}}, ''model_name'':
-      ''Agent'', ''computed_fields'': []}, ''custom_init'': False, ''root_model'':
-      False, ''post_init'': ''model_post_init'', ''config'': {''title'': ''Agent''},
-      ''ref'': ''dandischema.models.Agent:94094174363184'', ''metadata'': {''pydantic_js_functions'':
-      [<bound method DandiBaseModel.__get_pydantic_json_schema__ of <class ''dandischema.models.Agent''>>]}}},
-      ''discriminator'': ''schemaKey'', ''strict'': False, ''from_attributes'': True,
-      ''metadata'': {}}}}, ''default'': None}, ''metadata'': {''pydantic_js_extra'':
-      {''nskey'': ''prov''}}}, ''used'': {''type'': ''model-field'', ''schema'': {''type'':
-      ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'': ''list'',
-      ''items_schema'': {''type'': ''model'', ''cls'': <class ''dandischema.models.Equipment''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Equipment''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''Equipment'']}, ''type'':
-      ''function-after''}, ''default'': ''Equipment'', ''validate_default'': True},
-      ''metadata'': {''pydantic_js_extra'': {''readOnly'': True}}}, ''identifier'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str''}}, ''default'': None},
-      ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''name'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''str'', ''max_length'': 150}, ''metadata'':
-      {''pydantic_js_updates'': {''title'': ''Title'', ''description'': ''A name for
-      the equipment.''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''description'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str''}}, ''default'': None},
-      ''metadata'': {''pydantic_js_updates'': {''description'': ''The description
-      of the equipment.''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}}, ''model_name'':
-      ''Equipment'', ''computed_fields'': []}, ''custom_init'': False, ''root_model'':
-      False, ''post_init'': ''model_post_init'', ''config'': {''title'': ''Equipment''},
-      ''ref'': ''dandischema.models.Equipment:94094173455584'', ''metadata'': {''pydantic_js_functions'':
-      [<bound method DandiBaseModel.__get_pydantic_json_schema__ of <class ''dandischema.models.Equipment''>>]}}}},
-      ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''description'':
-      ''A listing of equipment used for the activity.''}, ''pydantic_js_extra'': {''nskey'':
-      ''prov''}}}}, ''model_name'': ''Session'', ''computed_fields'': []}, ''custom_init'':
-      False, ''root_model'': False, ''post_init'': ''model_post_init'', ''config'':
-      {''title'': ''Session''}, ''ref'': ''dandischema.models.Session:94094175823584'',
-      ''metadata'': {''pydantic_js_functions'': [<bound method DandiBaseModel.__get_pydantic_json_schema__
-      of <class ''dandischema.models.Session''>>]}}}}, ''default'': None}, ''metadata'':
-      {''pydantic_js_updates'': {''description'': ''Information about session activity
-      used to determine genotype.''}, ''pydantic_js_extra'': {''nskey'': ''prov''}}}},
-      ''model_name'': ''GenotypeInfo'', ''computed_fields'': []}, ''custom_init'':
-      False, ''root_model'': False, ''post_init'': ''model_post_init'', ''config'':
-      {''title'': ''GenotypeInfo''}, ''ref'': ''dandischema.models.GenotypeInfo:94094176902896'',
-      ''metadata'': {''pydantic_js_functions'': [<bound method DandiBaseModel.__get_pydantic_json_schema__
-      of <class ''dandischema.models.GenotypeInfo''>>]}}}, {''type'': ''str''}]}).'
+    description: Genotype descriptor of participant or subject if available
+    range: Any
     required: false
+    any_of:
+    - range: GenotypeInfo
+      multivalued: true
+    - range: string
   hasMember:
     name: hasMember
     range: string
@@ -914,27 +642,30 @@ slots:
     multivalued: true
   id:
     name: id
+    readonly: Read-only for clients; managed by server
     range: string
-    required: false
   identifier:
     name: identifier
   includeInCitation:
     name: includeInCitation
-    ifabsent: 'True'
+    title: Include contributor in citation
     range: boolean
     required: false
   keywords:
     name: keywords
+    description: Keywords used to describe this content.
     range: string
     required: false
     multivalued: true
   license:
     name: license
+    description: Licenses associated with the item. DANDI only supports a subset of
+      Creative Commons Licenses (creativecommons.org) applicable to datasets.
     range: LicenseType
-    required: false
     multivalued: true
   locus:
     name: locus
+    description: Locus at which information was extracted.
     range: Locus
     required: true
   locusType:
@@ -946,7 +677,8 @@ slots:
     notes:
     - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
       function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f16405013a0>.'
+      at 0x7f33390ea480>.'
+    readonly: Read-only for clients; managed by server
     range: uri
     required: true
     multivalued: true
@@ -954,21 +686,16 @@ slots:
     minimum_cardinality: 1
   maxValue:
     name: maxValue
-    notes:
-    - 'pydantic2linkml: LinkML does not have support for `''+inf''`, `''-inf''`, and
-      `''NaN''` values. Support for these values is not translated.'
     range: float
     required: false
   measurementTechnique:
     name: measurementTechnique
+    readonly: Read-only for clients; managed by server
     range: MeasurementTechniqueType
     required: false
     multivalued: true
   minValue:
     name: minValue
-    notes:
-    - 'pydantic2linkml: LinkML does not have support for `''+inf''`, `''-inf''`, and
-      `''NaN''` values. Support for these values is not translated.'
     range: float
     required: false
   name:
@@ -976,22 +703,27 @@ slots:
     range: string
   numberOfBytes:
     name: numberOfBytes
+    readonly: Read-only for clients; managed by server
     range: integer
     required: true
   numberOfCells:
     name: numberOfCells
+    readonly: Read-only for clients; managed by server
     range: integer
     required: false
   numberOfFiles:
     name: numberOfFiles
+    readonly: Read-only for clients; managed by server
     range: integer
     required: true
   numberOfSamples:
     name: numberOfSamples
+    readonly: Read-only for clients; managed by server
     range: integer
     required: false
   numberOfSubjects:
     name: numberOfSubjects
+    readonly: Read-only for clients; managed by server
     range: integer
     required: false
   path:
@@ -1000,349 +732,40 @@ slots:
     required: true
   propertyID:
     name: propertyID
-    notes:
-    - 'pydantic2linkml: Warning: The translation is incomplete. The union core schema
-      contains a choice of type definition-ref. The choice type is yet to be supported.
-      (core schema: {''type'': ''union'', ''choices'': [{''type'': ''definition-ref'',
-      ''schema_ref'': ''dandischema.models.IdentifierType:94094173516528''}, {''type'':
-      ''function-wrap'', ''function'': {''type'': ''no-info'', ''function'': <function
-      _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x7f164052cae0>},
-      ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'', ''https'']},
-      ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-      ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of <class
-      ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}]}).'
+    description: A commonly used identifier for the characteristic represented by
+      the property. For example, a known prefix like DOI or a full URL.
+    range: Any
     required: false
+    any_of:
+    - range: IdentifierType
+    - notes:
+      - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
+        function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
+        at 0x7f33390898a0>.'
+      range: uri
+      pattern: ^(?i:http|https)://[^\s]+$
   protocol:
     name: protocol
+    description: A list of persistent URLs describing the protocol (e.g. protocols.io,
+      or other DOIs).
     notes:
     - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
       function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f1640500220>.'
+      at 0x7f33390e9ee0>.'
     range: uri
     required: false
     multivalued: true
     pattern: ^(?i:http|https)://[^\s]+$
   publishedBy:
     name: publishedBy
-    notes:
-    - 'pydantic2linkml: Warning: The translation is incomplete. The union core schema
-      contains a choice of type function-wrap. The choice type is yet to be supported.
-      (core schema: {''type'': ''union'', ''choices'': [{''type'': ''function-wrap'',
-      ''function'': {''type'': ''no-info'', ''function'': <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f1640395a80>}, ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'',
-      ''https'']}, ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-      ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of <class
-      ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}, {''type'': ''model'',
-      ''cls'': <class ''dandischema.models.PublishActivity''>, ''schema'': {''type'':
-      ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''description'':
-      ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'': True}}},
-      ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.PublishActivity''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''PublishActivity'']}, ''type'':
-      ''function-after''}, ''default'': ''PublishActivity'', ''validate_default'':
-      True}, ''metadata'': {''pydantic_js_extra'': {''readOnly'': True}}}, ''identifier'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str''}}, ''default'': None},
-      ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''name'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''str'', ''max_length'': 150}, ''metadata'':
-      {''pydantic_js_updates'': {''title'': ''Title'', ''description'': ''The name
-      of the activity.''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''description'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str''}}, ''default'': None},
-      ''metadata'': {''pydantic_js_updates'': {''description'': ''The description
-      of the activity.''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''startDate'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''datetime'', ''microseconds_precision'':
-      ''truncate''}}, ''default'': None}, ''metadata'': {''pydantic_js_extra'': {''nskey'':
-      ''schema''}}}, ''endDate'': {''type'': ''model-field'', ''schema'': {''type'':
-      ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'': ''datetime'',
-      ''microseconds_precision'': ''truncate''}}, ''default'': None}, ''metadata'':
-      {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''wasAssociatedWith'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''default'', ''schema'': {''type'':
-      ''nullable'', ''schema'': {''type'': ''list'', ''items_schema'': {''type'':
-      ''tagged-union'', ''choices'': {''Person'': {''function'': {''type'': ''no-info'',
-      ''function'': <function Contributor.ensure_contact_person_has_email at 0x7f1640394400>},
-      ''schema'': {''type'': ''model'', ''cls'': <class ''dandischema.models.Person''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Person''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''Person'']}, ''type'': ''function-after''},
-      ''default'': ''Person'', ''validate_default'': True}, ''metadata'': {''pydantic_js_extra'':
-      {''readOnly'': True}}}, ''identifier'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''str'', ''pattern'': ''^\\d{4}-\\d{4}-\\d{4}-(\\d{3}X|\\d{4})$''}}, ''default'':
-      None}, ''metadata'': {''pydantic_js_updates'': {''title'': ''An ORCID identifier'',
-      ''description'': ''An ORCID (orcid.org) identifier for an individual.''}, ''pydantic_js_extra'':
-      {''nskey'': ''schema''}}}, ''name'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''str'', ''pattern'': "^([\\w\\s\\-\\.'']+),\\s+([\\w\\s\\-\\.'']+)$"},
-      ''metadata'': {''pydantic_js_updates'': {''title'': ''Use Last, First. Example:
-      Lovelace, Augusta Ada'', ''description'': ''Use the format: familyname, given
-      names ...''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''email'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''default'', ''schema'': {''type'':
-      ''nullable'', ''schema'': {''function'': {''type'': ''no-info'', ''function'':
-      <bound method EmailStr._validate of <class ''pydantic.networks.EmailStr''>>},
-      ''schema'': {''type'': ''str''}, ''metadata'': {''pydantic_js_functions'': [<bound
-      method EmailStr.__get_pydantic_json_schema__ of <class ''pydantic.networks.EmailStr''>>]},
-      ''type'': ''function-after''}}, ''default'': None}, ''metadata'': {''pydantic_js_extra'':
-      {''nskey'': ''schema''}}}, ''url'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''function-wrap'', ''function'': {''type'': ''no-info'', ''function'': <function
-      _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x7f1640394860>},
-      ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'', ''https'']},
-      ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-      ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of <class
-      ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}}, ''default'': None},
-      ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''roleName'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''list'', ''items_schema'':
-      {''type'': ''definition-ref'', ''schema_ref'': ''dandischema.models.RoleType:94094173627264''}}},
-      ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''title'': ''Role'',
-      ''description'': ''Role(s) of the contributor. Multiple roles can be selected.''},
-      ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''includeInCitation'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''default'', ''schema'': {''type'':
-      ''bool''}, ''default'': True}, ''metadata'': {''pydantic_js_updates'': {''title'':
-      ''Include contributor in citation'', ''description'': ''A flag to indicate whether
-      a contributor should be included when generating a citation for the item.''},
-      ''pydantic_js_extra'': {''nskey'': ''dandi''}}}, ''awardNumber'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''default'', ''schema'': {''type'':
-      ''nullable'', ''schema'': {''type'': ''str''}}, ''default'': None}, ''metadata'':
-      {''pydantic_js_updates'': {''title'': ''Identifier for an award'', ''description'':
-      ''Identifier associated with a sponsored or gift award.''}, ''pydantic_js_extra'':
-      {''nskey'': ''dandi''}}}, ''affiliation'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''list'', ''items_schema'': {''type'': ''model'', ''cls'': <class ''dandischema.models.Affiliation''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Affiliation''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''Affiliation'']}, ''type'':
-      ''function-after''}, ''default'': ''Affiliation'', ''validate_default'': True},
-      ''metadata'': {''pydantic_js_extra'': {''readOnly'': True}}}, ''identifier'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str'', ''pattern'': ''^https://ror.org/[a-z0-9]+$''}},
-      ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''title'': ''A
-      ror.org identifier'', ''description'': ''Use an ror.org identifier for institutions.''},
-      ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''name'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''str''}, ''metadata'': {''pydantic_js_updates'': {''description'':
-      ''Name of organization''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}},
-      ''model_name'': ''Affiliation'', ''computed_fields'': []}, ''custom_init'':
-      False, ''root_model'': False, ''post_init'': ''model_post_init'', ''config'':
-      {''title'': ''Affiliation''}, ''ref'': ''dandischema.models.Affiliation:94094174274544'',
-      ''metadata'': {''pydantic_js_functions'': [<bound method DandiBaseModel.__get_pydantic_json_schema__
-      of <class ''dandischema.models.Affiliation''>>]}}}}, ''default'': None}, ''metadata'':
-      {''pydantic_js_updates'': {''description'': ''An organization that this person
-      is affiliated with.''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}}, ''model_name'':
-      ''Person'', ''computed_fields'': []}, ''custom_init'': False, ''root_model'':
-      False, ''post_init'': ''model_post_init'', ''config'': {''title'': ''Person''}},
-      ''ref'': ''dandischema.models.Person:94094174297168'', ''metadata'': {''pydantic_js_functions'':
-      [<bound method DandiBaseModel.__get_pydantic_json_schema__ of <class ''dandischema.models.Person''>>]},
-      ''type'': ''function-after''}, ''Organization'': {''function'': {''type'': ''no-info'',
-      ''function'': <function Contributor.ensure_contact_person_has_email at 0x7f1640394400>},
-      ''schema'': {''type'': ''model'', ''cls'': <class ''dandischema.models.Organization''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Organization''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''Organization'']}, ''type'':
-      ''function-after''}, ''default'': ''Organization'', ''validate_default'': True},
-      ''metadata'': {''pydantic_js_extra'': {''readOnly'': True}}}, ''identifier'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str'', ''pattern'': ''^https://ror.org/[a-z0-9]+$''}},
-      ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''title'': ''A
-      ror.org identifier'', ''description'': ''Use an ror.org identifier for institutions.''},
-      ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''name'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_extra'':
-      {''nskey'': ''schema''}}}, ''email'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''function'':
-      {''type'': ''no-info'', ''function'': <bound method EmailStr._validate of <class
-      ''pydantic.networks.EmailStr''>>}, ''schema'': {''type'': ''str''}, ''metadata'':
-      {''pydantic_js_functions'': [<bound method EmailStr.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.EmailStr''>>]}, ''type'': ''function-after''}},
-      ''default'': None}, ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}},
-      ''url'': {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''function-wrap'', ''function'':
-      {''type'': ''no-info'', ''function'': <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f16403942c0>}, ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'',
-      ''https'']}, ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-      ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of <class
-      ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}}, ''default'': None},
-      ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''roleName'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''list'', ''items_schema'':
-      {''type'': ''definition-ref'', ''schema_ref'': ''dandischema.models.RoleType:94094173627264''}}},
-      ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''title'': ''Role'',
-      ''description'': ''Role(s) of the contributor. Multiple roles can be selected.''},
-      ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''includeInCitation'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''default'', ''schema'': {''type'':
-      ''bool''}, ''default'': False}, ''metadata'': {''pydantic_js_updates'': {''title'':
-      ''Include contributor in citation'', ''description'': ''A flag to indicate whether
-      a contributor should be included when generating a citation for the item''},
-      ''pydantic_js_extra'': {''nskey'': ''dandi''}}}, ''awardNumber'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''default'', ''schema'': {''type'':
-      ''nullable'', ''schema'': {''type'': ''str''}}, ''default'': None}, ''metadata'':
-      {''pydantic_js_updates'': {''title'': ''Identifier for an award'', ''description'':
-      ''Identifier associated with a sponsored or gift award.''}, ''pydantic_js_extra'':
-      {''nskey'': ''dandi''}}}, ''contactPoint'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''list'', ''items_schema'': {''type'': ''model'', ''cls'': <class ''dandischema.models.ContactPoint''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.ContactPoint''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''ContactPoint'']}, ''type'':
-      ''function-after''}, ''default'': ''ContactPoint'', ''validate_default'': True},
-      ''metadata'': {''pydantic_js_extra'': {''readOnly'': True}}}, ''email'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''default'', ''schema'': {''type'':
-      ''nullable'', ''schema'': {''function'': {''type'': ''no-info'', ''function'':
-      <bound method EmailStr._validate of <class ''pydantic.networks.EmailStr''>>},
-      ''schema'': {''type'': ''str''}, ''metadata'': {''pydantic_js_functions'': [<bound
-      method EmailStr.__get_pydantic_json_schema__ of <class ''pydantic.networks.EmailStr''>>]},
-      ''type'': ''function-after''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Email address of contact.''}, ''pydantic_js_extra'': {''nskey'':
-      ''schema''}}}, ''url'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''type'': ''nullable'', ''schema'': {''type'': ''function-wrap'',
-      ''function'': {''type'': ''no-info'', ''function'': <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f164052d4e0>}, ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'',
-      ''https'']}, ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-      ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of <class
-      ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}}, ''default'': None},
-      ''metadata'': {''pydantic_js_updates'': {''description'': ''A Web page to find
-      information on how to contact.''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}},
-      ''model_name'': ''ContactPoint'', ''computed_fields'': []}, ''custom_init'':
-      False, ''root_model'': False, ''post_init'': ''model_post_init'', ''config'':
-      {''title'': ''ContactPoint''}, ''ref'': ''dandischema.models.ContactPoint:94094173986800'',
-      ''metadata'': {''pydantic_js_functions'': [<bound method DandiBaseModel.__get_pydantic_json_schema__
-      of <class ''dandischema.models.ContactPoint''>>]}}}}, ''default'': None}, ''metadata'':
-      {''pydantic_js_updates'': {''title'': ''Organization contact information'',
-      ''description'': ''Contact for the organization''}, ''pydantic_js_extra'': {''nskey'':
-      ''schema''}}}}, ''model_name'': ''Organization'', ''computed_fields'': []},
-      ''custom_init'': False, ''root_model'': False, ''post_init'': ''model_post_init'',
-      ''config'': {''title'': ''Organization''}}, ''ref'': ''dandischema.models.Organization:94094174204752'',
-      ''metadata'': {''pydantic_js_functions'': [<bound method DandiBaseModel.__get_pydantic_json_schema__
-      of <class ''dandischema.models.Organization''>>]}, ''type'': ''function-after''},
-      ''Software'': {''type'': ''model'', ''cls'': <class ''dandischema.models.Software''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Software''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''Software'']}, ''type'':
-      ''function-after''}, ''default'': ''Software'', ''validate_default'': True},
-      ''metadata'': {''pydantic_js_extra'': {''readOnly'': True}}}, ''identifier'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str'', ''pattern'': ''^RRID:.*''}},
-      ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''title'': ''Research
-      resource identifier'', ''description'': ''RRID of the software from scicrunch.org.''},
-      ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''name'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''str''}, ''metadata'': {''pydantic_js_extra'': {''nskey'':
-      ''schema''}}}, ''version'': {''type'': ''model-field'', ''schema'': {''type'':
-      ''str''}, ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''url'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''function-wrap'', ''function'':
-      {''type'': ''no-info'', ''function'': <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f1640394b80>}, ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'',
-      ''https'']}, ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-      ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of <class
-      ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}}, ''default'': None},
-      ''metadata'': {''pydantic_js_updates'': {''description'': ''Web page for the
-      software.''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}}, ''model_name'':
-      ''Software'', ''computed_fields'': []}, ''custom_init'': False, ''root_model'':
-      False, ''post_init'': ''model_post_init'', ''config'': {''title'': ''Software''},
-      ''ref'': ''dandischema.models.Software:94094174351584'', ''metadata'': {''pydantic_js_functions'':
-      [<bound method DandiBaseModel.__get_pydantic_json_schema__ of <class ''dandischema.models.Software''>>]}},
-      ''Agent'': {''type'': ''model'', ''cls'': <class ''dandischema.models.Agent''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Agent''>>}, ''schema'':
-      {''type'': ''literal'', ''expected'': [''Agent'']}, ''type'': ''function-after''},
-      ''default'': ''Agent'', ''validate_default'': True}, ''metadata'': {''pydantic_js_extra'':
-      {''readOnly'': True}}}, ''identifier'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'':
-      ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''title'':
-      ''Identifier'', ''description'': ''Identifier for an agent.''}, ''pydantic_js_extra'':
-      {''nskey'': ''schema''}}}, ''name'': {''type'': ''model-field'', ''schema'':
-      {''type'': ''str''}, ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}},
-      ''url'': {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''function-wrap'', ''function'':
-      {''type'': ''no-info'', ''function'': <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-      at 0x7f1640394f40>}, ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'',
-      ''https'']}, ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-      of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-      ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of <class
-      ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}}, ''default'': None},
-      ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}}, ''model_name'':
-      ''Agent'', ''computed_fields'': []}, ''custom_init'': False, ''root_model'':
-      False, ''post_init'': ''model_post_init'', ''config'': {''title'': ''Agent''},
-      ''ref'': ''dandischema.models.Agent:94094174363184'', ''metadata'': {''pydantic_js_functions'':
-      [<bound method DandiBaseModel.__get_pydantic_json_schema__ of <class ''dandischema.models.Agent''>>]}}},
-      ''discriminator'': ''schemaKey'', ''strict'': False, ''from_attributes'': True,
-      ''metadata'': {}}}}, ''default'': None}, ''metadata'': {''pydantic_js_extra'':
-      {''nskey'': ''prov''}}}, ''used'': {''type'': ''model-field'', ''schema'': {''type'':
-      ''default'', ''schema'': {''type'': ''nullable'', ''schema'': {''type'': ''list'',
-      ''items_schema'': {''type'': ''model'', ''cls'': <class ''dandischema.models.Equipment''>,
-      ''schema'': {''type'': ''model-fields'', ''fields'': {''id'': {''type'': ''model-field'',
-      ''schema'': {''type'': ''default'', ''schema'': {''type'': ''nullable'', ''schema'':
-      {''type'': ''str''}}, ''default'': None}, ''metadata'': {''pydantic_js_updates'':
-      {''description'': ''Uniform resource identifier''}, ''pydantic_js_extra'': {''readOnly'':
-      True}}}, ''schemaKey'': {''type'': ''model-field'', ''schema'': {''type'': ''default'',
-      ''schema'': {''function'': {''type'': ''no-info'', ''function'': <bound method
-      DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Equipment''>>},
-      ''schema'': {''type'': ''literal'', ''expected'': [''Equipment'']}, ''type'':
-      ''function-after''}, ''default'': ''Equipment'', ''validate_default'': True},
-      ''metadata'': {''pydantic_js_extra'': {''readOnly'': True}}}, ''identifier'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str''}}, ''default'': None},
-      ''metadata'': {''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''name'': {''type'':
-      ''model-field'', ''schema'': {''type'': ''str'', ''max_length'': 150}, ''metadata'':
-      {''pydantic_js_updates'': {''title'': ''Title'', ''description'': ''A name for
-      the equipment.''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}, ''description'':
-      {''type'': ''model-field'', ''schema'': {''type'': ''default'', ''schema'':
-      {''type'': ''nullable'', ''schema'': {''type'': ''str''}}, ''default'': None},
-      ''metadata'': {''pydantic_js_updates'': {''description'': ''The description
-      of the equipment.''}, ''pydantic_js_extra'': {''nskey'': ''schema''}}}}, ''model_name'':
-      ''Equipment'', ''computed_fields'': []}, ''custom_init'': False, ''root_model'':
-      False, ''post_init'': ''model_post_init'', ''config'': {''title'': ''Equipment''},
-      ''ref'': ''dandischema.models.Equipment:94094173455584'', ''metadata'': {''pydantic_js_functions'':
-      [<bound method DandiBaseModel.__get_pydantic_json_schema__ of <class ''dandischema.models.Equipment''>>]}}}},
-      ''default'': None}, ''metadata'': {''pydantic_js_updates'': {''description'':
-      ''A listing of equipment used for the activity.''}, ''pydantic_js_extra'': {''nskey'':
-      ''prov''}}}}, ''model_name'': ''PublishActivity'', ''computed_fields'': []},
-      ''custom_init'': False, ''root_model'': False, ''post_init'': ''model_post_init'',
-      ''config'': {''title'': ''PublishActivity''}, ''ref'': ''dandischema.models.PublishActivity:94094176117440'',
-      ''metadata'': {''pydantic_js_functions'': [<bound method DandiBaseModel.__get_pydantic_json_schema__
-      of <class ''dandischema.models.PublishActivity''>>]}}]}).'
-    required: true
+    description: The URL should contain the provenance of the publishing process.
+    readonly: Read-only for clients; managed by server
+    range: Any
+    required: false
   relatedParticipant:
     name: relatedParticipant
+    description: Information about related participants or subjects in a study or
+      across studies.
     range: RelatedParticipant
     required: false
     multivalued: true
@@ -1350,7 +773,7 @@ slots:
     name: relatedResource
     notes:
     - 'pydantic2linkml: Unable to translate the logic contained in the after validation
-      function, <function Resource.identifier_or_url at 0x7f1640394cc0>.'
+      function, <function Resource.identifier_or_url at 0x7f33390e9bc0>.'
     range: Resource
     required: false
     multivalued: true
@@ -1359,6 +782,8 @@ slots:
     required: true
   releaseNotes:
     name: releaseNotes
+    description: The description of the release
+    readonly: Read-only for clients; managed by server
     range: string
     required: false
   repository:
@@ -1366,10 +791,14 @@ slots:
     required: false
   resourceType:
     name: resourceType
+    description: The type of resource.
+    title: Resource type
     range: ResourceType
     required: false
   roleName:
     name: roleName
+    description: Role(s) of the contributor. Multiple roles can be selected.
+    title: Role
     range: RoleType
     required: false
     multivalued: true
@@ -1379,23 +808,24 @@ slots:
     multivalued: true
   sampleType:
     name: sampleType
+    description: Identifier for the sample characteristics (e.g., from OBI, Encode).
     range: SampleType
     required: true
   schemaKey:
     name: schemaKey
-    notes:
-    - 'pydantic2linkml: Unable to translate the logic contained in the after validation
-      function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.DandiBaseModel''>>.'
-    ifabsent: string(DandiBaseModel)
+    readonly: Read-only for clients; managed by server
     range: string
     required: false
   schemaVersion:
     name: schemaVersion
-    ifabsent: string(0.7.0)
+    readonly: Read-only for clients; managed by server
+    ifabsent: string(0.8.0)
     range: string
     required: false
   sex:
     name: sex
+    description: Identifier for sex of the participant or subject if available. (e.g.
+      from OBI)
     range: SexType
     required: false
   species:
@@ -1404,21 +834,22 @@ slots:
     required: false
   startDate:
     name: startDate
-    notes:
-    - 'pydantic2linkml: Unable to express the microseconds precision constraint of
-      truncate. LinkML lacks direct support for this restriction.'
     range: datetime
     required: false
   status:
     name: status
+    description: The access status of the item.
+    title: Access status
     range: AccessType
     required: true
   strain:
     name: strain
+    description: Identifier for the strain of the participant or subject.
     range: StrainType
     required: false
   studyTarget:
     name: studyTarget
+    description: Objectives or specific questions of the study.
     range: string
     required: false
     multivalued: true
@@ -1433,32 +864,36 @@ slots:
     pattern: ^(?i:http|https)://[^\s]+$
   used:
     name: used
+    description: A listing of equipment used for the activity.
     range: Equipment
     required: false
     multivalued: true
   value:
     name: value
+    description: The value associated with this property.
     notes:
     - 'pydantic2linkml: Unable to translate the logic contained in the after validation
       function, <bound method PropertyValue.ensure_value of <class ''dandischema.models.PropertyValue''>>.'
-    - 'pydantic2linkml: Warning: The translation is incomplete. The union core schema
-      contains a choice of type any. The choice type is yet to be supported. (core
-      schema: {''type'': ''union'', ''choices'': [{''type'': ''any''}, {''type'':
-      ''list'', ''items_schema'': {''type'': ''any''}}]}).'
+    range: Any
     required: false
+    any_of:
+    - range: Any
+    - range: Any
+      multivalued: true
   valueReference:
     name: valueReference
     range: PropertyValue
     required: false
   variableMeasured:
     name: variableMeasured
+    readonly: Read-only for clients; managed by server
     required: false
     multivalued: true
   vendor:
     name: vendor
     notes:
     - 'pydantic2linkml: Unable to translate the logic contained in the after validation
-      function, <function Contributor.ensure_contact_person_has_email at 0x7f1640394400>.'
+      function, <function Contributor.ensure_contact_person_has_email at 0x7f33390e9300>.'
     range: Organization
     required: false
   version:
@@ -1493,24 +928,31 @@ classes:
     class_uri: linkml:Any
   AccessRequirements:
     name: AccessRequirements
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the AccessRequirements
-      Pydantic model has changes in value in meta slots: [''ifabsent'', ''notes'',
-      ''range''] .'
+    description: Information about access options for the dataset
     is_a: DandiBaseModel
     slots:
     - contactPoint
     - description
     - embargoedUntil
     - status
+    slot_usage:
+      contactPoint:
+        name: contactPoint
+        description: Who or where to look for information about access.
+      description:
+        name: description
+        description: Information about access requirements when embargoed or restricted
+        required: false
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.AccessRequirements''>>.'
+        ifabsent: string(AccessRequirements)
+        equals_string: AccessRequirements
   Activity:
     name: Activity
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Activity Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Information about the Project activity
     is_a: DandiBaseModel
     slots:
     - description
@@ -1521,25 +963,37 @@ classes:
     - used
     - wasAssociatedWith
     slot_usage:
+      description:
+        name: description
+        description: The description of the activity.
+        required: false
       identifier:
         name: identifier
         range: string
         required: false
       name:
         name: name
+        description: The name of the activity.
+        title: Title
         notes:
-        - 'pydantic2linkml: LinkML does not have direct support for max length constraints.
-          The max length constraint of 150 is incorporated into the pattern of the
-          slot.'
+        - 'pydantic2linkml: Length constraint of min_length=None, max_length=150 expressed
+          as a pattern entry in the slot''s `all_of`.'
         required: true
-        pattern: ^(?=.{,150}$)
+        all_of:
+        - pattern: ^[\s\S]{,150}\Z
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Activity''>>.'
+        ifabsent: string(Activity)
+        any_of:
+        - equals_string: Activity
+        - equals_string: Project
+        - equals_string: Session
+        - equals_string: PublishActivity
   Affiliation:
     name: Affiliation
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Affiliation Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
     is_a: DandiBaseModel
     slots:
     - identifier
@@ -1547,18 +1001,24 @@ classes:
     slot_usage:
       identifier:
         name: identifier
+        description: Use an ror.org identifier for institutions.
+        title: A ror.org identifier
         range: string
         required: false
         pattern: ^https://ror.org/[a-z0-9]+$
       name:
         name: name
+        description: Name of organization
         required: true
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Affiliation''>>.'
+        ifabsent: string(Affiliation)
+        equals_string: Affiliation
   Agent:
     name: Agent
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Agent Pydantic model
-      has changes in value in meta slots: [''ifabsent'', ''notes'', ''range''] .'
     is_a: DandiBaseModel
     slots:
     - identifier
@@ -1567,24 +1027,28 @@ classes:
     slot_usage:
       identifier:
         name: identifier
+        description: Identifier for an agent.
+        title: Identifier
         range: string
         required: false
       name:
         name: name
         required: true
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Agent''>>.'
+        ifabsent: string(Agent)
+        equals_string: Agent
       url:
         name: url
         notes:
         - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
           function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-          at 0x7f1640394f40>.'
+          at 0x7f33390e9e40>.'
   Allele:
     name: Allele
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Allele Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
     is_a: DandiBaseModel
     slots:
     - alleleSymbol
@@ -1593,59 +1057,99 @@ classes:
     slot_usage:
       identifier:
         name: identifier
-        notes:
-        - 'pydantic2linkml: Warning: The translation is incomplete. The union core
-          schema contains a choice of type str. The choice type is yet to be supported.
-          (core schema: {''type'': ''union'', ''choices'': [{''type'': ''str''}, {''type'':
-          ''list'', ''items_schema'': {''type'': ''str''}}]}).'
+        description: Identifier for genotyping allele.
+        range: Any
         required: true
+        any_of:
+        - range: string
+        - range: string
+          multivalued: true
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Allele''>>.'
+        ifabsent: string(Allele)
+        equals_string: Allele
   Anatomy:
     name: Anatomy
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Anatomy Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: UBERON or other identifier for anatomical part studied
     is_a: BaseType
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Anatomy''>>.'
+        ifabsent: string(Anatomy)
+        equals_string: Anatomy
   ApproachType:
     name: ApproachType
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the ApproachType Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Identifier for approach used
     is_a: BaseType
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.ApproachType''>>.'
+        ifabsent: string(ApproachType)
+        equals_string: ApproachType
   AssayType:
     name: AssayType
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the AssayType Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: OBI based identifier for the assay(s) used
     is_a: BaseType
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.AssayType''>>.'
+        ifabsent: string(AssayType)
+        equals_string: AssayType
   Asset:
     name: Asset
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the id slot. The
-      slot representation of the id field in the Asset Pydantic model has changes
-      in value in meta slots: [''required''] .'
+    description: Metadata used to describe an asset on the server.
     is_a: BareAsset
     slots:
     - contentUrl
+    - datePublished
     - identifier
+    - publishedBy
     slot_usage:
+      id:
+        name: id
+        description: Uniform resource identifier.
+        required: true
       identifier:
         name: identifier
+        readonly: Read-only for clients; managed by server
         range: string
         required: true
         pattern: ^(?:urn:uuid:)?[0-9a-fA-F]{8}-?[0-9a-fA-F]{4}-?4[0-9a-fA-F]{3}-?[89abAB][0-9a-fA-F]{3}-?[0-9a-fA-F]{12}$
+      publishedBy:
+        name: publishedBy
+        any_of:
+        - notes:
+          - 'pydantic2linkml: Unable to translate the logic contained in the wrap
+            validation function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
+            at 0x7f333908ba60>.'
+          range: uri
+          pattern: ^(?i:http|https)://[^\s]+$
+        - range: PublishActivity
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Cannot express in a slot_usage entry a value for the `equals_string`
+          constraint meta slot that differs from the base by a change that is not
+          an allowed monotonic refinement (base value: ''BareAsset''; target value:
+          ''Asset'').'
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Asset''>>.'
+        ifabsent: string(Asset)
   AssetsSummary:
     name: AssetsSummary
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the AssetsSummary Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Summary over assets contained in a dandiset (published or not)
     is_a: DandiBaseModel
     slots:
     - approach
@@ -1659,25 +1163,24 @@ classes:
     - species
     - variableMeasured
     slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.AssetsSummary''>>.'
+        ifabsent: string(AssetsSummary)
+        equals_string: AssetsSummary
       species:
         name: species
+        readonly: Read-only for clients; managed by server
         multivalued: true
       variableMeasured:
         name: variableMeasured
         range: string
   BareAsset:
     name: BareAsset
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the wasGeneratedBy
-      slot. The slot representation of the wasGeneratedBy field in the BareAsset Pydantic
-      model lacks meta slots: [''range''] .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the access slot.
-      The slot representation of the access field in the BareAsset Pydantic model
-      has changes in value in meta slots: [''notes''] .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the BareAsset Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Metadata used to describe an asset anywhere (local or server). Derived
+      from C2M2 (Level 0 and 1) and schema.org
     is_a: CommonModel
     slots:
     - approach
@@ -1694,23 +1197,55 @@ classes:
     - wasAttributedTo
     - wasDerivedFrom
     slot_usage:
+      access:
+        name: access
+        notes:
+        - 'pydantic2linkml: Unable to express the default factory, <function BareAsset.<lambda>
+          at 0x7f333aa33100>, in LinkML.'
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <function AccessRequirements.open_or_embargoed at 0x7f33390ea200>.'
+        maximum_cardinality: 1
+      dateModified:
+        name: dateModified
+        title: Asset (file or metadata) modification date and time
       sameAs:
         name: sameAs
         notes:
         - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
           function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-          at 0x7f16403947c0>.'
+          at 0x7f333907a840>.'
         range: uri
         pattern: ^(?i:http|https)://[^\s]+$
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.BareAsset''>>.'
+        ifabsent: string(BareAsset)
+        equals_string: BareAsset
       variableMeasured:
         name: variableMeasured
         range: PropertyValue
+      wasAttributedTo:
+        name: wasAttributedTo
+        description: Associated participant(s) or subject(s).
+      wasGeneratedBy:
+        name: wasGeneratedBy
+        description: Describe the session, project or activity that generated this
+          asset.
+        title: Name of the session, project or activity.
+        notes:
+        - 'pydantic2linkml: Cannot express in a slot_usage entry a value for the `range`
+          constraint meta slot that differs from the base by a change that is not
+          an allowed monotonic refinement (base value: ''Activity''; target value:
+          ''Any'').'
+        any_of:
+        - range: Session
+        - range: Project
+        - range: Activity
   BaseType:
     name: BaseType
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the BaseType Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes''] .'
+    description: Base class for enumerated types
     is_a: DandiBaseModel
     slots:
     - identifier
@@ -1718,35 +1253,37 @@ classes:
     slot_usage:
       identifier:
         name: identifier
-        notes:
-        - 'pydantic2linkml: Warning: The translation is incomplete. The union core
-          schema contains a choice of type function-wrap. The choice type is yet to
-          be supported. (core schema: {''type'': ''union'', ''choices'': [{''type'':
-          ''function-wrap'', ''function'': {''type'': ''no-info'', ''function'': <function
-          _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x7f1640502020>},
-          ''schema'': {''type'': ''url'', ''allowed_schemes'': [''http'', ''https'']},
-          ''metadata'': {''pydantic_js_functions'': [<bound method _BaseUrl.__get_pydantic_json_schema__
-          of <class ''pydantic.networks.AnyHttpUrl''>>]}, ''serialization'': {''type'':
-          ''function-plain'', ''function'': <bound method _BaseUrl.serialize_url of
-          <class ''pydantic.networks.AnyHttpUrl''>>, ''info_arg'': True}}, {''type'':
-          ''str'', ''pattern'': ''^[a-zA-Z0-9-]+:[a-zA-Z0-9-/\\._]+$''}], ''mode'':
-          ''left_to_right'', ''metadata'': {}}).'
+        description: The identifier can be any url or a compact URI, preferably supported
+          by identifiers.org.
+        range: Any
         required: false
+        any_of:
+        - notes:
+          - 'pydantic2linkml: Unable to translate the logic contained in the wrap
+            validation function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
+            at 0x7f33390896c0>.'
+          range: uri
+          pattern: ^(?i:http|https)://[^\s]+$
+        - range: string
+          pattern: ^[a-zA-Z0-9-]+:[a-zA-Z0-9-/\._]+$
       name:
         name: name
+        description: The name of the item.
         notes:
-        - 'pydantic2linkml: LinkML does not have direct support for max length constraints.
-          The max length constraint of 150 is incorporated into the pattern of the
-          slot.'
+        - 'pydantic2linkml: Length constraint of min_length=None, max_length=150 expressed
+          as a pattern entry in the slot''s `all_of`.'
         required: false
-        pattern: ^(?=.{,150}$)
+        all_of:
+        - pattern: ^[\s\S]{,150}\Z
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.BaseType''>>.'
+        ifabsent: string(BaseType)
   BioSample:
     name: BioSample
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the BioSample Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Description of the sample that was studied
     is_a: DandiBaseModel
     slots:
     - anatomy
@@ -1765,12 +1302,21 @@ classes:
       sameAs:
         name: sameAs
         range: string
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.BioSample''>>.'
+        ifabsent: string(BioSample)
+        equals_string: BioSample
+      wasAttributedTo:
+        name: wasAttributedTo
+        description: Participant(s) or Subject(s) associated with this sample.
+      wasDerivedFrom:
+        name: wasDerivedFrom
+        description: Describes the hierarchy of sample derivation or aggregation.
   CommonModel:
     name: CommonModel
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the CommonModel Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes''] .'
     is_a: DandiBaseModel
     slots:
     - about
@@ -1790,56 +1336,91 @@ classes:
     - url
     - wasGeneratedBy
     slot_usage:
+      access:
+        name: access
+        notes:
+        - 'pydantic2linkml: Unable to express the default factory, <function CommonModel.<lambda>
+          at 0x7f333907aa20>, in LinkML.'
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <function AccessRequirements.open_or_embargoed at 0x7f33390ea200>.'
+      contributor:
+        name: contributor
+        description: 'Contributors to this item: persons or organizations.'
+        title: Contributors
+        notes:
+        - 'pydantic2linkml: Warning: The translation is incomplete. Tagged union types
+          are yet to be supported.'
+        required: false
+      description:
+        name: description
+        description: A description of the item.
+        required: false
+      license:
+        name: license
+        required: false
       name:
         name: name
+        description: The name of the item.
+        title: Title
         notes:
-        - 'pydantic2linkml: LinkML does not have direct support for max length constraints.
-          The max length constraint of 150 is incorporated into the pattern of the
-          slot.'
+        - 'pydantic2linkml: Length constraint of min_length=None, max_length=150 expressed
+          as a pattern entry in the slot''s `all_of`.'
         required: false
-        pattern: ^(?=.{,150}$)
+        all_of:
+        - pattern: ^[\s\S]{,150}\Z
       repository:
         name: repository
+        description: location of the item
         notes:
         - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
           function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-          at 0x7f1640500040>.'
+          at 0x7f33390ea2a0>.'
+        readonly: Read-only for clients; managed by server
         range: uri
         pattern: ^(?i:http|https)://[^\s]+$
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.CommonModel''>>.'
+        ifabsent: string(CommonModel)
       url:
         name: url
+        description: permalink to the item
         notes:
         - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
           function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-          at 0x7f16405000e0>.'
+          at 0x7f33390ea020>.'
+        readonly: Read-only for clients; managed by server
       wasGeneratedBy:
         name: wasGeneratedBy
         range: Activity
   ContactPoint:
     name: ContactPoint
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the ContactPoint Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
     is_a: DandiBaseModel
     slots:
     - email
     - url
     slot_usage:
+      email:
+        name: email
+        description: Email address of contact.
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.ContactPoint''>>.'
+        ifabsent: string(ContactPoint)
+        equals_string: ContactPoint
       url:
         name: url
+        description: A Web page to find information on how to contact.
         notes:
         - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
           function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-          at 0x7f164052d4e0>.'
+          at 0x7f3339089da0>.'
   Contributor:
     name: Contributor
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Contributor Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
     is_a: DandiBaseModel
     slots:
     - awardNumber
@@ -1852,143 +1433,261 @@ classes:
     slot_usage:
       identifier:
         name: identifier
+        description: Use a common identifier such as ORCID (orcid.org) for people
+          or ROR (ror.org) for institutions.
+        title: A common identifier
         range: string
         required: false
+      includeInCitation:
+        name: includeInCitation
+        description: A flag to indicate whether a contributor should be included when
+          generating a citation for the item.
+        ifabsent: 'True'
       name:
         name: name
         required: false
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Contributor''>>.'
+        ifabsent: string(Contributor)
+        any_of:
+        - equals_string: Contributor
+        - equals_string: Organization
+        - equals_string: Person
       url:
         name: url
         notes:
         - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
           function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-          at 0x7f164052cea0>.'
+          at 0x7f3339089e40>.'
   DandiBaseModel:
     name: DandiBaseModel
     slots:
     - id
     - schemaKey
+    slot_usage:
+      id:
+        name: id
+        description: Uniform resource identifier
+        required: false
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.DandiBaseModel''>>.'
+        ifabsent: string(DandiBaseModel)
   Dandiset:
     name: Dandiset
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the contributor
-      slot. The slot representation of the contributor field in the Dandiset Pydantic
-      model has changes in value in meta slots: [''notes'', ''required''] .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the name slot.
-      The slot representation of the name field in the Dandiset Pydantic model has
-      changes in value in meta slots: [''required''] .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the description
-      slot. The slot representation of the description field in the Dandiset Pydantic
-      model has changes in value in meta slots: [''required''] .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the id slot. The
-      slot representation of the id field in the Dandiset Pydantic model has changes
-      in value in meta slots: [''required''] .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the wasGeneratedBy
-      slot. The slot representation of the wasGeneratedBy field in the Dandiset Pydantic
-      model has changes in value in meta slots: [''range''] .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Dandiset Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the license slot.
-      The slot representation of the license field in the Dandiset Pydantic model
-      has changes in value in meta slots: [''required''] .'
+    description: A body of structured information describing a DANDI dataset.
     is_a: CommonModel
     slots:
     - assetsSummary
     - citation
     - dateCreated
     - dateModified
+    - datePublished
+    - doi
     - identifier
     - manifestLocation
+    - publishedBy
+    - releaseNotes
+    - sameAs
     - version
     slot_usage:
+      contributor:
+        name: contributor
+        description: People or Organizations that have contributed to this Dandiset.
+        title: Dandiset contributors
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method Dandiset.contributor_musthave_contact of <class
+          ''dandischema.models.Dandiset''>>.'
+        - 'pydantic2linkml: Warning: The translation is incomplete. Tagged union types
+          are yet to be supported.'
+        required: true
+        minimum_cardinality: 1
+      dateModified:
+        name: dateModified
+        title: Last modification date and time.
+        readonly: Read-only for clients; managed by server
+      description:
+        name: description
+        description: A description of the Dandiset
+        notes:
+        - 'pydantic2linkml: Length constraint of min_length=None, max_length=10000
+          expressed as a pattern entry in the slot''s `all_of`.'
+        required: true
+        all_of:
+        - pattern: ^[\s\S]{,10000}\Z
+      id:
+        name: id
+        required: true
+        pattern: ^([A-Z][-A-Z]*|[a-z][-a-z]*):\d{6}(/(draft|\d+\.\d+\.\d+))$
       identifier:
         name: identifier
+        description: A Dandiset identifier that can be resolved by identifiers.org.
+        title: Dandiset identifier
+        readonly: Read-only for clients; managed by server
         range: string
         required: true
         pattern: ^[A-Z][-A-Z]*:\d{6}$
+      license:
+        name: license
+        required: true
+        minimum_cardinality: 1
+      name:
+        name: name
+        description: A title associated with the Dandiset.
+        title: Dandiset title
+        required: true
+      publishedBy:
+        name: publishedBy
+        any_of:
+        - notes:
+          - 'pydantic2linkml: Unable to translate the logic contained in the wrap
+            validation function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
+            at 0x7f33390ea5c0>.'
+          range: uri
+          pattern: ^(?i:http|https)://[^\s]+$
+        - range: PublishActivity
+      sameAs:
+        name: sameAs
+        description: Known DANDI URLs of the Dandiset at other DANDI instances.
+        range: string
+        pattern: ^dandi://[A-Z][-A-Z]*/\d{6}(@(draft|\d+\.\d+\.\d+))?(/\S+)?$
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Dandiset''>>.'
+        ifabsent: string(Dandiset)
+        equals_string: Dandiset
+      url:
+        name: url
+        description: Permalink to the Dandiset.
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
+          function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
+          at 0x7f33390e96c0>.'
+      version:
+        name: version
+        readonly: Read-only for clients; managed by server
+      wasGeneratedBy:
+        name: wasGeneratedBy
+        description: Project(s) that generated this Dandiset.
+        title: Associated projects
+        notes:
+        - 'pydantic2linkml: Cannot express in a slot_usage entry a value for the `range`
+          constraint meta slot that differs from the base by a change that is not
+          an allowed monotonic refinement (base value: ''Activity''; target value:
+          ''Project'').'
   Disorder:
     name: Disorder
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Disorder Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Biolink, SNOMED, or other identifier for disorder studied
     is_a: BaseType
     slots:
     - dxdate
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Disorder''>>.'
+        ifabsent: string(Disorder)
+        equals_string: Disorder
   Equipment:
     name: Equipment
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Equipment Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
     is_a: DandiBaseModel
     slots:
     - description
     - identifier
     - name
     slot_usage:
+      description:
+        name: description
+        description: The description of the equipment.
+        required: false
       identifier:
         name: identifier
         range: string
         required: false
       name:
         name: name
+        description: A name for the equipment.
+        title: Title
         notes:
-        - 'pydantic2linkml: LinkML does not have direct support for max length constraints.
-          The max length constraint of 150 is incorporated into the pattern of the
-          slot.'
+        - 'pydantic2linkml: Length constraint of min_length=None, max_length=150 expressed
+          as a pattern entry in the slot''s `all_of`.'
         required: true
-        pattern: ^(?=.{,150}$)
+        all_of:
+        - pattern: ^[\s\S]{,150}\Z
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Equipment''>>.'
+        ifabsent: string(Equipment)
+        equals_string: Equipment
   EthicsApproval:
     name: EthicsApproval
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the EthicsApproval Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Information about ethics committee approval for project
     is_a: DandiBaseModel
     slots:
     - contactPoint
     - identifier
     slot_usage:
+      contactPoint:
+        name: contactPoint
+        description: Information about the ethics approval committee.
       identifier:
         name: identifier
+        description: Approved Protocol identifier, often a number or alphanumeric
+          string.
+        title: Approved protocol identifier
         range: string
         required: true
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.EthicsApproval''>>.'
+        ifabsent: string(EthicsApproval)
+        equals_string: EthicsApproval
   GenericType:
     name: GenericType
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the GenericType Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: An object to capture any type for about
     is_a: BaseType
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.GenericType''>>.'
+        ifabsent: string(GenericType)
+        equals_string: GenericType
   GenotypeInfo:
     name: GenotypeInfo
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the GenotypeInfo Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
     is_a: DandiBaseModel
     slots:
     - alleles
     - locus
     - wasGeneratedBy
     slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.GenotypeInfo''>>.'
+        ifabsent: string(GenotypeInfo)
+        equals_string: GenotypeInfo
       wasGeneratedBy:
         name: wasGeneratedBy
+        description: Information about session activity used to determine genotype.
         range: Session
   Locus:
     name: Locus
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Locus Pydantic model
-      has changes in value in meta slots: [''ifabsent'', ''notes'', ''range''] .'
     is_a: DandiBaseModel
     slots:
     - identifier
@@ -1996,47 +1695,70 @@ classes:
     slot_usage:
       identifier:
         name: identifier
-        notes:
-        - 'pydantic2linkml: Warning: The translation is incomplete. The union core
-          schema contains a choice of type str. The choice type is yet to be supported.
-          (core schema: {''type'': ''union'', ''choices'': [{''type'': ''str''}, {''type'':
-          ''list'', ''items_schema'': {''type'': ''str''}}]}).'
+        description: Identifier for genotyping locus.
+        range: Any
         required: true
+        any_of:
+        - range: string
+        - range: string
+          multivalued: true
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Locus''>>.'
+        ifabsent: string(Locus)
+        equals_string: Locus
   MeasurementTechniqueType:
     name: MeasurementTechniqueType
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the MeasurementTechniqueType
-      Pydantic model has changes in value in meta slots: [''ifabsent'', ''notes'',
-      ''range''] .'
+    description: Identifier for measurement technique used
     is_a: BaseType
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.MeasurementTechniqueType''>>.'
+        ifabsent: string(MeasurementTechniqueType)
+        equals_string: MeasurementTechniqueType
   Organization:
     name: Organization
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Organization Pydantic
-      model has changes in value in meta slots: [''any_of'', ''ifabsent'', ''notes'']
-      .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the includeInCitation
-      slot. The slot representation of the includeInCitation field in the Organization
-      Pydantic model has changes in value in meta slots: [''ifabsent''] .'
     is_a: Contributor
     slots:
     - contactPoint
     slot_usage:
       contactPoint:
         name: contactPoint
+        description: Contact for the organization
+        title: Organization contact information
         multivalued: true
       identifier:
         name: identifier
+        description: Use an ror.org identifier for institutions.
+        title: A ror.org identifier
         pattern: ^https://ror.org/[a-z0-9]+$
+      includeInCitation:
+        name: includeInCitation
+        description: A flag to indicate whether a contributor should be included when
+          generating a citation for the item
+        ifabsent: 'False'
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Cannot express in a slot_usage entry the absence of the
+          `any_of` meta slot, which is present in the base slot definition (base value:
+          [AnonymousSlotExpression({''equals_string'': ''Contributor''}), AnonymousSlotExpression({''equals_string'':
+          ''Organization''}), AnonymousSlotExpression({''equals_string'': ''Person''})]).'
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Organization''>>.'
+        ifabsent: string(Organization)
+        equals_string: Organization
   Participant:
     name: Participant
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Participant Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Description about the Participant or Subject studied. The Participant
+      or Subject can be any individual or synthesized Agent. The properties of the
+      Participant or Subject refers to information at the timepoint when the Participant
+      or Subject engaged in the production of data being described.
     is_a: DandiBaseModel
     slots:
     - age
@@ -2058,39 +1780,72 @@ classes:
         required: true
       sameAs:
         name: sameAs
+        description: An identifier to link participants or subjects across datasets.
         range: string
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Participant''>>.'
+        ifabsent: string(Participant)
+        equals_string: Participant
+      species:
+        name: species
+        description: An identifier indicating the taxonomic classification of the
+          participant or subject.
   Person:
     name: Person
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Person Pydantic
-      model has changes in value in meta slots: [''any_of'', ''ifabsent'', ''notes'']
-      .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the name slot.
-      The slot representation of the name field in the Person Pydantic model has changes
-      in value in meta slots: [''required''] .'
     is_a: Contributor
     slots:
     - affiliation
     slot_usage:
       identifier:
         name: identifier
+        description: An ORCID (orcid.org) identifier for an individual.
+        title: An ORCID identifier
         pattern: ^\d{4}-\d{4}-\d{4}-(\d{3}X|\d{4})$
+      name:
+        name: name
+        description: 'Use the format: familyname, given names ...'
+        title: 'Use Last, First. Example: Lovelace, Augusta Ada'
+        required: true
+        pattern: ^([\w\s\-\.']+),\s+([\w\s\-\.']+)$
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Cannot express in a slot_usage entry the absence of the
+          `any_of` meta slot, which is present in the base slot definition (base value:
+          [AnonymousSlotExpression({''equals_string'': ''Contributor''}), AnonymousSlotExpression({''equals_string'':
+          ''Organization''}), AnonymousSlotExpression({''equals_string'': ''Person''})]).'
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Person''>>.'
+        ifabsent: string(Person)
+        equals_string: Person
   Project:
     name: Project
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Project Pydantic
-      model has changes in value in meta slots: [''any_of'', ''ifabsent'', ''notes'']
-      .'
     is_a: Activity
+    slot_usage:
+      description:
+        name: description
+        description: A brief description of the project.
+      name:
+        name: name
+        description: The name of the project that generated this Dandiset or asset.
+        title: Name of project
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Cannot express in a slot_usage entry the absence of the
+          `any_of` meta slot, which is present in the base slot definition (base value:
+          [AnonymousSlotExpression({''equals_string'': ''Activity''}), AnonymousSlotExpression({''equals_string'':
+          ''Project''}), AnonymousSlotExpression({''equals_string'': ''Session''}),
+          AnonymousSlotExpression({''equals_string'': ''PublishActivity''})]).'
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Project''>>.'
+        ifabsent: string(Project)
+        equals_string: Project
   PropertyValue:
     name: PropertyValue
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the PropertyValue Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
     is_a: DandiBaseModel
     slots:
     - maxValue
@@ -2099,67 +1854,32 @@ classes:
     - unitText
     - value
     - valueReference
-  Publishable:
-    name: Publishable
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Publishable Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
-    is_a: DandiBaseModel
-    slots:
-    - datePublished
-    - publishedBy
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.PropertyValue''>>.'
+        ifabsent: string(PropertyValue)
+        equals_string: PropertyValue
   PublishActivity:
     name: PublishActivity
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the PublishActivity
-      Pydantic model has changes in value in meta slots: [''any_of'', ''ifabsent'',
-      ''notes''] .'
     is_a: Activity
-  PublishedAsset:
-    name: PublishedAsset
-    notes:
-    - 'pydantic2linkml: Warning: LinkML does not support multiple inheritance. Publishable
-      is not specified as a parent, through the `is_a` meta slot, but as a mixin.'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the PublishedAsset Pydantic
-      model has changes in value in meta slots: [''notes''] .'
-    is_a: Asset
-    mixins:
-    - Publishable
     slot_usage:
-      id:
-        name: id
-        pattern: ^dandiasset:[a-f0-9]{8}[-]*[a-f0-9]{4}[-]*[a-f0-9]{4}[-]*[a-f0-9]{4}[-]*[a-f0-9]{12}$
-  PublishedDandiset:
-    name: PublishedDandiset
-    notes:
-    - 'pydantic2linkml: Warning: LinkML does not support multiple inheritance. Publishable
-      is not specified as a parent, through the `is_a` meta slot, but as a mixin.'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the url slot.
-      The slot representation of the url field in the PublishedDandiset Pydantic model
-      has changes in value in meta slots: [''notes'', ''required''] .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the id slot. The
-      slot representation of the id field in the PublishedDandiset Pydantic model
-      has changes in value in meta slots: [''pattern''] .'
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the PublishedDandiset
-      Pydantic model has changes in value in meta slots: [''notes''] .'
-    is_a: Dandiset
-    mixins:
-    - Publishable
-    slots:
-    - doi
-    - releaseNotes
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Cannot express in a slot_usage entry the absence of the
+          `any_of` meta slot, which is present in the base slot definition (base value:
+          [AnonymousSlotExpression({''equals_string'': ''Activity''}), AnonymousSlotExpression({''equals_string'':
+          ''Project''}), AnonymousSlotExpression({''equals_string'': ''Session''}),
+          AnonymousSlotExpression({''equals_string'': ''PublishActivity''})]).'
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.PublishActivity''>>.'
+        ifabsent: string(PublishActivity)
+        equals_string: PublishActivity
   RelatedParticipant:
     name: RelatedParticipant
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the RelatedParticipant
-      Pydantic model has changes in value in meta slots: [''ifabsent'', ''notes'',
-      ''range''] .'
     is_a: DandiBaseModel
     slots:
     - identifier
@@ -2173,23 +1893,31 @@ classes:
         required: false
       name:
         name: name
+        title: Name of the participant or subject
         required: false
       relation:
         name: relation
+        description: 'Indicates how the current participant or subject is related
+          to the other participant or subject. This relation should satisfy: Participant/Subject
+          <relation> relatedParticipant/Subject.'
+        title: Participant or subject relation
         range: ParticipantRelationType
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.RelatedParticipant''>>.'
+        ifabsent: string(RelatedParticipant)
+        equals_string: RelatedParticipant
       url:
         name: url
+        title: URL of the related participant or subject
         notes:
         - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
           function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-          at 0x7f164051f9c0>.'
+          at 0x7f3339089c60>.'
   Resource:
     name: Resource
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Resource Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
     is_a: DandiBaseModel
     slots:
     - identifier
@@ -2205,50 +1933,82 @@ classes:
         required: false
       name:
         name: name
+        title: A title of the resource
         required: false
       relation:
         name: relation
+        description: 'Indicates how the resource is related to the dataset. This relation
+          should satisfy: dandiset <relation> resource.'
+        title: Resource relation
         range: RelationType
       repository:
         name: repository
+        description: Name of the repository in which the resource is housed.
+        title: Name of the repository
         range: string
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Resource''>>.'
+        ifabsent: string(Resource)
+        equals_string: Resource
       url:
         name: url
+        title: URL of the resource
         notes:
         - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
           function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-          at 0x7f16403949a0>.'
+          at 0x7f33390e98a0>.'
   SampleType:
     name: SampleType
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the SampleType Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: OBI based identifier for the sample type used
     is_a: BaseType
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.SampleType''>>.'
+        ifabsent: string(SampleType)
+        equals_string: SampleType
   Session:
     name: Session
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Session Pydantic
-      model has changes in value in meta slots: [''any_of'', ''ifabsent'', ''notes'']
-      .'
     is_a: Activity
+    slot_usage:
+      description:
+        name: description
+        description: A brief description of the session.
+      name:
+        name: name
+        description: The name of the logical session associated with the asset.
+        title: Name of session
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Cannot express in a slot_usage entry the absence of the
+          `any_of` meta slot, which is present in the base slot definition (base value:
+          [AnonymousSlotExpression({''equals_string'': ''Activity''}), AnonymousSlotExpression({''equals_string'':
+          ''Project''}), AnonymousSlotExpression({''equals_string'': ''Session''}),
+          AnonymousSlotExpression({''equals_string'': ''PublishActivity''})]).'
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Session''>>.'
+        ifabsent: string(Session)
+        equals_string: Session
   SexType:
     name: SexType
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the SexType Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Identifier for the sex of the sample
     is_a: BaseType
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.SexType''>>.'
+        ifabsent: string(SexType)
+        equals_string: SexType
   Software:
     name: Software
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the Software Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
     is_a: DandiBaseModel
     slots:
     - identifier
@@ -2258,39 +2018,61 @@ classes:
     slot_usage:
       identifier:
         name: identifier
+        description: RRID of the software from scicrunch.org.
+        title: Research resource identifier
         range: string
         required: false
         pattern: ^RRID:.*
       name:
         name: name
         required: true
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.Software''>>.'
+        ifabsent: string(Software)
+        equals_string: Software
       url:
         name: url
+        description: Web page for the software.
         notes:
         - 'pydantic2linkml: Unable to translate the logic contained in the wrap validation
           function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val
-          at 0x7f1640394b80>.'
+          at 0x7f33390e9a80>.'
   SpeciesType:
     name: SpeciesType
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the SpeciesType Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Identifier for species of the sample
     is_a: BaseType
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.SpeciesType''>>.'
+        ifabsent: string(SpeciesType)
+        equals_string: SpeciesType
   StandardsType:
     name: StandardsType
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the StandardsType Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Identifier for data standard used
     is_a: BaseType
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.StandardsType''>>.'
+        ifabsent: string(StandardsType)
+        equals_string: StandardsType
   StrainType:
     name: StrainType
-    notes:
-    - 'pydantic2linkml: Impossible to generate slot usage entry for the schemaKey
-      slot. The slot representation of the schemaKey field in the StrainType Pydantic
-      model has changes in value in meta slots: [''ifabsent'', ''notes'', ''range'']
-      .'
+    description: Identifier for the strain of the sample
     is_a: BaseType
+    slot_usage:
+      schemaKey:
+        name: schemaKey
+        notes:
+        - 'pydantic2linkml: Unable to translate the logic contained in the after validation
+          function, <bound method DandiBaseModel.ensure_schemakey of <class ''dandischema.models.StrainType''>>.'
+        ifabsent: string(StrainType)
+        equals_string: StrainType

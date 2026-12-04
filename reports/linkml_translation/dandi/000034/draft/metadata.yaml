@@ -11,11 +11,11 @@ assetsSummary:
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: multi electrode extracellular electrophysiology recording technique
+  - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  - name: spike sorting technique
+  - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
   numberOfBytes: 74351014076
   numberOfFiles: 6
@@ -26,14 +26,17 @@ assetsSummary:
     name: House mouse
     schemaKey: SpeciesType
   variableMeasured:
-  - ElectrodeGroup
   - Units
+  - ElectrodeGroup
   - ElectricalSeries
 citation: Buccino, Alessio; Hurwitz, Cole; Garcia, Samuel; Magland, Jeremy; Siegle,
-  Joshua; Hurwitz, Roger; Hennig, Matthias H. (2022) SpikeInterface, a unified framework
-  for spike sorting (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000034/draft
+  Joshua; Hurwitz, Roger; Hennig, Matthias H. (2026) SpikeInterface, a unified framework
+  for spike sorting (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000034/draft
 contributor:
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/05a28rw58
+    name: ETH Zurich
+    schemaKey: Affiliation
   awardNumber: "ETH Zurich Postdoctoral Fellowship 19\u20132 FEL-17"
   email: alessiop.buccino@gmail.com
   identifier: 0000-0003-3661-527X
@@ -41,36 +44,70 @@ contributor:
   name: Buccino, Alessio
   roleName:
   - dcite:ContactPerson
+  - dcite:Author
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/01nrxwf90
+    name: University of Edinburgh
+    schemaKey: Affiliation
   awardNumber: Thouron Award and by the Institute for Adaptive and Neural Computation,
     University of Edinburgh
   identifier: 0000-0002-2023-1653
   includeInCitation: true
   name: Hurwitz, Cole
-  roleName: []
+  roleName:
+  - dcite:Author
   schemaKey: Person
-- includeInCitation: true
+- affiliation:
+  - identifier: https://ror.org/00pdd0432
+    name: Centre de Recherche en Neurosciences de Lyon
+    schemaKey: Affiliation
+  identifier: 0000-0001-6389-9779
+  includeInCitation: true
   name: Garcia, Samuel
   schemaKey: Person
-- identifier: 0000-0002-5286-4375
+- affiliation:
+  - identifier: https://ror.org/00sekdz59
+    name: Flatiron Institute
+    schemaKey: Affiliation
+  identifier: 0000-0002-5286-4375
   includeInCitation: true
   name: Magland, Jeremy
   schemaKey: Person
-- identifier: 0000-0002-7736-4844
+- affiliation:
+  - identifier: https://ror.org/03cpe7c52
+    name: Allen Institute
+    schemaKey: Affiliation
+  identifier: 0000-0002-7736-4844
   includeInCitation: true
   name: Siegle, Joshua
   schemaKey: Person
 - includeInCitation: true
   name: Hurwitz, Roger
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/01nrxwf90
+    name: University of Edinburgh
+    schemaKey: Affiliation
   awardNumber: Wellcome Trust grant 214431/Z/18/Z
   identifier: 0000-0001-7270-5817
   includeInCitation: true
   name: Hennig, Matthias H.
-  roleName: []
+  roleName:
+  - dcite:Author
   schemaKey: Person
+- awardNumber: 214431/Z/18/Z
+  identifier: https://ror.org/029chgv08
+  name: Wellcome Trust
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 19-2 FEL-17
+  identifier: https://ror.org/05a28rw58
+  name: ETH Zurich
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2020-08-05T16:05:49.220000+00:00'
 description: 'SpikeInterface is a Python framework designed to make the analysis of
   extracellular electrophysiology data more accessible and standardized. The SpikeInterface
@@ -100,7 +137,7 @@ relatedResource:
   repository: eLife
   schemaKey: Resource
   url: https://doi.org/10.7554/eLife.61834
-repository: https://dandiarchive.org/
+repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.0
 studyTarget:

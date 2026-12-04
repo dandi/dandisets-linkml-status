@@ -1,9 +1,10 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Dard, Robin'', ''email'': ''robin.dard@inserm.fr'', ''roleName'':
-    [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/0'
+  message: '{''name'': ''Dard, Robin'', ''email'': ''dardrobin@gmail.com'', ''roleName'':
+    [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0009-0000-6221-0407'',
+    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
+    /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -14,8 +15,52 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Dard, Robin'', ''email'': ''robin.dard@inserm.fr'', ''roleName'':
-      [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
+    message: '{''name'': ''Dard, Robin'', ''email'': ''dardrobin@gmail.com'', ''roleName'':
+      [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0009-0000-6221-0407'',
+      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Picardo, Michel'', ''email'': ''michel.picardo@inserm.fr'',
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-1198-3930'', ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Picardo, Michel'', ''email'': ''michel.picardo@inserm.fr'',
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-1198-3930'', ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Cossart, Rosa'', ''email'': ''rosa.cossart@inserm.fr'', ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0003-2111-6638'', ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Cossart, Rosa'', ''email'': ''rosa.cossart@inserm.fr'',
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2111-6638'', ''includeInCitation'':
       True} is not of type ''string'''
     validator: type
     validator_value: string

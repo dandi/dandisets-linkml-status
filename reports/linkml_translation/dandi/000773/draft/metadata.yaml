@@ -1,4 +1,10 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0005387
+  name: olfactory glomerulus
+  schemaKey: Anatomy
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0aabc
+  name: olfaction
+  schemaKey: GenericType
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -27,21 +33,47 @@ assetsSummary:
   - OpticalChannel
   - TwoPhotonSeries
   - ImagingPlane
-citation: Hart, Taylor (2024) Age affects odor-evoked calcium responses in the ant
-  antennal lobe (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000773/draft
+citation: Hart, Taylor; Kronauer, Daniel J. C.; Frank, Dominic D. (2026) Age affects
+  odor-evoked calcium responses in the ant antennal lobe (Version draft) [Data set].
+  DANDI Archive. https://dandiarchive.org/dandiset/000773/draft
 contributor:
 - awardNumber: 5 R01 NS 123899-02
+  identifier: https://ror.org/01cwqze88
   name: National Institutes of Health (NIH)
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- email: harttdp@gmail.com
+- affiliation:
+  - identifier: https://ror.org/0420db125
+    name: Rockefeller University
+    schemaKey: Affiliation
+  email: harttdp@gmail.com
   identifier: 0000-0001-9692-8150
   includeInCitation: true
   name: Hart, Taylor
   roleName:
   - dcite:Author
   - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/0420db125
+    name: Rockefeller University
+    schemaKey: Affiliation
+  identifier: 0000-0002-4103-7729
+  includeInCitation: true
+  name: Kronauer, Daniel J. C.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/0420db125
+    name: Rockefeller University
+    schemaKey: Affiliation
+  identifier: 0000-0002-9790-4051
+  includeInCitation: true
+  name: Frank, Dominic D.
+  roleName:
+  - dcite:Author
   schemaKey: Person
 dateCreated: '2024-01-04T19:31:15.719296+00:00'
 description: "Calcium imaging experiments were performed on the clonal raider ant
@@ -64,14 +96,30 @@ description: "Calcium imaging experiments were performed on the clonal raider an
 ethicsApproval: []
 id: DANDI:000773/draft
 identifier: DANDI:000773
-keywords: []
+keywords:
+- antennal lobe
+- alarm pheromone
+- odor coding
+- aging
+- Ooceraea biroi
+- GCaMP6s
+- Orco
+- volumetric calcium imaging
+- nurse and forager
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000773/versions/draft/assets/
 name: Age affects odor-evoked calcium responses in the ant antennal lobe
 protocol: []
-relatedResource: []
+relatedResource:
+- identifier: doi:10.1016/j.cub.2024.05.031
+  name: Pheromone representation in the ant antennal lobe changes with age
+  relation: dcite:IsDescribedBy
+  repository: Current Biology
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1016/j.cub.2024.05.031
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4

@@ -1,4 +1,13 @@
-about: []
+about:
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_278
+  name: Striatum-like amygdalar nuclei
+  schemaKey: Anatomy
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0ab70
+  name: pavlovian conditioning
+  schemaKey: GenericType
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b689
+  name: fear
+  schemaKey: GenericType
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -7,16 +16,52 @@ acknowledgement: We thank Chris Leppla, Praneeth Namburi, and Kanha Batra for th
   Aharoni, Tristan Shuman, and Denise Cai for their assistance and contributions to
   UCLA Miniscope resources used in the project.
 assetsSummary:
-  numberOfBytes: 0
-  numberOfFiles: 0
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  - name: microscopy approach; cell population imaging
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: one-photon microscopy technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 1802067710841
+  numberOfFiles: 706
+  numberOfSubjects: 81
   schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - ElectricalSeries
+  - Units
+  - ElectrodeGroup
+  - ProcessingModule
+  - OpticalChannel
+  - PlaneSegmentation
+  - OnePhotonSeries
+  - ImagingPlane
 citation: Keyes, Laurel; Mills, Fergil; Lee, Christopher R.; Howe, James R. ; Li,
-  Hao; Shao, Shan; Keisler, Maria N; Lemieux, Mackenzie E.; Taschbach, Felix H.; Borio,
-  Matilde; Chen, Hannah S.; Patel, Reesha R.; Gross, Alexa L.; Delahanty, Jeremy;
-  Cazares, Christian; Maree, Liezl; Wichmann, Romy; Pereira, Talmo D; Benna, Marcus
-  K.; Root, Cory M.; Tye, Kay M. (2025) Data supporting "Amygdalostriatal transition
-  zone neurons encode sustained valence to direct conditioned behaviors" (Version
-  draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001203/draft
+  Hao; Shao, Shan; Keisler, Maria N; Taschbach, Felix H.; Lemieux, Mackenzie E.; Aloboudi,
+  Faith; Borio, Matilde; White, Jesse; Chen, Hannah S.; Bushra, Fabiha; Schneider,
+  Gates P.; Lemmon, Dani P. ; Lee, Kyung J; Gross, Alexa L.; Batra, Kanha; Patel,
+  Reesha R.; Asokan, Meenakshi; Delahanty, Jeremy; Cazares, Christian; Heyman, Christopher
+  R. ; Poll, Nicholas B.; Maree, Liezl; Wichmann, Romy; Pereira, Talmo D; Benna, Marcus
+  K.; Root, Cory M.; Tye, Kay M. (2026) Data supporting "Amygdalostriatal transition
+  zone neurons encode sustained cue responses to guide defensive behaviors" (Mills,
+  et al, 2026) (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001203/draft
 contributor:
 - affiliation:
   - identifier: https://ror.org/03xez1567
@@ -77,27 +122,70 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- identifier: 0000-0001-6015-8668
-  includeInCitation: true
-  name: Lemieux, Mackenzie E.
-  roleName:
-  - dcite:Author
-  schemaKey: Person
 - identifier: 0000-0001-5345-5787
   includeInCitation: true
   name: Taschbach, Felix H.
   roleName:
   - dcite:Author
   schemaKey: Person
+- identifier: 0000-0001-6015-8668
+  includeInCitation: true
+  name: Lemieux, Mackenzie E.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- identifier: 0009-0006-9332-7572
+  includeInCitation: true
+  name: Aloboudi, Faith
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
 - includeInCitation: true
   name: Borio, Matilde
   roleName:
   - dcite:Author
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0009-0008-4656-6946
+  includeInCitation: true
+  name: White, Jesse
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- identifier: 0000-0002-0765-2269
+  includeInCitation: true
   name: Chen, Hannah S.
   roleName:
   - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Bushra, Fabiha
+  schemaKey: Person
+- identifier: 0009-0005-6379-8325
+  includeInCitation: true
+  name: Schneider, Gates P.
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- includeInCitation: true
+  name: 'Lemmon, Dani P. '
+  roleName:
+  - dcite:ProjectMember
+  schemaKey: Person
+- includeInCitation: true
+  name: Lee, Kyung J
+  roleName:
+  - dcite:ProjectMember
+  schemaKey: Person
+- includeInCitation: true
+  name: Gross, Alexa L.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- identifier: 0000-0001-6401-4274
+  includeInCitation: true
+  name: Batra, Kanha
+  roleName:
+  - dcite:FormalAnalysis
   schemaKey: Person
 - identifier: 0000-0003-3913-6311
   includeInCitation: true
@@ -105,10 +193,11 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- includeInCitation: true
-  name: Gross, Alexa L.
+- identifier: 0000-0002-5560-0279
+  includeInCitation: true
+  name: Asokan, Meenakshi
   roleName:
-  - dcite:Author
+  - dcite:ProjectMember
   schemaKey: Person
 - identifier: 0000-0002-4200-3352
   includeInCitation: true
@@ -123,6 +212,18 @@ contributor:
   - dcite:Author
   schemaKey: Person
 - includeInCitation: true
+  name: 'Heyman, Christopher R. '
+  roleName:
+  - dcite:ProjectMember
+  schemaKey: Person
+- identifier: 0009-0005-8197-7343
+  includeInCitation: true
+  name: Poll, Nicholas B.
+  roleName:
+  - dcite:ProjectMember
+  schemaKey: Person
+- identifier: 0000-0002-9781-3627
+  includeInCitation: true
   name: Maree, Liezl
   roleName:
   - dcite:Author
@@ -149,7 +250,8 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0003-0193-8183
+  includeInCitation: true
   name: Root, Cory M.
   roleName:
   - dcite:Author
@@ -168,7 +270,8 @@ contributor:
   roleName:
   - dcite:ContactPerson
   schemaKey: Person
-- includeInCitation: false
+- identifier: https://ror.org/05nzwyq50
+  includeInCitation: false
   name: The JPB Foundation
   roleName:
   - dcite:Funder
@@ -185,7 +288,8 @@ contributor:
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- name: The New York Stem Cell Foundation
+- identifier: https://ror.org/03n2a3p06
+  name: The New York Stem Cell Foundation
   roleName:
   - dcite:Funder
   schemaKey: Organization
@@ -193,7 +297,8 @@ contributor:
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- name: McKnight Foundation
+- identifier: https://ror.org/003ghvj67
+  name: McKnight Foundation
   roleName:
   - dcite:Funder
   schemaKey: Organization
@@ -268,8 +373,22 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2024-10-02T19:59:38.484877+00:00'
-description: Data from ASt project
-ethicsApproval: []
+description: This dandiset includes electrophysiology data from Open Ephys and Neuropixels,
+  as well as calcium imaging recordings collected with Miniscopes in the Amygdalostrial
+  transition zone (ASt) in freely-moving mice during a Pavlovian discrimination task;
+  simultaneous behavioral recordings using a single camera (top-down view) and the
+  SLEAP-tracked pose estimation outputs are also included with each file. An additional
+  calcium imaging session collected during the Contextual Fear Conditioning task contains
+  Miniscope recordings, behavioral video, and SLEAP-tracked poses. Data was used in
+  the publication Mills, et al., Amygdalostriatal transition zone neurons encode sustained
+  cue responses to guide defensive behaviors, Neuron (2026), https://doi.org/10.1016/j.neuron.2026.08.012  Please
+  refer to Methods Section in that paper for additional experimental details. Animal
+  ages are approximated in all files.
+ethicsApproval:
+- contactPoint:
+    schemaKey: ContactPoint
+  identifier: SIACUC18-00060
+  schemaKey: EthicsApproval
 id: DANDI:001203/draft
 identifier: DANDI:001203
 keywords:
@@ -286,8 +405,8 @@ license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001203/versions/draft/assets/
-name: Data supporting "Amygdalostriatal transition zone neurons encode sustained valence
-  to direct conditioned behaviors"
+name: Data supporting "Amygdalostriatal transition zone neurons encode sustained cue
+  responses to guide defensive behaviors" (Mills, et al, 2026)
 relatedResource:
 - identifier: https://doi.org/10.1101/2022.10.28.514263
   name: Amygdalostriatal transition zone neurons encode sustained valence to direct
@@ -296,9 +415,19 @@ relatedResource:
   repository: bioRxiv
   resourceType: dcite:JournalArticle
   schemaKey: Resource
+- name: Amygdalostriatal transition zone neurons encode sustained cue response to
+    guide defensive behaviors
+  relation: dcite:IsPublishedIn
+  repository: Neuron
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1016/j.neuron.2026.08.012
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.8
+studyTarget:
+- This data set supports the amygalostriatal transition zone (ASt) as a missing piece
+  of the circuits mediating fear responses.
 url: https://dandiarchive.org/dandiset/001203/draft
 version: draft
 wasGeneratedBy: []

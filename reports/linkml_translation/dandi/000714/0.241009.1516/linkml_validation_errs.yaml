@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:baf6a61b-6e86-469e-813e-4b764050af61'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-10-09T15:16:35.490890+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-10-09T15:16:35.490890+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:0e913e46-911a-4dd0-a769-6ce98f919572'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:0e913e46-911a-4dd0-a769-6ce98f919572'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:baf6a61b-6e86-469e-813e-4b764050af61'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-10-09T15:16:35.490890+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-10-09T15:16:35.490890+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:0e913e46-911a-4dd0-a769-6ce98f919572'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:baf6a61b-6e86-469e-813e-4b764050af61'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2024-10-09T15:16:35.490890+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2024-10-09T15:16:35.490890+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:0e913e46-911a-4dd0-a769-6ce98f919572'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:0e913e46-911a-4dd0-a769-6ce98f919572'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:baf6a61b-6e86-469e-813e-4b764050af61'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2024-10-09T15:16:35.490890+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2024-10-09T15:16:35.490890+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:0e913e46-911a-4dd0-a769-6ce98f919572'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:0e913e46-911a-4dd0-a769-6ce98f919572'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''C. elegans whole-brain'', ''schemaKey'': ''Anatomy''} is
     not of type ''string'' in /about/0'
   severity: ERROR
@@ -46,7 +62,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Chaudhary, Shivesh'', ''email'': ''shiveshc@gmail.com'',
     ''roleName'': [''dcite:Author'', ''dcite:ContactPerson'', ''dcite:DataCollector'',
     ''dcite:Conceptualization'', ''dcite:FormalAnalysis'', ''dcite:Investigation'',
@@ -76,7 +92,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Sprague, Daniel'', ''email'': ''daniel.y.sprague@gmail.com'',
     ''roleName'': [], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
     True} is not of type ''string'' in /contributor/1'
@@ -98,7 +114,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Lee, Sol Ah'', ''roleName'': [''dcite:Investigation''], ''schemaKey'':
     ''Person'', ''affiliation'': [{''name'': ''School of Chemical & Biomolecular Engineering,
     Georgia Institute of Technology, Atlanta, United States'', ''schemaKey'': ''Affiliation''}],
@@ -123,7 +139,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Li, Yueyi'', ''roleName'': [''dcite:Investigation''], ''schemaKey'':
     ''Person'', ''affiliation'': [{''name'': ''School of Chemical & Biomolecular Engineering,
     Georgia Institute of Technology, Atlanta, United States'', ''schemaKey'': ''Affiliation''}],
@@ -147,7 +163,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Patel, Dhaval S'', ''roleName'': [''dcite:Methodology''],
     ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''School of Chemical &
     Biomolecular Engineering, Georgia Institute of Technology, Atlanta, United States'',
@@ -173,7 +189,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Lu, Hang'', ''roleName'': [''dcite:Conceptualization'', ''dcite:FormalAnalysis'',
     ''dcite:Investigation'', ''dcite:Methodology'', ''dcite:ProjectAdministration'',
     ''dcite:Visualization''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':

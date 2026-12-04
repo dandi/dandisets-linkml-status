@@ -1,11 +1,21 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0002264
+  name: olfactory bulb
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/CL_1001502
+  name: mitral cell
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/CL_1001503
+  name: olfactory bulb tufted cell
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/CL_0000626
+  name: olfactory granule cell
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
   approach:
-  - name: behavioral approach
-    schemaKey: ApproachType
   - name: microscopy approach; cell population imaging
     schemaKey: ApproachType
   dataStandard:
@@ -13,16 +23,15 @@ assetsSummary:
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: behavioral technique
-    schemaKey: MeasurementTechniqueType
-  - name: two-photon microscopy technique
+  - name: surgical technique
     schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  - name: surgical technique
+  - name: two-photon microscopy technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 352083757265
+  numberOfBytes: 352637872248
   numberOfFiles: 12
+  numberOfSamples: 1
   numberOfSubjects: 8
   schemaKey: AssetsSummary
   species:
@@ -30,75 +39,264 @@ assetsSummary:
     name: Mus musculus - House mouse
     schemaKey: SpeciesType
   variableMeasured:
-  - SpatialSeries
-  - ProcessingModule
-  - PlaneSegmentation
-  - OpticalChannel
   - TwoPhotonSeries
+  - OpticalChannel
+  - RoiResponseSeries
   - ImagingPlane
-citation: Pfaffinger, Paul; Hanson, Elizabeth; Pirhayatifard, Delaram; Reimer, Jacob;
-  Hu, Ming; Navlakha, Saket; Arenkiel, Benjamin (2025) Mesoscale Two-Photon Calcium
+  - PlaneSegmentation
+  - ProcessingModule
+citation: Moss, Elizabeth H.; Ling, Doris; Smith, Cameron L.; Deng, Feiyang; Kroeger,
+  Ryan; Pirhayati, Delaram; Navlakha, Saket; Pfaffinger, Paul; Patel, Ankit; Reimer,
+  Jacob; Raman, Baranidharan; Arenkiel, Benjamin R. (2026) Mesoscale Two-Photon Calcium
   Imaging of Population Level Odor Responses from the Mouse Olfactory Bulb (Version
   draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001170/draft
 contributor:
-- awardNumber: 1 UF1 NS 111692-01
-  name: National Institutes of Health (NIH)
-  roleName:
-  - dcite:Funder
-  schemaKey: Organization
-- includeInCitation: true
-  name: Pfaffinger, Paul
-  schemaKey: Person
-- email: mosse@ohsu.edu
+- affiliation:
+  - name: Baylor College of Medicine
+    schemaKey: Affiliation
   identifier: 0000-0002-5150-8926
   includeInCitation: true
-  name: Hanson, Elizabeth
+  name: Moss, Elizabeth H.
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:Methodology
+  - dcite:Investigation
+  - dcite:DataCollector
+  - dcite:FormalAnalysis
+  - dcite:DataCurator
+  - dcite:Visualization
+  - dcite:FundingAcquisition
   schemaKey: Person
-- email: dp43@rice.edu
+- affiliation:
+  - name: Washington University in St. Louis
+    schemaKey: Affiliation
   includeInCitation: true
-  name: Pirhayatifard, Delaram
+  name: Ling, Doris
+  roleName:
+  - dcite:Author
+  - dcite:Methodology
+  - dcite:FormalAnalysis
+  - dcite:Investigation
+  - dcite:DataCurator
+  - dcite:Visualization
   schemaKey: Person
-- email: reimer@bcm.edu
+- affiliation:
+  - name: Baylor College of Medicine
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Smith, Cameron L.
+  roleName:
+  - dcite:Author
+  - dcite:FormalAnalysis
+  - dcite:DataCurator
+  schemaKey: Person
+- affiliation:
+  - name: Washington University in St. Louis
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Deng, Feiyang
+  roleName:
+  - dcite:Author
+  - dcite:FormalAnalysis
+  - dcite:Visualization
+  schemaKey: Person
+- affiliation:
+  - name: Baylor College of Medicine
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Kroeger, Ryan
+  roleName:
+  - dcite:Author
+  - dcite:Investigation
+  - dcite:DataCollector
+  schemaKey: Person
+- affiliation:
+  - name: Rice University
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Pirhayati, Delaram
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:FormalAnalysis
+  schemaKey: Person
+- affiliation:
+  - name: Cold Spring Harbor Laboratory
+    schemaKey: Affiliation
+  identifier: 0000-0002-5505-9718
+  includeInCitation: true
+  name: Navlakha, Saket
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  schemaKey: Person
+- affiliation:
+  - name: Baylor College of Medicine
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Pfaffinger, Paul
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:FormalAnalysis
+  - dcite:FundingAcquisition
+  schemaKey: Person
+- affiliation:
+  - name: Rice University
+    schemaKey: Affiliation
+  - name: Baylor College of Medicine
+    schemaKey: Affiliation
+  identifier: 0000-0001-9678-496X
+  includeInCitation: true
+  name: Patel, Ankit
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:FormalAnalysis
+  schemaKey: Person
+- affiliation:
+  - name: Baylor College of Medicine
+    schemaKey: Affiliation
+  email: reimer@bcm.edu
   identifier: 0000-0003-4364-8846
   includeInCitation: true
   name: Reimer, Jacob
   roleName:
+  - dcite:Author
   - dcite:ContactPerson
+  - dcite:Conceptualization
+  - dcite:Methodology
+  - dcite:DataCurator
+  - dcite:Supervision
+  - dcite:FundingAcquisition
   schemaKey: Person
-  url: https://www.bcm.edu/research/labs/jacob-reimer
-- email: ming.hu@bcm.edu
+- affiliation:
+  - name: Washington University in St. Louis
+    schemaKey: Affiliation
   includeInCitation: true
-  name: Hu, Ming
+  name: Raman, Baranidharan
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:Methodology
+  - dcite:FormalAnalysis
+  - dcite:DataCurator
+  - dcite:Supervision
+  - dcite:ProjectAdministration
+  - dcite:FundingAcquisition
   schemaKey: Person
-- email: ankitp@bcm.edu
-  identifier: 0000-0001-9678-496X
-  includeInCitation: false
-  name: 'Patel, Ankit '
-  schemaKey: Person
-  url: https://ankitlab.co/
-- email: navlakha@cshl.edu
-  identifier: 0000-0002-5505-9718
-  includeInCitation: true
-  name: Navlakha, Saket
-  schemaKey: Person
-  url: https://facultyprofiles.cshl.edu/saket.navlakha
-- email: arenkiel@bcm.edu
+- affiliation:
+  - name: Baylor College of Medicine
+    schemaKey: Affiliation
   identifier: 0000-0001-9047-2420
   includeInCitation: true
-  name: Arenkiel, Benjamin
+  name: Arenkiel, Benjamin R.
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:Methodology
+  - dcite:Supervision
+  - dcite:FundingAcquisition
   schemaKey: Person
+- affiliation:
+  - name: CatalystNeuro
+    schemaKey: Affiliation
+  includeInCitation: false
+  name: Trapani, Alessandra
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+- awardNumber: UF1NS111692
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R00DC019505
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01NS078294
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01DK109934
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: '1724218'
+  identifier: https://ror.org/021nxhr62
+  includeInCitation: false
+  name: National Science Foundation (NSF)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: '2021795'
+  identifier: https://ror.org/021nxhr62
+  includeInCitation: false
+  name: National Science Foundation (NSF)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: N00014-19-12049
+  identifier: https://ror.org/00rk2pe57
+  includeInCitation: false
+  name: Office of Naval Research (ONR)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: N00014-21-1-2343
+  identifier: https://ror.org/00rk2pe57
+  includeInCitation: false
+  name: Office of Naval Research (ONR)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: PR180451-PRMP
+  identifier: https://ror.org/0447fe631
+  includeInCitation: false
+  name: U.S. Department of Defense (DoD)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- includeInCitation: false
+  name: McNair Medical Institute
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2024-08-08T08:21:13.128356+00:00'
-datePublished: '2025-11-11T15:32:07.045664+00:00'
-description: This study explores odor-evoked activity representation in the olfactory
-  bulb (OB) and how odor responses enable odor discrimination. Contrary to some previously
-  cited theories that suggest a sparse representation, we hypothesize a more dense
-  representation during odor presentation. A key question is how odors are reliably
-  encoded in OB activity patterns, and how these patterns contribute to early odor
-  processing. To address this problem, we recorded population level odor responses
-  from the mouse OB with mesoscale two photon calcium imaging and applied machine
-  learning techniques to suggest a model in which sparse coding is largely sufficient
-  for olfaction, but redundant information may make odor coding more robust across
-  different variables.
+description: 'Two-photon mesoscope recordings of olfactory bulb glomeruli in awake,
+  head-fixed Thy1-GCaMP6f mice presented with odors from an olfactometer. Three tiled
+  fields of view cover the dorsal surface of both olfactory bulbs. Each NWB file is
+  one session and holds the raw imaging of each field, the glomerular ROIs drawn by
+  hand with their fluorescence traces and summary images, the odor presentations and
+  valve openings with HED annotations, the running wheel and the subject metadata.
+  The odorants, the species and the imaged brain region are linked to external databases.
+
+
+  The 12 sessions follow one of two protocols. In the seven block-protocol sessions
+  (sub-134 ses-22, sub-141 ses-1, ses-5 and ses-8, sub-148 ses-2 and ses-3, sub-149
+  ses-1), methyl salicylate, acetophenone, allyl sulfide and eugenol were each presented
+  10 times for 5 s in a block of their own, followed by blocks of sequential pairs.
+  These sessions are analysed in Moss et al. (2026), iScience; six of them also hold
+  the dF/F deposited with that paper''s code, and the three of mouse 141 its photoionization
+  detector signal. In the five random-order sessions (sub-124 ses-3, sub-125 ses-1,
+  sub-126 ses-1, sub-134 ses-6, sub-1716 ses-1), eleven odorants and mineral oil were
+  presented for 1 s every 20 s in pseudorandom order, the protocol of Pirhayati, Smith
+  et al. (2024), Journal of Neuroscience. Four of them are analysed in Figure 6I of
+  Moss et al. (2026). The session description of each file says which protocol it
+  follows and where it is analysed.'
 ethicsApproval: []
 id: DANDI:001170/draft
 identifier: DANDI:001170
@@ -106,6 +304,11 @@ keywords:
 - odor-evoked activity
 - olfactory bulb
 - two photon calcium imaging
+- olfactory system
+- neural dynamics
+- biological neural network
+- sparse coding
+- odor discrimination
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
@@ -113,19 +316,28 @@ manifestLocation:
 name: Mesoscale Two-Photon Calcium Imaging of Population Level Odor Responses from
   the Mouse Olfactory Bulb
 protocol: []
-publishedBy:
-  endDate: '2025-11-11T15:32:07.045664+00:00'
-  id: urn:uuid:443d54ee-c86a-42c4-b805-86c15e74d2a7
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-11-11T15:32:07.045664+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:594e1422-8c8d-4703-b65b-da297ce74457
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
 relatedResource:
+- identifier: https://doi.org/10.1016/j.isci.2026.115373
+  name: Conserved post-odor dynamics in the olfactory systems of mice and locusts
+  relation: dcite:IsDescribedBy
+  repository: iScience
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1016/j.isci.2026.115373
+- identifier: https://doi.org/10.1523/JNEUROSCI.0116-24.2024
+  name: Dense and persistent odor representations in the olfactory bulb of awake mice
+  relation: dcite:IsDescribedBy
+  repository: Journal of Neuroscience
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1523/JNEUROSCI.0116-24.2024
+- identifier: https://doi.org/10.6084/m9.figshare.31435543
+  name: Code and data of Moss et al. (2026)
+  relation: dcite:IsSupplementedBy
+  repository: Figshare
+  resourceType: dcite:Dataset
+  schemaKey: Resource
+  url: https://doi.org/10.6084/m9.figshare.31435543
 - identifier: https://doi.org/10.1101/2023.04.24.538157
   name: Conserved neural dynamics and computations across species in olfaction
   relation: dcite:IsDescribedBy
@@ -133,11 +345,6 @@ relatedResource:
   resourceType: dcite:Preprint
   schemaKey: Resource
   url: https://doi.org/10.1101/2023.04.24.538157
-- name: Dense Odor Coding in the Mouse Olfactory Bulb
-  relation: dcite:IsDescribedBy
-  resourceType: dcite:ConferencePaper
-  schemaKey: Resource
-  url: https://icml-compbio.github.io/2023/papers/WCBICML2023_paper122.pdf
 - identifier: https://github.com/catalystneuro/reimer-arenkiel-lab-to-nwb
   name: reimer-arenkiel-lab-to-nwb
   relation: dcite:IsCompiledBy
@@ -145,6 +352,11 @@ relatedResource:
   resourceType: dcite:Software
   schemaKey: Resource
   url: https://github.com/catalystneuro/reimer-arenkiel-lab-to-nwb
+- name: Example notebook for Dandiset 001170
+  relation: dcite:IsSupplementedBy
+  resourceType: dcite:ComputationalNotebook
+  schemaKey: Resource
+  url: https://dandi.github.io/example-notebooks/#dandiset-001170
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.8

@@ -2,7 +2,13 @@
   "id": "DANDI:001347/draft",
   "url": "https://dandiarchive.org/dandiset/001347/draft",
   "name": "Brain-wide human electrophysiology during aversive stimuli and ketamine",
-  "about": [],
+  "about": [
+    {
+      "name": "emotion",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a17f"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,8 +19,15 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Liu, Tony X; Kauvar, Isaac; Richman, Ethan (2025) Brain-wide human electrophysiology during aversive stimuli and ketamine (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001347/draft",
-  "keywords": [],
+  "citation": "Liu, Tony X; Kauvar, Isaac; Richman, Ethan (2026) Brain-wide human electrophysiology during aversive stimuli and ketamine (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001347/draft",
+  "keywords": [
+    "ketamine",
+    "aversive stimuli",
+    "intracranial EEG",
+    "air puff",
+    "emotional response",
+    "cross-species comparison"
+  ],
   "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:001347",
@@ -26,57 +39,66 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/01cwqze88",
       "awardNumber": "1 P50 DA 042012-01A1"
     },
     {
       "name": "Liu, Tony X",
       "email": "txliu@stanford.edu",
       "roleName": [
-        "dcite:ContactPerson"
+        "dcite:ContactPerson",
+        "dcite:Author"
       ],
       "schemaKey": "Person",
       "identifier": "0000-0001-9334-8492",
+      "affiliation": [
+        {
+          "name": "Stanford University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/00f54p054"
+        }
+      ],
       "includeInCitation": true
     },
     {
       "name": "Kauvar, Isaac",
       "email": "ikauvar@stanford.edu",
       "roleName": [
-        "dcite:ContactPerson"
+        "dcite:ContactPerson",
+        "dcite:Author"
       ],
       "schemaKey": "Person",
       "identifier": "0000-0002-1336-0721",
+      "affiliation": [
+        {
+          "name": "Stanford University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/00f54p054"
+        }
+      ],
       "includeInCitation": true
     },
     {
       "name": "Richman, Ethan",
       "email": "erichamc@gmail.com",
       "roleName": [
-        "dcite:ContactPerson"
+        "dcite:ContactPerson",
+        "dcite:Author"
       ],
       "schemaKey": "Person",
       "identifier": "0000-0001-8471-266X",
+      "affiliation": [
+        {
+          "name": "Stanford University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/00f54p054"
+        }
+      ],
       "includeInCitation": true
     }
   ],
   "dateCreated": "2025-02-23T22:42:03.000744+00:00",
   "description": "Brain-wide human electrophysiology associated with Kauvar*, Richman*, Liu* et al Science (2025). \n\nRegarding data folders, subjects with prefix \"SD\" indicate iEEG human participants, \"h\" indicate non-iEEG eyepuff human participants, and \"m\" indicate mice. Notably, \"H\" and \"mouse\" folders include cross-participant aggregated data. ",
-  "publishedBy": {
-    "id": "urn:uuid:0ac6051c-9aaa-4228-9292-848349f424d7",
-    "name": "DANDI publish",
-    "endDate": "2025-05-28T07:02:16.149392+00:00",
-    "schemaKey": "PublishActivity",
-    "startDate": "2025-05-28T07:02:16.149392+00:00",
-    "wasAssociatedWith": [
-      {
-        "id": "urn:uuid:afe011c5-7831-45e6-9727-1367027ab954",
-        "name": "DANDI API",
-        "version": "0.1.0",
-        "schemaKey": "Software",
-        "identifier": "RRID:SCR_017571"
-      }
-    ]
-  },
   "studyTarget": [],
   "assetsSummary": {
     "species": [
@@ -142,11 +164,20 @@
       }
     ]
   },
-  "datePublished": "2025-05-28T07:02:16.149392+00:00",
   "schemaVersion": "0.6.9",
   "ethicsApproval": [],
   "wasGeneratedBy": [],
-  "relatedResource": [],
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1126/science.adt3971",
+      "name": "Conserved brain-wide emergence of emotional response from sensory experience in humans and mice",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "doi:10.1126/science.adt3971",
+      "repository": "Science",
+      "resourceType": "dcite:JournalArticle"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/001347/versions/draft/assets/"
   ]

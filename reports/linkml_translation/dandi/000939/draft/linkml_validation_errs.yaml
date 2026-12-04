@@ -1,24 +1,53 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
+  message: '{''name'': ''postsubiculum'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0035971''} is not of type ''string'' in
+    /about/0'
   severity: ERROR
   source:
-    absolute_path: []
+    absolute_path:
+    - about
+    - 0
     absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''postsubiculum'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0035971''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''presubiculum'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0001953''} is not of type ''string'' in
+    /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''presubiculum'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0001953''} is not of type ''string'''
+    validator: type
+    validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Duszkiewicz, Adrian'', ''email'': ''a.j.duszkiewicz@gmail.com'',
-    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
-    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'',
+    ''identifier'': ''0000-0001-5381-4663'', ''affiliation'': [{''name'': ''McGill
+    University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01pxwe438''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -30,8 +59,10 @@
     - items
     - type
     message: '{''name'': ''Duszkiewicz, Adrian'', ''email'': ''a.j.duszkiewicz@gmail.com'',
-      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0000-0001-5381-4663'', ''affiliation'': [{''name'': ''McGill
+      University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01pxwe438''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -39,8 +70,10 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Skromne Carrasco, Sofia'', ''email'': ''sofia.skromnecarrasco@mail.mcgill.ca'',
-    ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string''
-    in /contributor/1'
+    ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0009-0007-2288-7203'',
+    ''affiliation'': [{''name'': ''McGill University'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/01pxwe438''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -52,7 +85,10 @@
     - items
     - type
     message: '{''name'': ''Skromne Carrasco, Sofia'', ''email'': ''sofia.skromnecarrasco@mail.mcgill.ca'',
-      ''schemaKey'': ''Person'', ''includeInCitation'': True} is not of type ''string'''
+      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0009-0007-2288-7203'', ''affiliation'': [{''name'': ''McGill University'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01pxwe438''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -60,8 +96,10 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Peyrache, Adrien'', ''email'': ''adrien.peyrache@mcgill.ca'',
-    ''roleName'': [], ''schemaKey'': ''Person'', ''includeInCitation'': True} is not
-    of type ''string'' in /contributor/2'
+    ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9708-309X'',
+    ''affiliation'': [{''name'': ''McGill University'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/01pxwe438''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -73,8 +111,10 @@
     - items
     - type
     message: '{''name'': ''Peyrache, Adrien'', ''email'': ''adrien.peyrache@mcgill.ca'',
-      ''roleName'': [], ''schemaKey'': ''Person'', ''includeInCitation'': True} is
-      not of type ''string'''
+      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-9708-309X'', ''affiliation'': [{''name'': ''McGill University'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01pxwe438''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -82,8 +122,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Wellcome Trust'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
-    ''Organization'', ''identifier'': ''https://ror.org/029chgv08'', ''includeInCitation'':
-    False} is not of type ''string'' in /contributor/3'
+    ''Organization'', ''identifier'': ''https://ror.org/029chgv08'', ''awardNumber'':
+    ''206491/Z/17/Z'', ''includeInCitation'': False} is not of type ''string'' in
+    /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -95,8 +136,8 @@
     - items
     - type
     message: '{''name'': ''Wellcome Trust'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
-      ''Organization'', ''identifier'': ''https://ror.org/029chgv08'', ''includeInCitation'':
-      False} is not of type ''string'''
+      ''Organization'', ''identifier'': ''https://ror.org/029chgv08'', ''awardNumber'':
+      ''206491/Z/17/Z'', ''includeInCitation'': False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

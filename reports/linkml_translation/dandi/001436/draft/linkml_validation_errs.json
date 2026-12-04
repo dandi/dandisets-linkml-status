@@ -2,29 +2,58 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected) in /",
+    "message": "{'name': 'splenium of the corpus callosum', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0015708'} is not of type 'string' in /about/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected)",
-      "absolute_path": [],
-      "absolute_schema_path": [
-        "additionalProperties"
+      "message": "{'name': 'splenium of the corpus callosum', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0015708'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        0
       ],
-      "validator": "additionalProperties",
-      "validator_value": false
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
     }
   },
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Jelescu, Ileana', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:DataCollector', 'dcite:Investigation', 'dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0002-3664-0195', 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "message": "{'name': 'Demyelination', 'schemaKey': 'Disorder', 'identifier': 'http://purl.obolibrary.org/obo/NCIT_C117277'} is not of type 'string' in /about/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Jelescu, Ileana', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:DataCollector', 'dcite:Investigation', 'dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0002-3664-0195', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Demyelination', 'schemaKey': 'Disorder', 'identifier': 'http://purl.obolibrary.org/obo/NCIT_C117277'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Jelescu, Ileana', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:DataCollector', 'dcite:Investigation', 'dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0002-3664-0195', 'affiliation': [{'name': 'New York University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0190ak572'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Jelescu, Ileana', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:DataCollector', 'dcite:Investigation', 'dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0002-3664-0195', 'affiliation': [{'name': 'New York University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0190ak572'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         0
@@ -42,12 +71,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Fieremans, Els', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:FundingAcquisition', 'dcite:Methodology', 'dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0002-1384-8591', 'includeInCitation': True} is not of type 'string' in /contributor/1",
+    "message": "{'name': 'Fieremans, Els', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:FundingAcquisition', 'dcite:Methodology', 'dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0002-1384-8591', 'affiliation': [{'name': 'New York University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0190ak572'}], 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Fieremans, Els', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:FundingAcquisition', 'dcite:Methodology', 'dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0002-1384-8591', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Fieremans, Els', 'roleName': ['dcite:Author', 'dcite:DataCollector', 'dcite:FundingAcquisition', 'dcite:Methodology', 'dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0000-0002-1384-8591', 'affiliation': [{'name': 'New York University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/0190ak572'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         1
@@ -88,12 +117,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Foias, Alexandru', 'roleName': ['dcite:DataCurator', 'dcite:DataManager', 'dcite:Maintainer'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/3",
+    "message": "{'name': 'Foias, Alexandru', 'roleName': ['dcite:DataCurator', 'dcite:DataManager', 'dcite:Maintainer'], 'schemaKey': 'Person', 'identifier': '0000-0001-5160-1402', 'includeInCitation': True} is not of type 'string' in /contributor/3",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Foias, Alexandru', 'roleName': ['dcite:DataCurator', 'dcite:DataManager', 'dcite:Maintainer'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Foias, Alexandru', 'roleName': ['dcite:DataCurator', 'dcite:DataManager', 'dcite:Maintainer'], 'schemaKey': 'Person', 'identifier': '0000-0001-5160-1402', 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         3
@@ -157,15 +186,61 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Cohen-Adad, Julien', 'email': 'jcohen@polymtl.ca', 'roleName': ['dcite:Author', 'dcite:DataCurator', 'dcite:DataManager', 'dcite:Maintainer', 'dcite:Supervision', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-3662-9532', 'includeInCitation': True} is not of type 'string' in /contributor/6",
+    "message": "{'name': 'Cohen-Adad, Julien', 'email': 'jcohen@polymtl.ca', 'roleName': ['dcite:Author', 'dcite:DataCurator', 'dcite:DataManager', 'dcite:Maintainer', 'dcite:Supervision', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-3662-9532', 'affiliation': [{'name': 'Polytechnique Montr\u00e9al', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05f8d4e86'}], 'includeInCitation': True} is not of type 'string' in /contributor/6",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Cohen-Adad, Julien', 'email': 'jcohen@polymtl.ca', 'roleName': ['dcite:Author', 'dcite:DataCurator', 'dcite:DataManager', 'dcite:Maintainer', 'dcite:Supervision', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-3662-9532', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Cohen-Adad, Julien', 'email': 'jcohen@polymtl.ca', 'roleName': ['dcite:Author', 'dcite:DataCurator', 'dcite:DataManager', 'dcite:Maintainer', 'dcite:Supervision', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-3662-9532', 'affiliation': [{'name': 'Polytechnique Montr\u00e9al', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05f8d4e86'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         6
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'National Institute of Neurological Disorders and Stroke', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01s5ya894', 'awardNumber': 'R01 NS088040'} is not of type 'string' in /contributor/7",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'National Institute of Neurological Disorders and Stroke', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01s5ya894', 'awardNumber': 'R01 NS088040'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        7
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Canadian Institutes of Health Research', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01gavpb45', 'awardNumber': 'FDN-143263'} is not of type 'string' in /contributor/8",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Canadian Institutes of Health Research', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01gavpb45', 'awardNumber': 'FDN-143263'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        8
       ],
       "absolute_schema_path": [
         "properties",

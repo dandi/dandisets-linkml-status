@@ -67,5 +67,26 @@
       "validator": "type",
       "validator_value": "string"
     }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "[] should be non-empty in /license",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "[] should be non-empty",
+      "absolute_path": [
+        "license"
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "license",
+        "minItems"
+      ],
+      "validator": "minItems",
+      "validator_value": 1
+    }
   }
 ]

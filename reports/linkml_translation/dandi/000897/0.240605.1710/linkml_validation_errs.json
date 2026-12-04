@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:d58da278-5701-4b19-9d3f-be95245f2d27', 'name': 'DANDI publish', 'endDate': '2024-06-05T17:10:33.732071+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-06-05T17:10:33.732071+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:e91af7af-cbfc-40ae-8555-256dee6780de', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:e91af7af-cbfc-40ae-8555-256dee6780de', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:d58da278-5701-4b19-9d3f-be95245f2d27', 'name': 'DANDI publish', 'endDate': '2024-06-05T17:10:33.732071+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-06-05T17:10:33.732071+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:e91af7af-cbfc-40ae-8555-256dee6780de', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:e91af7af-cbfc-40ae-8555-256dee6780de', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:d58da278-5701-4b19-9d3f-be95245f2d27', 'name': 'DANDI publish', 'endDate': '2024-06-05T17:10:33.732071+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-06-05T17:10:33.732071+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:e91af7af-cbfc-40ae-8555-256dee6780de', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:d58da278-5701-4b19-9d3f-be95245f2d27', 'name': 'DANDI publish', 'endDate': '2024-06-05T17:10:33.732071+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-06-05T17:10:33.732071+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:e91af7af-cbfc-40ae-8555-256dee6780de', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:e91af7af-cbfc-40ae-8555-256dee6780de', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Neupane, Sujaya', 'email': 'sujayanyaupane@gmail.com', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-0052-3122', 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Neupane, Sujaya', 'email': 'sujayanyaupane@gmail.com', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-0052-3122', 'includeInCitation': True} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Fiete, Ila', 'email': 'fiete@mit.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-4738-2539', 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Fiete, Ila', 'email': 'fiete@mit.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-4738-2539', 'includeInCitation': True} is not of type 'string'",
@@ -71,7 +82,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Jazayeri, Mehrdad', 'email': 'mjaz@mit.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-9764-6961', 'includeInCitation': True} is not of type 'string' in /contributor/2",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Jazayeri, Mehrdad', 'email': 'mjaz@mit.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-9764-6961', 'includeInCitation': True} is not of type 'string'",
@@ -94,7 +105,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05xj56w78', 'awardNumber': 'NIMH-MH129046', 'includeInCitation': False} is not of type 'string' in /contributor/3",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05xj56w78', 'awardNumber': 'NIMH-MH129046', 'includeInCitation': False} is not of type 'string'",
@@ -117,7 +128,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Natural Science and Engineering Council of Canada', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01h531d29', 'awardNumber': 'NSERC PDF-516867-2018', 'includeInCitation': False} is not of type 'string' in /contributor/4",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Natural Science and Engineering Council of Canada', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01h531d29', 'awardNumber': 'NSERC PDF-516867-2018', 'includeInCitation': False} is not of type 'string'",

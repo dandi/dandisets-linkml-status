@@ -21,16 +21,16 @@ assetsSummary:
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: multi electrode extracellular electrophysiology recording technique
-    schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  - name: signal filtering technique
+  - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 12320920243380
-  numberOfFiles: 345
+  - name: signal filtering technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 11672684229729
+  numberOfFiles: 304
   numberOfSubjects: 25
   schemaKey: AssetsSummary
   species:
@@ -38,12 +38,12 @@ assetsSummary:
     name: Rattus norvegicus - Norway rat
     schemaKey: SpeciesType
   variableMeasured:
-  - ElectricalSeries
-  - ProcessingModule
   - LFP
   - ElectrodeGroup
+  - ProcessingModule
+  - ElectricalSeries
 citation: "Tingley, David; McClain, Kathryn; Kaya, Ekin; Carpenter, Jordan; Buzs\xE1ki,
-  Gy\xF6rgy (2025) A metabolic function of the hippocampal sharp wave-ripple (Version
+  Gy\xF6rgy (2026) A metabolic function of the hippocampal sharp wave-ripple (Version
   draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000233/draft"
 contributor:
 - affiliation:
@@ -115,13 +115,17 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
   url: https://www.nih.gov/
-- identifier: 0000-0002-0829-4790
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0002-0829-4790
+  includeInCitation: false
   name: Baker, Cody
   roleName:
   - dcite:DataCurator
   schemaKey: Person
 dateCreated: '2022-04-15T01:15:44.204424+00:00'
-datePublished: '2025-06-24T04:14:01.538758+00:00'
 description: The hippocampus has previously been implicated in both cognitive and
   endocrine functions. We simultaneously measured electrophysiological activity from
   the hippocampus and interstitial glucose concentrations in the body of freely behaving
@@ -148,18 +152,6 @@ license:
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000233/versions/draft/assets/
 name: A metabolic function of the hippocampal sharp wave-ripple
-publishedBy:
-  endDate: '2025-06-24T04:14:01.538758+00:00'
-  id: urn:uuid:535f899b-547d-4c78-87db-dda725215e43
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-06-24T04:14:01.538758+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:afab4f13-d5b5-4597-8e3b-9bd2e68c37d1
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
 relatedResource:
 - identifier: https://doi.org/10.1038/s41586-021-03811-w
   name: A metabolic function of the hippocampal sharp wave-ripple

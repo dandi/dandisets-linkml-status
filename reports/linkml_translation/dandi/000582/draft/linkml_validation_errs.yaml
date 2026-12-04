@@ -240,6 +240,30 @@
     validator: type
     validator_value: string
   type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Weigl, Szonja'', ''roleName'': [''dcite:DataCurator''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'': False}
+    is not of type ''string'' in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Weigl, Szonja'', ''roleName'': [''dcite:DataCurator''],
+      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'':
+      False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
 - context:
   - '{''url'': ''https://github.com/dandi/dandi-cli'', ''name'': ''DANDI Command Line
     Interface'', ''version'': ''0.55.1'', ''schemaKey'': ''Software'', ''identifier'':
@@ -250,9 +274,11 @@
   - '{''url'': ''https://github.com/dandi/dandi-cli'', ''name'': ''DANDI Command Line
     Interface'', ''version'': ''0.55.1'', ''schemaKey'': ''Software'', ''identifier'':
     ''RRID:SCR_019009''} is not of type ''string'''
+  - '''PublishActivity'' was expected'
   - '{''url'': ''https://github.com/dandi/dandi-cli'', ''name'': ''DANDI Command Line
     Interface'', ''version'': ''0.55.1'', ''schemaKey'': ''Software'', ''identifier'':
     ''RRID:SCR_019009''} is not of type ''string'''
+  - '''Session'' was expected'
   instance_index: 0
   instantiates: Dandiset
   message: '{''id'': ''urn:uuid:b5a3e1e4-7c9d-4247-ab5b-ac772a85ba59'', ''name'':

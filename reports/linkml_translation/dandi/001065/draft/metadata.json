@@ -2,7 +2,23 @@
   "id": "DANDI:001065/draft",
   "url": "https://dandiarchive.org/dandiset/001065/draft",
   "name": "Areal specializations in the morpho-electric and transcriptomic properties of layer 5 extratelencephalic-projecting neurons in the primate neocortex",
-  "about": [],
+  "about": [
+    {
+      "name": "temporal cortex",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0016538"
+    },
+    {
+      "name": "primary motor cortex",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0001384"
+    },
+    {
+      "name": "L5 extratelencephalic projecting glutamatergic cortical neuron",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/CL_4023041"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,8 +29,16 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Sawchuk, Scott; Kalmbach, Brian (2024) Areal specializations in the morpho-electric and transcriptomic properties of layer 5 extratelencephalic-projecting neurons in the primate neocortex (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/001065/draft",
-  "keywords": [],
+  "citation": "Sawchuk, Scott; Kalmbach, Brian (2026) Areal specializations in the morpho-electric and transcriptomic properties of layer 5 extratelencephalic-projecting neurons in the primate neocortex (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001065/draft",
+  "keywords": [
+    "extratelencephalic-projecting neurons",
+    "layer 5 pyramidal neurons",
+    "Betz cells",
+    "patch-seq",
+    "areal specialization",
+    "macaque",
+    "morpho-electric properties"
+  ],
   "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:001065",
@@ -35,7 +59,14 @@
         "dcite:Researcher"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0009-0001-2557-4321",
+      "affiliation": [
+        {
+          "name": "Allen Institute",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03cpe7c52"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -57,27 +88,46 @@
         "dcite:Producer"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0003-3136-8097",
+      "affiliation": [
+        {
+          "name": "Allen Institute",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03cpe7c52"
+        }
+      ],
       "includeInCitation": true
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "UG3MH120095"
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "R01NS123959"
+    },
+    {
+      "name": "Office of Research Infrastructure Programs, National Institutes of Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01jdyfj45",
+      "awardNumber": "P51OD010425"
     }
   ],
   "dateCreated": "2024-06-18T21:29:26.250578+00:00",
   "description": "Electrophysiology dataset associated with journal article titled areal specializations in the morpho-electric and transcriptomic properties of layer 5 extratelencephalic-projecting neurons in the primate neocortex. NWB files contains current clamp data collected for analysis of deep layer 5 ET neurons in the primate temporal and motor cortical regions. ",
-  "publishedBy": {
-    "id": "urn:uuid:8ada89c9-f092-4c5f-b413-12adfcd54ea2",
-    "name": "DANDI publish",
-    "endDate": "2024-10-28T15:59:27.775924+00:00",
-    "schemaKey": "PublishActivity",
-    "startDate": "2024-10-28T15:59:27.775924+00:00",
-    "wasAssociatedWith": [
-      {
-        "id": "urn:uuid:b40bcc9a-6f64-443d-b225-50ddfaa1d45c",
-        "name": "DANDI API",
-        "version": "0.1.0",
-        "schemaKey": "Software",
-        "identifier": "RRID:SCR_017571"
-      }
-    ]
-  },
   "studyTarget": [],
   "assetsSummary": {
     "species": [
@@ -106,9 +156,9 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 10805026780,
-    "numberOfFiles": 289,
-    "numberOfSubjects": 112,
+    "numberOfBytes": 11539847907,
+    "numberOfFiles": 294,
+    "numberOfSubjects": 57,
     "variableMeasured": [
       "CurrentClampSeries",
       "CurrentClampStimulusSeries",
@@ -126,11 +176,20 @@
       }
     ]
   },
-  "datePublished": "2024-10-28T15:59:27.775924+00:00",
   "schemaVersion": "0.6.7",
   "ethicsApproval": [],
   "wasGeneratedBy": [],
-  "relatedResource": [],
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1016/j.celrep.2024.114718",
+      "name": "Areal specializations in the morpho-electric and transcriptomic properties of primate layer 5 extratelencephalic projection neurons",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "doi:10.1016/j.celrep.2024.114718",
+      "repository": "Cell Reports",
+      "resourceType": "dcite:JournalArticle"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/001065/versions/draft/assets/"
   ]

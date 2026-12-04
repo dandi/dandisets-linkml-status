@@ -23,6 +23,24 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '''Neuropixels recordings'' is not a ''uri'' in /protocol/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - protocol
+    - 0
+    absolute_schema_path:
+    - properties
+    - protocol
+    - items
+    - format
+    message: '''Neuropixels recordings'' is not a ''uri'''
+    validator: format
+    validator_value: uri
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '''Neuropixels recordings'' does not match ''^(?i:http|https)://[^\\s]+$''
     in /protocol/0'
   severity: ERROR

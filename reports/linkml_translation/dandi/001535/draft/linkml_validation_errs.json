@@ -2,23 +2,6 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected) in /",
-    "instance_index": 0,
-    "instantiates": "Dandiset",
-    "context": [],
-    "source": {
-      "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected)",
-      "absolute_path": [],
-      "absolute_schema_path": [
-        "additionalProperties"
-      ],
-      "validator": "additionalProperties",
-      "validator_value": false
-    }
-  },
-  {
-    "type": "jsonschema validation",
-    "severity": "ERROR",
     "message": "{'name': 'Natraj, Nikhilesh', 'email': 'nikhilesh.natraj@ucsf.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
@@ -51,6 +34,29 @@
       "absolute_path": [
         "contributor",
         1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Ganguly, Karunesh', 'email': 'karunesh.ganguly@ucsf.edu', 'schemaKey': 'Person', 'identifier': '0000-0002-2570-9943', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/2",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Ganguly, Karunesh', 'email': 'karunesh.ganguly@ucsf.edu', 'schemaKey': 'Person', 'identifier': '0000-0002-2570-9943', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        2
       ],
       "absolute_schema_path": [
         "properties",

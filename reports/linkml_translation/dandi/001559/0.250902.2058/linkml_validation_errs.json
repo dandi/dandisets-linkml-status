@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:99fa5972-587f-4de5-8a08-8b9c8a411650', 'name': 'DANDI publish', 'endDate': '2025-09-02T20:58:29.286613+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-09-02T20:58:29.286613+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:26882da6-4aa1-459c-9c4d-0ece15314c8e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:26882da6-4aa1-459c-9c4d-0ece15314c8e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:99fa5972-587f-4de5-8a08-8b9c8a411650', 'name': 'DANDI publish', 'endDate': '2025-09-02T20:58:29.286613+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-09-02T20:58:29.286613+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:26882da6-4aa1-459c-9c4d-0ece15314c8e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:26882da6-4aa1-459c-9c4d-0ece15314c8e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:99fa5972-587f-4de5-8a08-8b9c8a411650', 'name': 'DANDI publish', 'endDate': '2025-09-02T20:58:29.286613+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-09-02T20:58:29.286613+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:26882da6-4aa1-459c-9c4d-0ece15314c8e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:99fa5972-587f-4de5-8a08-8b9c8a411650', 'name': 'DANDI publish', 'endDate': '2025-09-02T20:58:29.286613+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-09-02T20:58:29.286613+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:26882da6-4aa1-459c-9c4d-0ece15314c8e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:26882da6-4aa1-459c-9c4d-0ece15314c8e', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Du, Haoyang', 'email': 'hd367@cornell.edu', 'roleName': [], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Du, Haoyang', 'email': 'hd367@cornell.edu', 'roleName': [], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Nishimura, Nozomi', 'email': 'nn62@cornell.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Nishimura, Nozomi', 'email': 'nn62@cornell.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
@@ -71,7 +82,7 @@
     "severity": "ERROR",
     "message": "{'name': ' Bizimana, Laurie Anne', 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/2",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': ' Bizimana, Laurie Anne', 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",

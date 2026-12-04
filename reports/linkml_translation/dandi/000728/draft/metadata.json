@@ -2,7 +2,23 @@
   "id": "DANDI:000728/draft",
   "url": "https://dandiarchive.org/dandiset/000728/draft",
   "name": "Allen Institute - Visual Coding - Optical Physiology",
-  "about": [],
+  "about": [
+    {
+      "name": "visual cortex",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0000411"
+    },
+    {
+      "name": "hippocampus formation",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0001893"
+    },
+    {
+      "name": "dorsal thalamus",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0001897"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,8 +29,11 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Allen Institute (2024) Allen Institute - Visual Coding - Optical Physiology (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000728/draft",
-  "keywords": [],
+  "citation": "Allen Institute (2026) Allen Institute - Visual Coding - Optical Physiology (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000728/draft",
+  "keywords": [
+    "GCaMP6",
+    "visual processing"
+  ],
   "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000728",
@@ -45,22 +64,6 @@
   ],
   "dateCreated": "2023-12-11T05:09:39.457563+00:00",
   "description": "From the Allen Institute Brain Observatory, the Visual Coding (optical physiology) dataset is a large-scale, standardized survey of physiological activity across the mouse visual cortex, hippocampus, and thalamus. This two-photon imaging dataset features visually evoked calcium responses from GCaMP6-expressing neurons in a range of cortical layers, visual areas, and Cre lines. We hope that experimentalists and modelers will use these comprehensive, open datasets as a testbed for theories of visual information processing.\n\nFull documentation of the Visual Coding Ophys dataset and tutorials can be found here: https://observatory.brain-map.org/visualcoding/\n\nThe Visual Coding Ecephys (NeuroPixels) dataset can be found here: https://dandiarchive.org/dandiset/000021\n\n",
-  "publishedBy": {
-    "id": "urn:uuid:b5178ec3-dce6-42cf-8f89-e02f9c6869a7",
-    "name": "DANDI publish",
-    "endDate": "2024-08-27T18:09:04.150074+00:00",
-    "schemaKey": "PublishActivity",
-    "startDate": "2024-08-27T18:09:04.150074+00:00",
-    "wasAssociatedWith": [
-      {
-        "id": "urn:uuid:8ee522b3-6cdf-4ebc-8d7c-7b200e3adf87",
-        "name": "DANDI API",
-        "version": "0.1.0",
-        "schemaKey": "Software",
-        "identifier": "RRID:SCR_017571"
-      }
-    ]
-  },
   "studyTarget": [],
   "assetsSummary": {
     "species": [
@@ -88,13 +91,13 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 62484268521319,
+    "numberOfBytes": 62520789092048,
     "numberOfFiles": 3036,
     "numberOfSubjects": 271,
     "variableMeasured": [
-      "OpticalChannel",
-      "TwoPhotonSeries",
       "ImagingPlane",
+      "TwoPhotonSeries",
+      "OpticalChannel",
       "PlaneSegmentation",
       "ProcessingModule",
       "BehavioralTimeSeries",
@@ -105,11 +108,11 @@
     ],
     "measurementTechnique": [
       {
-        "name": "surgical technique",
+        "name": "two-photon microscopy technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "two-photon microscopy technique",
+        "name": "surgical technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -122,7 +125,6 @@
       }
     ]
   },
-  "datePublished": "2024-08-27T18:09:04.150074+00:00",
   "schemaVersion": "0.6.4",
   "ethicsApproval": [],
   "wasGeneratedBy": [],

@@ -32,7 +32,6 @@
     "population dynamics",
     "reaching"
   ],
-  "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000070",
   "repository": "https://dandiarchive.org",
@@ -56,7 +55,7 @@
         {
           "name": "Columbia University Medical Center",
           "schemaKey": "Affiliation",
-          "identifier": "https://ror.org/00hj8s172"
+          "identifier": "https://ror.org/01esghr10"
         }
       ],
       "includeInCitation": true
@@ -144,6 +143,11 @@
           "name": "Stanford University",
           "schemaKey": "Affiliation",
           "identifier": "https://ror.org/00f54p054"
+        },
+        {
+          "name": "Palo Alto Institute",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/02xf01n45"
         }
       ],
       "includeInCitation": true
@@ -181,24 +185,46 @@
       "name": "Simons Foundation",
       "roleName": [
         "dcite:Funder",
-        "dcite:Sponsor"
+        "dcite:Sponsor",
+        "dcite:Funder"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/01cmst727",
       "awardNumber": "https://www.simonsfoundation.org/collaborations/global-brain/data-sharing-initiatives/",
       "contactPoint": [],
       "includeInCitation": false
+    },
+    {
+      "name": "Adkisson-Floro, Paul",
+      "roleName": [
+        "dcite:DataCurator"
+      ],
+      "schemaKey": "Person",
+      "affiliation": [
+        {
+          "name": "CatalystNeuro",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01d74sk53"
+        }
+      ]
+    },
+    {
+      "name": "Engineering and Physical Sciences Research Council",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/0439y7842",
+      "awardNumber": "EP/H019472/1"
     }
   ],
   "dateCreated": "2021-05-05T10:28:31.757937+00:00",
   "description": "Monkeys recordings of Motor Cortex (M1) and dorsal Premotor Cortex (PMd) using two 96 channel high density Utah Arrays (Blackrock Microsystems) while performing reaching tasks with right hand.",
-  "studyTarget": [],
+  "studyTarget": [
+    "To characterize neural population dynamics in the motor cortex during reaching movements."
+  ],
   "assetsSummary": {
     "species": [
-      {
-        "name": "Rhesus monkey",
-        "schemaKey": "SpeciesType",
-        "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_9544"
-      },
       {
         "name": "Macaca mulatta - Rhesus monkey",
         "schemaKey": "SpeciesType",
@@ -207,11 +233,11 @@
     ],
     "approach": [
       {
-        "name": "behavioral approach",
+        "name": "electrophysiological approach",
         "schemaKey": "ApproachType"
       },
       {
-        "name": "electrophysiological approach",
+        "name": "behavioral approach",
         "schemaKey": "ApproachType"
       }
     ],
@@ -223,16 +249,16 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 53340156657,
+    "numberOfBytes": 49986142125,
     "numberOfFiles": 10,
     "numberOfSubjects": 2,
     "variableMeasured": [
+      "ProcessingModule",
+      "SpatialSeries",
       "Position",
       "Units",
-      "ElectricalSeries",
       "ElectrodeGroup",
-      "ProcessingModule",
-      "SpatialSeries"
+      "ElectricalSeries"
     ],
     "measurementTechnique": [
       {
@@ -240,11 +266,7 @@
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "behavioral technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
-      {
-        "name": "multi electrode extracellular electrophysiology recording technique",
+        "name": "surgical technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -252,7 +274,11 @@
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "surgical technique",
+        "name": "multi electrode extracellular electrophysiology recording technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "behavioral technique",
         "schemaKey": "MeasurementTechniqueType"
       }
     ]
@@ -267,7 +293,8 @@
       "relation": "dcite:IsDescribedBy",
       "schemaKey": "Resource",
       "identifier": "https://doi.org/10.1038/nature11129",
-      "repository": "Nature"
+      "repository": "Nature",
+      "resourceType": "dcite:JournalArticle"
     },
     {
       "url": "https://www.sciencedirect.com/science/article/pii/S0896627310007579",
@@ -330,6 +357,12 @@
       "relation": "dcite:IsReferencedBy",
       "schemaKey": "Resource",
       "identifier": "10.1038/s41592-018-0109-9"
+    },
+    {
+      "url": "https://github.com/catalystneuro/shenoy-lab-to-nwb",
+      "name": "Conversion code: shenoy-lab-to-nwb",
+      "relation": "dcite:IsCompiledBy",
+      "schemaKey": "Resource"
     }
   ],
   "manifestLocation": [

@@ -109,11 +109,53 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Brezovec, Luke'', ''roleName'': [''dcite:Author'', ''dcite:Researcher'',
-    ''dcite:Software'', ''dcite:Visualization'', ''dcite:ContactPerson'', ''dcite:Conceptualization'',
-    ''dcite:DataCollector''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9341-3565'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/0'
+  message: '{''name'': ''mushroom body'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0001058''} is not of type ''string'' in
+    /about/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 5
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''mushroom body'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0001058''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Kenyon cell'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/CL_0000673''} is not of type ''string'' in /about/6'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 6
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Kenyon cell'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/CL_0000673''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Brezovec, Luke E.'', ''email'': ''brezovec@stanford.edu'',
+    ''roleName'': [''dcite:Author'', ''dcite:Researcher'', ''dcite:Software'', ''dcite:Visualization'',
+    ''dcite:DataCollector'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
+    ''identifier'': ''0000-0001-9341-3565'', ''affiliation'': [{''name'': ''Stanford
+    Medicine'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03mtd9a03''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -124,20 +166,23 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Brezovec, Luke'', ''roleName'': [''dcite:Author'', ''dcite:Researcher'',
-      ''dcite:Software'', ''dcite:Visualization'', ''dcite:ContactPerson'', ''dcite:Conceptualization'',
-      ''dcite:DataCollector''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9341-3565'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+    message: '{''name'': ''Brezovec, Luke E.'', ''email'': ''brezovec@stanford.edu'',
+      ''roleName'': [''dcite:Author'', ''dcite:Researcher'', ''dcite:Software'', ''dcite:Visualization'',
+      ''dcite:DataCollector'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0000-0001-9341-3565'', ''affiliation'': [{''name'': ''Stanford
+      Medicine'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03mtd9a03''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Berger, Andrew'', ''roleName'': [''dcite:Author'', ''dcite:DataManager'',
+  message: '{''name'': ''Berger, Andrew B.'', ''roleName'': [''dcite:Author'', ''dcite:DataManager'',
     ''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-4880-1264'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/1'
+    ''affiliation'': [{''name'': ''Stanford Medicine'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/03mtd9a03''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -148,9 +193,11 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Berger, Andrew'', ''roleName'': [''dcite:Author'', ''dcite:DataManager'',
+    message: '{''name'': ''Berger, Andrew B.'', ''roleName'': [''dcite:Author'', ''dcite:DataManager'',
       ''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-4880-1264'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''Stanford Medicine'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/03mtd9a03''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -159,8 +206,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Druckmann, Shaul '', ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis'',
     ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0068-3377'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/2'
+    ''affiliation'': [{''name'': ''Stanford Medicine'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/03mtd9a03''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -173,7 +221,9 @@
     - type
     message: '{''name'': ''Druckmann, Shaul '', ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis'',
       ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0068-3377'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''Stanford Medicine'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/03mtd9a03''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -184,7 +234,9 @@
     Thomas'', ''email'': ''trc@stanford.edu'', ''roleName'': [''dcite:Author'', ''dcite:Supervision'',
     ''dcite:FundingAcquisition'', ''dcite:ContactPerson'', ''dcite:Conceptualization''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6277-6849'', ''affiliation'':
-    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
+    [{''name'': ''Stanford Medicine'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/03mtd9a03''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -199,7 +251,9 @@
       Thomas'', ''email'': ''trc@stanford.edu'', ''roleName'': [''dcite:Author'',
       ''dcite:Supervision'', ''dcite:FundingAcquisition'', ''dcite:ContactPerson'',
       ''dcite:Conceptualization''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6277-6849'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''Stanford Medicine'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/03mtd9a03''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -256,9 +310,10 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Mayorquin, Heberto'', ''roleName'': [''dcite:DataCurator''],
-    ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
-    ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'':
-    False} is not of type ''string'' in /contributor/6'
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5937-7537'', ''affiliation'':
+    [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/01d74sk53''}], ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
@@ -270,9 +325,10 @@
     - items
     - type
     message: '{''name'': ''Mayorquin, Heberto'', ''roleName'': [''dcite:DataCurator''],
-      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
-      ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'':
-      False} is not of type ''string'''
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5937-7537'', ''affiliation'':
+      [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/01d74sk53''}], ''includeInCitation'': False} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -280,9 +336,10 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Trapani, Alessandra'', ''roleName'': [''dcite:DataCurator''],
-    ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
-    ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'':
-    False} is not of type ''string'' in /contributor/7'
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-5182-0541'', ''affiliation'':
+    [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/01d74sk53''}], ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -294,9 +351,32 @@
     - items
     - type
     message: '{''name'': ''Trapani, Alessandra'', ''roleName'': [''dcite:DataCurator''],
-      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
-      ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'':
-      False} is not of type ''string'''
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-5182-0541'', ''affiliation'':
+      [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/01d74sk53''}], ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+      ''includeInCitation'': False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

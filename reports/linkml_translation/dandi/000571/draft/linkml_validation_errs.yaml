@@ -1,21 +1,6 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
-  severity: ERROR
-  source:
-    absolute_path: []
-    absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
-  type: jsonschema validation
-- context: []
-  instance_index: 0
-  instantiates: Dandiset
   message: '{''name'': ''Lampert, Frederik'', ''schemaKey'': ''Person'', ''includeInCitation'':
     True} is not of type ''string'' in /contributor/0'
   severity: ERROR
@@ -203,6 +188,30 @@
     - type
     message: '{''name'': ''Miller, Kai J.'', ''roleName'': [], ''schemaKey'': ''Person'',
       ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'url': 'https://www.nih.gov/brain', 'name': 'The Brain Research through
+    Advancing Innovative Neurotechnologies\xAE (BRAIN) Initiative', 'roleName': ['dcite:Funder'],
+    'schemaKey': 'Organization', 'identifier': 'https://ror.org/01cwqze88'} is not
+    of type 'string' in /contributor/9"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'url': 'https://www.nih.gov/brain', 'name': 'The Brain Research through
+      Advancing Innovative Neurotechnologies\xAE (BRAIN) Initiative', 'roleName':
+      ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01cwqze88'}
+      is not of type 'string'"
     validator: type
     validator_value: string
   type: jsonschema validation

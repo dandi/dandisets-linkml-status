@@ -27,6 +27,16 @@
       "name": "spontaneous movement behavior",
       "schemaKey": "GenericType",
       "identifier": "https://ontobee.org/ontology/NBO?iri=http://purl.obolibrary.org/obo/NBO_0000449"
+    },
+    {
+      "name": "mushroom body",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0001058"
+    },
+    {
+      "name": "Kenyon cell",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/CL_0000673"
     }
   ],
   "access": [
@@ -39,31 +49,43 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Brezovec, Luke; Berger, Andrew; Druckmann, Shaul ; Clandinin, Thomas (2026) Mapping the Neural Dynamics of Locomotion across the Drosophila Brain (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000727/draft",
-  "keywords": [],
+  "citation": "Brezovec, Luke E.; Berger, Andrew B.; Druckmann, Shaul ; Clandinin, Thomas (2026) Mapping the Neural Dynamics of Locomotion across the Drosophila Brain (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000727/draft",
+  "keywords": [
+    "Drosophila melanogaster",
+    "two-photon imaging",
+    "locomotion",
+    "neural dynamics",
+    "brain-wide mapping"
+  ],
   "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000727",
   "repository": "https://dandiarchive.org",
   "contributor": [
     {
-      "name": "Brezovec, Luke",
+      "name": "Brezovec, Luke E.",
+      "email": "brezovec@stanford.edu",
       "roleName": [
         "dcite:Author",
         "dcite:Researcher",
         "dcite:Software",
         "dcite:Visualization",
-        "dcite:ContactPerson",
-        "dcite:Conceptualization",
-        "dcite:DataCollector"
+        "dcite:DataCollector",
+        "dcite:ContactPerson"
       ],
       "schemaKey": "Person",
       "identifier": "0000-0001-9341-3565",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "Stanford Medicine",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03mtd9a03"
+        }
+      ],
       "includeInCitation": true
     },
     {
-      "name": "Berger, Andrew",
+      "name": "Berger, Andrew B.",
       "roleName": [
         "dcite:Author",
         "dcite:DataManager",
@@ -71,7 +93,13 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0003-4880-1264",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "Stanford Medicine",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03mtd9a03"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -83,7 +111,13 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0003-0068-3377",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "Stanford Medicine",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03mtd9a03"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -99,7 +133,13 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0001-6277-6849",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "Stanford Medicine",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03mtd9a03"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -131,6 +171,7 @@
         "dcite:DataCurator"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-5937-7537",
       "affiliation": [
         {
           "name": "CatalystNeuro",
@@ -146,6 +187,7 @@
         "dcite:DataCurator"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0001-5182-0541",
       "affiliation": [
         {
           "name": "CatalystNeuro",
@@ -153,6 +195,15 @@
           "identifier": "https://ror.org/01d74sk53"
         }
       ],
+      "includeInCitation": false
+    },
+    {
+      "name": "National Science Foundation",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/021nxhr62",
       "includeInCitation": false
     }
   ],
@@ -235,6 +286,13 @@
       "schemaKey": "Resource",
       "identifier": "catalystneuro/clandinin-lab-to-nwb",
       "resourceType": "dcite:Software"
+    },
+    {
+      "url": "https://github.com/dandi/example-notebooks/tree/master/000727/clandinin/simple_data_access",
+      "name": "Dandiset 000727 Example Notebook",
+      "relation": "dcite:IsSupplementedBy",
+      "schemaKey": "Resource",
+      "resourceType": "dcite:ComputationalNotebook"
     }
   ],
   "manifestLocation": [

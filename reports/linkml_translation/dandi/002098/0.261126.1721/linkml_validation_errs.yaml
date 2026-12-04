@@ -1,0 +1,136 @@
+- context:
+  - '{''id'': ''urn:uuid:74ac52c6-c870-4128-b51f-f1ab60030b5c'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-11-26T17:21:37.067828+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-11-26T17:21:37.067828+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:e9da6bcc-4459-44e9-9da6-b2a28f209061'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:e9da6bcc-4459-44e9-9da6-b2a28f209061'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:74ac52c6-c870-4128-b51f-f1ab60030b5c'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-11-26T17:21:37.067828+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-11-26T17:21:37.067828+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:e9da6bcc-4459-44e9-9da6-b2a28f209061'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:e9da6bcc-4459-44e9-9da6-b2a28f209061'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:e9da6bcc-4459-44e9-9da6-b2a28f209061'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Taswell, Craig'', ''email'': ''craig.taswell@gmail.com'',
+    ''roleName'': [''dcite:DataCollector'', ''dcite:Author''], ''schemaKey'': ''Person'',
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Taswell, Craig'', ''email'': ''craig.taswell@gmail.com'',
+      ''roleName'': [''dcite:DataCollector'', ''dcite:Author''], ''schemaKey'': ''Person'',
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Wang, Siyu'', ''email'': ''wangxsiyu@gmail.com'', ''roleName'':
+    [''dcite:ContactPerson'', ''dcite:DataManager'', ''dcite:Maintainer''], ''schemaKey'':
+    ''Person'', ''affiliation'': [], ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Wang, Siyu'', ''email'': ''wangxsiyu@gmail.com'', ''roleName'':
+      [''dcite:ContactPerson'', ''dcite:DataManager'', ''dcite:Maintainer''], ''schemaKey'':
+      ''Person'', ''affiliation'': [], ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.nimh.nih.gov/'', ''name'': ''National Institute
+    of Mental Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/04xeg9z08'', ''awardNumber'': ''ZIA MH002928'',
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.nimh.nih.gov/'', ''name'': ''National Institute
+      of Mental Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/04xeg9z08'', ''awardNumber'': ''ZIA MH002928'',
+      ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.nimh.nih.gov/'', ''name'': ''National Institute
+    of Mental Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/04xeg9z08'', ''awardNumber'': ''ZIA MH002887'',
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.nimh.nih.gov/'', ''name'': ''National Institute
+      of Mental Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/04xeg9z08'', ''awardNumber'': ''ZIA MH002887'',
+      ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

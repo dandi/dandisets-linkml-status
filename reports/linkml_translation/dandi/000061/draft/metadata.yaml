@@ -18,32 +18,44 @@ assetsSummary:
   approach:
   - name: electrophysiological approach
     schemaKey: ApproachType
+  - name: behavioral approach
+    schemaKey: ApproachType
   dataStandard:
   - identifier: RRID:SCR_015242
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: signal filtering technique
+  - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
   - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
-  - name: multi electrode extracellular electrophysiology recording technique
+  - name: signal filtering technique
     schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 1952634651805
-  numberOfFiles: 40
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 1707174954409
+  numberOfFiles: 39
   numberOfSubjects: 4
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10116
     name: Brown rat
     schemaKey: SpeciesType
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10116
+    name: Rattus norvegicus - Norway rat
+    schemaKey: SpeciesType
   variableMeasured:
   - Units
-  - LFP
   - ElectricalSeries
+  - LFP
   - ProcessingModule
+  - ElectrodeGroup
+  - SpatialSeries
+  - Position
 citation: "Girardeau, Gabrielle; Inema, Ingrid; Buzs\xE1ki, Gy\xF6rgy (2026) Reactivations
   of emotional memory in the hippocampus\u2013amygdala system during sleep (Version
   draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000061/draft"
@@ -85,7 +97,12 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- identifier: 0000-0002-0829-4790
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0002-0829-4790
+  includeInCitation: false
   name: Baker, Cody
   roleName:
   - dcite:DataCurator
@@ -146,7 +163,7 @@ relatedResource:
   url: https://www.nature.com/articles/nn.4637
 repository: https://dandiarchive.org
 schemaKey: Dandiset
-schemaVersion: 0.4.4
+schemaVersion: 0.7.0
 url: https://dandiarchive.org/dandiset/000061/draft
 version: draft
 wasGeneratedBy: []

@@ -1,3 +1,4 @@
+about: []
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -12,11 +13,13 @@ assetsSummary:
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  - name: spike sorting technique
-    schemaKey: MeasurementTechniqueType
   - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
@@ -29,24 +32,80 @@ assetsSummary:
     name: Mus musculus - House mouse
     schemaKey: SpeciesType
   variableMeasured:
-  - BehavioralTimeSeries
-  - ElectrodeGroup
   - BehavioralEvents
+  - BehavioralTimeSeries
   - ProcessingModule
   - Units
-citation: ghaderi, parviz (2025) Contextual gating of whisker-evoked responses by
-  frontal cortex supports flexible decision making (Version draft) [Data set]. DANDI
-  Archive. https://dandiarchive.org/dandiset/001530/draft
+  - ElectrodeGroup
+  - ElectricalSeries
+citation: Ghaderi, Parviz; Crochet, Sylvain; Petersen, Carl (2026) Contextual gating
+  of whisker-evoked responses by frontal cortex supports flexible decision making
+  (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001530/draft
 contributor:
-- affiliation: []
-  email: parviz_gh2@yahoo.com
+- affiliation:
+  - identifier: https://ror.org/02s376052
+    name: "\xC9cole Polytechnique F\xE9d\xE9rale de Lausanne"
+    schemaKey: Affiliation
+  email: parviz.ghaderi@epfl.ch
   includeInCitation: true
-  name: ghaderi, parviz
+  name: Ghaderi, Parviz
   roleName:
-  - dcite:ContactPerson
+  - dcite:DataCollector
+  - dcite:DataCurator
+  - dcite:FormalAnalysis
+  - dcite:Software
   schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/02s376052
+    name: "\xC9cole Polytechnique F\xE9d\xE9rale de Lausann"
+    schemaKey: Affiliation
+  email: sylvain.crochet@epfl.ch
+  includeInCitation: true
+  name: Crochet, Sylvain
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/02s376052
+    name: "ROR ID https://ror.org/02s376052  \xC9cole Polytechnique F\xE9d\xE9rale
+      de Lausanne"
+    schemaKey: Affiliation
+  email: carl.petersen@epfl.ch
+  includeInCitation: true
+  name: Petersen, Carl
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  - dcite:ProjectLeader
+  schemaKey: Person
+- awardNumber: 31003A_182010
+  contactPoint:
+  - schemaKey: ContactPoint
+  identifier: https://ror.org/00yjd3n13
+  name: Swiss National Science Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://www.snf.ch/en
+- awardNumber: '310030_219343'
+  identifier: https://ror.org/00yjd3n13
+  name: Swiss National Science Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://www.snf.ch/en
+- awardNumber: TMAG -3_209271
+  identifier: https://ror.org/00yjd3n13
+  name: Swiss National Science Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://www.snf.ch/en
 dateCreated: '2025-07-04T18:16:13.067910+00:00'
-description: Neuropixel date recorded ...
+description: 'Data related to the publication: Ghaderi et al., Nature Communications,
+  2026, https://doi.org/10.1038/s41467-026-73622-y. Processed data and code are available
+  via Zenodo: https://doi.org/10.5281/zenodo.17973874 and GitHub: https://github.com/LSENS-BMI-EPFL/Ghaderi_et_al_NCOMMS_2026.'
+ethicsApproval: []
 id: DANDI:001530/draft
 identifier: DANDI:001530
 license:
@@ -55,8 +114,10 @@ manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001530/versions/draft/assets/
 name: Contextual gating of whisker-evoked responses by frontal cortex supports flexible
   decision making
+relatedResource: []
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.10
 url: https://dandiarchive.org/dandiset/001530/draft
 version: draft
+wasGeneratedBy: []

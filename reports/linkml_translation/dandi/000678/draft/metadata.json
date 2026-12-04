@@ -2,7 +2,13 @@
   "id": "DANDI:000678/draft",
   "url": "https://dandiarchive.org/dandiset/000678/draft",
   "name": "Pupil and movement measurements during mouse auditory and visual discrimination",
-  "about": [],
+  "about": [
+    {
+      "name": "decision making",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a038"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,8 +19,17 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Hulsey, Daniel; Zumwalt, Kevin; Mazzucato, Luca; McCormick, David A.; Jaramillo, Santiago (2023) Pupil and movement measurements during mouse auditory and visual discrimination (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000678/draft",
-  "keywords": [],
+  "citation": "Hulsey, Daniel; Zumwalt, Kevin; Mazzucato, Luca; McCormick, David A.; Jaramillo, Santiago (2026) Pupil and movement measurements during mouse auditory and visual discrimination (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000678/draft",
+  "keywords": [
+    "pupillometry",
+    "arousal",
+    "uninstructed movements",
+    "face motion energy",
+    "locomotion",
+    "auditory discrimination",
+    "visual discrimination",
+    "head-fixed behavior"
+  ],
   "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000678",
@@ -36,7 +51,13 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0003-3243-6282",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "University of Oregon",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0293rh119"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -47,7 +68,14 @@
         "dcite:Investigation"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0009-0006-2928-4651",
+      "affiliation": [
+        {
+          "name": "University of Oregon",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0293rh119"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -62,7 +90,13 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0002-8525-7539",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "University of Oregon",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0293rh119"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -75,11 +109,19 @@
         "dcite:Supervision"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0000-0002-9803-8335",
+      "affiliation": [
+        {
+          "name": "University of Oregon",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0293rh119"
+        }
+      ],
       "includeInCitation": true
     },
     {
       "name": "Jaramillo, Santiago",
+      "email": "sjara@uoregon.edu",
       "roleName": [
         "dcite:Author",
         "dcite:Conceptualization",
@@ -91,7 +133,13 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0002-6595-8450",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "University of Oregon",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0293rh119"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -100,6 +148,7 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
       "awardNumber": "R01NS118461, R35NS097287 ",
       "contactPoint": [],
       "includeInCitation": false
@@ -110,6 +159,7 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/021nxhr62",
       "awardNumber": "2024926",
       "contactPoint": [],
       "includeInCitation": false
@@ -117,22 +167,6 @@
   ],
   "dateCreated": "2023-10-03T18:14:28.045050+00:00",
   "description": "Pupil diameter, face motion energy, and locomotion speed measures recorded during sensory discrimination behavior of head-fixed mice. Subjects classify the frequency of an auditory tone cloud stimulus, or the angle of a drifting Gabor patch, at right or left lick ports. Data include 391 behavioral sessions from 13 subjects. For more information see the preprint at https://www.biorxiv.org/content/10.1101/2023.03.02.530651v2.",
-  "publishedBy": {
-    "id": "urn:uuid:c151012e-4d70-4c26-b260-31179676c621",
-    "name": "DANDI publish",
-    "endDate": "2023-10-04T21:46:12.097668+00:00",
-    "schemaKey": "PublishActivity",
-    "startDate": "2023-10-04T21:46:12.097668+00:00",
-    "wasAssociatedWith": [
-      {
-        "id": "urn:uuid:6d4849cc-117b-4f70-a487-7e69521ffcdc",
-        "name": "DANDI API",
-        "version": "0.1.0",
-        "schemaKey": "Software",
-        "identifier": "RRID:SCR_017571"
-      }
-    ]
-  },
   "studyTarget": [],
   "assetsSummary": {
     "species": [
@@ -157,7 +191,6 @@
     "variableMeasured": [],
     "measurementTechnique": []
   },
-  "datePublished": "2023-10-04T21:46:12.097668+00:00",
   "schemaVersion": "0.6.4",
   "ethicsApproval": [],
   "wasGeneratedBy": [],
@@ -174,6 +207,15 @@
       "name": "Decision-making dynamics are predicted by arousal and uninstructed movements",
       "relation": "dcite:IsPublishedIn",
       "schemaKey": "Resource"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.celrep.2024.113709",
+      "name": "Hulsey, D., Zumwalt, K., Mazzucato, L., McCormick, D. A., & Jaramillo, S. (2024). Decision-making dynamics are predicted by arousal and uninstructed movements. Cell Reports, 43(1), 113709.",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "doi:10.1016/j.celrep.2024.113709",
+      "repository": "Cell Reports",
+      "resourceType": "dcite:JournalArticle"
     }
   ],
   "manifestLocation": [

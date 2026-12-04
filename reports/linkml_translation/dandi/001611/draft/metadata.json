@@ -13,7 +13,7 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Mayama, Teruki (2025) Spiking data of dissociated rat cortical cultures on HD-MEAs during repeated-stimulation experiment (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001611/draft",
+  "citation": "Mayama, Teruki; Shimizu, Sota; Takano, Yuki; Akita, Dai; Takahashi, Hirokazu (2026) Spiking data of dissociated rat cortical cultures on HD-MEAs during repeated-stimulation experiment (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001611/draft",
   "schemaKey": "Dandiset",
   "identifier": "DANDI:001611",
   "repository": "https://dandiarchive.org",
@@ -25,12 +25,72 @@
         "dcite:ContactPerson"
       ],
       "schemaKey": "Person",
+      "identifier": "0009-0000-8618-7045",
       "affiliation": [],
       "includeInCitation": true
+    },
+    {
+      "name": "Shimizu, Sota",
+      "schemaKey": "Person",
+      "includeInCitation": true
+    },
+    {
+      "name": "Takano, Yuki",
+      "schemaKey": "Person",
+      "includeInCitation": true
+    },
+    {
+      "name": "Akita, Dai",
+      "schemaKey": "Person",
+      "identifier": "0009-0009-6445-2587",
+      "includeInCitation": true
+    },
+    {
+      "name": "Takahashi, Hirokazu",
+      "schemaKey": "Person",
+      "identifier": "0000-0002-1834-3832",
+      "includeInCitation": true
+    },
+    {
+      "url": "http://www.jsps.go.jp/",
+      "name": "Japan Society for the Promotion of Science",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/00hhkn466",
+      "awardNumber": "23H03023, 24K20854, 25H02600, 25K22825, 26H02517"
+    },
+    {
+      "url": "https://www.amed.go.jp",
+      "name": "Japan Agency for Medical Research and Development",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/004rtk039",
+      "awardNumber": "24wm0625401h0001"
+    },
+    {
+      "url": "https://www.af-info.or.jp/",
+      "name": "Asahi Glass Foundation",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/05v54wa38"
+    },
+    {
+      "url": "https://www.secomzaidan.jp/",
+      "name": "Secom Science and Technology Foundation",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization"
     }
   ],
   "dateCreated": "2025-09-21T19:56:37.142310+00:00",
-  "description": "Detected spikes in each session of each experiment. It has 100 sessions / 1 experiment \u00d7 27 experiment = 2,700 files. Each of them contains information about stimulation time, stimulation electrodes, recorded electrodes and detected spikes.",
+  "description": "Detected spikes in each session of each experiment. It has 100 sessions / 1 experiment \u00d7 27 experiment = 2,700 files. Each of them contains information about stimulation time, stimulation electrodes, recorded electrodes and detected spikes. See arXiv:2510.04084 (2025) for details on data collection.",
   "assetsSummary": {
     "species": [
       {
@@ -72,9 +132,34 @@
     ]
   },
   "schemaVersion": "0.6.10",
-  "ethicsApproval": [],
+  "ethicsApproval": [
+    {
+      "schemaKey": "EthicsApproval",
+      "identifier": "A2024IST003",
+      "contactPoint": {
+        "schemaKey": "ContactPoint"
+      }
+    }
+  ],
   "wasGeneratedBy": [],
-  "relatedResource": [],
+  "relatedResource": [
+    {
+      "url": "https://arxiv.org/abs/2510.04084",
+      "name": "A preprint \u201cBridging integrated information theory and the free-energy principle in living neuronal networks\u201d",
+      "relation": "dcite:IsSupplementedBy",
+      "schemaKey": "Resource",
+      "identifier": "arXiv preprint arXiv:2510.04084 (2025)",
+      "resourceType": "dcite:Preprint"
+    },
+    {
+      "url": "https://zenodo.org/records/20625936",
+      "name": "Python analysis code",
+      "relation": "dcite:Requires",
+      "schemaKey": "Resource",
+      "identifier": "https://doi.org/10.5281/zenodo.20625936",
+      "resourceType": "dcite:Software"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/001611/versions/draft/assets/"
   ]

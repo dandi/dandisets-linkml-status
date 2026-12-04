@@ -23,6 +23,24 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '''10.3389/fnsys.2013.00022'' is not a ''uri'' in /protocol/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - protocol
+    - 1
+    absolute_schema_path:
+    - properties
+    - protocol
+    - items
+    - format
+    message: '''10.3389/fnsys.2013.00022'' is not a ''uri'''
+    validator: format
+    validator_value: uri
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '''10.3389/fnsys.2013.00022'' does not match ''^(?i:http|https)://[^\\s]+$''
     in /protocol/1'
   severity: ERROR

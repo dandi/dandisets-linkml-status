@@ -1,6 +1,6 @@
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '''2021-08-13T03:27:00.667044'' is not a ''date-time'' in /datePublished'
   severity: ERROR
   source:
@@ -14,35 +14,53 @@
     validator: format
     validator_value: date-time
   type: jsonschema validation
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:f9a7e288-ed42-43bb-bb80-583b1db598e9'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2021-08-13T03:27:00.667044'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2021-08-13T03:27:00.667044'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:30175421-f6b3-4b3d-9f9f-12ddcaaa7df5'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '''2021-08-13T03:27:00.667044'' is not a ''date-time'''
+  - '''2021-08-13T03:27:00.667044'' is not a ''date-time'''
+  - '{''id'': ''urn:uuid:30175421-f6b3-4b3d-9f9f-12ddcaaa7df5'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:f9a7e288-ed42-43bb-bb80-583b1db598e9'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2021-08-13T03:27:00.667044'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2021-08-13T03:27:00.667044'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:30175421-f6b3-4b3d-9f9f-12ddcaaa7df5'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:f9a7e288-ed42-43bb-bb80-583b1db598e9'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2021-08-13T03:27:00.667044'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2021-08-13T03:27:00.667044'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:30175421-f6b3-4b3d-9f9f-12ddcaaa7df5'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:30175421-f6b3-4b3d-9f9f-12ddcaaa7df5'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:f9a7e288-ed42-43bb-bb80-583b1db598e9'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2021-08-13T03:27:00.667044'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2021-08-13T03:27:00.667044'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:30175421-f6b3-4b3d-9f9f-12ddcaaa7df5'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:30175421-f6b3-4b3d-9f9f-12ddcaaa7df5'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Ly, Ryan'', ''email'': ''rly@lbl.gov'', ''roleName'': [''dcite:ContactPerson''],
     ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'': True} is
     not of type ''string'' in /contributor/0'

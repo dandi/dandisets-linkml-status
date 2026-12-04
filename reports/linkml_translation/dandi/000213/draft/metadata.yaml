@@ -19,15 +19,19 @@ assetsSummary:
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: multi electrode extracellular electrophysiology recording technique
-    schemaKey: MeasurementTechniqueType
   - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
   - name: signal filtering technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 1527009268863
+  numberOfBytes: 1182020033135
   numberOfFiles: 67
   numberOfSubjects: 5
   schemaKey: AssetsSummary
@@ -36,13 +40,15 @@ assetsSummary:
     name: Rattus norvegicus - Norway rat
     schemaKey: SpeciesType
   variableMeasured:
-  - Position
-  - CompassDirection
+  - SpatialSeries
+  - ElectrodeGroup
+  - ProcessingModule
   - ElectricalSeries
+  - Position
   - LFP
   - Units
-  - SpatialSeries
-citation: "Tingley, David; Buzs\xE1ki, Gy\xF6rgy (2025) Transformation of a Spatial
+  - CompassDirection
+citation: "Tingley, David; Buzs\xE1ki, Gy\xF6rgy (2026) Transformation of a Spatial
   Map across the Hippocampal-Lateral Septal Circuit (Version draft) [Data set]. DANDI
   Archive. https://dandiarchive.org/dandiset/000213/draft"
 contributor:
@@ -102,13 +108,17 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
   url: http://www.thesimonsfoundation.ca/
-- identifier: 0000-0002-0829-4790
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0002-0829-4790
+  includeInCitation: false
   name: Baker, Cody
   roleName:
   - dcite:DataCurator
   schemaKey: Person
 dateCreated: '2022-01-11T21:16:19.103724+00:00'
-datePublished: '2025-06-24T04:38:15.843806+00:00'
 description: "The hippocampus constructs a map of the environment. How this \u201Ccognitive
   map\u201D is utilized by other brain regions to guide behavior remains unexplored.
   To examine how neuronal firing patterns in the hippocampus are transmitted and transformed,
@@ -133,18 +143,6 @@ license:
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000213/versions/draft/assets/
 name: Transformation of a Spatial Map across the Hippocampal-Lateral Septal Circuit
-publishedBy:
-  endDate: '2025-06-24T04:38:15.843806+00:00'
-  id: urn:uuid:49ad30cf-f353-4635-95c2-d2b76eff84fb
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-06-24T04:38:15.843806+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:5494e9dd-5a36-434b-bd81-68fc262a2d91
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
 relatedResource:
 - identifier: https://doi.org/10.1016/j.neuron.2018.04.028
   name: Transformation of a Spatial Map across the Hippocampal-Lateral Septal Circuit

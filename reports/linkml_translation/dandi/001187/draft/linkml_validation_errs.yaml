@@ -1,17 +1,44 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:ef9e57f7-fd38-4e5f-bdd1-42d2ec53d4a7'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-09-04T23:47:35.298488+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-09-04T23:47:35.298488+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c08f5356-8714-47ad-a47e-9c93e0cfe237'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:c08f5356-8714-47ad-a47e-9c93e0cfe237'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:ef9e57f7-fd38-4e5f-bdd1-42d2ec53d4a7'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-09-04T23:47:35.298488+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-09-04T23:47:35.298488+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c08f5356-8714-47ad-a47e-9c93e0cfe237'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
+  message: '{''id'': ''urn:uuid:c08f5356-8714-47ad-a47e-9c93e0cfe237'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
-    absolute_path: []
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:c08f5356-8714-47ad-a47e-9c93e0cfe237'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0

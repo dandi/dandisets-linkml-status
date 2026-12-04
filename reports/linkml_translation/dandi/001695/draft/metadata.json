@@ -2,6 +2,7 @@
   "id": "DANDI:001695/draft",
   "url": "https://dandiarchive.org/dandiset/001695/draft",
   "name": "High-density extracellular recordings (Neuropixels/SiNAPS) of Hippocampal-Cortical dynamics during spatial behavior.",
+  "about": [],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -12,7 +13,7 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Gonzalez, Joaquin (2026) High-density extracellular recordings (Neuropixels/SiNAPS) of Hippocampal-Cortical dynamics during spatial behavior (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001695/draft",
+  "citation": "Gonzalez, Joaquin; Voroslakos, Mihaly (2026) High-density extracellular recordings (Neuropixels/SiNAPS) of Hippocampal-Cortical dynamics during spatial behavior (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001695/draft",
   "schemaKey": "Dandiset",
   "identifier": "DANDI:001695",
   "repository": "https://dandiarchive.org",
@@ -21,21 +22,148 @@
       "name": "Gonzalez, Joaquin",
       "email": "joaqgonzar@gmail.com",
       "roleName": [
-        "dcite:ContactPerson"
+        "dcite:ContactPerson",
+        "dcite:Author"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-8721-4292",
       "affiliation": [],
       "includeInCitation": true
+    },
+    {
+      "name": "Voroslakos, Mihaly",
+      "email": "voroslakos@gmail.com",
+      "roleName": [
+        "dcite:ContactPerson",
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-1022-1355",
+      "includeInCitation": true
+    },
+    {
+      "name": "National Institute on Drug Abuse",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/00fq5cm18",
+      "awardNumber": "RF1DA056394"
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "P50MH132642"
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R01-MH139352"
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R01MH122391"
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "U19NS107616"
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "NS142069"
     }
   ],
   "dateCreated": "2026-01-13T19:21:35.207654+00:00",
   "description": "Overview This dataset provides high-density, simultaneous extracellular recordings from the mouse hippocampal formation (DG, CA1, CA2, CA3) and the retrosplenial cortex (RSC). The data captures large-scale neural dynamics across homecage rest, spatial navigation, and sensory stimulation.\n\nMethodology:\nProbes: Recordings were performed using Neuropixels 2.0 (CA3, CA1, RSC) and 1024-channel SiNAPS probes (DG, CA3, CA2, CA1).\nBehavioral Paradigms: Neuropixels sessions include PRE-rest, Maze navigation (Novel or 2-maze configurations), and POST-rest homecage recordings. A subset of animals includes head-fixed odor stimulation.\nSiNAPS sessions include High-density head-fixed recordings.\n\nData Included:\nSorted isolated units (Spikes).\nLocal Field Potentials (LFP), specifically including single-channel traces from ripple-detection sites.\nBehavioral tracking variables (position, velocity, sleep periods, sharp-wave ripple times).\n\n",
   "assetsSummary": {
+    "species": [
+      {
+        "name": "Mus musculus - House mouse",
+        "schemaKey": "SpeciesType",
+        "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_10090"
+      }
+    ],
+    "approach": [
+      {
+        "name": "behavioral approach",
+        "schemaKey": "ApproachType"
+      },
+      {
+        "name": "electrophysiological approach",
+        "schemaKey": "ApproachType"
+      }
+    ],
     "schemaKey": "AssetsSummary",
-    "numberOfBytes": 0,
-    "numberOfFiles": 0
+    "dataStandard": [
+      {
+        "name": "Neurodata Without Borders (NWB)",
+        "schemaKey": "StandardsType",
+        "identifier": "RRID:SCR_015242"
+      }
+    ],
+    "numberOfBytes": 3088305774,
+    "numberOfFiles": 22,
+    "numberOfSubjects": 6,
+    "variableMeasured": [
+      "ElectrodeGroup",
+      "Units",
+      "ElectricalSeries",
+      "Position",
+      "SpatialSeries",
+      "ProcessingModule",
+      "LFP"
+    ],
+    "measurementTechnique": [
+      {
+        "name": "multi electrode extracellular electrophysiology recording technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "spike sorting technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "behavioral technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "surgical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "analytical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "signal filtering technique",
+        "schemaKey": "MeasurementTechniqueType"
+      }
+    ]
   },
   "schemaVersion": "0.7.0",
+  "ethicsApproval": [],
+  "wasGeneratedBy": [],
+  "relatedResource": [],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/001695/versions/draft/assets/"
   ]

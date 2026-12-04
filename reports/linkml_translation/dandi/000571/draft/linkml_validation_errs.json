@@ -2,23 +2,6 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected) in /",
-    "instance_index": 0,
-    "instantiates": "Dandiset",
-    "context": [],
-    "source": {
-      "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected)",
-      "absolute_path": [],
-      "absolute_schema_path": [
-        "additionalProperties"
-      ],
-      "validator": "additionalProperties",
-      "validator_value": false
-    }
-  },
-  {
-    "type": "jsonschema validation",
-    "severity": "ERROR",
     "message": "{'name': 'Lampert, Frederik', 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
@@ -212,6 +195,29 @@
       "absolute_path": [
         "contributor",
         8
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'url': 'https://www.nih.gov/brain', 'name': 'The Brain Research through Advancing Innovative Neurotechnologies\u00ae (BRAIN) Initiative', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01cwqze88'} is not of type 'string' in /contributor/9",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'url': 'https://www.nih.gov/brain', 'name': 'The Brain Research through Advancing Innovative Neurotechnologies\u00ae (BRAIN) Initiative', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/01cwqze88'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        9
       ],
       "absolute_schema_path": [
         "properties",

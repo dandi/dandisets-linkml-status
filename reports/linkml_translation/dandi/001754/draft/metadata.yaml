@@ -10,17 +10,52 @@ access:
   schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
-  numberOfBytes: 0
-  numberOfFiles: 0
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  - name: behavioral approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 32061840
+  numberOfFiles: 8
+  numberOfSubjects: 3
   schemaKey: AssetsSummary
-citation: Knierim, James J.; McNaughton, Bruce L.; Poe, Gina R.; Dichter, Benjamin
-  (2026) Three-dimensional spatial selectivity of hippocampal neurons during space
-  flight (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001754/draft
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10116
+    name: Rattus norvegicus - Norway rat
+    schemaKey: SpeciesType
+  variableMeasured:
+  - ProcessingModule
+  - Units
+  - ElectrodeGroup
+  - Position
+  - SpatialSeries
+citation: Knierim, James J.; McNaughton, Bruce L.; Poe, Gina R. (2026) Three-dimensional
+  spatial selectivity of hippocampal neurons during space flight (Version draft) [Data
+  set]. DANDI Archive. https://dandiarchive.org/dandiset/001754/draft
 contributor:
 - affiliation:
-  - name: University of Arizona, Arizona Research Laboratories Division of Neural
+  - identifier: https://ror.org/03gds6c39
+    name: University of Texas-Houston Medical School, Department of Neurobiology &
+      Anatomy
+    schemaKey: Affiliation
+  - identifier: https://ror.org/03m2x1q45
+    name: University of Arizona, Arizona Research Laboratories Division of Neural
       Systems, Memory & Aging
     schemaKey: Affiliation
+  identifier: 0000-0002-1796-2930
   includeInCitation: true
   name: Knierim, James J.
   roleName:
@@ -29,10 +64,12 @@ contributor:
   - dcite:DataCollector
   schemaKey: Person
 - affiliation:
-  - name: University of Arizona, Arizona Research Laboratories Division of Neural
+  - identifier: https://ror.org/03m2x1q45
+    name: University of Arizona, Arizona Research Laboratories Division of Neural
       Systems, Memory & Aging
     schemaKey: Affiliation
   email: bruce@nsma.arizona.edu
+  identifier: 0000-0002-2080-5258
   includeInCitation: true
   name: McNaughton, Bruce L.
   roleName:
@@ -41,9 +78,11 @@ contributor:
   - dcite:ContactPerson
   schemaKey: Person
 - affiliation:
-  - name: University of Arizona, Arizona Research Laboratories Division of Neural
+  - identifier: https://ror.org/03m2x1q45
+    name: University of Arizona, Arizona Research Laboratories Division of Neural
       Systems, Memory & Aging
     schemaKey: Affiliation
+  identifier: 0000-0003-3388-2858
   includeInCitation: true
   name: Poe, Gina R.
   roleName:
@@ -52,52 +91,71 @@ contributor:
   - dcite:DataCollector
   schemaKey: Person
 - affiliation:
-  - name: CatalystNeuro
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
     schemaKey: Affiliation
   email: ben.dichter@catalystneuro.com
-  includeInCitation: true
+  identifier: 0000-0001-5725-6910
+  includeInCitation: false
   name: Dichter, Benjamin
   roleName:
   - dcite:ContactPerson
   - dcite:DataCurator
   schemaKey: Person
 - awardNumber: NAG 2-949
+  identifier: https://ror.org/027ka1x80
   includeInCitation: false
   name: National Aeronautics and Space Administration
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- awardNumber: NS33471, NS20331
+- awardNumber: NS33471
+  identifier: https://ror.org/01cwqze88
   includeInCitation: false
   name: National Institutes of Health
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- awardNumber: N0014-98-1-0180, N0014-96-1-1082
+- awardNumber: NS20331
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: N0014-98-1-0180
+  identifier: https://ror.org/00rk2pe57
+  includeInCitation: false
+  name: Office of Naval Research
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: N0014-96-1-1082
+  identifier: https://ror.org/00rk2pe57
   includeInCitation: false
   name: Office of Naval Research
   roleName:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2026-02-23T20:35:48.741625+00:00'
-description: This dataset contains extracellular recordings from hippocampal place
+description: "This dataset contains extracellular recordings from hippocampal place
   cells in three freely moving rats during the Neurolab Space Shuttle mission (STS-90)
   in April 1998. The experiment investigated whether the hippocampus can maintain
   stable spatial representations during three-dimensional navigation in microgravity.
   Rats were implanted with multi-electrode recording arrays and trained to traverse
-  a three-dimensional track called the "Escher staircase," in which three 90-degree
-  yaw turns were interleaved with three 90-degree pitch turns, creating a closed loop
-  after only 270 degrees of total yaw rotation. This design placed the spatial information
-  from external landmarks in conflict with the expected input from the head-direction
-  system, which normally requires 360 degrees of yaw to signal a return to the starting
-  direction. The dataset includes both preflight recordings on a flat rectangular
-  track and in-flight recordings on the Escher staircase track from flight days 4
-  and 9. Place cells eventually demonstrated normal spatially specific firing, with
-  spatial information content comparable to preflight levels, though initial exposures
-  on flight day 4 showed abnormal spatial selectivity patterns. Hippocampal EEG was
-  also recorded, showing normal theta rhythm during locomotion and normal sharp waves
-  and ripples during quiet rest. Rats received medial forebrain bundle stimulation
-  as a reward for traversing the track.
+  a three-dimensional track called the \u201CEscher staircase,\u201D in which three
+  90-degree yaw turns were interleaved with three 90-degree pitch turns, creating
+  a closed loop after only 270 degrees of total yaw rotation. This design placed the
+  spatial information from external landmarks in conflict with the expected input
+  from the head-direction system, which normally requires 360 degrees of yaw to signal
+  a return to the starting direction. The dataset includes preflight recordings and
+  in-flight recordings from flight days 4 and 9. Both are divided into Escher staircase
+  (ES) and Magic Carpet (MC) epochs, each with its own rate maps. Place cells eventually
+  demonstrated normal spatially specific firing, with spatial information content
+  comparable to preflight levels, though initial exposures on flight day 4 showed
+  abnormal spatial selectivity patterns. Hippocampal EEG was recorded during the experiment,
+  but it is not included in this dataset. Rats received medial forebrain bundle stimulation
+  as a reward for traversing the track."
 ethicsApproval:
 - contactPoint:
     schemaKey: ContactPoint
@@ -126,13 +184,30 @@ relatedResource:
   name: Three-dimensional spatial selectivity of hippocampal neurons during space
     flight
   relation: dcite:IsDescribedBy
+  repository: Nature Neuroscience
+  resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://doi.org/10.1038/72910
 - identifier: doi:10.26030/22gd-1191
-  name: NASA Open Science Data Repository - Knierim, McNaughton & Poe Neurolab dataset
+  name: 'OSD-968: Three-dimensional spatial selectivity of hippocampal neurons during
+    space flight'
   relation: dcite:IsDerivedFrom
+  repository: NASA ALSDA
+  resourceType: dcite:Dataset
   schemaKey: Resource
   url: https://doi.org/10.26030/22gd-1191
+- name: Example notebook
+  relation: dcite:IsSupplementedBy
+  repository: DANDI Example Notebooks
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/dandi/example-notebooks/tree/master/001754/CatalystNeuro
+- name: mcnaughton2000-to-nwb
+  relation: dcite:IsCompiledBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/mcnaughton2000-to-nwb
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0

@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:0e8ad053-3732-44f0-a0ce-0c74006871d3', 'name': 'DANDI publish', 'endDate': '2025-07-10T07:58:08.013433+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-07-10T07:58:08.013433+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:fcdb5507-ae7b-4008-a80d-8d090f31a636', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:fcdb5507-ae7b-4008-a80d-8d090f31a636', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:0e8ad053-3732-44f0-a0ce-0c74006871d3', 'name': 'DANDI publish', 'endDate': '2025-07-10T07:58:08.013433+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-07-10T07:58:08.013433+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:fcdb5507-ae7b-4008-a80d-8d090f31a636', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:fcdb5507-ae7b-4008-a80d-8d090f31a636', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:0e8ad053-3732-44f0-a0ce-0c74006871d3', 'name': 'DANDI publish', 'endDate': '2025-07-10T07:58:08.013433+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-07-10T07:58:08.013433+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:fcdb5507-ae7b-4008-a80d-8d090f31a636', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:0e8ad053-3732-44f0-a0ce-0c74006871d3', 'name': 'DANDI publish', 'endDate': '2025-07-10T07:58:08.013433+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-07-10T07:58:08.013433+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:fcdb5507-ae7b-4008-a80d-8d090f31a636', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:fcdb5507-ae7b-4008-a80d-8d090f31a636', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Park, Pojeong', 'email': 'pojeong_park@fas.harvard.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-5574-6104', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Park, Pojeong', 'email': 'pojeong_park@fas.harvard.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-5574-6104', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Wong-Campos, David', 'email': 'jwongcampos@gmail.com', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Wong-Campos, David', 'email': 'jwongcampos@gmail.com', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
@@ -71,7 +82,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Itkis, Daniel G.', 'email': 'ditkis@g.harvard.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0003-8948-2260', 'includeInCitation': True} is not of type 'string' in /contributor/2",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Itkis, Daniel G.', 'email': 'ditkis@g.harvard.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0003-8948-2260', 'includeInCitation': True} is not of type 'string'",
@@ -94,7 +105,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Lee, Byung Hun', 'email': 'byunghun_lee@fas.harvard.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-0001-4846', 'includeInCitation': True} is not of type 'string' in /contributor/3",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Lee, Byung Hun', 'email': 'byunghun_lee@fas.harvard.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-0001-4846', 'includeInCitation': True} is not of type 'string'",
@@ -117,7 +128,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Qi, Yitong', 'email': 'yitongqi@fas.harvard.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/4",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Qi, Yitong', 'email': 'yitongqi@fas.harvard.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
@@ -140,7 +151,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Davis, Hunter C.', 'email': 'huntercoledavis@gmail.com', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/5",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Davis, Hunter C.', 'email': 'huntercoledavis@gmail.com', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
@@ -163,7 +174,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Antin, Benjamin', 'email': 'ba2617@cumc.columbia.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-3361-985X', 'includeInCitation': True} is not of type 'string' in /contributor/6",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Antin, Benjamin', 'email': 'ba2617@cumc.columbia.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-3361-985X', 'includeInCitation': True} is not of type 'string'",
@@ -186,7 +197,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Pasarkar, Amol', 'email': 'app2139@columbia.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': False} is not of type 'string' in /contributor/7",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Pasarkar, Amol', 'email': 'app2139@columbia.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': False} is not of type 'string'",
@@ -209,7 +220,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Grimm, Jonathan B.', 'email': 'grimmj@janelia.hhmi.org', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-0331-4200', 'includeInCitation': True} is not of type 'string' in /contributor/8",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Grimm, Jonathan B.', 'email': 'grimmj@janelia.hhmi.org', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-0331-4200', 'includeInCitation': True} is not of type 'string'",
@@ -232,7 +243,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Plutkis, Sarah E.', 'email': 'plutkiss@janelia.hhmi.org', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0003-1822-0466', 'includeInCitation': True} is not of type 'string' in /contributor/9",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Plutkis, Sarah E.', 'email': 'plutkiss@janelia.hhmi.org', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0003-1822-0466', 'includeInCitation': True} is not of type 'string'",
@@ -255,7 +266,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Holland, Katie L.', 'email': 'Katie.Holland@ucsf.edu', 'schemaKey': 'Person', 'identifier': '0009-0007-1183-195X', 'includeInCitation': True} is not of type 'string' in /contributor/10",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Holland, Katie L.', 'email': 'Katie.Holland@ucsf.edu', 'schemaKey': 'Person', 'identifier': '0009-0007-1183-195X', 'includeInCitation': True} is not of type 'string'",
@@ -278,7 +289,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Paninski, Liam', 'email': 'lmp2107@columbia.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-0276-7032', 'includeInCitation': True} is not of type 'string' in /contributor/11",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Paninski, Liam', 'email': 'lmp2107@columbia.edu', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-0276-7032', 'includeInCitation': True} is not of type 'string'",
@@ -301,7 +312,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Lavis, Luke D.', 'email': 'lavisl@janelia.hhmi.org', 'schemaKey': 'Person', 'identifier': '0000-0002-0789-6343', 'includeInCitation': True} is not of type 'string' in /contributor/12",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Lavis, Luke D.', 'email': 'lavisl@janelia.hhmi.org', 'schemaKey': 'Person', 'identifier': '0000-0002-0789-6343', 'includeInCitation': True} is not of type 'string'",
@@ -324,7 +335,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Cohen, Adam E.', 'email': 'cohen@chemistry.harvard.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-8699-2404', 'includeInCitation': True} is not of type 'string' in /contributor/13",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Cohen, Adam E.', 'email': 'cohen@chemistry.harvard.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-8699-2404', 'includeInCitation': True} is not of type 'string'",

@@ -1,0 +1,427 @@
+- context:
+  - '{''id'': ''urn:uuid:6aa396d6-f14a-4e30-982a-2bb31969a59d'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-20T00:31:42.933351+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-20T00:31:42.933351+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:0e80c30d-7ebf-4ac5-8daa-879ea687810a'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:0e80c30d-7ebf-4ac5-8daa-879ea687810a'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:6aa396d6-f14a-4e30-982a-2bb31969a59d'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-20T00:31:42.933351+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-20T00:31:42.933351+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:0e80c30d-7ebf-4ac5-8daa-879ea687810a'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:0e80c30d-7ebf-4ac5-8daa-879ea687810a'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:0e80c30d-7ebf-4ac5-8daa-879ea687810a'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Auditory areas'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_247''} is not of type ''string''
+    in /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Auditory areas'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_247''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''arousal (physical)'', ''schemaKey'': ''GenericType'', ''identifier'':
+    ''https://www.cognitiveatlas.org/concept/id/trm_59d184d0980bf''} is not of type
+    ''string'' in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''arousal (physical)'', ''schemaKey'': ''GenericType'', ''identifier'':
+      ''https://www.cognitiveatlas.org/concept/id/trm_59d184d0980bf''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Papadopoulos, Lia'', ''email'': ''liap@uoregon.edu'', ''roleName'':
+    [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:FormalAnalysis'', ''dcite:Investigation'',
+    ''dcite:Methodology'', ''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0001-9961-2055'', ''affiliation'': [{''name'': ''University of Oregon'',
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/0293rh119''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Papadopoulos, Lia'', ''email'': ''liap@uoregon.edu'', ''roleName'':
+      [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:FormalAnalysis'', ''dcite:Investigation'',
+      ''dcite:Methodology'', ''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-9961-2055'', ''affiliation'': [{''name'': ''University of Oregon'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/0293rh119''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Jo, Suhyun '', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
+    ''dcite:DataCurator'', ''dcite:Investigation'', ''dcite:Methodology''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''University of Oregon'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/0293rh119''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Jo, Suhyun '', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
+      ''dcite:DataCurator'', ''dcite:Investigation'', ''dcite:Methodology''], ''schemaKey'':
+      ''Person'', ''affiliation'': [{''name'': ''University of Oregon'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/0293rh119''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Zumwalt, Kevin'', ''email'': ''kzumwalt@uoregon.edu'', ''roleName'':
+    [''dcite:Author'', ''dcite:DataCollector'', ''dcite:DataCurator''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0009-0006-2928-4651'', ''affiliation'': [{''name'':
+    ''University of Oregon'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/0293rh119''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Zumwalt, Kevin'', ''email'': ''kzumwalt@uoregon.edu'',
+      ''roleName'': [''dcite:Author'', ''dcite:DataCollector'', ''dcite:DataCurator''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0009-0006-2928-4651'', ''affiliation'':
+      [{''name'': ''University of Oregon'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/0293rh119''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Wehr, Michael'', ''email'': ''wehr@uoregon.edu'', ''roleName'':
+    [''dcite:Author'', ''dcite:Supervision'', ''dcite:FundingAcquisition''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0003-3485-7697'', ''affiliation'': [{''name'':
+    ''University of Oregon'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/0293rh119''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Wehr, Michael'', ''email'': ''wehr@uoregon.edu'', ''roleName'':
+      [''dcite:Author'', ''dcite:Supervision'', ''dcite:FundingAcquisition''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0003-3485-7697'', ''affiliation'': [{''name'':
+      ''University of Oregon'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/0293rh119''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Jaramillo, Santiago'', ''email'': ''sjara@uoregon.edu'',
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCurator'', ''dcite:FundingAcquisition'',
+    ''dcite:Software'', ''dcite:Author'', ''dcite:Supervision''], ''schemaKey'': ''Person'',
+    ''identifier'': ''0000-0002-6595-8450'', ''affiliation'': [], ''awardNumber'':
+    '''', ''includeInCitation'': True} is not of type ''string'' in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Jaramillo, Santiago'', ''email'': ''sjara@uoregon.edu'',
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCurator'', ''dcite:FundingAcquisition'',
+      ''dcite:Software'', ''dcite:Author'', ''dcite:Supervision''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-6595-8450'', ''affiliation'': [], ''awardNumber'':
+      '''', ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''McCormick, David A.'', ''email'': ''davidmc@uoregon.edu'',
+    ''roleName'': [''dcite:Author'', ''dcite:FundingAcquisition'', ''dcite:Supervision'',
+    ''dcite:Conceptualization'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
+    ''identifier'': ''0000-0002-9803-8335'', ''includeInCitation'': True} is not of
+    type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''McCormick, David A.'', ''email'': ''davidmc@uoregon.edu'',
+      ''roleName'': [''dcite:Author'', ''dcite:FundingAcquisition'', ''dcite:Supervision'',
+      ''dcite:Conceptualization'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0000-0002-9803-8335'', ''includeInCitation'': True} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Mazzucato, Luca'', ''email'': ''lmazzuca@uoregon.edu'', ''roleName'':
+    [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:FundingAcquisition'',
+    ''dcite:Investigation'', ''dcite:Methodology'', ''dcite:ProjectLeader'', ''dcite:Supervision''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8525-7539'', ''awardNumber'':
+    '''', ''includeInCitation'': True} is not of type ''string'' in /contributor/6'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 6
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Mazzucato, Luca'', ''email'': ''lmazzuca@uoregon.edu'',
+      ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'',
+      ''dcite:FundingAcquisition'', ''dcite:Investigation'', ''dcite:Methodology'',
+      ''dcite:ProjectLeader'', ''dcite:Supervision''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0000-0002-8525-7539'', ''awardNumber'': '''', ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''R01NS118461'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/7'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 7
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''R01NS118461'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''R35NS097287''} is not of type ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''R35NS097287''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health'', ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/01cwqze88'', ''awardNumber'': ''R01MH127375''}
+    is not of type ''string'' in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health'', ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/01cwqze88'', ''awardNumber'': ''R01MH127375''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''R01DA055439''} is not of type ''string'' in /contributor/10'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 10
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''R01DA055439''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''R01AG077681''} is not of type ''string'' in /contributor/11'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 11
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''R01AG077681''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''R01NS127305''} is not of type ''string'' in /contributor/12'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 12
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''R01NS127305''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+    ''awardNumber'': ''2238247''} is not of type ''string'' in /contributor/13'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 13
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+      ''awardNumber'': ''2238247''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

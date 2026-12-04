@@ -12,6 +12,26 @@
       "name": "Psychoactive substance use disorder",
       "schemaKey": "Disorder",
       "identifier": "http://snomed.info/id/11061003"
+    },
+    {
+      "name": "Substantia nigra",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0002038"
+    },
+    {
+      "name": "substantia nigra dopaminergic neuron",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/CL_4042025"
+    },
+    {
+      "name": "Compulsive behaviors",
+      "schemaKey": "Disorder",
+      "identifier": "http://purl.obolibrary.org/obo/HP_0000722"
+    },
+    {
+      "name": "Addiction",
+      "schemaKey": "Disorder",
+      "identifier": "http://purl.obolibrary.org/obo/NCIT_C3479"
     }
   ],
   "access": [
@@ -36,7 +56,6 @@
     "fiber photometry",
     "optogenetics"
   ],
-  "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000971",
   "repository": "https://dandiarchive.org",
@@ -133,6 +152,7 @@
         "dcite:Author"
       ],
       "schemaKey": "Person",
+      "identifier": "0009-0000-4240-4570",
       "affiliation": [
         {
           "name": "Northwestern University",
@@ -192,16 +212,6 @@
       "includeInCitation": false
     },
     {
-      "name": "National Institutes of Health",
-      "roleName": [
-        "dcite:Funder"
-      ],
-      "schemaKey": "Organization",
-      "identifier": "https://ror.org/01cwqze88",
-      "awardNumber": "R00MH109569-04S1",
-      "includeInCitation": false
-    },
-    {
       "name": "Palissery, Gates",
       "roleName": [
         "dcite:DataCollector"
@@ -234,14 +244,20 @@
       "includeInCitation": false
     },
     {
-      "name": "Adkisson, Paul",
+      "name": "Adkisson-Floro, Paul",
       "email": "paul.wesley.adkisson@gmail.com",
       "roleName": [
         "dcite:DataCurator"
       ],
       "schemaKey": "Person",
       "identifier": "0009-0005-8943-5450",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "CatalystNeuro",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01d74sk53"
+        }
+      ],
       "includeInCitation": false
     },
     {
@@ -273,11 +289,11 @@
     ],
     "approach": [
       {
-        "name": "behavioral approach",
+        "name": "optogenetic approach",
         "schemaKey": "ApproachType"
       },
       {
-        "name": "optogenetic approach",
+        "name": "behavioral approach",
         "schemaKey": "ApproachType"
       }
     ],
@@ -289,13 +305,14 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 23491138657,
-    "numberOfFiles": 4139,
+    "numberOfBytes": 24694598946,
+    "numberOfFiles": 4065,
     "numberOfSubjects": 168,
     "variableMeasured": [
       "ProcessingModule",
-      "BehavioralEpochs",
-      "OptogeneticSeries"
+      "OptogeneticSeries",
+      "OptogeneticStimulusSite",
+      "BehavioralEpochs"
     ],
     "measurementTechnique": [
       {
@@ -323,11 +340,11 @@
       "resourceType": "dcite:JournalArticle"
     },
     {
-      "url": "https://zenodo.org/uploads/11266654",
+      "url": "https://zenodo.org/records/11266653",
       "name": "Dopamine signaling in the dorsomedial striatum promotes compulsive behavior -- Western Blot Supplement",
       "relation": "dcite:IsSupplementedBy",
       "schemaKey": "Resource",
-      "identifier": "10.5281/zenodo.11266654",
+      "identifier": "10.5281/zenodo.11266653",
       "repository": "Zenodo",
       "resourceType": "dcite:Dataset"
     },

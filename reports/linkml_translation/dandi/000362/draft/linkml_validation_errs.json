@@ -25,22 +25,24 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "'Simultaneous loose seal cell-attached recordings and two-photon imaging of GCaMP8 expressing mouse V1 neurons with drifting gratings visual stimuli  - RAW movies' does not match '^(?=.{,150}$)' in /name",
+    "message": "'Simultaneous loose seal cell-attached recordings and two-photon imaging of GCaMP8 expressing mouse V1 neurons with drifting gratings visual stimuli  - RAW movies' does not match '^[\\\\s\\\\S]{,150}\\\\Z' in /name",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "'Simultaneous loose seal cell-attached recordings and two-photon imaging of GCaMP8 expressing mouse V1 neurons with drifting gratings visual stimuli  - RAW movies' does not match '^(?=.{,150}$)'",
+      "message": "'Simultaneous loose seal cell-attached recordings and two-photon imaging of GCaMP8 expressing mouse V1 neurons with drifting gratings visual stimuli  - RAW movies' does not match '^[\\\\s\\\\S]{,150}\\\\Z'",
       "absolute_path": [
         "name"
       ],
       "absolute_schema_path": [
         "properties",
         "name",
+        "allOf",
+        0,
         "pattern"
       ],
       "validator": "pattern",
-      "validator_value": "^(?=.{,150}$)"
+      "validator_value": "^[\\s\\S]{,150}\\Z"
     }
   }
 ]

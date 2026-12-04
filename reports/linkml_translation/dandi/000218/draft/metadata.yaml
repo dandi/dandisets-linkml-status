@@ -10,9 +10,9 @@ access:
   status: dandi:OpenAccess
 assetsSummary:
   approach:
-  - name: electrophysiological approach
-    schemaKey: ApproachType
   - name: behavioral approach
+    schemaKey: ApproachType
+  - name: electrophysiological approach
     schemaKey: ApproachType
   dataStandard:
   - identifier: RRID:SCR_015242
@@ -20,6 +20,8 @@ assetsSummary:
     schemaKey: StandardsType
   measurementTechnique:
   - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
     schemaKey: MeasurementTechniqueType
   - name: signal filtering technique
     schemaKey: MeasurementTechniqueType
@@ -29,7 +31,7 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 1512863479850
+  numberOfBytes: 1519004379730
   numberOfFiles: 98
   numberOfSubjects: 6
   schemaKey: AssetsSummary
@@ -38,14 +40,15 @@ assetsSummary:
     name: Rattus norvegicus - Norway rat
     schemaKey: SpeciesType
   variableMeasured:
+  - SpatialSeries
+  - ElectricalSeries
+  - ElectrodeGroup
+  - Position
+  - ProcessingModule
   - LFP
   - Units
-  - ProcessingModule
-  - Position
   - CompassDirection
-  - ElectricalSeries
-  - SpatialSeries
-citation: "Tingley, David; Buzs\xE1ki, Gy\xF6rgy (2025) Routing of Hippocampal Ripples
+citation: "Tingley, David; Buzs\xE1ki, Gy\xF6rgy (2026) Routing of Hippocampal Ripples
   to Subcortical Structures via the Lateral Septum (Version draft) [Data set]. DANDI
   Archive. https://dandiarchive.org/dandiset/000218/draft"
 contributor:
@@ -78,7 +81,7 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- awardNumber: MH54671, MH107396, U19 NS107616, U19 NS104590, and NS090583
+- awardNumber: MH54671
   contactPoint: []
   identifier: https://ror.org/01cwqze88
   includeInCitation: false
@@ -87,7 +90,7 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
   url: http://www.nih.gov/
-- awardNumber: NSF PIRE grant (no. 1545858)
+- awardNumber: '1545858'
   contactPoint: []
   identifier: https://ror.org/021nxhr62
   includeInCitation: false
@@ -105,13 +108,49 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
   url: http://www.thesimonsfoundation.ca/
-- identifier: 0000-0002-0829-4790
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0002-0829-4790
+  includeInCitation: false
   name: Baker, Cody
   roleName:
   - dcite:DataCurator
   schemaKey: Person
+- awardNumber: MH107396
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.nih.gov/
+- awardNumber: U19 NS107616
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.nih.gov/
+- awardNumber: U19 NS104590
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.nih.gov/
+- awardNumber: NS090583
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.nih.gov/
 dateCreated: '2022-01-23T15:42:50.388823+00:00'
-datePublished: '2025-06-24T04:39:37.853169+00:00'
 description: "The mnemonic functions of hippocampal sharp wave ripples (SPW-Rs) have
   been studied extensively. Because hippocampal outputs affect not only cortical but
   also subcortical targets, we examined the impact of SPW-Rs on the firing patterns
@@ -131,24 +170,12 @@ identifier: DANDI:000218
 keywords:
 - hippocampus
 - lateral septum
-- electrophyisology
+- electrophysiology
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000218/versions/draft/assets/
 name: Routing of Hippocampal Ripples to Subcortical Structures via the Lateral Septum
-publishedBy:
-  endDate: '2025-06-24T04:39:37.853169+00:00'
-  id: urn:uuid:02eae1f0-3ee1-4016-8565-c73b4066e323
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-06-24T04:39:37.853169+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:afea687e-c299-4dea-89e4-ca8995a1fd2b
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
 relatedResource:
 - identifier: https://doi.org/10.1016/j.neuron.2019.10.012
   name: Routing of Hippocampal Ripples to Subcortical Structures via the Lateral Septum

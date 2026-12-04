@@ -1,0 +1,291 @@
+- context:
+  - '{''id'': ''urn:uuid:5b61ba94-4890-4ee3-aa17-176990f49d3a'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-11T15:59:10.123345+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-11T15:59:10.123345+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:92c1d456-61d6-4c59-bfec-236ac317ec16'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:92c1d456-61d6-4c59-bfec-236ac317ec16'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:5b61ba94-4890-4ee3-aa17-176990f49d3a'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-11T15:59:10.123345+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-11T15:59:10.123345+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:92c1d456-61d6-4c59-bfec-236ac317ec16'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:92c1d456-61d6-4c59-bfec-236ac317ec16'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:92c1d456-61d6-4c59-bfec-236ac317ec16'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Piriform area'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_961''} is not of type ''string''
+    in /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Piriform area'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_961''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''olfactory perception'', ''schemaKey'': ''GenericType'', ''identifier'':
+    ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0aac8''} is not of type
+    ''string'' in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''olfactory perception'', ''schemaKey'': ''GenericType'',
+      ''identifier'': ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0aac8''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''A. Dehaqani, Alireza'', ''roleName'': [''dcite:Author'',
+    ''dcite:FormalAnalysis'', ''dcite:ProjectLeader''], ''schemaKey'': ''Person'',
+    ''identifier'': ''0009-0007-3575-0425'', ''affiliation'': [{''name'': ''Italian
+    Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042t93s57''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''A. Dehaqani, Alireza'', ''roleName'': [''dcite:Author'',
+      ''dcite:FormalAnalysis'', ''dcite:ProjectLeader''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0009-0007-3575-0425'', ''affiliation'': [{''name'': ''Italian
+      Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042t93s57''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Michelon, Filippo'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
+    ''dcite:Investigation''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8022-6696'',
+    ''affiliation'': [{''name'': ''Italian Institute of Technology'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/042t93s57''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Michelon, Filippo'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
+      ''dcite:Investigation''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8022-6696'',
+      ''affiliation'': [{''name'': ''Italian Institute of Technology'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/042t93s57''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Patella, Paola'', ''email'': ''paola.patella@iit.it'', ''roleName'':
+    [''dcite:Author'', ''dcite:Investigation'', ''dcite:DataCurator'', ''dcite:FormalAnalysis''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2409-5182'', ''affiliation'':
+    [{''name'': ''Italian Institute of Technology'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/042t93s57''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Patella, Paola'', ''email'': ''paola.patella@iit.it'',
+      ''roleName'': [''dcite:Author'', ''dcite:Investigation'', ''dcite:DataCurator'',
+      ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2409-5182'',
+      ''affiliation'': [{''name'': ''Italian Institute of Technology'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/042t93s57''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Petrucco, Luigi'', ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-4001-0564'', ''affiliation'':
+    [{''name'': ''Italian Institute of Technology'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/042t93s57''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Petrucco, Luigi'', ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-4001-0564'', ''affiliation'':
+      [{''name'': ''Italian Institute of Technology'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/042t93s57''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Piasini, Eugenio'', ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0384-7699'', ''affiliation'':
+    [{''name'': ''Scuola Internazionale Superiore di Studi Avanzati'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/004fze387''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Piasini, Eugenio'', ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0384-7699'', ''affiliation'':
+      [{''name'': ''Scuola Internazionale Superiore di Studi Avanzati'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/004fze387''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Iurilli, Giuliano'', ''email'': ''giuliano.iurilli@iit.it'',
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:Supervision'', ''dcite:ProjectManager'',
+    ''dcite:Author'', ''dcite:FundingAcquisition'', ''dcite:Conceptualization''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9037-2489'', ''affiliation'':
+    [{''name'': ''Italian Institute of Technology'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/042t93s57''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Iurilli, Giuliano'', ''email'': ''giuliano.iurilli@iit.it'',
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:Supervision'', ''dcite:ProjectManager'',
+      ''dcite:Author'', ''dcite:FundingAcquisition'', ''dcite:Conceptualization''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9037-2489'', ''affiliation'':
+      [{''name'': ''Italian Institute of Technology'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/042t93s57''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''European Molecular Biology Organization'', ''roleName'':
+    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04wfr2810''}
+    is not of type ''string'' in /contributor/6'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 6
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''European Molecular Biology Organization'', ''roleName'':
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04wfr2810''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Giovanni Armenise-Harvard Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04q644746''}
+    is not of type ''string'' in /contributor/7'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 7
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Giovanni Armenise-Harvard Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04q644746''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

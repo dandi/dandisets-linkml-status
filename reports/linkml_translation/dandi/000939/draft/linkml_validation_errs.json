@@ -2,29 +2,58 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected) in /",
+    "message": "{'name': 'postsubiculum', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0035971'} is not of type 'string' in /about/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected)",
-      "absolute_path": [],
-      "absolute_schema_path": [
-        "additionalProperties"
+      "message": "{'name': 'postsubiculum', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0035971'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        0
       ],
-      "validator": "additionalProperties",
-      "validator_value": false
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
     }
   },
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Duszkiewicz, Adrian', 'email': 'a.j.duszkiewicz@gmail.com', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "message": "{'name': 'presubiculum', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0001953'} is not of type 'string' in /about/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Duszkiewicz, Adrian', 'email': 'a.j.duszkiewicz@gmail.com', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'presubiculum', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0001953'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Duszkiewicz, Adrian', 'email': 'a.j.duszkiewicz@gmail.com', 'roleName': ['dcite:ContactPerson', 'dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-5381-4663', 'affiliation': [{'name': 'McGill University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01pxwe438'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Duszkiewicz, Adrian', 'email': 'a.j.duszkiewicz@gmail.com', 'roleName': ['dcite:ContactPerson', 'dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-5381-4663', 'affiliation': [{'name': 'McGill University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01pxwe438'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         0
@@ -42,12 +71,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Skromne Carrasco, Sofia', 'email': 'sofia.skromnecarrasco@mail.mcgill.ca', 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/1",
+    "message": "{'name': 'Skromne Carrasco, Sofia', 'email': 'sofia.skromnecarrasco@mail.mcgill.ca', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0007-2288-7203', 'affiliation': [{'name': 'McGill University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01pxwe438'}], 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Skromne Carrasco, Sofia', 'email': 'sofia.skromnecarrasco@mail.mcgill.ca', 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Skromne Carrasco, Sofia', 'email': 'sofia.skromnecarrasco@mail.mcgill.ca', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0007-2288-7203', 'affiliation': [{'name': 'McGill University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01pxwe438'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         1
@@ -65,12 +94,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Peyrache, Adrien', 'email': 'adrien.peyrache@mcgill.ca', 'roleName': [], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/2",
+    "message": "{'name': 'Peyrache, Adrien', 'email': 'adrien.peyrache@mcgill.ca', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-9708-309X', 'affiliation': [{'name': 'McGill University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01pxwe438'}], 'includeInCitation': True} is not of type 'string' in /contributor/2",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Peyrache, Adrien', 'email': 'adrien.peyrache@mcgill.ca', 'roleName': [], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Peyrache, Adrien', 'email': 'adrien.peyrache@mcgill.ca', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-9708-309X', 'affiliation': [{'name': 'McGill University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01pxwe438'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         2
@@ -88,12 +117,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Wellcome Trust', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/029chgv08', 'includeInCitation': False} is not of type 'string' in /contributor/3",
+    "message": "{'name': 'Wellcome Trust', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/029chgv08', 'awardNumber': '206491/Z/17/Z', 'includeInCitation': False} is not of type 'string' in /contributor/3",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Wellcome Trust', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/029chgv08', 'includeInCitation': False} is not of type 'string'",
+      "message": "{'name': 'Wellcome Trust', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/029chgv08', 'awardNumber': '206491/Z/17/Z', 'includeInCitation': False} is not of type 'string'",
       "absolute_path": [
         "contributor",
         3

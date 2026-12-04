@@ -1,0 +1,310 @@
+- context:
+  - '{''id'': ''urn:uuid:e86802bf-2da0-4089-825a-61a805462909'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-06-10T14:00:20.773663+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-06-10T14:00:20.773663+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:f08a1e7d-7b12-48ae-ba14-643d5320f87b'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:f08a1e7d-7b12-48ae-ba14-643d5320f87b'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:e86802bf-2da0-4089-825a-61a805462909'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-06-10T14:00:20.773663+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-06-10T14:00:20.773663+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:f08a1e7d-7b12-48ae-ba14-643d5320f87b'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:f08a1e7d-7b12-48ae-ba14-643d5320f87b'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:f08a1e7d-7b12-48ae-ba14-643d5320f87b'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Bech, Pol', 'email': 'pol.bech@epfl.ch', 'roleName': ['dcite:DataCollector',
+    'dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole Polytechnique
+    F\xE9d\xE9rale de Lausanne', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}],
+    'includeInCitation': True} is not of type 'string' in /contributor/0"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Bech, Pol', 'email': 'pol.bech@epfl.ch', 'roleName': ['dcite:DataCollector',
+      'dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole Polytechnique
+      F\xE9d\xE9rale de Lausanne', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}],
+      'includeInCitation': True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Dard, Robin ', 'email': 'robin.dard@epfl.ch', 'roleName': ['dcite:DataCollector',
+    'dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole Polytechnique
+    F\xE9d\xE9rale de Lausanne', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}],
+    'includeInCitation': True} is not of type 'string' in /contributor/1"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Dard, Robin ', 'email': 'robin.dard@epfl.ch', 'roleName':
+      ['dcite:DataCollector', 'dcite:Author'], 'schemaKey': 'Person', 'affiliation':
+      [{'name': '\xC9cole Polytechnique F\xE9d\xE9rale de Lausanne', 'schemaKey':
+      'Affiliation', 'identifier': 'https://ror.org/02s376052'}], 'includeInCitation':
+      True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Lebert, Jules  ', 'email': 'jules.lebert@epfl.ch', 'roleName':
+    ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole Polytechnique
+    F\xE9d\xE9rale de Lausanne', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}],
+    'includeInCitation': True} is not of type 'string' in /contributor/2"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Lebert, Jules  ', 'email': 'jules.lebert@epfl.ch', 'roleName':
+      ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole
+      Polytechnique F\xE9d\xE9rale de Lausanne', 'schemaKey': 'Affiliation', 'identifier':
+      'https://ror.org/02s376052'}], 'includeInCitation': True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Smith, Lana ', 'email': 'lana.smith@epfl.ch', 'roleName': ['dcite:Author'],
+    'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole Polytechnique F\xE9d\xE9rale
+    de Lausanne', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}],
+    'includeInCitation': True} is not of type 'string' in /contributor/3"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Smith, Lana ', 'email': 'lana.smith@epfl.ch', 'roleName':
+      ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole
+      Polytechnique F\xE9d\xE9rale de Lausanne', 'schemaKey': 'Affiliation', 'identifier':
+      'https://ror.org/02s376052'}], 'includeInCitation': True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Bisi, Axel ', 'email': 'axel.bisi@epfl.ch', 'roleName': ['dcite:Author'],
+    'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole Polytechnique F\xE9d\xE9rale
+    de Lausanne', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}],
+    'includeInCitation': True} is not of type 'string' in /contributor/4"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Bisi, Axel ', 'email': 'axel.bisi@epfl.ch', 'roleName': ['dcite:Author'],
+      'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole Polytechnique F\xE9d\xE9rale
+      de Lausanne', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}],
+      'includeInCitation': True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Renard, Anthony ', 'email': 'anthony.renard@epfl.ch', 'roleName':
+    ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole Polytechnique
+    F\xE9d\xE9rale de Lausanne', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02s376052'}],
+    'includeInCitation': True} is not of type 'string' in /contributor/5"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Renard, Anthony ', 'email': 'anthony.renard@epfl.ch', 'roleName':
+      ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole
+      Polytechnique F\xE9d\xE9rale de Lausanne', 'schemaKey': 'Affiliation', 'identifier':
+      'https://ror.org/02s376052'}], 'includeInCitation': True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Crochet, Sylvain ', 'email': 'sylvain.crochet@epfl.ch', 'roleName':
+    ['dcite:ProjectLeader'], 'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole
+    Polytechnique F\xE9d\xE9rale de Lausanne', 'schemaKey': 'Affiliation', 'identifier':
+    'https://ror.org/02s376052'}], 'includeInCitation': True} is not of type 'string'
+    in /contributor/6"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 6
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Crochet, Sylvain ', 'email': 'sylvain.crochet@epfl.ch', 'roleName':
+      ['dcite:ProjectLeader'], 'schemaKey': 'Person', 'affiliation': [{'name': '\xC9cole
+      Polytechnique F\xE9d\xE9rale de Lausanne', 'schemaKey': 'Affiliation', 'identifier':
+      'https://ror.org/02s376052'}], 'includeInCitation': True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Petersen, Carl  ', 'email': 'carl.petersen@epfl.ch', 'roleName':
+    ['dcite:ProjectLeader', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation':
+    [{'name': '\xC9cole Polytechnique F\xE9d\xE9rale de Lausanne', 'schemaKey': 'Affiliation',
+    'identifier': 'https://ror.org/02s376052'}], 'includeInCitation': True} is not
+    of type 'string' in /contributor/7"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 7
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Petersen, Carl  ', 'email': 'carl.petersen@epfl.ch', 'roleName':
+      ['dcite:ProjectLeader', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation':
+      [{'name': '\xC9cole Polytechnique F\xE9d\xE9rale de Lausanne', 'schemaKey':
+      'Affiliation', 'identifier': 'https://ror.org/02s376052'}], 'includeInCitation':
+      True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.snf.ch/en'', ''name'': ''Swiss National Science
+    Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/00yjd3n13'', ''awardNumber'': ''31003A_182010''}
+    is not of type ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.snf.ch/en'', ''name'': ''Swiss National Science
+      Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/00yjd3n13'', ''awardNumber'': ''31003A_182010''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.snf.ch/en'', ''name'': ''Swiss National Science
+    Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/00yjd3n13'', ''awardNumber'': ''310030_219343''}
+    is not of type ''string'' in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.snf.ch/en'', ''name'': ''Swiss National Science
+      Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/00yjd3n13'', ''awardNumber'': ''310030_219343''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://www.snf.ch/en'', ''name'': ''Swiss National Science
+    Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/00yjd3n13'', ''awardNumber'': ''TMAG-3_209271''}
+    is not of type ''string'' in /contributor/10'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 10
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.snf.ch/en'', ''name'': ''Swiss National Science
+      Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/00yjd3n13'', ''awardNumber'': ''TMAG-3_209271''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

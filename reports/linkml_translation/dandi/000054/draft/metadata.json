@@ -19,12 +19,10 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Plitt, Mark; Giocomo, Lisa M. (2022) Plitt & Giocomo (2021) Experience Dependent Contextual Codes in the Hippocampus. Nat Neuro (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000054/draft",
-  "keywords": [],
-  "protocol": [],
+  "citation": "Plitt, Mark; Giocomo, Lisa M. (2026) Plitt & Giocomo (2021) Experience Dependent Contextual Codes in the Hippocampus. Nat Neuro (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000054/draft",
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000054",
-  "repository": "https://dandiarchive.org/",
+  "repository": "https://dandiarchive.org",
   "contributor": [
     {
       "url": "https://pubmed.ncbi.nlm.nih.gov/?cmd=search&term=Mark+H.+Plitt",
@@ -69,12 +67,11 @@
     }
   ],
   "dateCreated": "2021-01-08T01:41:37.563000+00:00",
-  "description": "Data included in Plitt & Giocomo (2021) Nature Neuroscience\n\nData includes temporally aligned virtual reality linear track data for head fixed mice and two photon calcium imaging of hippocampal region CA1.\nAnimals were trained to run in different virtual reality tracks that could be convincingly morphed into each other. One group of mice, \"Rare morph\" animals (labeled 'RX' in dataset), were largely only shown tracks at the extremes of this morph axis prior to imaging sessions. A second group of mice, \"Frequent morph\" animals (labeled 'FX' in dataset), were shown all of the tracks in equal probability. \n\n",
-  "studyTarget": [],
+  "description": "Data included in Plitt & Giocomo (2021) Nature Neuroscience (https://doi.org/10.1038/s41593-021-00816-6). Data includes temporally aligned virtual reality linear track data and asosociated two photon calcium imaging of hippocampal region CA1. Animals were trained to run in different virtual reality tracks that could be convincingly morphed into each other. One group of mice, \"Rare morph\" animals (labeled 'RX' in dataset), were largely only shown tracks at the extremes of this morph axis during training but data from the full morph axis during testing. A second group of mice, \"Frequent morph\" animals (labeled 'FX' in dataset), were shown all of the tracks in equal probability during all sessions. A third group of mice were shown in equal probability during all sessions, but were trained to behaviorally group the tracks into two bins (\"FDX\" mice in dataset). See https://github.com/GiocomoLab/PlittGiocomo_2021 for replication",
   "assetsSummary": {
     "species": [
       {
-        "name": "House mouse",
+        "name": "Mus musculus - House mouse",
         "schemaKey": "SpeciesType",
         "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_10090"
       }
@@ -97,26 +94,27 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 1959122435577,
-    "numberOfFiles": 85,
-    "numberOfSubjects": 10,
+    "numberOfBytes": 112046908528,
+    "numberOfFiles": 126,
+    "numberOfSubjects": 16,
     "variableMeasured": [
-      "PlaneSegmentation",
-      "TwoPhotonSeries",
+      "ImagingPlane",
+      "ProcessingModule",
       "BehavioralTimeSeries",
-      "ProcessingModule"
+      "OpticalChannel",
+      "PlaneSegmentation"
     ],
     "measurementTechnique": [
       {
-        "name": "two-photon microscopy technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
-      {
-        "name": "behavioral technique",
+        "name": "surgical technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
         "name": "analytical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "behavioral technique",
         "schemaKey": "MeasurementTechniqueType"
       }
     ]

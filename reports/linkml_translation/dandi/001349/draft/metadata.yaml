@@ -1,3 +1,7 @@
+about:
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_322
+  name: Primary somatosensory area
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -27,19 +31,51 @@ assetsSummary:
   - ImagingPlane
   - PlaneSegmentation
   - OpticalChannel
-citation: 'Huang, Jui-Yen (2025) From Initial Formation to Developmental Refinement:
-  GABAergic Inputs Shape Neuronal Subnetworks in the Primary Somatosensory Cortex
-  (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001349/draft'
+citation: 'Huang, Jui-Yen; Lu, Hui-Chen (2026) From Initial Formation to Developmental
+  Refinement: GABAergic Inputs Shape Neuronal Subnetworks in the Primary Somatosensory
+  Cortex (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001349/draft'
 contributor:
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/02k40bc56
+    name: Indiana University Bloomington
+    schemaKey: Affiliation
   email: juiyhuan@iu.edu
+  identifier: 0000-0003-4745-9970
   includeInCitation: true
   name: Huang, Jui-Yen
   roleName:
   - dcite:ContactPerson
+  - dcite:Author
   schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/02k40bc56
+    name: Indiana University Bloomington
+    schemaKey: Affiliation
+  identifier: 0000-0002-6628-7177
+  includeInCitation: true
+  name: Lu, Hui-Chen
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- awardNumber: R01NS086794
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01DA053746
+  identifier: https://ror.org/00fq5cm18
+  name: National Institute on Drug Abuse
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: '1663578'
+  identifier: https://ror.org/021nxhr62
+  name: National Science Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2025-02-26T18:04:28.786242+00:00'
-datePublished: '2025-06-04T15:10:26.635924+00:00'
 description: The calcium imaging data were obtained through two-photon awake imaging
   of the somatosensory cortex in developing mice from P11 to P21. Simultaneously,
   behavioral video recordings were collected from the experimental setup. The two
@@ -48,24 +84,28 @@ description: The calcium imaging data were obtained through two-photon awake ima
   utilizing standard toolboxes, open-access toolboxes, and custom-written code.
 id: DANDI:001349/draft
 identifier: DANDI:001349
+keywords:
+- two-photon calcium imaging
+- awake imaging
+- postnatal development
+- GABAergic inputs
+- neuronal subnetworks
+- behavioral video
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001349/versions/draft/assets/
 name: 'From Initial Formation to Developmental Refinement: GABAergic Inputs Shape
   Neuronal Subnetworks in the Primary Somatosensory Cortex'
-publishedBy:
-  endDate: '2025-06-04T15:10:26.635924+00:00'
-  id: urn:uuid:35749fb2-cf72-4c7e-a1c2-a55258ea3f5c
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-06-04T15:10:26.635924+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:7d243f90-18c0-461b-885d-d7b36ef0bae2
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
+relatedResource:
+- identifier: doi:10.1016/j.isci.2025.112104
+  name: 'From initial formation to developmental refinement: GABAergic inputs shape
+    neuronal subnetworks in the primary somatosensory cortex'
+  relation: dcite:IsDescribedBy
+  repository: iScience
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1016/j.isci.2025.112104
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.9

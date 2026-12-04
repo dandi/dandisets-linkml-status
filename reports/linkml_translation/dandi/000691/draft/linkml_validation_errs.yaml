@@ -1,10 +1,74 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Scherrer, Joseph R.'', ''email'': ''fee@mit.edu'', ''roleName'':
+  message: '{''name'': ''visual cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0000411''} is not of type ''string'' in
+    /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''visual cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0000411''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''somatosensory cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0008930''} is not of type ''string'' in
+    /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''somatosensory cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0008930''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''cerebral cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0000956''} is not of type ''string'' in
+    /about/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 2
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''cerebral cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0000956''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Scherrer, Joseph R.'', ''email'': ''joebob@mit.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
-    ''0000-0003-0424-3483'', ''affiliation'': [], ''includeInCitation'': True} is
-    not of type ''string'' in /contributor/0'
+    ''0000-0003-0424-3483'', ''affiliation'': [{''name'': ''Massachusetts Institute
+    of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -15,10 +79,11 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Scherrer, Joseph R.'', ''email'': ''fee@mit.edu'', ''roleName'':
+    message: '{''name'': ''Scherrer, Joseph R.'', ''email'': ''joebob@mit.edu'', ''roleName'':
       [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
-      ''0000-0003-0424-3483'', ''affiliation'': [], ''includeInCitation'': True} is
-      not of type ''string'''
+      ''0000-0003-0424-3483'', ''affiliation'': [{''name'': ''Massachusetts Institute
+      of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -26,7 +91,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Lynch, Galen F.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
+    ''Person'', ''identifier'': ''0000-0003-4307-0247'', ''affiliation'': [{''name'':
+    ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/042nb2s44''}], ''includeInCitation'': True} is not of type ''string''
     in /contributor/1'
   severity: ERROR
   source:
@@ -39,7 +106,9 @@
     - items
     - type
     message: '{''name'': ''Lynch, Galen F.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type
+      ''Person'', ''identifier'': ''0000-0003-4307-0247'', ''affiliation'': [{''name'':
+      ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/042nb2s44''}], ''includeInCitation'': True} is not of type
       ''string'''
     validator: type
     validator_value: string
@@ -48,7 +117,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Zhang, Jie J.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
+    ''Person'', ''identifier'': ''0000-0002-9089-1462'', ''affiliation'': [{''name'':
+    ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/042nb2s44''}], ''includeInCitation'': True} is not of type ''string''
     in /contributor/2'
   severity: ERROR
   source:
@@ -61,7 +132,9 @@
     - items
     - type
     message: '{''name'': ''Zhang, Jie J.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type
+      ''Person'', ''identifier'': ''0000-0002-9089-1462'', ''affiliation'': [{''name'':
+      ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/042nb2s44''}], ''includeInCitation'': True} is not of type
       ''string'''
     validator: type
     validator_value: string
@@ -71,8 +144,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Fee, Michale S.'', ''email'': ''fee@mit.edu'', ''roleName'':
     [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-7539-1745'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/3'
+    ''affiliation'': [{''name'': ''Massachusetts Institute of Technology'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -85,7 +159,9 @@
     - type
     message: '{''name'': ''Fee, Michale S.'', ''email'': ''fee@mit.edu'', ''roleName'':
       [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-7539-1745'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''Massachusetts Institute of Technology'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''}], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -141,8 +217,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''McKnight Foundation'', ''roleName'': [''dcite:Funder''],
-    ''schemaKey'': ''Organization'', ''contactPoint'': [], ''includeInCitation'':
-    False} is not of type ''string'' in /contributor/6'
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/003ghvj67'',
+    ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''
+    in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
@@ -154,8 +231,8 @@
     - items
     - type
     message: '{''name'': ''McKnight Foundation'', ''roleName'': [''dcite:Funder''],
-      ''schemaKey'': ''Organization'', ''contactPoint'': [], ''includeInCitation'':
-      False} is not of type ''string'''
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/003ghvj67'',
+      ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -178,6 +255,31 @@
     message: '{''name'': ''Harold and Ruth Newman Family Hertz Graduate Fellowship'',
       ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''contactPoint'':
       [], ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Weigl, Szonja'', ''roleName'': [''dcite:DataCurator''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0001-6615-1360'', ''affiliation'': [{''name'':
+    ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}],
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Weigl, Szonja'', ''roleName'': [''dcite:DataCurator''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6615-1360'', ''affiliation'':
+      [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/01d74sk53''}], ''includeInCitation'': False} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

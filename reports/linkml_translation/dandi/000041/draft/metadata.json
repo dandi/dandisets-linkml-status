@@ -145,7 +145,75 @@
         "dcite:DataCurator"
       ],
       "schemaKey": "Person",
-      "identifier": "0000-0002-0829-4790"
+      "identifier": "0000-0002-0829-4790",
+      "affiliation": [
+        {
+          "name": "CatalystNeuro",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01d74sk53"
+        }
+      ],
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "K08MH107662",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R01 MH054671",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R01 MH107396",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "U01 NS090583",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "U01 NS090526",
+      "includeInCitation": false
+    },
+    {
+      "name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04byxyr05",
+      "awardNumber": "K12HD000850",
+      "includeInCitation": false
     }
   ],
   "dateCreated": "2020-10-05T16:18:52.896000+00:00",
@@ -153,7 +221,7 @@
   "assetsSummary": {
     "species": [
       {
-        "name": "Brown rat",
+        "name": "Rattus norvegicus - Norway rat",
         "schemaKey": "SpeciesType",
         "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_10116"
       }
@@ -172,21 +240,37 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 154863459017,
+    "numberOfBytes": 149498673231,
     "numberOfFiles": 22,
     "numberOfSubjects": 10,
     "variableMeasured": [
-      "Units",
+      "DecompositionSeries",
       "LFP",
-      "ElectricalSeries"
+      "SpikeEventSeries",
+      "ElectricalSeries",
+      "ProcessingModule",
+      "Units",
+      "ElectrodeGroup"
     ],
     "measurementTechnique": [
+      {
+        "name": "signal filtering technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "analytical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "fourier analysis technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
       {
         "name": "spike sorting technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "signal filtering technique",
+        "name": "surgical technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -195,7 +279,7 @@
       }
     ]
   },
-  "schemaVersion": "0.4.4",
+  "schemaVersion": "0.7.0",
   "ethicsApproval": [],
   "wasGeneratedBy": [],
   "relatedResource": [
@@ -207,6 +291,14 @@
       "identifier": "https://doi.org/10.1016/j.neuron.2016.03.036",
       "repository": "Neuron",
       "resourceType": "dcite:JournalArticle"
+    },
+    {
+      "url": "https://github.com/catalystneuro/buzsaki-lab-to-nwb",
+      "name": "Conversion code (catalystneuro/buzsaki-lab-to-nwb)",
+      "relation": "dcite:IsSupplementedBy",
+      "schemaKey": "Resource",
+      "repository": "GitHub",
+      "resourceType": "dcite:Software"
     }
   ],
   "manifestLocation": [

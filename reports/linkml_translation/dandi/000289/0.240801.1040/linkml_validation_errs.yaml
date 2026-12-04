@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:e699bff3-8f5a-4d92-ab4c-e0f6b87caff5'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-08-01T10:40:00.978214+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-08-01T10:40:00.978214+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:b2bbddc4-9dc4-42a7-8dce-e313b9039cde'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:b2bbddc4-9dc4-42a7-8dce-e313b9039cde'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:e699bff3-8f5a-4d92-ab4c-e0f6b87caff5'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-08-01T10:40:00.978214+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-08-01T10:40:00.978214+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:b2bbddc4-9dc4-42a7-8dce-e313b9039cde'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:e699bff3-8f5a-4d92-ab4c-e0f6b87caff5'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2024-08-01T10:40:00.978214+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2024-08-01T10:40:00.978214+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:b2bbddc4-9dc4-42a7-8dce-e313b9039cde'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:b2bbddc4-9dc4-42a7-8dce-e313b9039cde'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:e699bff3-8f5a-4d92-ab4c-e0f6b87caff5'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2024-08-01T10:40:00.978214+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2024-08-01T10:40:00.978214+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:b2bbddc4-9dc4-42a7-8dce-e313b9039cde'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:b2bbddc4-9dc4-42a7-8dce-e313b9039cde'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''awardNumber'': ''1 R34 NS 123819-01''} is not
     of type ''string'' in /contributor/0'
@@ -48,7 +64,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Basnak, Melanie Ailin'', ''email'': ''melanie.basnak@gmail.com'',
     ''roleName'': [''dcite:Author'', ''dcite:ContactPerson'', ''dcite:DataCollector'',
     ''dcite:Researcher'', ''dcite:Conceptualization''], ''schemaKey'': ''Person'',
@@ -74,7 +90,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Wilson, Rachel'', ''email'': ''rachel_wilson@hms.harvard.edu'',
     ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'',
     ''dcite:Supervision''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-8573-9266'',
@@ -99,7 +115,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Howard Hughes Medical Institute'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''contactPoint'': [], ''includeInCitation'':
     False} is not of type ''string'' in /contributor/3'
@@ -121,7 +137,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Harvard Medical School'', ''roleName'': [''dcite:Affiliation''],
     ''schemaKey'': ''Organization'', ''contactPoint'': [], ''includeInCitation'':
     False} is not of type ''string'' in /contributor/4'

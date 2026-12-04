@@ -1,32 +1,87 @@
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0000955
+  name: brain
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
-  numberOfBytes: 0
-  numberOfFiles: 0
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 7378434120
+  numberOfFiles: 1
+  numberOfSubjects: 1
   schemaKey: AssetsSummary
-citation: Windolf, Charlie (2025) Neuropixels pulsation datasets (Version draft) [Data
-  set]. DANDI Archive. https://dandiarchive.org/dandiset/001290/draft
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_9545
+    name: Macaca nemestrina
+    schemaKey: SpeciesType
+  variableMeasured:
+  - ElectricalSeries
+  - ElectrodeGroup
+citation: Windolf, Charlie; Raghavan, Ramanujan T. (2026) Neuropixels pulsation datasets
+  (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001290/draft
 contributor:
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/00hj8s172
+    name: Columbia University
+    schemaKey: Affiliation
   email: charliexwindolf@gmail.com
+  identifier: 0000-0002-8360-7726
   includeInCitation: true
   name: Windolf, Charlie
   roleName:
   - dcite:ContactPerson
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/0190ak572
+    name: New York University
+    schemaKey: Affiliation
+  identifier: 0000-0002-5729-0032
+  includeInCitation: true
+  name: Raghavan, Ramanujan T.
+  roleName:
+  - dcite:DataCollector
   schemaKey: Person
 dateCreated: '2025-01-16T22:47:57.183118+00:00'
-description: 'Neuropixels datasets recorded in non-human primates by RT Raghavan in
-  the Movshon lab at NYU. Studied in Supp. Fig. 3 of Windolf et al., "DREDge: robust
-  motion correction for high-density extracellular recordings across species", to
-  appear in Nature Methods.'
+description: 'Neuropixels datasets recorded in non-human primates (Macaca nemestrina)
+  by Ramanujan T. Raghavan in the Movshov laboratory at New York University. These
+  high-density extracellular recordings were studied in Supplementary Fig. 3 of Windolf
+  et al., ''DREDge: robust motion correction for high-density extracellular recordings
+  across species'' (Nature Methods). The data consist of raw Neuropixels electrical
+  series and electrode group recordings, captured using multi-electrode extracellular
+  electrophysiology.'
 id: DANDI:001290/draft
 identifier: DANDI:001290
+keywords:
+- Neuropixels
+- motion correction
+- non-human primate
+- DREDge
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001290/versions/draft/assets/
 name: Neuropixels pulsation datasets
+relatedResource:
+- name: 'DREDge: robust motion correction for high-density extracellular recordings
+    across species'
+  relation: dcite:IsDescribedBy
+  repository: Nature Methods
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1038/s41592-025-02614-5
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.8

@@ -2,6 +2,9 @@ about: []
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
+acknowledgement: 'This work was made possible with the support of the National Institutes
+  of Health (NIH), whose funding is gratefully acknowledged, specifically through
+  the BRAIN Initiative award U01NS128612 (KJM, GAW, PB). '
 assetsSummary:
   approach: []
   dataStandard:
@@ -9,15 +12,15 @@ assetsSummary:
     name: Brain Imaging Data Structure (BIDS)
     schemaKey: StandardsType
   measurementTechnique: []
-  numberOfBytes: 20978054669
-  numberOfFiles: 68199
-  numberOfSubjects: 3
+  numberOfBytes: 250928151591
+  numberOfFiles: 177015
+  numberOfSubjects: 8
   schemaKey: AssetsSummary
   species: []
   variableMeasured: []
 citation: Lampert, Frederik; Mivalt, Filip; van den Boom, Max; Krakorova, Martina;
   Kim, Inyong; Brunner, Peter; Kremen, Vaclav; Worrell, Gregory A.; Miller, Kai J.
-  (2025) Intracranial recordings using BCI2000 and the CorTec BrainInterchange (Version
+  (2026) Intracranial recordings using BCI2000 and the CorTec BrainInterchange (Version
   draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000571/draft
 contributor:
 - includeInCitation: true
@@ -66,39 +69,41 @@ contributor:
   name: Miller, Kai J.
   roleName: []
   schemaKey: Person
+- identifier: https://ror.org/01cwqze88
+  name: "The Brain Research through Advancing Innovative Neurotechnologies\xAE (BRAIN)
+    Initiative"
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://www.nih.gov/brain
 dateCreated: '2023-06-30T20:04:35.563115+00:00'
-datePublished: '2025-06-16T11:43:01.885637+00:00'
 description: 'An Ecosystem of Technology and Protocols for Adaptive Neuromodulation
-  Research in Humans
-
-
-  This study aims to develop an ecosystem for the purpose of neurmodulation using
-  the Cortec BCI device and BCI2000 software.
-
-
-  Contact: For questions regarding this dataset, please contact mivalt.filip@mayo.edu
-  or Miller.Kai@mayo.edu'
-ethicsApproval: []
+  Research in HumansThis study aims to develop an ecosystem for the purpose of neuromodulation
+  using the CorTec BIC device and BCI2000 software.Contact: For questions regarding
+  this dataset, please contact mivalt.filip@mayo.edu or Miller.Kai@mayo.edu'
+ethicsApproval:
+- contactPoint:
+    schemaKey: ContactPoint
+  identifier: Mayo Clinic Institutional Animal Care and Use Committee (IACUC) protocols
+    A00001713-16-R25 and A00002655-17-R26
+  schemaKey: EthicsApproval
 id: DANDI:000571/draft
 identifier: DANDI:000571
+keywords:
+- Adaptive neuromodulation, Implantable brain-computer interfaces, technical characterization
+  of implantable neuromodulation systems, CorTec Brain Interchange, BCI2000
 license:
 - spdx:CC0-1.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000571/versions/draft/assets/
 name: Intracranial recordings using BCI2000 and the CorTec BrainInterchange
-publishedBy:
-  endDate: '2025-06-16T11:43:01.885637+00:00'
-  id: urn:uuid:304ac73c-0e97-4c8c-ac98-25ec6b65063a
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-06-16T11:43:01.885637+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:81f0f1bb-1a1c-4729-ae81-e7ad46867c38
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
-relatedResource: []
+relatedResource:
+- name: Code for the data analysis
+  relation: dcite:IsSupplementedBy
+  repository: BIC-BCI2000_ecosystem
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/Cybernetics-and-Motor-Physiology-Lab/BIC-BCI2000_ecosystem
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4

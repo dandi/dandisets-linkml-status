@@ -23,13 +23,33 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Gao, Huan'', ''schemaKey'': ''Person'', ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/1'
+  message: '{''name'': ''Lee, Keunhyung'', ''email'': ''keunhyul@andrew.cmu.edu'',
+    ''schemaKey'': ''Person''} is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
     - contributor
     - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Lee, Keunhyung'', ''email'': ''keunhyul@andrew.cmu.edu'',
+      ''schemaKey'': ''Person''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Gao, Huan'', ''schemaKey'': ''Person'', ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
     absolute_schema_path:
     - properties
     - contributor
@@ -44,12 +64,12 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Yu, Kai'', ''schemaKey'': ''Person'', ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/2'
+    True} is not of type ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
     - contributor
-    - 2
+    - 3
     absolute_schema_path:
     - properties
     - contributor
@@ -64,12 +84,12 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Yeh, Kelly'', ''schemaKey'': ''Person'', ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/3'
+    True} is not of type ''string'' in /contributor/4'
   severity: ERROR
   source:
     absolute_path:
     - contributor
-    - 3
+    - 4
     absolute_schema_path:
     - properties
     - contributor
@@ -84,12 +104,12 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''He, Bin'', ''schemaKey'': ''Person'', ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/4'
+    True} is not of type ''string'' in /contributor/5'
   severity: ERROR
   source:
     absolute_path:
     - contributor
-    - 4
+    - 5
     absolute_schema_path:
     - properties
     - contributor
@@ -104,12 +124,12 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Carnegie Mellon University'', ''schemaKey'': ''Organization'',
-    ''includeInCitation'': False} is not of type ''string'' in /contributor/5'
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
     - contributor
-    - 5
+    - 6
     absolute_schema_path:
     - properties
     - contributor
@@ -123,28 +143,8 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''RF1NS131069'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
-    ''Organization'', ''includeInCitation'': False} is not of type ''string'' in /contributor/6'
-  severity: ERROR
-  source:
-    absolute_path:
-    - contributor
-    - 6
-    absolute_schema_path:
-    - properties
-    - contributor
-    - items
-    - type
-    message: '{''name'': ''RF1NS131069'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
-      ''Organization'', ''includeInCitation'': False} is not of type ''string'''
-    validator: type
-    validator_value: string
-  type: jsonschema validation
-- context: []
-  instance_index: 0
-  instantiates: Dandiset
-  message: '{''name'': ''R01NS124564'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
-    ''Organization''} is not of type ''string'' in /contributor/7'
+  message: '{''name'': ''RF1NS131069-01'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+    ''Organization'', ''includeInCitation'': False} is not of type ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -155,7 +155,47 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''R01NS124564'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+    message: '{''name'': ''RF1NS131069-01'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+      ''Organization'', ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''R01NS124564-01'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+    ''Organization''} is not of type ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''R01NS124564-01'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+      ''Organization''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''RF1NS124564-02'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+    ''Organization''} is not of type ''string'' in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''RF1NS124564-02'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
       ''Organization''} is not of type ''string'''
     validator: type
     validator_value: string

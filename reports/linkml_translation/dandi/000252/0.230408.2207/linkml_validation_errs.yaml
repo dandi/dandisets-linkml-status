@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:43244b2b-04dc-4e52-9cf0-9de0c1ca15e7'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2023-04-08T22:07:52.050129+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2023-04-08T22:07:52.050129+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:3d7683e0-b008-4ba5-b1f6-82741c7de251'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:3d7683e0-b008-4ba5-b1f6-82741c7de251'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:43244b2b-04dc-4e52-9cf0-9de0c1ca15e7'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2023-04-08T22:07:52.050129+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2023-04-08T22:07:52.050129+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:3d7683e0-b008-4ba5-b1f6-82741c7de251'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:43244b2b-04dc-4e52-9cf0-9de0c1ca15e7'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2023-04-08T22:07:52.050129+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2023-04-08T22:07:52.050129+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:3d7683e0-b008-4ba5-b1f6-82741c7de251'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:3d7683e0-b008-4ba5-b1f6-82741c7de251'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:43244b2b-04dc-4e52-9cf0-9de0c1ca15e7'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2023-04-08T22:07:52.050129+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2023-04-08T22:07:52.050129+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:3d7683e0-b008-4ba5-b1f6-82741c7de251'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:3d7683e0-b008-4ba5-b1f6-82741c7de251'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Guan, Charles'', ''email'': ''cguan@caltech.edu'', ''roleName'':
     [''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0002-8040-8844'', ''affiliation'': [{''name'': ''California Institute of
@@ -52,7 +68,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Aflalo, Tyson'', ''email'': ''taflalo@caltech.edu'', ''roleName'':
     [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-0101-2455'',
     ''affiliation'': [{''name'': ''California Institute of Technology'', ''schemaKey'':
@@ -78,7 +94,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kadlec, Kelly'', ''email'': ''kkadlec@caltech.edu'', ''roleName'':
     [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8765-7253'',
     ''affiliation'': [{''name'': ''California Institute of Technology'', ''schemaKey'':
@@ -104,7 +120,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Gamez, Jorge'', ''email'': ''jgamez@caltech.edu'', ''roleName'':
     [''dcite:Author''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''California
     Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05dxps055''}],
@@ -129,7 +145,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''https://www.nei.nih.gov/'', ''name'': ''NIH National Eye Institute'',
     ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
     ''https://ror.org/03wkg3b53'', ''awardNumber'': ''UG1EY032039, R01EY015545'',
@@ -155,7 +171,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''T&C Chen Brain-Machine Interface Center'', ''roleName'':
     [''dcite:Funder''], ''schemaKey'': ''Organization'', ''contactPoint'': [], ''includeInCitation'':
     False} is not of type ''string'' in /contributor/5'

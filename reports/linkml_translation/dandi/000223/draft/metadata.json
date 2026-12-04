@@ -2,7 +2,18 @@
   "id": "DANDI:000223/draft",
   "url": "https://dandiarchive.org/dandiset/000223/draft",
   "name": "Inferring monosynaptic connections from paired spine calcium imaging and large-scale recording of extracellular spiking",
-  "about": [],
+  "about": [
+    {
+      "name": "cerebral cortex",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0000956"
+    },
+    {
+      "name": "dendritic tree",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/GO_0097447"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,9 +24,14 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Xue, Xiaohan; Buccino, Alessio; Kumar, Sreedhar Saseendran; Hierlemann, Andreas; Bartram, Julian (2022) Inferring monosynaptic connections from paired spine calcium imaging and large-scale recording of extracellular spiking (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000223/draft",
+  "citation": "Xue, Xiaohan; Buccino, Alessio; Kumar, Sreedhar Saseendran; Hierlemann, Andreas; Bartram, Julian (2026) Inferring monosynaptic connections from paired spine calcium imaging and large-scale recording of extracellular spiking (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000223/draft",
   "keywords": [
-    "calcium imaging; extracellular recordings; HD-MEA; spike sorting; dendritic spines"
+    "calcium imaging",
+    "extracellular recordings",
+    "HD-MEA",
+    "spike sorting",
+    "dendritic spines",
+    "cortical culture"
   ],
   "protocol": [],
   "schemaKey": "Dandiset",
@@ -111,12 +127,42 @@
       ],
       "awardNumber": "ERC advanced grant 694829",
       "includeInCitation": true
+    },
+    {
+      "name": "Swiss National Science Foundation",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/00yjd3n13",
+      "awardNumber": "205320-188910",
+      "includeInCitation": false
+    },
+    {
+      "name": "European Research Council",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/0472cxd90",
+      "awardNumber": "694829",
+      "includeInCitation": false
+    },
+    {
+      "name": "China Scholarship Council",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04atp4p48",
+      "awardNumber": "201806290013",
+      "includeInCitation": false
     }
   ],
   "dateCreated": "2022-02-15T13:41:48.719458+00:00",
   "description": "This dataset contains paired calcium imaging and high-density microelectrode array (HD-MEA) recordings from cortical embryonic cell cultures. \nThe data is used to infer monosynaptic connections using dendritic spine calcium traces and extracellular spiking.\nEach file includes:\n- raw extracellular recordings \n- spike-sorted units\n- imaging series\n- segmentation ROIs (of the target spines and adjacent dendritic shaft)",
   "studyTarget": [
-    "Inferring monosynaptic connections from paired spine calcium imaging and large-scale recording of extracellular spiking"
+    "Inferring monosynaptic connections using dendritic spine calcium traces and extracellular spiking."
   ],
   "assetsSummary": {
     "species": [
@@ -179,10 +225,25 @@
     ]
   },
   "schemaVersion": "0.6.2",
-  "ethicsApproval": [],
+  "ethicsApproval": [
+    {
+      "schemaKey": "EthicsApproval",
+      "identifier": "Basel-Stadt veterinary office approved protocol"
+    }
+  ],
   "wasGeneratedBy": [],
   "acknowledgement": "This work was supported by the ERC Advanced Grant 694829 \"neuroXscales\", the Swiss National Science Foundation project 205320-188910, the China Scholarship Council (X.X.), and the ETH Zurich Postdoctoral Fellowship 19-2 FEL-17 (A.P.B).",
-  "relatedResource": [],
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1088/1741-2552/ac8765",
+      "name": "Inferring monosynaptic connections from paired dendritic spine Ca 2+ imaging and large-scale recording of extracellular spiking",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "10.1088/1741-2552/ac8765",
+      "repository": "Journal of Neural Engineering",
+      "resourceType": "dcite:JournalArticle"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/000223/versions/draft/assets/"
   ]

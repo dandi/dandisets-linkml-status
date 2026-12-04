@@ -1,0 +1,379 @@
+[
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'id': 'urn:uuid:de250d87-67c1-4207-92fa-d679fd0bfbd4', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:840e457d-a9bb-46f1-9358-42028d78b262', 'name': 'DANDI publish', 'endDate': '2026-11-04T08:31:49.315908+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-11-04T08:31:49.315908+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:de250d87-67c1-4207-92fa-d679fd0bfbd4', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:de250d87-67c1-4207-92fa-d679fd0bfbd4', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:840e457d-a9bb-46f1-9358-42028d78b262', 'name': 'DANDI publish', 'endDate': '2026-11-04T08:31:49.315908+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-11-04T08:31:49.315908+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:de250d87-67c1-4207-92fa-d679fd0bfbd4', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
+    "source": {
+      "message": "{'id': 'urn:uuid:de250d87-67c1-4207-92fa-d679fd0bfbd4', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "absolute_path": [
+        "publishedBy",
+        "wasAssociatedWith",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'prefrontal cortex', 'schemaKey': 'Anatomy', 'identifier': 'UBERON:0000451'} is not of type 'string' in /about/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'prefrontal cortex', 'schemaKey': 'Anatomy', 'identifier': 'UBERON:0000451'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Le Merre, Pierre', 'email': 'pierre.le.merre@ki.se', 'roleName': ['dcite:ContactPerson', 'dcite:Author', 'dcite:Conceptualization', 'dcite:DataCollector', 'dcite:DataCurator', 'dcite:DataManager', 'dcite:FormalAnalysis', 'dcite:Investigation'], 'schemaKey': 'Person', 'identifier': '0000-0003-4205-7411', 'affiliation': [{'name': 'Department of Neuroscience, Karolinska Institutet; Stockholm, 171 77, Sweden.', 'schemaKey': 'Affiliation'}, {'name': 'Karolinska Institutet', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/056d84691'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Le Merre, Pierre', 'email': 'pierre.le.merre@ki.se', 'roleName': ['dcite:ContactPerson', 'dcite:Author', 'dcite:Conceptualization', 'dcite:DataCollector', 'dcite:DataCurator', 'dcite:DataManager', 'dcite:FormalAnalysis', 'dcite:Investigation'], 'schemaKey': 'Person', 'identifier': '0000-0003-4205-7411', 'affiliation': [{'name': 'Department of Neuroscience, Karolinska Institutet; Stockholm, 171 77, Sweden.', 'schemaKey': 'Affiliation'}, {'name': 'Karolinska Institutet', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/056d84691'}], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Heining, Katharina', 'email': 'katharina.heining@ki.se', 'roleName': ['dcite:Author', 'dcite:FormalAnalysis', 'dcite:Investigation', 'dcite:Methodology'], 'schemaKey': 'Person', 'identifier': '0000-0003-1976-3764', 'affiliation': [{'name': 'Karolinska Institutet', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/056d84691'}], 'includeInCitation': True} is not of type 'string' in /contributor/1",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Heining, Katharina', 'email': 'katharina.heining@ki.se', 'roleName': ['dcite:Author', 'dcite:FormalAnalysis', 'dcite:Investigation', 'dcite:Methodology'], 'schemaKey': 'Person', 'identifier': '0000-0003-1976-3764', 'affiliation': [{'name': 'Karolinska Institutet', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/056d84691'}], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Slashcheva, Marina', 'email': 'marina.slashcheva@ki.se', 'roleName': ['dcite:Author', 'dcite:DataCollector'], 'schemaKey': 'Person', 'identifier': '0000-0002-7918-8151', 'affiliation': [{'name': 'Karolinska Institutet', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/056d84691'}], 'includeInCitation': True} is not of type 'string' in /contributor/2",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Slashcheva, Marina', 'email': 'marina.slashcheva@ki.se', 'roleName': ['dcite:Author', 'dcite:DataCollector'], 'schemaKey': 'Person', 'identifier': '0000-0002-7918-8151', 'affiliation': [{'name': 'Karolinska Institutet', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/056d84691'}], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        2
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Jung, Felix', 'email': 'felix.jung@ki.se', 'roleName': ['dcite:Author', 'dcite:FormalAnalysis'], 'schemaKey': 'Person', 'identifier': '0000-0002-7565-977X', 'affiliation': [{'name': 'Karolinska Institutet', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/056d84691'}], 'includeInCitation': True} is not of type 'string' in /contributor/3",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Jung, Felix', 'email': 'felix.jung@ki.se', 'roleName': ['dcite:Author', 'dcite:FormalAnalysis'], 'schemaKey': 'Person', 'identifier': '0000-0002-7565-977X', 'affiliation': [{'name': 'Karolinska Institutet', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/056d84691'}], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        3
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Moysiadou, Eleni', 'email': 'eleni.moysiadou@icm-institute.org', 'roleName': ['dcite:Author', 'dcite:DataCollector'], 'schemaKey': 'Person', 'identifier': '0009-0006-3971-7131', 'includeInCitation': True} is not of type 'string' in /contributor/4",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Moysiadou, Eleni', 'email': 'eleni.moysiadou@icm-institute.org', 'roleName': ['dcite:Author', 'dcite:DataCollector'], 'schemaKey': 'Person', 'identifier': '0009-0006-3971-7131', 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        4
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Guyon, Nicolas', 'email': 'nicolas.guyon@espci.fr', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-1287-8606', 'includeInCitation': True} is not of type 'string' in /contributor/5",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Guyon, Nicolas', 'email': 'nicolas.guyon@espci.fr', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-1287-8606', 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        5
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Yahya, Ram', 'email': 'ram.yahya@outlook.com', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/6",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Yahya, Ram', 'email': 'ram.yahya@outlook.com', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        6
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Park, Hyunsoo', 'email': 'hyunsoo.park@astrazeneca.com', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-5754-9617', 'includeInCitation': True} is not of type 'string' in /contributor/7",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Park, Hyunsoo', 'email': 'hyunsoo.park@astrazeneca.com', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-5754-9617', 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        7
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Wernstal, Fredrik', 'email': 'fredrik.wernstal@ki.se', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0002-4192-5897', 'includeInCitation': True} is not of type 'string' in /contributor/8",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Wernstal, Fredrik', 'email': 'fredrik.wernstal@ki.se', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0002-4192-5897', 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        8
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Carl\u00e9n, Marie', 'email': 'marie.carlen@ki.se', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:FundingAcquisition', 'dcite:ProjectLeader', 'dcite:Supervision', 'dcite:Visualization'], 'schemaKey': 'Person', 'identifier': '0000-0003-1658-1631', 'affiliation': [{'name': 'Karolinska Institutet', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/056d84691'}], 'includeInCitation': True} is not of type 'string' in /contributor/9",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Carl\u00e9n, Marie', 'email': 'marie.carlen@ki.se', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:FundingAcquisition', 'dcite:ProjectLeader', 'dcite:Supervision', 'dcite:Visualization'], 'schemaKey': 'Person', 'identifier': '0000-0003-1658-1631', 'affiliation': [{'name': 'Karolinska Institutet', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/056d84691'}], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        9
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Vetenskapsr\u00e5det', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/03zttf063', 'awardNumber': '2021-02662'} is not of type 'string' in /contributor/10",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Vetenskapsr\u00e5det', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/03zttf063', 'awardNumber': '2021-02662'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        10
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Knut och Alice Wallenbergs Stiftelse', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/004hzzk67', 'awardNumber': '2020.0125'} is not of type 'string' in /contributor/11",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Knut och Alice Wallenbergs Stiftelse', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/004hzzk67', 'awardNumber': '2020.0125'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        11
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Hj\u00e4rnfonden', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/014btj409', 'awardNumber': 'FO2024-0413'} is not of type 'string' in /contributor/12",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Hj\u00e4rnfonden', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/014btj409', 'awardNumber': 'FO2024-0413'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        12
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'European Commission', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/00k4n6c32', 'awardNumber': '860563'} is not of type 'string' in /contributor/13",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'European Commission', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/00k4n6c32', 'awardNumber': '860563'} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        13
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  }
+]

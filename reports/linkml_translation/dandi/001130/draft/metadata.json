@@ -5,7 +5,13 @@
   "about": [
     {
       "name": "Parkinson's disease",
-      "schemaKey": "Disorder"
+      "schemaKey": "Disorder",
+      "identifier": "http://purl.obolibrary.org/obo/DOID_14330"
+    },
+    {
+      "name": "striatum",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0002435"
     }
   ],
   "access": [
@@ -18,8 +24,16 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Ryan, Michael B.; Bair-Marshall, Chloe; Nelson, Alexandra B. (2024) Aberrant Striatal Activity in Parkinsonism and Levodopa-Induced Dyskinesia (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/001130/draft",
-  "keywords": [],
+  "citation": "Ryan, Michael B.; Bair-Marshall, Chloe; Nelson, Alexandra B. (2026) Aberrant Striatal Activity in Parkinsonism and Levodopa-Induced Dyskinesia (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001130/draft",
+  "keywords": [
+    "Parkinsonism",
+    "Levodopa-induced dyskinesia",
+    "Striatum",
+    "Direct pathway MSNs",
+    "Indirect pathway MSNs",
+    "In vivo electrophysiology",
+    "Optogenetic tagging"
+  ],
   "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:001130",
@@ -42,6 +56,7 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/05mx85j86",
       "awardNumber": "PDF-JFA-1688",
       "includeInCitation": false
     },
@@ -52,6 +67,13 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0002-2650-0690",
+      "affiliation": [
+        {
+          "name": "University of California, San Francisco",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/043mz5j54"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -61,6 +83,13 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0001-6458-3266",
+      "affiliation": [
+        {
+          "name": "University of California, San Francisco",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/043mz5j54"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -71,6 +100,14 @@
         "dcite:ContactPerson"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-9305-5662",
+      "affiliation": [
+        {
+          "name": "University of California, San Francisco",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/043mz5j54"
+        }
+      ],
       "includeInCitation": true
     }
   ],
@@ -78,64 +115,9 @@
   "description": "Action selection relies on the coordinated activity of striatal direct and indirect pathway medium spiny neurons (dMSNs and iMSNs, respectively). Loss of dopamine in Parkinson\u2019s disease is thought to disrupt this balance. While dopamine replacement\nwith levodopa may restore normal function, the development of involuntary movements (levodopa-induced dyskinesia [LID]) limits therapy. How chronic dopamine loss and replacement with levodopa modulate the firing of identified MSNs in behaving\nanimals is unknown. Using optogenetically labeled striatal single-unit recordings, we assess circuit dysfunction in parkinsonism and LID. Counter to current models, we found that following dopamine depletion, iMSN firing was elevated only during periods of immobility, while dMSN firing was dramatically and persistently reduced. Most notably, we identified a subpopulation of dMSNs with abnormally high levodopa-evoked firing rates, which correlated specifically with dyskinesia. These findings provide key insights into the circuit mechanisms underlying parkinsonism and LID, with implications for developing targeted therapies.",
   "studyTarget": [],
   "assetsSummary": {
-    "species": [
-      {
-        "name": "Mus musculus - House mouse",
-        "schemaKey": "SpeciesType",
-        "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_10090"
-      }
-    ],
-    "approach": [
-      {
-        "name": "electrophysiological approach",
-        "schemaKey": "ApproachType"
-      },
-      {
-        "name": "optogenetic approach",
-        "schemaKey": "ApproachType"
-      }
-    ],
     "schemaKey": "AssetsSummary",
-    "dataStandard": [
-      {
-        "name": "Neurodata Without Borders (NWB)",
-        "schemaKey": "StandardsType",
-        "identifier": "RRID:SCR_015242"
-      }
-    ],
-    "numberOfBytes": 677262221,
-    "numberOfFiles": 1,
-    "numberOfSubjects": 1,
-    "variableMeasured": [
-      "ElectricalSeries",
-      "LFP",
-      "ProcessingModule",
-      "OptogeneticSeries",
-      "Units",
-      "ElectrodeGroup"
-    ],
-    "measurementTechnique": [
-      {
-        "name": "spike sorting technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
-      {
-        "name": "multi electrode extracellular electrophysiology recording technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
-      {
-        "name": "signal filtering technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
-      {
-        "name": "surgical technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
-      {
-        "name": "analytical technique",
-        "schemaKey": "MeasurementTechniqueType"
-      }
-    ]
+    "numberOfBytes": 0,
+    "numberOfFiles": 0
   },
   "schemaVersion": "0.6.8",
   "ethicsApproval": [],

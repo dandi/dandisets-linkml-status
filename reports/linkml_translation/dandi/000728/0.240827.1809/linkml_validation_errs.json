@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:b5178ec3-dce6-42cf-8f89-e02f9c6869a7', 'name': 'DANDI publish', 'endDate': '2024-08-27T18:09:04.150074+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-08-27T18:09:04.150074+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:8ee522b3-6cdf-4ebc-8d7c-7b200e3adf87', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:8ee522b3-6cdf-4ebc-8d7c-7b200e3adf87', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:b5178ec3-dce6-42cf-8f89-e02f9c6869a7', 'name': 'DANDI publish', 'endDate': '2024-08-27T18:09:04.150074+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-08-27T18:09:04.150074+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:8ee522b3-6cdf-4ebc-8d7c-7b200e3adf87', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:8ee522b3-6cdf-4ebc-8d7c-7b200e3adf87', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:b5178ec3-dce6-42cf-8f89-e02f9c6869a7', 'name': 'DANDI publish', 'endDate': '2024-08-27T18:09:04.150074+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-08-27T18:09:04.150074+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:8ee522b3-6cdf-4ebc-8d7c-7b200e3adf87', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:b5178ec3-dce6-42cf-8f89-e02f9c6869a7', 'name': 'DANDI publish', 'endDate': '2024-08-27T18:09:04.150074+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-08-27T18:09:04.150074+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:8ee522b3-6cdf-4ebc-8d7c-7b200e3adf87', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:8ee522b3-6cdf-4ebc-8d7c-7b200e3adf87', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Baker, Cody', 'email': 'cody.c.baker.phd@gmail.com', 'roleName': ['dcite:DataCurator'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': False} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Baker, Cody', 'email': 'cody.c.baker.phd@gmail.com', 'roleName': ['dcite:DataCurator'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': False} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'url': 'https://alleninstitute.org/', 'name': 'Allen Institute', 'email': 'info@alleninstitute.org', 'roleName': ['dcite:Funder', 'dcite:ContactPerson'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/03cpe7c52', 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'url': 'https://alleninstitute.org/', 'name': 'Allen Institute', 'email': 'info@alleninstitute.org', 'roleName': ['dcite:Funder', 'dcite:ContactPerson'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/03cpe7c52', 'includeInCitation': True} is not of type 'string'",

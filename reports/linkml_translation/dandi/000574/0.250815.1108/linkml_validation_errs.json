@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:e448b28d-2b9c-43aa-8607-0ed5b42f3a60', 'name': 'DANDI publish', 'endDate': '2025-08-15T11:08:09.790405+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-08-15T11:08:09.790405+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:55cab6a8-162d-446d-a226-2f6e75d1a758', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:55cab6a8-162d-446d-a226-2f6e75d1a758', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:e448b28d-2b9c-43aa-8607-0ed5b42f3a60', 'name': 'DANDI publish', 'endDate': '2025-08-15T11:08:09.790405+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-08-15T11:08:09.790405+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:55cab6a8-162d-446d-a226-2f6e75d1a758', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:55cab6a8-162d-446d-a226-2f6e75d1a758', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:e448b28d-2b9c-43aa-8607-0ed5b42f3a60', 'name': 'DANDI publish', 'endDate': '2025-08-15T11:08:09.790405+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-08-15T11:08:09.790405+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:55cab6a8-162d-446d-a226-2f6e75d1a758', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:e448b28d-2b9c-43aa-8607-0ed5b42f3a60', 'name': 'DANDI publish', 'endDate': '2025-08-15T11:08:09.790405+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-08-15T11:08:09.790405+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:55cab6a8-162d-446d-a226-2f6e75d1a758', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:55cab6a8-162d-446d-a226-2f6e75d1a758', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Boran, Ece', 'roleName': [], 'schemaKey': 'Person', 'identifier': '0000-0002-0395-7575', 'affiliation': [{'name': 'Klinik f\u00fcr Neurochirurgie, Universit\u00e4tsSpital und Universit\u00e4t Z\u00fcrich, 8091 Z\u00fcrich, Switzerland', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01462r250'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Boran, Ece', 'roleName': [], 'schemaKey': 'Person', 'identifier': '0000-0002-0395-7575', 'affiliation': [{'name': 'Klinik f\u00fcr Neurochirurgie, Universit\u00e4tsSpital und Universit\u00e4t Z\u00fcrich, 8091 Z\u00fcrich, Switzerland', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01462r250'}], 'includeInCitation': True} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Fedele, Tommaso', 'email': 'fedele.tm@gmail.com', 'roleName': [], 'schemaKey': 'Person', 'identifier': '0000-0001-7574-8062', 'affiliation': [{'name': 'Klinik f\u00fcr Neurochirurgie, Universit\u00e4tsSpital und Universit\u00e4t Z\u00fcrich, 8091 Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01462r250'}, {'name': 'Zentrum f\u00fcr Neurowissenschaften Z\u00fcrich, ETH Z\u00fcrich, Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05a28rw58'}, {'name': 'Institute for Cognitive Neuroscience, National Research University Higher School of Economics, Russian Federation.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/055f7t516'}], 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Fedele, Tommaso', 'email': 'fedele.tm@gmail.com', 'roleName': [], 'schemaKey': 'Person', 'identifier': '0000-0001-7574-8062', 'affiliation': [{'name': 'Klinik f\u00fcr Neurochirurgie, Universit\u00e4tsSpital und Universit\u00e4t Z\u00fcrich, 8091 Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01462r250'}, {'name': 'Zentrum f\u00fcr Neurowissenschaften Z\u00fcrich, ETH Z\u00fcrich, Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05a28rw58'}, {'name': 'Institute for Cognitive Neuroscience, National Research University Higher School of Economics, Russian Federation.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/055f7t516'}], 'includeInCitation': True} is not of type 'string'",
@@ -71,7 +82,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Hilfiker, Peter', 'roleName': [], 'schemaKey': 'Person', 'identifier': '0000-0001-7729-4754', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/2",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Hilfiker, Peter', 'roleName': [], 'schemaKey': 'Person', 'identifier': '0000-0001-7729-4754', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -94,7 +105,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Stieglitz, Lennart', 'roleName': [], 'schemaKey': 'Person', 'identifier': '0000-0002-3744-5105', 'affiliation': [{'name': 'Klinik f\u00fcr Neurochirurgie, Universit\u00e4tsSpital und Universit\u00e4t Z\u00fcrich, 8091 Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01462r250'}], 'includeInCitation': True} is not of type 'string' in /contributor/3",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Stieglitz, Lennart', 'roleName': [], 'schemaKey': 'Person', 'identifier': '0000-0002-3744-5105', 'affiliation': [{'name': 'Klinik f\u00fcr Neurochirurgie, Universit\u00e4tsSpital und Universit\u00e4t Z\u00fcrich, 8091 Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01462r250'}], 'includeInCitation': True} is not of type 'string'",
@@ -117,7 +128,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Grunwald, Thomas', 'roleName': [], 'schemaKey': 'Person', 'affiliation': [{'name': 'Schweizerisches Epilepsie-Zentrum, 8008 Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation'}, {'name': 'Klinik f\u00fcr Neurologie, Universit\u00e4tsSpital Z\u00fcrich, 8091 Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01462r250'}], 'includeInCitation': True} is not of type 'string' in /contributor/4",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Grunwald, Thomas', 'roleName': [], 'schemaKey': 'Person', 'affiliation': [{'name': 'Schweizerisches Epilepsie-Zentrum, 8008 Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation'}, {'name': 'Klinik f\u00fcr Neurologie, Universit\u00e4tsSpital Z\u00fcrich, 8091 Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01462r250'}], 'includeInCitation': True} is not of type 'string'",
@@ -140,7 +151,7 @@
     "severity": "ERROR",
     "message": "{'url': 'https://www.hohenheim.ch', 'name': 'Hohenheim, Jan', 'email': 'jan@hohenheim.ch', 'roleName': ['dcite:DataCurator'], 'schemaKey': 'Person', 'identifier': '0000-0001-9436-8348', 'affiliation': [{'name': 'Institute of Neuroinformatics, University of Zurich', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02crff812'}, {'name': 'Institute of Neuroinformatics, ETH Zurich', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05a28rw58'}], 'includeInCitation': True} is not of type 'string' in /contributor/5",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'url': 'https://www.hohenheim.ch', 'name': 'Hohenheim, Jan', 'email': 'jan@hohenheim.ch', 'roleName': ['dcite:DataCurator'], 'schemaKey': 'Person', 'identifier': '0000-0001-9436-8348', 'affiliation': [{'name': 'Institute of Neuroinformatics, University of Zurich', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02crff812'}, {'name': 'Institute of Neuroinformatics, ETH Zurich', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05a28rw58'}], 'includeInCitation': True} is not of type 'string'",
@@ -163,7 +174,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Costa, Filippo', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0009-0005-5001-5950', 'affiliation': [{'name': 'Universit\u00e4tsspital Z\u00fcrich', 'schemaKey': 'Affiliation'}], 'includeInCitation': True} is not of type 'string' in /contributor/6",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Costa, Filippo', 'roleName': ['dcite:Researcher'], 'schemaKey': 'Person', 'identifier': '0009-0005-5001-5950', 'affiliation': [{'name': 'Universit\u00e4tsspital Z\u00fcrich', 'schemaKey': 'Affiliation'}], 'includeInCitation': True} is not of type 'string'",
@@ -186,7 +197,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Sarnthein, Johannes', 'email': 'Johannes.Sarnthein@usz.ch', 'roleName': ['dcite:ContactPerson', 'dcite:Author', 'dcite:Conceptualization'], 'schemaKey': 'Person', 'identifier': '0000-0001-9141-381X', 'affiliation': [{'name': 'Klinik f\u00fcr Neurochirurgie, Universit\u00e4tsSpital und Universit\u00e4t Z\u00fcrich, 8091 Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01462r250'}, {'name': 'Zentrum f\u00fcr Neurowissenschaften Z\u00fcrich, ETH Z\u00fcrich, Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05a28rw58'}], 'includeInCitation': True} is not of type 'string' in /contributor/7",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Sarnthein, Johannes', 'email': 'Johannes.Sarnthein@usz.ch', 'roleName': ['dcite:ContactPerson', 'dcite:Author', 'dcite:Conceptualization'], 'schemaKey': 'Person', 'identifier': '0000-0001-9141-381X', 'affiliation': [{'name': 'Klinik f\u00fcr Neurochirurgie, Universit\u00e4tsSpital und Universit\u00e4t Z\u00fcrich, 8091 Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01462r250'}, {'name': 'Zentrum f\u00fcr Neurowissenschaften Z\u00fcrich, ETH Z\u00fcrich, Z\u00fcrich, Switzerland.', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05a28rw58'}], 'includeInCitation': True} is not of type 'string'",
@@ -209,7 +220,7 @@
     "severity": "ERROR",
     "message": "{'url': 'http://www.snf.ch/en', 'name': ' Swiss National Science Foundation', 'email': 'projects.ls@snf.ch', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/00yjd3n13', 'awardNumber': '204651', 'contactPoint': [], 'includeInCitation': False} is not of type 'string' in /contributor/8",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'url': 'http://www.snf.ch/en', 'name': ' Swiss National Science Foundation', 'email': 'projects.ls@snf.ch', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/00yjd3n13', 'awardNumber': '204651', 'contactPoint': [], 'includeInCitation': False} is not of type 'string'",
@@ -232,7 +243,7 @@
     "severity": "ERROR",
     "message": "{'url': 'https://www.kavlifoundation.org/', 'name': ' The Kavli Foundation', 'email': 'communications@kavlifoundation.org', 'roleName': ['dcite:Sponsor'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/00kztt736', 'awardNumber': '2586', 'contactPoint': [], 'includeInCitation': False} is not of type 'string' in /contributor/9",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'url': 'https://www.kavlifoundation.org/', 'name': ' The Kavli Foundation', 'email': 'communications@kavlifoundation.org', 'roleName': ['dcite:Sponsor'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/00kztt736', 'awardNumber': '2586', 'contactPoint': [], 'includeInCitation': False} is not of type 'string'",

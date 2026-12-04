@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:12d90f4e-5cae-4bde-bdf3-c0836829bf97'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-02-15T08:31:52.665465+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-02-15T08:31:52.665465+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:85993558-a589-442c-8a75-b8a0f63b1262'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:85993558-a589-442c-8a75-b8a0f63b1262'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:12d90f4e-5cae-4bde-bdf3-c0836829bf97'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-02-15T08:31:52.665465+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-02-15T08:31:52.665465+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:85993558-a589-442c-8a75-b8a0f63b1262'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:12d90f4e-5cae-4bde-bdf3-c0836829bf97'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2024-02-15T08:31:52.665465+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2024-02-15T08:31:52.665465+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:85993558-a589-442c-8a75-b8a0f63b1262'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:85993558-a589-442c-8a75-b8a0f63b1262'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:12d90f4e-5cae-4bde-bdf3-c0836829bf97'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2024-02-15T08:31:52.665465+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2024-02-15T08:31:52.665465+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:85993558-a589-442c-8a75-b8a0f63b1262'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:85993558-a589-442c-8a75-b8a0f63b1262'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Zhao, Yue'', ''email'': ''yzhaoinuw@gmail.com'', ''roleName'':
     [''dcite:ContactPerson'', ''dcite:Maintainer''], ''schemaKey'': ''Person'', ''affiliation'':
     [], ''includeInCitation'': False} is not of type ''string'' in /contributor/0'
@@ -48,7 +64,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Beinlich, Felix R.M.'', ''email'': ''felix.beinlich@sund.ku.dk'',
     ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
     ''affiliation'': [{''name'': ''University of Copenhagen'', ''schemaKey'': ''Affiliation'',
@@ -74,7 +90,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Asiminas, Antonios'', ''roleName'': [], ''schemaKey'': ''Person'',
     ''affiliation'': [{''name'': ''University of Copenhagen'', ''schemaKey'': ''Affiliation'',
     ''identifier'': ''https://ror.org/035b05819''}], ''includeInCitation'': True}
@@ -98,7 +114,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Untiet, Verena'', ''roleName'': [], ''schemaKey'': ''Person'',
     ''affiliation'': [{''name'': ''University of Copenhagen'', ''schemaKey'': ''Affiliation'',
     ''identifier'': ''https://ror.org/035b05819''}], ''includeInCitation'': True}
@@ -122,7 +138,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Bojarowska, Zuzanna'', ''roleName'': [], ''schemaKey'': ''Person'',
     ''affiliation'': [{''name'': ''University of Copenhagen'', ''schemaKey'': ''Affiliation'',
     ''identifier'': ''https://ror.org/035b05819''}], ''includeInCitation'': True}
@@ -146,7 +162,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: "{'name': 'Pl\xE1, Virginia ', 'roleName': [], 'schemaKey': 'Person', 'affiliation':
     [{'name': 'University of Copenhagen', 'schemaKey': 'Affiliation', 'identifier':
     'https://ror.org/035b05819'}], 'includeInCitation': True} is not of type 'string'
@@ -170,7 +186,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: "{'name': 'Sigurdsson, Bj\xF6rn ', 'roleName': [], 'schemaKey': 'Person',
     'affiliation': [{'name': 'University of Copenhagen', 'schemaKey': 'Affiliation',
     'identifier': 'https://ror.org/035b05819'}], 'includeInCitation': True} is not
@@ -194,7 +210,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Timmel, Vincenzo'', ''roleName'': [], ''schemaKey'': ''Person'',
     ''affiliation'': [{''name'': ''University of Applied Sciences and Arts Northwestern
     Switzerland'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/04mq2g308''}],
@@ -218,7 +234,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Gehrig, Lukas'', ''roleName'': [], ''schemaKey'': ''Person'',
     ''affiliation'': [{''name'': ''University of Applied Sciences and Arts Northwestern
     Switzerland'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/04mq2g308''}],
@@ -242,7 +258,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Graber, Michael H.'', ''roleName'': [], ''schemaKey'': ''Person'',
     ''affiliation'': [{''name'': ''University of Applied Sciences and Arts Northwestern
     Switzerland'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/04mq2g308''}],
@@ -267,7 +283,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Hirase, Hajime '', ''roleName'': [], ''schemaKey'': ''Person'',
     ''affiliation'': [{''name'': ''University of Rochester Medical Center'', ''schemaKey'':
     ''Affiliation'', ''identifier'': ''https://ror.org/00trqv719''}, {''name'': ''University
@@ -294,7 +310,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Nedergaard, Maiken'', ''email'': ''nedergaard@urmc.rochester.edu'',
     ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
     ''affiliation'': [{''name'': ''University of Rochester Medical Center'', ''schemaKey'':
@@ -323,7 +339,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Lundbeckfonden'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
     ''Organization'', ''identifier'': ''https://ror.org/03hz8wd80'', ''awardNumber'':
     ''114955'', ''contactPoint'': [], ''includeInCitation'': False} is not of type
@@ -347,7 +363,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Novo Nordisk Foundation'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04txyc737'',
     ''awardNumber'': ''NNF19OC0058058'', ''contactPoint'': [], ''includeInCitation'':
@@ -371,7 +387,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''United States Army Research Office'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05epdh915'',
     ''awardNumber'': ''MURI W911NF1910280'', ''contactPoint'': [], ''includeInCitation'':
@@ -395,7 +411,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''United States Army Research Office'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05epdh915'',
     ''awardNumber'': ''W81XWH-16-1-0555'', ''contactPoint'': [], ''includeInCitation'':
@@ -419,7 +435,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''United States Army Research Office'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05epdh915'',
     ''awardNumber'': ''W81XWH-22-1-0676'', ''contactPoint'': [], ''includeInCitation'':
@@ -443,7 +459,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Independent Research Fund Denmark'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05svhj534'',
     ''awardNumber'': ''0134-00107B'', ''contactPoint'': [], ''includeInCitation'':
@@ -467,7 +483,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Independent Research Fund Denmark'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05svhj534'',
     ''awardNumber'': ''3101-00282B'', ''contactPoint'': [], ''includeInCitation'':
@@ -491,7 +507,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institute of Health'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05h1kgg64'',
     ''awardNumber'': ''R01AT012312'', ''contactPoint'': [], ''includeInCitation'':
@@ -515,7 +531,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institute of Health'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05h1kgg64'',
     ''awardNumber'': ''R01AT011439'', ''contactPoint'': [], ''includeInCitation'':
@@ -539,7 +555,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institute of Health'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05h1kgg64'',
     ''awardNumber'': ''U19 NS128613'', ''contactPoint'': [], ''includeInCitation'':
@@ -563,7 +579,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institute of Health'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05h1kgg64'',
     ''awardNumber'': ''R01HL122578'', ''contactPoint'': [{''schemaKey'': ''ContactPoint''}],

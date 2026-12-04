@@ -1,7 +1,15 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0001870
+  name: frontal cortex
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
+acknowledgement: We thank Rishi Rajalingham, Sujay Neupane, Alexandra Ferguson, and
+  Hansem Sohn for their guidance in setting up the experimental rigs and developing
+  our neurophysiology methods. We thank the CatalystNeuro team including Cody Baker,
+  Luiz Tauffer, Felix Pei, Alessio Buccino, and Ben Dichter for their help open-sourcing
+  our data. We thank Michael Visconti for fabricating much of our experimental hardware.
 assetsSummary:
   approach:
   - name: electrophysiological approach
@@ -13,9 +21,9 @@ assetsSummary:
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: surgical technique
-    schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
     schemaKey: MeasurementTechniqueType
   - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
@@ -23,8 +31,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 5490107572879
-  numberOfFiles: 142
+  numberOfBytes: 5489671147647
+  numberOfFiles: 136
   numberOfSubjects: 2
   schemaKey: AssetsSummary
   species:
@@ -32,8 +40,8 @@ assetsSummary:
     name: Macaca mulatta - Rhesus monkey
     schemaKey: SpeciesType
   variableMeasured:
-  - ElectricalSeries
   - ElectrodeGroup
+  - ElectricalSeries
   - ProcessingModule
   - Units
   - SpatialSeries
@@ -41,12 +49,13 @@ citation: Watters, Nick; Gabel, John; Jazayeri, Mehrdad (2026) Multi-object work
   memory in macaque frontal cortex (N. Watters, J. Gabel, J. Tenenbaum, M. Jazayeri)
   (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000620/draft
 contributor:
-- awardNumber: 5 R01 NS 119519-03
-  name: National Institutes of Health (NIH)
-  roleName:
-  - dcite:Funder
-  schemaKey: Organization
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - identifier: https://ror.org/05ymca674
+    name: McGovern Institute for Brain Research
+    schemaKey: Affiliation
   email: nwatters@mit.edu
   identifier: 0000-0002-7757-7700
   includeInCitation: true
@@ -63,7 +72,13 @@ contributor:
   - dcite:ProjectLeader
   - dcite:Researcher
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - identifier: https://ror.org/05ymca674
+    name: McGovern Institute for Brain Research
+    schemaKey: Affiliation
   email: gabel@mit.edu
   includeInCitation: true
   name: Gabel, John
@@ -71,8 +86,18 @@ contributor:
   - dcite:Author
   - dcite:DataCollector
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - identifier: https://ror.org/05ymca674
+    name: McGovern Institute for Brain Research
+    schemaKey: Affiliation
+  - identifier: https://ror.org/006w34k90
+    name: Howard Hughes Medical Institute
+    schemaKey: Affiliation
   email: mjaz@mit.edu
+  identifier: 0000-0002-9764-6961
   includeInCitation: true
   name: Jazayeri, Mehrdad
   roleName:
@@ -80,10 +105,35 @@ contributor:
   - dcite:Conceptualization
   - dcite:FundingAcquisition
   schemaKey: Person
+- awardNumber: 5 R01 NS 119519-03
+  identifier: https://ror.org/001d55x84
+  name: NIH Common Fund
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/021nxhr62
+  name: U.S. National Science Foundation (NSF)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/006w34k90
+  name: Howard Hughes Medical Institute (HHMI)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/05ymca674
+  name: McGovern Institute for Brain Research at MIT
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/01cmst727
+  name: Simons Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2023-08-09T18:02:50.024110+00:00'
 description: Dataset for macaque multi-object working memory task with frontal cortex
-  neurophysiology recordings. See https://github.com/jazlab/multi_object_memory_2025
-  for usage instructions.
+  neurophysiology recordings.
 ethicsApproval: []
 id: DANDI:000620/draft
 identifier: DANDI:000620
@@ -102,7 +152,42 @@ manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000620/versions/draft/assets/
 name: Multi-object working memory in macaque frontal cortex (N. Watters, J. Gabel,
   J. Tenenbaum, M. Jazayeri)
-relatedResource: []
+relatedResource:
+- identifier: 10.64898/2026.01.27.702062
+  name: Working Memory of Multi-Object Scenes in Primate Frontal Cortex
+  relation: dcite:IsDescribedBy
+  repository: bioRxiv
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://doi.org/10.64898/2026.01.27.702062
+- identifier: Multi-object memory github
+  name: Multi-object memory github
+  relation: dcite:IsDescribedBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/jazlab/multi_object_memory_2025
+- name: Multi-object working memory OSF cache
+  relation: dcite:IsSupplementedBy
+  repository: OSF
+  resourceType: dcite:Dataset
+  schemaKey: Resource
+  url: https://osf.io/vyw49/overview
+- name: A Relational Code for Objects in Primate Frontal Cortex
+  relation: dcite:IsCitedBy
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://www.biorxiv.org/content/10.64898/2026.10.17.759839
+- identifier: Relational coding github
+  relation: dcite:IsCitedBy
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/jazlab/relational_coding_2026
+- name: Relational coding OSF cache
+  relation: dcite:IsCitedBy
+  resourceType: dcite:Dataset
+  schemaKey: Resource
+  url: https://osf.io/8vmqg
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4

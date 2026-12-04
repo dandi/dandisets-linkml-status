@@ -24,7 +24,7 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Tingley, David; Buzs\u00e1ki, Gy\u00f6rgy (2025) Transformation of a Spatial Map across the Hippocampal-Lateral Septal Circuit (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000213/draft",
+  "citation": "Tingley, David; Buzs\u00e1ki, Gy\u00f6rgy (2026) Transformation of a Spatial Map across the Hippocampal-Lateral Septal Circuit (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000213/draft",
   "keywords": [
     "hippocampus",
     "lateral septum",
@@ -121,27 +121,19 @@
         "dcite:DataCurator"
       ],
       "schemaKey": "Person",
-      "identifier": "0000-0002-0829-4790"
+      "identifier": "0000-0002-0829-4790",
+      "affiliation": [
+        {
+          "name": "CatalystNeuro",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01d74sk53"
+        }
+      ],
+      "includeInCitation": false
     }
   ],
   "dateCreated": "2022-01-11T21:16:19.103724+00:00",
   "description": "The hippocampus constructs a map of the environment. How this \u201ccognitive map\u201d is utilized by other brain regions to guide behavior remains unexplored. To examine how neuronal firing patterns in the hippocampus are transmitted and transformed, we recorded neurons in its principal subcortical target, the lateral septum (LS). We observed that LS neurons carry reliable spatial information in the phase of action potentials, relative to hippocampal theta oscillations, while the firing rates of LS neurons remained uninformative. Furthermore, this spatial phase code had an anatomical microstructure within the LS and was bound to the hippocampal spatial code by synchronous gamma frequency cell assemblies. Using a data-driven model, we show that rate-independent spatial tuning arises through the dynamic weighting of CA1 and CA3 cell assemblies. Our findings demonstrate that transformation of the hippocampal spatial map depends on higher-order theta-dependent neuronal sequences.",
-  "publishedBy": {
-    "id": "urn:uuid:49ad30cf-f353-4635-95c2-d2b76eff84fb",
-    "name": "DANDI publish",
-    "endDate": "2025-06-24T04:38:15.843806+00:00",
-    "schemaKey": "PublishActivity",
-    "startDate": "2025-06-24T04:38:15.843806+00:00",
-    "wasAssociatedWith": [
-      {
-        "id": "urn:uuid:5494e9dd-5a36-434b-bd81-68fc262a2d91",
-        "name": "DANDI API",
-        "version": "0.1.0",
-        "schemaKey": "Software",
-        "identifier": "RRID:SCR_017571"
-      }
-    ]
-  },
   "assetsSummary": {
     "species": [
       {
@@ -168,22 +160,20 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 1527009268863,
+    "numberOfBytes": 1182020033135,
     "numberOfFiles": 67,
     "numberOfSubjects": 5,
     "variableMeasured": [
-      "Position",
-      "CompassDirection",
+      "SpatialSeries",
+      "ElectrodeGroup",
+      "ProcessingModule",
       "ElectricalSeries",
+      "Position",
       "LFP",
       "Units",
-      "SpatialSeries"
+      "CompassDirection"
     ],
     "measurementTechnique": [
-      {
-        "name": "multi electrode extracellular electrophysiology recording technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
       {
         "name": "spike sorting technique",
         "schemaKey": "MeasurementTechniqueType"
@@ -193,12 +183,23 @@
         "schemaKey": "MeasurementTechniqueType"
       },
       {
+        "name": "surgical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "analytical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "multi electrode extracellular electrophysiology recording technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
         "name": "signal filtering technique",
         "schemaKey": "MeasurementTechniqueType"
       }
     ]
   },
-  "datePublished": "2025-06-24T04:38:15.843806+00:00",
   "schemaVersion": "0.6.0",
   "ethicsApproval": [],
   "wasGeneratedBy": [],

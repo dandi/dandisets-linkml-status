@@ -13,7 +13,7 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Buccino, Alessio; Hurwitz, Cole; Garcia, Samuel; Magland, Jeremy; Siegle, Joshua; Hurwitz, Roger; Hennig, Matthias H. (2022) SpikeInterface, a unified framework for spike sorting (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000034/draft",
+  "citation": "Buccino, Alessio; Hurwitz, Cole; Garcia, Samuel; Magland, Jeremy; Siegle, Joshua; Hurwitz, Roger; Hennig, Matthias H. (2026) SpikeInterface, a unified framework for spike sorting (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000034/draft",
   "keywords": [
     "Spike Sorting",
     "extracellular electrophysiology"
@@ -21,44 +21,81 @@
   "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000034",
-  "repository": "https://dandiarchive.org/",
+  "repository": "https://dandiarchive.org",
   "contributor": [
     {
       "name": "Buccino, Alessio",
       "email": "alessiop.buccino@gmail.com",
       "roleName": [
-        "dcite:ContactPerson"
+        "dcite:ContactPerson",
+        "dcite:Author"
       ],
       "schemaKey": "Person",
       "identifier": "0000-0003-3661-527X",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "ETH Zurich",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/05a28rw58"
+        }
+      ],
       "awardNumber": "ETH Zurich Postdoctoral Fellowship 19\u20132 FEL-17",
       "includeInCitation": true
     },
     {
       "name": "Hurwitz, Cole",
-      "roleName": [],
+      "roleName": [
+        "dcite:Author"
+      ],
       "schemaKey": "Person",
       "identifier": "0000-0002-2023-1653",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "University of Edinburgh",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01nrxwf90"
+        }
+      ],
       "awardNumber": "Thouron Award and by the Institute for Adaptive and Neural Computation, University of Edinburgh",
       "includeInCitation": true
     },
     {
       "name": "Garcia, Samuel",
       "schemaKey": "Person",
+      "identifier": "0000-0001-6389-9779",
+      "affiliation": [
+        {
+          "name": "Centre de Recherche en Neurosciences de Lyon",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/00pdd0432"
+        }
+      ],
       "includeInCitation": true
     },
     {
       "name": "Magland, Jeremy",
       "schemaKey": "Person",
       "identifier": "0000-0002-5286-4375",
+      "affiliation": [
+        {
+          "name": "Flatiron Institute",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/00sekdz59"
+        }
+      ],
       "includeInCitation": true
     },
     {
       "name": "Siegle, Joshua",
       "schemaKey": "Person",
       "identifier": "0000-0002-7736-4844",
+      "affiliation": [
+        {
+          "name": "Allen Institute",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03cpe7c52"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -68,12 +105,38 @@
     },
     {
       "name": "Hennig, Matthias H.",
-      "roleName": [],
+      "roleName": [
+        "dcite:Author"
+      ],
       "schemaKey": "Person",
       "identifier": "0000-0001-7270-5817",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "University of Edinburgh",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01nrxwf90"
+        }
+      ],
       "awardNumber": "Wellcome Trust grant 214431/Z/18/Z",
       "includeInCitation": true
+    },
+    {
+      "name": "Wellcome Trust",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/029chgv08",
+      "awardNumber": "214431/Z/18/Z"
+    },
+    {
+      "name": "ETH Zurich",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/05a28rw58",
+      "awardNumber": "19-2 FEL-17"
     }
   ],
   "dateCreated": "2020-08-05T16:05:49.220000+00:00",
@@ -107,13 +170,13 @@
     "numberOfFiles": 6,
     "numberOfSubjects": 4,
     "variableMeasured": [
-      "ElectrodeGroup",
       "Units",
+      "ElectrodeGroup",
       "ElectricalSeries"
     ],
     "measurementTechnique": [
       {
-        "name": "multi electrode extracellular electrophysiology recording technique",
+        "name": "spike sorting technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -121,7 +184,7 @@
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "spike sorting technique",
+        "name": "multi electrode extracellular electrophysiology recording technique",
         "schemaKey": "MeasurementTechniqueType"
       }
     ]

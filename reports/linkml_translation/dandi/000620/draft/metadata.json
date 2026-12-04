@@ -2,7 +2,13 @@
   "id": "DANDI:000620/draft",
   "url": "https://dandiarchive.org/dandiset/000620/draft",
   "name": "Multi-object working memory in macaque frontal cortex (N. Watters, J. Gabel, J. Tenenbaum, M. Jazayeri)",
-  "about": [],
+  "about": [
+    {
+      "name": "frontal cortex",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0001870"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -29,14 +35,6 @@
   "repository": "https://dandiarchive.org",
   "contributor": [
     {
-      "name": "National Institutes of Health (NIH)",
-      "roleName": [
-        "dcite:Funder"
-      ],
-      "schemaKey": "Organization",
-      "awardNumber": "5 R01 NS 119519-03"
-    },
-    {
       "name": "Watters, Nick",
       "email": "nwatters@mit.edu",
       "roleName": [
@@ -53,7 +51,18 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0002-7757-7700",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/042nb2s44"
+        },
+        {
+          "name": "McGovern Institute for Brain Research",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/05ymca674"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -64,7 +73,18 @@
         "dcite:DataCollector"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/042nb2s44"
+        },
+        {
+          "name": "McGovern Institute for Brain Research",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/05ymca674"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -76,12 +96,70 @@
         "dcite:FundingAcquisition"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0000-0002-9764-6961",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/042nb2s44"
+        },
+        {
+          "name": "McGovern Institute for Brain Research",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/05ymca674"
+        },
+        {
+          "name": "Howard Hughes Medical Institute",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/006w34k90"
+        }
+      ],
       "includeInCitation": true
+    },
+    {
+      "name": "NIH Common Fund",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/001d55x84",
+      "awardNumber": "5 R01 NS 119519-03"
+    },
+    {
+      "name": "U.S. National Science Foundation (NSF)",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/021nxhr62"
+    },
+    {
+      "name": "Howard Hughes Medical Institute (HHMI)",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/006w34k90"
+    },
+    {
+      "name": "McGovern Institute for Brain Research at MIT",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/05ymca674"
+    },
+    {
+      "name": "Simons Foundation",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01cmst727"
     }
   ],
   "dateCreated": "2023-08-09T18:02:50.024110+00:00",
-  "description": "Dataset for macaque multi-object working memory task with frontal cortex neurophysiology recordings. See https://github.com/jazlab/multi_object_memory_2025 for usage instructions.",
+  "description": "Dataset for macaque multi-object working memory task with frontal cortex neurophysiology recordings.",
   "assetsSummary": {
     "species": [
       {
@@ -108,23 +186,23 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 5490107572879,
-    "numberOfFiles": 142,
+    "numberOfBytes": 5489671147647,
+    "numberOfFiles": 136,
     "numberOfSubjects": 2,
     "variableMeasured": [
-      "ElectricalSeries",
       "ElectrodeGroup",
+      "ElectricalSeries",
       "ProcessingModule",
       "Units",
       "SpatialSeries"
     ],
     "measurementTechnique": [
       {
-        "name": "surgical technique",
+        "name": "multi electrode extracellular electrophysiology recording technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "multi electrode extracellular electrophysiology recording technique",
+        "name": "surgical technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -144,7 +222,56 @@
   "schemaVersion": "0.6.4",
   "ethicsApproval": [],
   "wasGeneratedBy": [],
-  "relatedResource": [],
+  "acknowledgement": "We thank Rishi Rajalingham, Sujay Neupane, Alexandra Ferguson, and Hansem Sohn for their guidance in setting up the experimental rigs and developing our neurophysiology methods. We thank the CatalystNeuro team including Cody Baker, Luiz Tauffer, Felix Pei, Alessio Buccino, and Ben Dichter for their help open-sourcing our data. We thank Michael Visconti for fabricating much of our experimental hardware.",
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.64898/2026.01.27.702062",
+      "name": "Working Memory of Multi-Object Scenes in Primate Frontal Cortex",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "10.64898/2026.01.27.702062",
+      "repository": "bioRxiv",
+      "resourceType": "dcite:Preprint"
+    },
+    {
+      "url": "https://github.com/jazlab/multi_object_memory_2025",
+      "name": "Multi-object memory github",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "Multi-object memory github",
+      "repository": "GitHub",
+      "resourceType": "dcite:Software"
+    },
+    {
+      "url": "https://osf.io/vyw49/overview",
+      "name": "Multi-object working memory OSF cache",
+      "relation": "dcite:IsSupplementedBy",
+      "schemaKey": "Resource",
+      "repository": "OSF",
+      "resourceType": "dcite:Dataset"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.17.759839",
+      "name": "A Relational Code for Objects in Primate Frontal Cortex",
+      "relation": "dcite:IsCitedBy",
+      "schemaKey": "Resource",
+      "resourceType": "dcite:Preprint"
+    },
+    {
+      "url": "https://github.com/jazlab/relational_coding_2026",
+      "relation": "dcite:IsCitedBy",
+      "schemaKey": "Resource",
+      "identifier": "Relational coding github",
+      "resourceType": "dcite:Software"
+    },
+    {
+      "url": "https://osf.io/8vmqg",
+      "name": "Relational coding OSF cache",
+      "relation": "dcite:IsCitedBy",
+      "schemaKey": "Resource",
+      "resourceType": "dcite:Dataset"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/000620/versions/draft/assets/"
   ]

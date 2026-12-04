@@ -50,11 +50,14 @@ assetsSummary:
   - BehavioralEvents
 citation: "Le Merre, Pierre; Heining, Katharina; Slashcheva, Marina; Jung, Felix;
   Moysiadou, Eleni; Guyon, Nicolas; Yahya, Ram; Park, Hyunsoo; Wernstal, Fredrik;
-  Carl\xE9n, Marie (2025) A Prefrontal Cortex Map based on Single Neuron Activity
+  Carl\xE9n, Marie (2026) A Prefrontal Cortex Map based on Single Neuron Activity
   (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001260/draft"
 contributor:
 - affiliation:
   - name: Department of Neuroscience, Karolinska Institutet; Stockholm, 171 77, Sweden.
+    schemaKey: Affiliation
+  - identifier: https://ror.org/056d84691
+    name: Karolinska Institutet
     schemaKey: Affiliation
   email: pierre.le.merre@ki.se
   identifier: 0000-0003-4205-7411
@@ -70,7 +73,11 @@ contributor:
   - dcite:FormalAnalysis
   - dcite:Investigation
   schemaKey: Person
-- email: katharina.heining@ki.se
+- affiliation:
+  - identifier: https://ror.org/056d84691
+    name: Karolinska Institutet
+    schemaKey: Affiliation
+  email: katharina.heining@ki.se
   identifier: 0000-0003-1976-3764
   includeInCitation: true
   name: Heining, Katharina
@@ -80,7 +87,11 @@ contributor:
   - dcite:Investigation
   - dcite:Methodology
   schemaKey: Person
-- email: marina.slashcheva@ki.se
+- affiliation:
+  - identifier: https://ror.org/056d84691
+    name: Karolinska Institutet
+    schemaKey: Affiliation
+  email: marina.slashcheva@ki.se
   identifier: 0000-0002-7918-8151
   includeInCitation: true
   name: Slashcheva, Marina
@@ -88,7 +99,11 @@ contributor:
   - dcite:Author
   - dcite:DataCollector
   schemaKey: Person
-- email: felix.jung@ki.se
+- affiliation:
+  - identifier: https://ror.org/056d84691
+    name: Karolinska Institutet
+    schemaKey: Affiliation
+  email: felix.jung@ki.se
   identifier: 0000-0002-7565-977X
   includeInCitation: true
   name: Jung, Felix
@@ -97,6 +112,7 @@ contributor:
   - dcite:FormalAnalysis
   schemaKey: Person
 - email: eleni.moysiadou@icm-institute.org
+  identifier: 0009-0006-3971-7131
   includeInCitation: true
   name: Moysiadou, Eleni
   roleName:
@@ -130,7 +146,11 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- email: marie.carlen@ki.se
+- affiliation:
+  - identifier: https://ror.org/056d84691
+    name: Karolinska Institutet
+    schemaKey: Affiliation
+  email: marie.carlen@ki.se
   identifier: 0000-0003-1658-1631
   includeInCitation: true
   name: "Carl\xE9n, Marie"
@@ -142,8 +162,31 @@ contributor:
   - dcite:Supervision
   - dcite:Visualization
   schemaKey: Person
+- awardNumber: 2021-02662
+  identifier: https://ror.org/03zttf063
+  name: "Vetenskapsr\xE5det"
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: '2020.0125'
+  identifier: https://ror.org/004hzzk67
+  name: Knut och Alice Wallenbergs Stiftelse
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: FO2024-0413
+  identifier: https://ror.org/014btj409
+  name: "Hj\xE4rnfonden"
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: '860563'
+  identifier: https://ror.org/00k4n6c32
+  name: European Commission
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2024-11-21T16:52:37.341961+00:00'
-datePublished: '2025-09-11T07:44:30.215697+00:00'
 description: "Brain-wide high-density extracellular recordings (Neuropixels) in head-fixed
   mice during distinct passive listening and auditory behavioral tasks. About half
   of the recordings are in the prefrontal cortex (PFC) and half from other brain regions
@@ -165,25 +208,20 @@ ethicsApproval:
   schemaKey: EthicsApproval
 id: DANDI:001260/draft
 identifier: DANDI:001260
-keywords: []
+keywords:
+- Neuropixels
+- prefrontal subregions
+- single-unit activity
+- brain-wide recordings
+- passive listening
+- auditory task
+- head-fixed mice
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001260/versions/draft/assets/
 name: A Prefrontal Cortex Map based on Single Neuron Activity
 protocol: []
-publishedBy:
-  endDate: '2025-09-11T07:44:30.215697+00:00'
-  id: urn:uuid:f16f732b-3cf3-4bc6-9d88-434da50c1d38
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-09-11T07:44:30.215697+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:5139c833-aec8-4f66-9bde-8b3c69b52598
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
 relatedResource:
 - identifier: pfcmap
   name: Analysis code
@@ -198,6 +236,13 @@ relatedResource:
   resourceType: dcite:Preprint
   schemaKey: Resource
   url: https://www.biorxiv.org/content/10.1101/2024.11.06.622308v2
+- identifier: doi:10.1038/s41593-025-02190-z
+  name: A prefrontal cortex map based on single-neuron activity
+  relation: dcite:IsDescribedBy
+  repository: Nature Neuroscience
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1038/s41593-025-02190-z
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.8

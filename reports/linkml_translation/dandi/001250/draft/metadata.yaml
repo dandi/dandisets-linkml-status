@@ -23,9 +23,9 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 759217556835
-  numberOfFiles: 98
-  numberOfSubjects: 24
+  numberOfBytes: 848217313311
+  numberOfFiles: 121
+  numberOfSubjects: 28
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10116
@@ -36,7 +36,7 @@ assetsSummary:
   - Units
   - ElectrodeGroup
 citation: Laquitaine, Steeve; Imbeni, Milo; Tharayil, Joseph; Isbister, James; Reimann,
-  Michael (2025) Spike sorting biases and information loss in a detailed cortical
+  Michael (2026) Spike sorting biases and information loss in a detailed cortical
   model (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001250/draft
 contributor:
 - affiliation:
@@ -109,7 +109,6 @@ contributor:
   schemaKey: Person
   url: https://orcid.org/0000-0003-3455-2367
 dateCreated: '2024-11-07T14:18:15.892414+00:00'
-datePublished: '2025-10-12T16:48:00.413790+00:00'
 description: "Dataset for the publication: \"Spike sorting biases and information
   loss in a detailed cortical model\" containing:\n- 1) Biophysical simulations of
   high-density extracellular recordings of an entire cortical microcircuit activity
@@ -146,31 +145,25 @@ manifestLocation:
 name: Spike sorting biases and information loss in a detailed cortical model
 protocol:
 - https://www.biorxiv.org/content/10.1101/2024.12.04.626805v2
-publishedBy:
-  endDate: '2025-10-12T16:48:00.413790+00:00'
-  id: urn:uuid:326f0499-3cae-4580-b286-8db00382b954
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-10-12T16:48:00.413790+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:eff26f99-0e91-4049-a3d5-a2a4412e01bf
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
 relatedResource:
 - name: spikebias code repository
   relation: dcite:IsPartOf
-  repository: spikebias
+  repository: spikebias-paper
   resourceType: dcite:Software
   schemaKey: Resource
-  url: https://github.com/steevelaquitaine/spikebias
+  url: https://github.com/spikebias/spikebias-paper
 - name: 'Preprint '
   relation: dcite:Cites
   repository: bioRxiv
   resourceType: dcite:Preprint
   schemaKey: Resource
   url: https://doi.org/10.1101/2024.12.04.626805
+- name: spikebias pypi package
+  relation: dcite:IsCitedBy
+  repository: https://github.com/spikebias/spikebias
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://pypi.org/project/spikebias/
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.8

@@ -5,6 +5,18 @@ about:
 - identifier: http://snomed.info/id/11061003
   name: Psychoactive substance use disorder
   schemaKey: Disorder
+- identifier: http://purl.obolibrary.org/obo/UBERON_0002038
+  name: Substantia nigra
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/CL_4042025
+  name: substantia nigra dopaminergic neuron
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/HP_0000722
+  name: Compulsive behaviors
+  schemaKey: Disorder
+- identifier: http://purl.obolibrary.org/obo/NCIT_C3479
+  name: Addiction
+  schemaKey: Disorder
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -17,9 +29,9 @@ acknowledgement: We thank members of the Lerner Laboratory for helpful discussio
   Graphical abstract created with https://biorender.com/.
 assetsSummary:
   approach:
-  - name: behavioral approach
-    schemaKey: ApproachType
   - name: optogenetic approach
+    schemaKey: ApproachType
+  - name: behavioral approach
     schemaKey: ApproachType
   dataStandard:
   - identifier: RRID:SCR_015242
@@ -30,8 +42,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 23491138657
-  numberOfFiles: 4139
+  numberOfBytes: 24694598946
+  numberOfFiles: 4065
   numberOfSubjects: 168
   schemaKey: AssetsSummary
   species:
@@ -40,8 +52,9 @@ assetsSummary:
     schemaKey: SpeciesType
   variableMeasured:
   - ProcessingModule
-  - BehavioralEpochs
   - OptogeneticSeries
+  - OptogeneticStimulusSite
+  - BehavioralEpochs
 citation: Seiler, Jillian L.; Cosme, Caitlin V.; Sherathiya, Venus N.; Schaid, Michael
   D.; Bianco, Joseph M.; Bridgemohan, Abigael S.; Lerner, Talia N. (2026) Dopamine
   signaling in the dorsomedial striatum promotes compulsive behavior (Version draft)
@@ -105,6 +118,7 @@ contributor:
   - identifier: https://ror.org/000e0be47
     name: Northwestern University
     schemaKey: Affiliation
+  identifier: 0009-0000-4240-4570
   includeInCitation: true
   name: Bridgemohan, Abigael S.
   roleName:
@@ -144,13 +158,6 @@ contributor:
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- awardNumber: R00MH109569-04S1
-  identifier: https://ror.org/01cwqze88
-  includeInCitation: false
-  name: National Institutes of Health
-  roleName:
-  - dcite:Funder
-  schemaKey: Organization
 - includeInCitation: false
   name: Palissery, Gates
   roleName:
@@ -171,11 +178,14 @@ contributor:
   roleName:
   - dcite:DataCollector
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
   email: paul.wesley.adkisson@gmail.com
   identifier: 0009-0005-8943-5450
   includeInCitation: false
-  name: Adkisson, Paul
+  name: Adkisson-Floro, Paul
   roleName:
   - dcite:DataCurator
   schemaKey: Person
@@ -218,7 +228,6 @@ license:
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000971/versions/draft/assets/
 name: Dopamine signaling in the dorsomedial striatum promotes compulsive behavior
-protocol: []
 relatedResource:
 - identifier: https://doi.org/10.1016/j.cub.2022.01.055
   name: Dopamine signaling in the dorsomedial striatum promotes compulsive behavior
@@ -227,14 +236,14 @@ relatedResource:
   resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://www.cell.com/current-biology/fulltext/S0960-9822(22)00117-8?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0960982222001178%3Fshowall%3Dtrue
-- identifier: 10.5281/zenodo.11266654
+- identifier: 10.5281/zenodo.11266653
   name: Dopamine signaling in the dorsomedial striatum promotes compulsive behavior
     -- Western Blot Supplement
   relation: dcite:IsSupplementedBy
   repository: Zenodo
   resourceType: dcite:Dataset
   schemaKey: Resource
-  url: https://zenodo.org/uploads/11266654
+  url: https://zenodo.org/records/11266653
 - name: lerner-lab-to-nwb
   relation: dcite:IsCompiledBy
   resourceType: dcite:Software

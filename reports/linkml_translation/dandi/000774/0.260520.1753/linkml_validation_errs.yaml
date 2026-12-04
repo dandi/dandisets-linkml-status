@@ -1,0 +1,130 @@
+- context:
+  - '{''id'': ''urn:uuid:8c1f7830-b40a-4d4e-9da3-6e53a863f897'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-05-20T17:53:47.740390+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-05-20T17:53:47.740390+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:33d1a164-d9ff-408f-9237-bf114cfeddeb'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:33d1a164-d9ff-408f-9237-bf114cfeddeb'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:8c1f7830-b40a-4d4e-9da3-6e53a863f897'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-05-20T17:53:47.740390+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-05-20T17:53:47.740390+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:33d1a164-d9ff-408f-9237-bf114cfeddeb'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:33d1a164-d9ff-408f-9237-bf114cfeddeb'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:33d1a164-d9ff-408f-9237-bf114cfeddeb'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''awardNumber'': ''1 R01 NS 120850-01''} is not
+    of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''awardNumber'': ''1 R01 NS 120850-01''} is
+      not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://denmanlab.github.io'', ''name'': ''Denman, Daniel'',
+    ''email'': ''daniel.denman@cuanschutz.edu'', ''roleName'': [''dcite:Author'',
+    ''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:FundingAcquisition'',
+    ''dcite:Investigation'', ''dcite:Maintainer'', ''dcite:Methodology'', ''dcite:ProjectLeader'',
+    ''dcite:ProjectAdministration'', ''dcite:Supervision'', ''dcite:Validation'',
+    ''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-1075-1265'',
+    ''affiliation'': [{''name'': ''University of Colorado Anschutz Medical Campus'',
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03wmf1y16''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://denmanlab.github.io'', ''name'': ''Denman, Daniel'',
+      ''email'': ''daniel.denman@cuanschutz.edu'', ''roleName'': [''dcite:Author'',
+      ''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:FundingAcquisition'',
+      ''dcite:Investigation'', ''dcite:Maintainer'', ''dcite:Methodology'', ''dcite:ProjectLeader'',
+      ''dcite:ProjectAdministration'', ''dcite:Supervision'', ''dcite:Validation'',
+      ''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-1075-1265'',
+      ''affiliation'': [{''name'': ''University of Colorado Anschutz Medical Campus'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03wmf1y16''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Hickman, Jordan'', ''email'': ''jordan.hickman@cuanschutz.edu'',
+    ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:DataCollector'',
+    ''dcite:DataCurator'', ''dcite:DataManager'', ''dcite:FormalAnalysis'', ''dcite:Methodology'',
+    ''dcite:Producer'', ''dcite:ProjectMember'', ''dcite:Researcher'', ''dcite:Software'',
+    ''dcite:Visualization''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9048-2247'',
+    ''affiliation'': [{''name'': ''University of Colorado Anschutz Medical Campus'',
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03wmf1y16''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Hickman, Jordan'', ''email'': ''jordan.hickman@cuanschutz.edu'',
+      ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:DataCollector'',
+      ''dcite:DataCurator'', ''dcite:DataManager'', ''dcite:FormalAnalysis'', ''dcite:Methodology'',
+      ''dcite:Producer'', ''dcite:ProjectMember'', ''dcite:Researcher'', ''dcite:Software'',
+      ''dcite:Visualization''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9048-2247'',
+      ''affiliation'': [{''name'': ''University of Colorado Anschutz Medical Campus'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03wmf1y16''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

@@ -2,7 +2,13 @@
   "id": "DANDI:001544/draft",
   "url": "https://dandiarchive.org/dandiset/001544/draft",
   "name": "Distinct subpopulations of ventral pallidal cholinergic projection neurons encode valence of olfactory stimuli",
-  "about": [],
+  "about": [
+    {
+      "name": "ventral pallidum",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0002778"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,9 +19,13 @@
     "spdx:CC0-1.0"
   ],
   "version": "draft",
-  "citation": "Kim, Ronald; Ananth, Mala; Desai, Niraj; Role, Lorna; Talmage, David (2025) Distinct subpopulations of ventral pallidal cholinergic projection neurons encode valence of olfactory stimuli (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001544/draft",
+  "citation": "Kim, Ronald; Ananth, Mala; Desai, Niraj; Role, Lorna; Talmage, David (2026) Distinct subpopulations of ventral pallidal cholinergic projection neurons encode valence of olfactory stimuli (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001544/draft",
   "keywords": [
-    "ventral pallidum, cholinergic, odor"
+    "ventral pallidum",
+    "cholinergic",
+    "odor",
+    "olfaction",
+    "valence encoding"
   ],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:001544",
@@ -44,6 +54,14 @@
         "dcite:Investigation"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0003-1736-2350",
+      "affiliation": [
+        {
+          "name": "National Institutes of Health",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01cwqze88"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -54,7 +72,14 @@
         "dcite:Investigation"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0000-0002-9969-5206",
+      "affiliation": [
+        {
+          "name": "National Institutes of Health",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01cwqze88"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -66,6 +91,14 @@
         "dcite:Conceptualization"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0001-5851-212X",
+      "affiliation": [
+        {
+          "name": "National Institutes of Health",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01cwqze88"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -77,13 +110,39 @@
         "dcite:Supervision"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0003-4627-3007",
+      "affiliation": [
+        {
+          "name": "National Institutes of Health",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01cwqze88"
+        }
+      ],
       "includeInCitation": true
+    },
+    {
+      "name": "National Institutes of Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01cwqze88",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "includeInCitation": false
     }
   ],
   "dateCreated": "2025-07-30T21:29:38.294649+00:00",
-  "description": "The electrophysiological data included in Kim et al., Cell Reports 43(4), 114009 (2024).",
+  "description": "The electrophysiological data included in Kim et al., Cell Reports 43(4), 114009 (2024). This dataset contains whole-cell current-clamp recordings (CurrentClampSeries and CurrentClampStimulusSeries, NWB format) from ventral pallidal cholinergic projection neurons in mice, examining how distinct subpopulations of these neurons encode the valence of olfactory (odor) stimuli.",
   "studyTarget": [
-    "The study demonstrates that two distinct populations of ventral pallidal choinergic neurons are activated by odors of different valence"
+    "The study demonstrates that two distinct populations of ventral pallidal cholinergic neurons are activated by odors of different valence"
   ],
   "assetsSummary": {
     "species": [
@@ -125,7 +184,17 @@
   "ethicsApproval": [],
   "wasGeneratedBy": [],
   "acknowledgement": "NIH IRP",
-  "relatedResource": [],
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1016/j.celrep.2024.114009",
+      "name": "Distinct subpopulations of ventral pallidal cholinergic projection neurons encode valence of olfactory stimuli",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "https://doi.org/10.1016/j.celrep.2024.114009",
+      "repository": "Cell Reports",
+      "resourceType": "dcite:JournalArticle"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/001544/versions/draft/assets/"
   ]

@@ -2,7 +2,18 @@
   "id": "DANDI:000986/draft",
   "url": "https://dandiarchive.org/dandiset/000986/draft",
   "name": "Auditory cortex Neuropixels recordings and pupil diameter traces from mice during passive exposure to pure tones",
-  "about": [],
+  "about": [
+    {
+      "name": "Auditory areas",
+      "schemaKey": "Anatomy",
+      "identifier": "https://purl.brain-bican.org/ontology/mbao/MBA_247"
+    },
+    {
+      "name": "arousal (physical)",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_59d184d0980bf"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,7 +24,18 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Papadopoulos, Lia; Jo, Suhyun ; Zumwalt, Kevin; Wehr, Michael; Jaramillo, Santiago; McCormick, David A.; Mazzucato, Luca (2025) Auditory cortex Neuropixels recordings and pupil diameter traces from mice during passive exposure to pure tones (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000986/draft",
+  "citation": "Papadopoulos, Lia; Jo, Suhyun ; Zumwalt, Kevin; Wehr, Michael; Jaramillo, Santiago; McCormick, David A.; Mazzucato, Luca (2026) Auditory cortex Neuropixels recordings and pupil diameter traces from mice during passive exposure to pure tones (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000986/draft",
+  "keywords": [
+    "Neuropixels",
+    "pupillometry",
+    "arousal state",
+    "passive tone presentation",
+    "spontaneous activity",
+    "running speed",
+    "tone discriminability",
+    "metastable dynamics",
+    "head-fixed"
+  ],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000986",
   "repository": "https://dandiarchive.org",
@@ -30,6 +52,14 @@
         "dcite:Software"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0001-9961-2055",
+      "affiliation": [
+        {
+          "name": "University of Oregon",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0293rh119"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -42,6 +72,13 @@
         "dcite:Methodology"
       ],
       "schemaKey": "Person",
+      "affiliation": [
+        {
+          "name": "University of Oregon",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0293rh119"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -53,6 +90,14 @@
         "dcite:DataCurator"
       ],
       "schemaKey": "Person",
+      "identifier": "0009-0006-2928-4651",
+      "affiliation": [
+        {
+          "name": "University of Oregon",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0293rh119"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -64,6 +109,14 @@
         "dcite:FundingAcquisition"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0003-3485-7697",
+      "affiliation": [
+        {
+          "name": "University of Oregon",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0293rh119"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -94,6 +147,7 @@
         "dcite:ContactPerson"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-9803-8335",
       "includeInCitation": true
     },
     {
@@ -173,27 +227,11 @@
       ],
       "schemaKey": "Organization",
       "identifier": "https://ror.org/021nxhr62",
-      "awardNumber": "CAREER Award 2238247"
+      "awardNumber": "2238247"
     }
   ],
   "dateCreated": "2024-05-09T00:01:24.541721+00:00",
   "description": "In these experiments, neural activity was recorded from auditory cortex of behaving mice during passive tone presentation and arousal state was simultaneously monitored using pupillometry. This dataset contains: (1) spike times of sorted units obtained from Neuropixels 1.0 recordings of auditory cortex of head-fixed mice; in each session, neural recordings were made during periods of silence (spontaneous activity) and during passive presentation of brief pure tones (2-32 kHz, evoked activity); (2) pre-processed and max-normalized pupil diameter traces for each recording session; (3) pre-processed running speed traces for each recording session. The dataset includes 15 sessions from 5 different mice. For more information on the data acquisition and processing, please see the preprint associated with this dataset: https://doi.org/10.1101/2024.04.04.588209.",
-  "publishedBy": {
-    "id": "urn:uuid:5a91aed5-5f57-4d9d-aa57-b872833de659",
-    "name": "DANDI publish",
-    "endDate": "2025-10-31T19:39:47.771443+00:00",
-    "schemaKey": "PublishActivity",
-    "startDate": "2025-10-31T19:39:47.771443+00:00",
-    "wasAssociatedWith": [
-      {
-        "id": "urn:uuid:1efbcc38-72e1-4655-96ee-62deb18f1060",
-        "name": "DANDI API",
-        "version": "0.1.0",
-        "schemaKey": "Software",
-        "identifier": "RRID:SCR_017571"
-      }
-    ]
-  },
   "assetsSummary": {
     "species": [
       {
@@ -243,7 +281,6 @@
       }
     ]
   },
-  "datePublished": "2025-10-31T19:39:47.771443+00:00",
   "schemaVersion": "0.6.7",
   "ethicsApproval": [],
   "wasGeneratedBy": [],

@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:09227549-a257-4b02-b8b5-22e7ea917ed3', 'name': 'DANDI publish', 'endDate': '2023-03-16T15:19:35.598196+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2023-03-16T15:19:35.598196+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:0a5005a4-d8e5-40cb-a506-f4e94a5c30bb', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:0a5005a4-d8e5-40cb-a506-f4e94a5c30bb', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:09227549-a257-4b02-b8b5-22e7ea917ed3', 'name': 'DANDI publish', 'endDate': '2023-03-16T15:19:35.598196+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2023-03-16T15:19:35.598196+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:0a5005a4-d8e5-40cb-a506-f4e94a5c30bb', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:0a5005a4-d8e5-40cb-a506-f4e94a5c30bb', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:09227549-a257-4b02-b8b5-22e7ea917ed3', 'name': 'DANDI publish', 'endDate': '2023-03-16T15:19:35.598196+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2023-03-16T15:19:35.598196+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:0a5005a4-d8e5-40cb-a506-f4e94a5c30bb', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:09227549-a257-4b02-b8b5-22e7ea917ed3', 'name': 'DANDI publish', 'endDate': '2023-03-16T15:19:35.598196+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2023-03-16T15:19:35.598196+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:0a5005a4-d8e5-40cb-a506-f4e94a5c30bb', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:0a5005a4-d8e5-40cb-a506-f4e94a5c30bb', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Institutes of Health (NIH)', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'awardNumber': '1 R01 NS 123887-01'} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Institutes of Health (NIH)', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'awardNumber': '1 R01 NS 123887-01'} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Haesemeyer, Martin', 'email': 'haesemeyer.1@osu.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Haesemeyer, Martin', 'email': 'haesemeyer.1@osu.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
@@ -71,7 +82,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Schwinn, Sina', 'roleName': ['dcite:DataCollector'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/2",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Schwinn, Sina', 'roleName': ['dcite:DataCollector'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",

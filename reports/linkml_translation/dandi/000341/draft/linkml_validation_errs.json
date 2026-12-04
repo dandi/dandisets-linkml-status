@@ -2,29 +2,58 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "Additional properties are not allowed ('datePublished', 'doi', 'publishedBy' were unexpected) in /",
+    "message": "{'name': 'cortical layer I', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0005390'} is not of type 'string' in /about/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "Additional properties are not allowed ('datePublished', 'doi', 'publishedBy' were unexpected)",
-      "absolute_path": [],
-      "absolute_schema_path": [
-        "additionalProperties"
+      "message": "{'name': 'cortical layer I', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0005390'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        0
       ],
-      "validator": "additionalProperties",
-      "validator_value": false
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
     }
   },
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'T\u00f3th, Martin', 'email': 'toh.martin9502@gmail.com', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0001-5973-0401', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "message": "{'name': 'cortical interneuron', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/CL_0008031'} is not of type 'string' in /about/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'T\u00f3th, Martin', 'email': 'toh.martin9502@gmail.com', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0001-5973-0401', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'cortical interneuron', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/CL_0008031'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'T\u00f3th, Martin', 'email': 'toh.martin9502@gmail.com', 'roleName': ['dcite:ContactPerson', 'dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-5973-0401', 'affiliation': [{'name': 'University of Szeged', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01pnej532'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'T\u00f3th, Martin', 'email': 'toh.martin9502@gmail.com', 'roleName': ['dcite:ContactPerson', 'dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-5973-0401', 'affiliation': [{'name': 'University of Szeged', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01pnej532'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         0
@@ -42,12 +71,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'R\u00f3zsa, M\u00e1rton', 'email': 'marton.rozsa@alleninstitute.org ', 'roleName': [], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/1",
+    "message": "{'name': 'R\u00f3zsa, M\u00e1rton', 'email': 'marton.rozsa@alleninstitute.org ', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-3547-0750', 'affiliation': [{'name': 'University of Szeged', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01pnej532'}], 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'R\u00f3zsa, M\u00e1rton', 'email': 'marton.rozsa@alleninstitute.org ', 'roleName': [], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'R\u00f3zsa, M\u00e1rton', 'email': 'marton.rozsa@alleninstitute.org ', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-3547-0750', 'affiliation': [{'name': 'University of Szeged', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01pnej532'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         1

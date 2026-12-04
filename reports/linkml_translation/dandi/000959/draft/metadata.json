@@ -2,6 +2,18 @@
   "id": "DANDI:000959/draft",
   "url": "https://dandiarchive.org/dandiset/000959/draft",
   "name": "Closed-loop microstimulations of the orbitofrontal cortex during real-life gaze interaction enhance dynamic social attention",
+  "about": [
+    {
+      "name": "social cognition",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b13d"
+    },
+    {
+      "name": "prefrontal cortex",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0000451"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -12,7 +24,17 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Chang, Steve (2024) Closed-loop microstimulations of the orbitofrontal cortex during real-life gaze interaction enhance dynamic social attention (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000959/draft",
+  "citation": "Chang, Steve; Fan, Siqi; Dal Monte, Olga; Nair, Amrita R.; Fagan, Nicholas (2026) Closed-loop microstimulations of the orbitofrontal cortex during real-life gaze interaction enhance dynamic social attention (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000959/draft",
+  "keywords": [
+    "closed-loop microstimulation",
+    "social gaze interaction",
+    "social attention",
+    "eye tracking",
+    "prefrontal cortex",
+    "orbitofrontal cortex",
+    "dorsomedial prefrontal cortex",
+    "anterior cingulate gyrus"
+  ],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000959",
   "repository": "https://dandiarchive.org",
@@ -21,21 +43,162 @@
       "name": "Chang, Steve",
       "email": "stevewcc@gmail.com",
       "roleName": [
-        "dcite:ContactPerson"
+        "dcite:ContactPerson",
+        "dcite:Author"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0000-0003-4160-7549",
+      "affiliation": [
+        {
+          "name": "Yale University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03v76x132"
+        }
+      ],
       "includeInCitation": true
+    },
+    {
+      "name": "Fan, Siqi",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0003-3101-108X",
+      "affiliation": [
+        {
+          "name": "Yale University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03v76x132"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "Dal Monte, Olga",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-7823-4769",
+      "affiliation": [
+        {
+          "name": "Yale University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03v76x132"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "Nair, Amrita R.",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-6563-7112",
+      "affiliation": [
+        {
+          "name": "Yale University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03v76x132"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "Fagan, Nicholas",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0009-0007-8468-7952",
+      "affiliation": [
+        {
+          "name": "Yale University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/03v76x132"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R01MH110750"
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R01MH120081"
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R01MH128190"
     }
   ],
   "dateCreated": "2024-04-10T17:18:19.114740+00:00",
-  "description": "These are the raw and processed data accompanying our manuscript \"Closed-loop microstimulations of the orbitofrontal cortex during real-life gaze interaction enhance dynamic social attention\". In this paradigm, two animals face each-other and freely gaze at one another while their gaze positions are continuously tracked in real-time. One animal (\"M1\") receives a low-amplitude microstimulation to one of three brain areas (OFC, ACCg, and dmPFC) that is triggered stochastically upon looking to their partner's eye-region. These data consist of the continuous gaze positions and pupil sizes from each animal; the stimulation event times; the face and eye ROIs of each animal; and the multi-unit activity (MUA) and electrode information from the single electrode targeting the stimulated area.",
+  "description": "These are the raw and processed data accompanying our manuscript \"Closed-loop microstimulations of the orbitofrontal cortex during real-life gaze interaction enhance dynamic social attention\". In this paradigm, two animals face each-other and freely gaze at one another while their gaze positions are continuously tracked in real-time. One animal (\"M1\") receives a low-amplitude microstimulation to one of three prefrontal areas (OFC, ACCg, and dmPFC) that is triggered contingently by specific gaze events, such as looking at the other animal's (\"M2\") eyes. These data consist of the continuous gaze positions and pupil sizes from each animal; the stimulation event times; and multiple gaze ROIs of each animal.",
   "assetsSummary": {
+    "species": [
+      {
+        "name": "Macaca mulatta - Rhesus monkey",
+        "schemaKey": "SpeciesType",
+        "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_9544"
+      }
+    ],
+    "approach": [
+      {
+        "name": "behavioral approach",
+        "schemaKey": "ApproachType"
+      }
+    ],
     "schemaKey": "AssetsSummary",
-    "numberOfBytes": 0,
-    "numberOfFiles": 0
+    "dataStandard": [
+      {
+        "name": "Neurodata Without Borders (NWB)",
+        "schemaKey": "StandardsType",
+        "identifier": "RRID:SCR_015242"
+      }
+    ],
+    "numberOfBytes": 25957315456,
+    "numberOfFiles": 1705,
+    "numberOfSubjects": 2,
+    "variableMeasured": [
+      "SpatialSeries",
+      "EyeTracking"
+    ],
+    "measurementTechnique": [
+      {
+        "name": "behavioral technique",
+        "schemaKey": "MeasurementTechniqueType"
+      }
+    ]
   },
   "schemaVersion": "0.6.7",
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1016/j.neuron.2024.05.004",
+      "name": "Closed-loop microstimulations of the orbitofrontal cortex during real-life gaze interaction enhance dynamic social attention",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "doi:10.1016/j.neuron.2024.05.004",
+      "repository": "Neuron",
+      "resourceType": "dcite:JournalArticle"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/000959/versions/draft/assets/"
   ]

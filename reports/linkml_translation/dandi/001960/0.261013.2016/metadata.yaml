@@ -1,0 +1,183 @@
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  - name: behavioral approach
+    schemaKey: ApproachType
+  - name: microscopy approach; cell population imaging
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: one-photon microscopy technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 505494176572
+  numberOfFiles: 7
+  numberOfSubjects: 2
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - BehavioralTimeSeries
+  - ProcessingModule
+  - Units
+  - OpticalChannel
+  - OnePhotonSeries
+  - ImagingPlane
+  - PlaneSegmentation
+citation: Qi, Yitong; Parot, Vicente; Wu, Xiang; Plutkis, Sarah; Lavis, Luke; Cohen,
+  Adam (2026) Data for "Large-scale electrophysiological mapping relates intrinsic
+  properties to network dynamics in vivo" (Version 0.261013.2016) [Data set]. DANDI
+  Archive. https://doi.org/10.48324/dandi.001960/0.261013.2016
+contributor:
+- affiliation:
+  - name: Harvard University
+    schemaKey: Affiliation
+  - identifier: https://ror.org/03vek6s52
+    name: Harvard University
+    schemaKey: Affiliation
+  email: yitongqi@fas.harvard.edu
+  includeInCitation: true
+  name: Qi, Yitong
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Universidad Catolica, Santiago
+    schemaKey: Affiliation
+  - identifier: https://ror.org/03vek6s52
+    name: Harvard University
+    schemaKey: Affiliation
+  identifier: 0000-0002-9261-6667
+  includeInCitation: true
+  name: Parot, Vicente
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Harvard University
+    schemaKey: Affiliation
+  - identifier: https://ror.org/03vek6s52
+    name: Harvard University
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Wu, Xiang
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  - identifier: https://ror.org/006w34k90
+    name: Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  identifier: 0009-0003-1822-0466
+  includeInCitation: true
+  name: Plutkis, Sarah
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  - identifier: https://ror.org/006w34k90
+    name: Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  identifier: 0000-0002-0789-6343
+  includeInCitation: true
+  name: Lavis, Luke
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Harvard University
+    schemaKey: Affiliation
+  - identifier: https://ror.org/03vek6s52
+    name: Harvard University
+    schemaKey: Affiliation
+  email: cohen@chemistry.harvard.edu
+  identifier: 0000-0002-8699-2404
+  includeInCitation: true
+  name: Cohen, Adam
+  roleName:
+  - dcite:Supervision
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+  url: https://cohenweb.rc.fas.harvard.edu/
+dateCreated: '2026-09-10T19:56:39.091998+00:00'
+datePublished: '2026-10-13T20:16:45.025443+00:00'
+description: 'Simultaneous voltage imaging of ~320 layer 1 interneurons in barrel
+  cortex of awake, head-fixed mice running freely on a treadmill.  Two NDNF-cre::NPY-GFP
+  mice expressing DIO-Voltron-ST-p2a-CheRiff-ST in barrel cortex were imaged at 787
+  Hz (1.27 ms exposure) while blue light was used to stimulate sparse, trial-varying
+  subsets of the same cells. Voltron reports membrane voltage; the co-expressed CheRiff
+  provides optogenetic drive, making each session an all-optical electrophysiology
+  experiment. GFP independently labels the NPY-positive subset, so cell identity is
+  available alongside activity.  Each mouse contributed three sessions:  - Spontaneous
+  activity (10 trials), with no stimulation. - Intrinsic excitability mapping (300
+  trials): four 500 ms steps and one 5 s   ramp delivered to sparse cell subsets,
+  yielding per-cell rheobase, maximum   firing rate, adaptation, after-depolarization
+  and membrane time constant. - Connectivity mapping (640 trials): brief pulses for
+  synaptic connectivity,   with every fourth trial using dense, temporally uncorrelated
+  stimulation   designed for gap-junction mapping.  Every session file contains spike-height-normalized
+  voltage traces, the spike-removed subthreshold component, inferred spike times,
+  per-cell coordinates and intrinsic properties, treadmill running speed, a whisking
+  trace and face movie, and trial and stimulus tables.  A seventh asset provides the
+  raw, unregistered camera movie for four acquisition blocks (24 minutes) of one spontaneous
+  session, together with the motion-correction, demixing and spike-finding products
+  needed to run the full pipeline on it from scratch.'
+doi: 10.48324/dandi.001960/0.261013.2016
+ethicsApproval:
+- identifier: 12-18-4
+  schemaKey: EthicsApproval
+id: DANDI:001960/0.261013.2016
+identifier: DANDI:001960
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://dandiarchive.s3.amazonaws.com/dandisets/001960/0.261013.2016/assets.yaml
+name: Data for "Large-scale electrophysiological mapping relates intrinsic properties
+  to network dynamics in vivo"
+publishedBy:
+  endDate: '2026-10-13T20:16:45.025443+00:00'
+  id: urn:uuid:17bc12ea-5e8d-46f1-83f0-e31ed4b1eccc
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-10-13T20:16:45.025443+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:c6feca4d-6933-4116-a39d-b8602f35a3df
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
+relatedResource:
+- name: Large-scale all-optical electrophysiology links excitability and connectivity
+    to circuit dynamics in vivo
+  relation: dcite:IsDescribedBy
+  repository: bioRxiv
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://doi.org/10.64898/2026.10.05.756595
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.7.0
+url: https://dandiarchive.org/dandiset/001960/0.261013.2016
+version: 0.261013.2016
+wasGeneratedBy: []

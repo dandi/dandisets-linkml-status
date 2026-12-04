@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:716139e4-b7f1-4f49-a553-64c39ad24144'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-05-11T03:07:10.716024+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-05-11T03:07:10.716024+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:465e16c1-9b0f-42fc-87b3-2b4ede9e9f6c'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:465e16c1-9b0f-42fc-87b3-2b4ede9e9f6c'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:716139e4-b7f1-4f49-a553-64c39ad24144'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-05-11T03:07:10.716024+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-05-11T03:07:10.716024+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:465e16c1-9b0f-42fc-87b3-2b4ede9e9f6c'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:716139e4-b7f1-4f49-a553-64c39ad24144'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2024-05-11T03:07:10.716024+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2024-05-11T03:07:10.716024+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:465e16c1-9b0f-42fc-87b3-2b4ede9e9f6c'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:465e16c1-9b0f-42fc-87b3-2b4ede9e9f6c'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:716139e4-b7f1-4f49-a553-64c39ad24144'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2024-05-11T03:07:10.716024+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2024-05-11T03:07:10.716024+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:465e16c1-9b0f-42fc-87b3-2b4ede9e9f6c'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:465e16c1-9b0f-42fc-87b3-2b4ede9e9f6c'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Shin, Justin'', ''email'': ''jdshin@brandeis.edu'', ''roleName'':
     [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataCurator'', ''dcite:Investigation'',
     ''dcite:Methodology''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
@@ -50,7 +66,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Jadhav, Shantanu'', ''roleName'': [''dcite:Supervision'',
     ''dcite:Funder'', ''dcite:Author''], ''schemaKey'': ''Person'', ''includeInCitation'':
     True} is not of type ''string'' in /contributor/1'
@@ -72,7 +88,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''awardNumber'': ''R01MH112661 '', ''includeInCitation'':
     False} is not of type ''string'' in /contributor/2'

@@ -1,6 +1,5 @@
 {
   "id": "DANDI:000469/draft",
-  "doi": "10.80507/dandi.123456/0.123456.1234",
   "url": "https://dandiarchive.org/dandiset/000469/draft",
   "name": "Dataset of human-single neuron activity during a Sternberg working memory task.",
   "about": [
@@ -11,6 +10,26 @@
     {
       "name": "Medial Frontal Cortex",
       "schemaKey": "Anatomy"
+    },
+    {
+      "name": "amygdala",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0001876"
+    },
+    {
+      "name": "anterior cingulate cortex",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0009835"
+    },
+    {
+      "name": "working memory",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b5a7"
+    },
+    {
+      "name": "epilepsy",
+      "schemaKey": "Disorder",
+      "identifier": "http://purl.obolibrary.org/obo/DOID_1826"
     }
   ],
   "access": [
@@ -23,16 +42,19 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Kyzar, Michael; Kaminski, Jan; Brzezicka, Aneta; Reed, Chrystal M.; Chung, Jeffrey M. ; Mamelak, Adam M.; Rutishauser, Ueli (2024) Dataset of human-single neuron activity during a Sternberg working memory task (Version draft) [Data set]. DANDI archive. https://doi.org/10.80507/dandi.123456/0.123456.1234",
+  "citation": "Kyzar, Michael; Kaminski, Jan; Brzezicka, Aneta; Reed, Chrystal M.; Chung, Jeffrey M. ; Mamelak, Adam M.; Rutishauser, Ueli (2026) Dataset of human-single neuron activity during a Sternberg working memory task (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000469/draft",
   "keywords": [
     "cognitive neuroscience",
     "data standardization",
     "working memory",
     "neurophysiology",
     "neurosurgery",
-    "NWB",
     "open source",
-    "single-neurons"
+    "single-neurons",
+    "Sternberg task",
+    "concept cells",
+    "persistent activity",
+    "human single-neuron recordings"
   ],
   "protocol": [],
   "schemaKey": "Dandiset",
@@ -74,7 +96,13 @@
       "roleName": [],
       "schemaKey": "Person",
       "identifier": "0000-0002-8663-7314",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "Cedars-Sinai Medical Center",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/02pammg90"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -85,7 +113,13 @@
       ],
       "schemaKey": "Person",
       "identifier": "0000-0003-1950-4180",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "Uniwersytet SWPS",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/0407f1r36"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -93,7 +127,13 @@
       "roleName": [],
       "schemaKey": "Person",
       "identifier": "0000-0002-7157-3645",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "Cedars-Sinai Medical Center",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/02pammg90"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -101,7 +141,13 @@
       "roleName": [],
       "schemaKey": "Person",
       "identifier": "0000-0002-4989-0994",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "Cedars-Sinai Medical Center",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/02pammg90"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -109,7 +155,13 @@
       "roleName": [],
       "schemaKey": "Person",
       "identifier": "0000-0002-4245-6431",
-      "affiliation": [],
+      "affiliation": [
+        {
+          "name": "Cedars-Sinai Medical Center",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/02pammg90"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -159,6 +211,7 @@
         "dcite:Sponsor"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
       "awardNumber": "R01MH110831",
       "contactPoint": [],
       "includeInCitation": false
@@ -180,6 +233,7 @@
         "dcite:Sponsor"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
       "awardNumber": "U01NS117839, U01NS098961",
       "contactPoint": [],
       "includeInCitation": false
@@ -187,22 +241,6 @@
   ],
   "dateCreated": "2023-03-30T17:37:36.429935+00:00",
   "description": "We present a dataset of 1809 single neurons recorded from the human medial temporal lobe (amygdala and hippocampus) and medial frontal lobe (anterior cingulate cortex, pre-supplementary motor area, ventral medial prefrontal cortex) across 41 sessions from 21 patients that underwent intracranial monitoring for epileptic activity. Subjects first performed a screening task (907 neurons), based on which we identified images for which highly selective cells were present in the medial temporal lobe. Subjects then performed a working memory task (902 neurons), in which they were sequentially presented with 1-3 images, and following a maintenance period, were asked if a probe was identical to one of the currently maintained images. This Neural data without borders (NWB) formatted dataset includes spike times, extracellular spike waveforms, stimuli presented, behavior, electrode locations, and subject demographics. As validation, we replicate previous findings on the existence of concept cells and their persistent activity during working memory maintenance. This dataset provides a substantial amount of rare human single neuron recordings together with behavior, thereby enabling investigation of the neural mechanisms of working memory at the single-neuron level.\n\nThis code accompanies the following data descriptor:\n* Kyzar M, Kami\u0144ski J, Brzezicka A, Reed CM, Chung JM, Mamelak AN, Rutishauser U. Dataset of human-single neuron activity during a Sternberg working memory task. Sci Data. 2024 Jan 18;11(1):89. doi: 10.1038/s41597-024-02943-8. PMID: 38238342; PMCID: PMC10796636.\n  [Link to Paper](https://pubmed.ncbi.nlm.nih.gov/38238342/)\n* Sample code to access and analyze this dataset has been provided: https://github.com/rutishauserlab/workingmem-release-NWB\n",
-  "publishedBy": {
-    "id": "urn:uuid:e396a1dd-ae2d-4f8e-a945-8c5a0cd008ae",
-    "name": "DANDI publish",
-    "endDate": "2024-01-30T21:00:18.804347+00:00",
-    "schemaKey": "PublishActivity",
-    "startDate": "2024-01-30T21:00:18.804347+00:00",
-    "wasAssociatedWith": [
-      {
-        "id": "urn:uuid:d80a7229-5933-4fe1-a842-adc5ee749df5",
-        "name": "DANDI API",
-        "version": "0.1.0",
-        "schemaKey": "Software",
-        "identifier": "RRID:SCR_017571"
-      }
-    ]
-  },
   "studyTarget": [],
   "assetsSummary": {
     "species": [
@@ -244,7 +282,6 @@
       }
     ]
   },
-  "datePublished": "2024-01-30T21:00:18.804347+00:00",
   "schemaVersion": "0.6.4",
   "ethicsApproval": [],
   "wasGeneratedBy": [],

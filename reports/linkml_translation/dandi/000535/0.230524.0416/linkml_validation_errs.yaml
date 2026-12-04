@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:ee7cf436-0ccf-4450-9a2a-c825cc129dc5'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2023-05-24T04:16:22.237868+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2023-05-24T04:16:22.237868+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:b0ce6f9d-4ea8-4557-933d-1e1bd9635a66'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:b0ce6f9d-4ea8-4557-933d-1e1bd9635a66'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:ee7cf436-0ccf-4450-9a2a-c825cc129dc5'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2023-05-24T04:16:22.237868+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2023-05-24T04:16:22.237868+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:b0ce6f9d-4ea8-4557-933d-1e1bd9635a66'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:ee7cf436-0ccf-4450-9a2a-c825cc129dc5'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2023-05-24T04:16:22.237868+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2023-05-24T04:16:22.237868+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:b0ce6f9d-4ea8-4557-933d-1e1bd9635a66'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:b0ce6f9d-4ea8-4557-933d-1e1bd9635a66'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:ee7cf436-0ccf-4450-9a2a-c825cc129dc5'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2023-05-24T04:16:22.237868+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2023-05-24T04:16:22.237868+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:b0ce6f9d-4ea8-4557-933d-1e1bd9635a66'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:b0ce6f9d-4ea8-4557-933d-1e1bd9635a66'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Lecoq, Jerome'', ''email'': ''jeromel@alleninstitute.org'',
     ''roleName'': [''dcite:DataCollector'', ''dcite:DataCurator'', ''dcite:DataManager'',
     ''dcite:FundingAcquisition'', ''dcite:Maintainer'', ''dcite:Methodology'', ''dcite:Producer'',
@@ -56,7 +72,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Murdock, Mitchell H.'', ''email'': ''mitchm@mit.edu'', ''roleName'':
     [''dcite:Conceptualization'', ''dcite:DataCurator'', ''dcite:FormalAnalysis'',
     ''dcite:Investigation'', ''dcite:Methodology'', ''dcite:Software'', ''dcite:Author''],
@@ -82,7 +98,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Arkhipov, Anton'', ''email'': ''antona@alleninstitute.org'',
     ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:DataManager'',
     ''dcite:Investigation'', ''dcite:Software'', ''dcite:Supervision'', ''dcite:Validation'',
@@ -112,7 +128,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Ito, Shinya'', ''email'': ''shinya.ito@alleninstitute.org'',
     ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis'', ''dcite:Researcher'',
     ''dcite:Software'', ''dcite:Validation'', ''dcite:Investigation'', ''dcite:Methodology'',
@@ -139,7 +155,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Ren, Naixin'', ''email'': ''naixin.ren@alleninstitute.org'',
     ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis'', ''dcite:Investigation'',
     ''dcite:Methodology'', ''dcite:Software'', ''dcite:Validation'', ''dcite:Visualization''],
@@ -165,7 +181,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Billeh, Yazan N.'', ''email'': ''yaz.billeh@gmail.com'',
     ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis'', ''dcite:Investigation'',
     ''dcite:Methodology'', ''dcite:Researcher'', ''dcite:Software''], ''schemaKey'':

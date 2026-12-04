@@ -46,7 +46,7 @@
     ''Person'', ''identifier'': ''0000-0001-9123-6526'', ''affiliation'': [{''name'':
     ''Stanford University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00f54p054''},
     {''name'': ''Columbia University Medical Center'', ''schemaKey'': ''Affiliation'',
-    ''identifier'': ''https://ror.org/00hj8s172''}], ''includeInCitation'': True}
+    ''identifier'': ''https://ror.org/01esghr10''}], ''includeInCitation'': True}
     is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
@@ -63,7 +63,7 @@
       ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9123-6526'', ''affiliation'':
       [{''name'': ''Stanford University'', ''schemaKey'': ''Affiliation'', ''identifier'':
       ''https://ror.org/00f54p054''}, {''name'': ''Columbia University Medical Center'',
-      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00hj8s172''}],
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01esghr10''}],
       ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
@@ -177,8 +177,10 @@
   instantiates: Dandiset
   message: '{''name'': ''Ryu, Stephen I.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0002-2009-8733'', ''affiliation'': [{''name'':
-    ''Stanford University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00f54p054''}],
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/5'
+    ''Stanford University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00f54p054''},
+    {''name'': ''Palo Alto Institute'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/02xf01n45''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/5'
   severity: ERROR
   source:
     absolute_path:
@@ -191,8 +193,10 @@
     - type
     message: '{''name'': ''Ryu, Stephen I.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
       ''Person'', ''identifier'': ''0000-0002-2009-8733'', ''affiliation'': [{''name'':
-      ''Stanford University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00f54p054''}],
-      ''includeInCitation'': True} is not of type ''string'''
+      ''Stanford University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00f54p054''},
+      {''name'': ''Palo Alto Institute'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/02xf01n45''}], ''includeInCitation'': True} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -250,8 +254,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''url'': ''https://www.simonsfoundation.org/'', ''name'': ''Simons Foundation'',
-    ''roleName'': [''dcite:Funder'', ''dcite:Sponsor''], ''schemaKey'': ''Organization'',
-    ''awardNumber'': ''https://www.simonsfoundation.org/collaborations/global-brain/data-sharing-initiatives/'',
+    ''roleName'': [''dcite:Funder'', ''dcite:Sponsor'', ''dcite:Funder''], ''schemaKey'':
+    ''Organization'', ''identifier'': ''https://ror.org/01cmst727'', ''awardNumber'':
+    ''https://www.simonsfoundation.org/collaborations/global-brain/data-sharing-initiatives/'',
     ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''
     in /contributor/8'
   severity: ERROR
@@ -265,9 +270,56 @@
     - items
     - type
     message: '{''url'': ''https://www.simonsfoundation.org/'', ''name'': ''Simons
-      Foundation'', ''roleName'': [''dcite:Funder'', ''dcite:Sponsor''], ''schemaKey'':
-      ''Organization'', ''awardNumber'': ''https://www.simonsfoundation.org/collaborations/global-brain/data-sharing-initiatives/'',
+      Foundation'', ''roleName'': [''dcite:Funder'', ''dcite:Sponsor'', ''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cmst727'',
+      ''awardNumber'': ''https://www.simonsfoundation.org/collaborations/global-brain/data-sharing-initiatives/'',
       ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Adkisson-Floro, Paul'', ''roleName'': [''dcite:DataCurator''],
+    ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}]} is not of type
+    ''string'' in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Adkisson-Floro, Paul'', ''roleName'': [''dcite:DataCurator''],
+      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}]} is not of
+      type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Engineering and Physical Sciences Research Council'', ''roleName'':
+    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/0439y7842'',
+    ''awardNumber'': ''EP/H019472/1''} is not of type ''string'' in /contributor/10'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 10
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Engineering and Physical Sciences Research Council'', ''roleName'':
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/0439y7842'',
+      ''awardNumber'': ''EP/H019472/1''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

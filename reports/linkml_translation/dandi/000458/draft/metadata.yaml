@@ -1,4 +1,13 @@
-about: []
+about:
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_315
+  name: Isocortex
+  schemaKey: Anatomy
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_549
+  name: Thalamus
+  schemaKey: Anatomy
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d09e35
+  name: consciousness
+  schemaKey: GenericType
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -15,15 +24,15 @@ assetsSummary:
   measurementTechnique:
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  - name: spike sorting technique
-    schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  - name: signal filtering technique
-    schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
+  - name: signal filtering technique
     schemaKey: MeasurementTechniqueType
   numberOfBytes: 361482309556
   numberOfFiles: 24
@@ -35,15 +44,15 @@ assetsSummary:
     schemaKey: SpeciesType
   variableMeasured:
   - BehavioralTimeSeries
-  - Units
   - ElectricalSeries
   - ElectrodeGroup
-  - LFP
   - ProcessingModule
+  - Units
+  - LFP
 citation: Claar, Leslie D; Rembado, Irene; Kuyat, Jacqulyn R; Russo, Simone; Marks,
-  Lydia C; Olsen, Shawn R; Koch, Christof (2023) Simultaneous electroencephalography,
+  Lydia C; Olsen, Shawn R; Koch, Christof (2026) Simultaneous electroencephalography,
   extracellular electrophysiology, and cortical electrical stimulation in head-fixed
-  mice (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000458/draft
+  mice (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000458/draft
 contributor:
 - affiliation:
   - identifier: https://ror.org/03cpe7c52
@@ -62,6 +71,7 @@ contributor:
     name: Allen Institute
     schemaKey: Affiliation
   email: irene.rembado@alleninstitute.org
+  identifier: 0000-0001-7121-4442
   includeInCitation: true
   name: Rembado, Irene
   roleName:
@@ -81,6 +91,7 @@ contributor:
   - identifier: https://ror.org/03cpe7c52
     name: Allen Institute
     schemaKey: Affiliation
+  identifier: 0000-0002-7762-1900
   includeInCitation: true
   name: Russo, Simone
   roleName:
@@ -90,6 +101,7 @@ contributor:
   - identifier: https://ror.org/03cpe7c52
     name: Allen Institute
     schemaKey: Affiliation
+  identifier: 0000-0002-7270-2680
   includeInCitation: true
   name: Marks, Lydia C
   roleName:
@@ -99,6 +111,7 @@ contributor:
   - identifier: https://ror.org/03cpe7c52
     name: Allen Institute
     schemaKey: Affiliation
+  identifier: 0000-0002-9568-7057
   includeInCitation: true
   name: Olsen, Shawn R
   roleName:
@@ -108,12 +121,14 @@ contributor:
   - identifier: https://ror.org/03cpe7c52
     name: Allen Institute
     schemaKey: Affiliation
+  identifier: 0000-0001-6482-8067
   includeInCitation: true
   name: Koch, Christof
   roleName:
   - dcite:Author
   schemaKey: Person
 - contactPoint: []
+  identifier: https://ror.org/01a4es322
   includeInCitation: false
   name: Tiny Blue Dot Foundation
   roleName:
@@ -131,7 +146,6 @@ contributor:
   schemaKey: Organization
   url: https://alleninstitute.org/
 dateCreated: '2023-03-16T16:02:14.771820+00:00'
-datePublished: '2023-03-17T00:39:49.682458+00:00'
 description: "In this set of experiments, we recorded neural signals using an electroencephalography
   (EEG) array and Neuropixels probes while directly electrically stimulating the cortex
   in awake and anesthetized head-fixed mice. Details of the experiments can be found
@@ -164,6 +178,7 @@ keywords:
 - brain states
 - cortico-thalamic interactions
 - extracellular electrophysiology
+- isoflurane anesthesia
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
@@ -171,20 +186,8 @@ manifestLocation:
 name: Simultaneous electroencephalography, extracellular electrophysiology, and cortical
   electrical stimulation in head-fixed mice
 protocol: []
-publishedBy:
-  endDate: '2023-03-17T00:39:49.682458+00:00'
-  id: urn:uuid:9365f375-532b-46e6-92bb-b6587df796f0
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2023-03-17T00:39:49.682458+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:67d2b19b-0f63-4846-891c-894c7cde6086
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
 relatedResource:
-- identifier: Reviewed preprint (eLife)
+- identifier: doi:10.7554/elife.84630
   name: Cortico-thalamo-cortical interactions modulate electrically evoked EEG responses
     in mice
   relation: dcite:IsDescribedBy

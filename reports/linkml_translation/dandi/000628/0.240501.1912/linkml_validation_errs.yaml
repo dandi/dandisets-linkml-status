@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:9036975f-bdce-4bca-983d-b501768d9357'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-05-01T19:12:21.757744+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-05-01T19:12:21.757744+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:38de3ed4-6aaf-48b8-9e32-f95abfe16059'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:38de3ed4-6aaf-48b8-9e32-f95abfe16059'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:9036975f-bdce-4bca-983d-b501768d9357'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2024-05-01T19:12:21.757744+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2024-05-01T19:12:21.757744+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:38de3ed4-6aaf-48b8-9e32-f95abfe16059'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:9036975f-bdce-4bca-983d-b501768d9357'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2024-05-01T19:12:21.757744+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2024-05-01T19:12:21.757744+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:38de3ed4-6aaf-48b8-9e32-f95abfe16059'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:38de3ed4-6aaf-48b8-9e32-f95abfe16059'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:9036975f-bdce-4bca-983d-b501768d9357'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2024-05-01T19:12:21.757744+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2024-05-01T19:12:21.757744+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:38de3ed4-6aaf-48b8-9e32-f95abfe16059'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:38de3ed4-6aaf-48b8-9e32-f95abfe16059'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Xiao, Will'', ''email'': ''xiaow@g.harvard.edu'', ''roleName'':
     [''dcite:ContactPerson'', ''dcite:Author'', ''dcite:Conceptualization'', ''dcite:DataCollector'',
     ''dcite:DataCurator'', ''dcite:DataManager'', ''dcite:FormalAnalysis'', ''dcite:Investigation'',
@@ -58,7 +74,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Sharma, Saloni'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
     ''dcite:Researcher'', ''dcite:ProjectMember'', ''dcite:Investigation'', ''dcite:Conceptualization''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-0273-2091'', ''affiliation'':
@@ -84,7 +100,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kreiman, Gabriel'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
     ''dcite:FundingAcquisition'', ''dcite:Investigation'', ''dcite:Methodology'',
     ''dcite:Researcher'', ''dcite:Resources'', ''dcite:Supervision''], ''schemaKey'':
@@ -110,7 +126,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Livingstone, Margaret'', ''roleName'': [''dcite:Author'',
     ''dcite:Conceptualization'', ''dcite:DataCollector'', ''dcite:FundingAcquisition'',
     ''dcite:Investigation'', ''dcite:Methodology'', ''dcite:Researcher'', ''dcite:Supervision''],
@@ -136,7 +152,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''awardNumber'': ''R01 EY016187; R01 EY025670;
     P30 EY012196; R01 EY026025'', ''contactPoint'': [], ''includeInCitation'': True}

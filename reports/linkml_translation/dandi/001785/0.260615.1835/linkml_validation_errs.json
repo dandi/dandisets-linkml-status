@@ -1,0 +1,126 @@
+[
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'id': 'urn:uuid:87c2a7fd-19b4-4645-8d6b-84010b9bb9ab', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:610462ba-b02e-4e2c-8c3c-b8fd010f2602', 'name': 'DANDI publish', 'endDate': '2026-06-15T18:35:58.588129+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-06-15T18:35:58.588129+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:87c2a7fd-19b4-4645-8d6b-84010b9bb9ab', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:87c2a7fd-19b4-4645-8d6b-84010b9bb9ab', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:610462ba-b02e-4e2c-8c3c-b8fd010f2602', 'name': 'DANDI publish', 'endDate': '2026-06-15T18:35:58.588129+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-06-15T18:35:58.588129+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:87c2a7fd-19b4-4645-8d6b-84010b9bb9ab', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
+    "source": {
+      "message": "{'id': 'urn:uuid:87c2a7fd-19b4-4645-8d6b-84010b9bb9ab', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "absolute_path": [
+        "publishedBy",
+        "wasAssociatedWith",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Fujimoto, Satoka', 'email': 'sfujimot@umn.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Fujimoto, Satoka', 'email': 'sfujimot@umn.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Rudebeck, Peter', 'email': 'peter.rudebeck@mssm.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [{'name': 'Icahn School of Medicine at Mount Sinai', 'schemaKey': 'Affiliation'}], 'includeInCitation': True} is not of type 'string' in /contributor/1",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Rudebeck, Peter', 'email': 'peter.rudebeck@mssm.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [{'name': 'Icahn School of Medicine at Mount Sinai', 'schemaKey': 'Affiliation'}], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'The National Institute of Mental Health (NIMH) ', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'awardNumber': 'RF1MH132789, R01MH132789', 'contactPoint': [{'schemaKey': 'ContactPoint'}, {'schemaKey': 'ContactPoint'}], 'includeInCitation': False} is not of type 'string' in /contributor/2",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'The National Institute of Mental Health (NIMH) ', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'awardNumber': 'RF1MH132789, R01MH132789', 'contactPoint': [{'schemaKey': 'ContactPoint'}, {'schemaKey': 'ContactPoint'}], 'includeInCitation': False} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        2
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Hope for Depression Research Foundation ', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'includeInCitation': False} is not of type 'string' in /contributor/3",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Hope for Depression Research Foundation ', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'includeInCitation': False} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        3
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  }
+]

@@ -2,7 +2,18 @@
   "id": "DANDI:000939/draft",
   "url": "https://dandiarchive.org/dandiset/000939/draft",
   "name": "Large-scale recordings of head direction cells in mouse postsubiculum",
-  "about": [],
+  "about": [
+    {
+      "name": "postsubiculum",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0035971"
+    },
+    {
+      "name": "presubiculum",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0001953"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,7 +24,7 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Duszkiewicz, Adrian; Skromne Carrasco, Sofia; Peyrache, Adrien (2025) Large-scale recordings of head direction cells in mouse postsubiculum (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000939/draft",
+  "citation": "Duszkiewicz, Adrian; Skromne Carrasco, Sofia; Peyrache, Adrien (2026) Large-scale recordings of head direction cells in mouse postsubiculum (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000939/draft",
   "keywords": [
     "head-direction",
     "postsubiculum",
@@ -32,23 +43,52 @@
       "name": "Duszkiewicz, Adrian",
       "email": "a.j.duszkiewicz@gmail.com",
       "roleName": [
-        "dcite:ContactPerson"
+        "dcite:ContactPerson",
+        "dcite:Author"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0000-0001-5381-4663",
+      "affiliation": [
+        {
+          "name": "McGill University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01pxwe438"
+        }
+      ],
       "includeInCitation": true
     },
     {
       "name": "Skromne Carrasco, Sofia",
       "email": "sofia.skromnecarrasco@mail.mcgill.ca",
+      "roleName": [
+        "dcite:Author"
+      ],
       "schemaKey": "Person",
+      "identifier": "0009-0007-2288-7203",
+      "affiliation": [
+        {
+          "name": "McGill University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01pxwe438"
+        }
+      ],
       "includeInCitation": true
     },
     {
       "name": "Peyrache, Adrien",
       "email": "adrien.peyrache@mcgill.ca",
-      "roleName": [],
+      "roleName": [
+        "dcite:Author"
+      ],
       "schemaKey": "Person",
+      "identifier": "0000-0001-9708-309X",
+      "affiliation": [
+        {
+          "name": "McGill University",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01pxwe438"
+        }
+      ],
       "includeInCitation": true
     },
     {
@@ -58,6 +98,7 @@
       ],
       "schemaKey": "Organization",
       "identifier": "https://ror.org/029chgv08",
+      "awardNumber": "206491/Z/17/Z",
       "includeInCitation": false
     },
     {
@@ -73,23 +114,7 @@
     }
   ],
   "dateCreated": "2024-03-14T00:26:27.286667+00:00",
-  "description": "64-channel linear probe recordings from mouse postsubiculum (dorsal presubiculum) - a region in which most excitatory cells are narrowly tuned to the animal's head direction.  Dataset includes one recording session per mouse (N = 31 mice, 42 - 185 units per recording). All sessions include a square open field exploration epoch and two sleep epochs. Some sessions additionally include a triangular open field epoch or an optogenetic stimulation epoch. \n\nEach NWB file contains: timestamps of detected units, mean waveforms, LFP,  animal position and head-direction,  sleep scoring (REM/NREM), accelerometer data. \n\nMetadata: https://docs.google.com/spreadsheets/d/1eGVMXkzyo25IOJHTyiNYFGhNO_7H4ZscUFfCBi31fYU/edit?usp=sharing\n\nData used in Duszkiewicz et al, 2024 (DOI: 10.1038/s41593-024-01588-5). Collected by Adrian J. Duszkiewicz and Sofia Skromne Carrasco in Peyrache lab. Additional adjustment of motion tracking data by Miao Wang, Sirota lab. \n\nOriginal version of the dataset used in the article (including ADN recordings) and code to reproduce figures can be found in Matlab format at:\nhttps://doi.org/10.6084/m9.figshare.24921252\n",
-  "publishedBy": {
-    "id": "urn:uuid:09626be5-ef1f-4cd0-9dc8-dbe9dbc33570",
-    "name": "DANDI publish",
-    "endDate": "2025-02-07T00:25:44.341744+00:00",
-    "schemaKey": "PublishActivity",
-    "startDate": "2025-02-07T00:25:44.341744+00:00",
-    "wasAssociatedWith": [
-      {
-        "id": "urn:uuid:9bba6ae5-8363-4bba-844c-8bb44d63036a",
-        "name": "DANDI API",
-        "version": "0.1.0",
-        "schemaKey": "Software",
-        "identifier": "RRID:SCR_017571"
-      }
-    ]
-  },
+  "description": "Electrophysiological recordings from mouse postsubiculum (dorsal presubiculum) - a cortical region in which most excitatory cells are head-direction cells. Data collected using 64-channel linear probes (H5, Cambridge Neurotech).\n\nDataset includes one recording session per mouse (N = 31 mice, 42 - 185 units per recording). All sessions include a square open field exploration epoch and two sleep epochs. Some sessions additionally include a triangular open field epoch or an optogenetic stimulation epoch. \n\nEach NWB file contains: raw electrophysiological recording, downsampled LFP,  timestamps of spike-sorted units, mean waveforms, animal position and head-direction, sleep scoring(Wake/REM/NREM), accelerometer data. \n\nMetadata: https://docs.google.com/spreadsheets/d/1eGVMXkzyo25IOJHTyiNYFGhNO_7H4ZscUFfCBi31fYU/edit?usp=sharing\n\nData used in Duszkiewicz et al, 2024 (DOI:  \u030110.1038/s41593-024-01588-5). Collected by Adrian J. Duszkiewicz and Sofia Skromne Carrascoin Peyrache lab. Additional adjustment of motion tracking data by Miao Wang, Sirota lab. \n\nOriginal version of the dataset used in the article (including ADN recordings)and code to reproduce figures can be found in Matlab format at:\nhttps://doi.org/10.6084/m9.figshare.24921252\n\nUpdate 12th May 2026:\n- Raw electrophysiological recordings added \n- Unit ID added \n- Fixed indexing of sleep scoring epochs",
   "studyTarget": [
     "Functional characterization of cell populations in mouse postsubiculum "
   ],
@@ -123,23 +148,31 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 54772596116,
+    "numberOfBytes": 731361135982,
     "numberOfFiles": 31,
     "numberOfSubjects": 31,
     "variableMeasured": [
-      "CompassDirection",
-      "ProcessingModule",
-      "SpatialSeries",
-      "ElectricalSeries",
-      "Position",
       "LFP",
       "OptogeneticSeries",
+      "SpatialSeries",
+      "ElectrodeGroup",
+      "CompassDirection",
       "Units",
-      "ElectrodeGroup"
+      "ProcessingModule",
+      "Position",
+      "ElectricalSeries"
     ],
     "measurementTechnique": [
       {
-        "name": "multi electrode extracellular electrophysiology recording technique",
+        "name": "spike sorting technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "signal filtering technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "analytical technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -151,20 +184,11 @@
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "spike sorting technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
-      {
-        "name": "analytical technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
-      {
-        "name": "signal filtering technique",
+        "name": "multi electrode extracellular electrophysiology recording technique",
         "schemaKey": "MeasurementTechniqueType"
       }
     ]
   },
-  "datePublished": "2025-02-07T00:25:44.341744+00:00",
   "schemaVersion": "0.6.6",
   "ethicsApproval": [
     {
@@ -178,7 +202,17 @@
     }
   ],
   "wasGeneratedBy": [],
-  "relatedResource": [],
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1038/s41593-024-01588-5",
+      "name": "Local origin of excitatory\u2013inhibitory tuning equivalence in a cortical network",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "doi:10.1038/s41593-024-01588-5",
+      "repository": "Nature Neuroscience",
+      "resourceType": "dcite:JournalArticle"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/000939/versions/draft/assets/"
   ]

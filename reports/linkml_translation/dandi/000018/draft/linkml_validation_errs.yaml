@@ -72,3 +72,19 @@
     validator: type
     validator_value: string
   type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '[] should be non-empty in /license'
+  severity: ERROR
+  source:
+    absolute_path:
+    - license
+    absolute_schema_path:
+    - properties
+    - license
+    - minItems
+    message: '[] should be non-empty'
+    validator: minItems
+    validator_value: 1
+  type: jsonschema validation

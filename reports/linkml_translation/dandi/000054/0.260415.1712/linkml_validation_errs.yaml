@@ -1,0 +1,121 @@
+- context:
+  - '{''id'': ''urn:uuid:9ada292b-b56f-4b83-90b0-cdb8f5c9a6c8'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-04-15T17:12:03.609657+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-04-15T17:12:03.609657+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:8987db04-c052-405f-9a5b-1c9c72d72017'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:8987db04-c052-405f-9a5b-1c9c72d72017'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:9ada292b-b56f-4b83-90b0-cdb8f5c9a6c8'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-04-15T17:12:03.609657+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-04-15T17:12:03.609657+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:8987db04-c052-405f-9a5b-1c9c72d72017'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:8987db04-c052-405f-9a5b-1c9c72d72017'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:8987db04-c052-405f-9a5b-1c9c72d72017'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''hippocampus'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0014548''} is not of type ''string'' in
+    /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''hippocampus'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0014548''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://pubmed.ncbi.nlm.nih.gov/?cmd=search&term=Mark+H.+Plitt'',
+    ''name'': ''Plitt, Mark'', ''email'': ''markplitt@gmail.com'', ''roleName'': [''dcite:Author'',
+    ''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataCurator''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-7154-6292'', ''affiliation'': [{''name'':
+    ''Department of Neurobiology, Stanford University, Stanford, CA, USA'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/03mtd9a03''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://pubmed.ncbi.nlm.nih.gov/?cmd=search&term=Mark+H.+Plitt'',
+      ''name'': ''Plitt, Mark'', ''email'': ''markplitt@gmail.com'', ''roleName'':
+      [''dcite:Author'', ''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataCurator''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-7154-6292'', ''affiliation'':
+      [{''name'': ''Department of Neurobiology, Stanford University, Stanford, CA,
+      USA'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03mtd9a03''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''https://pubmed.ncbi.nlm.nih.gov/?cmd=search&term=Lisa+M.+Giocomo'',
+    ''name'': ''Giocomo, Lisa M.'', ''email'': ''giocomo@gmail.com'', ''roleName'':
+    [''dcite:Author'', ''dcite:Supervision'', ''dcite:Researcher''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0003-0416-2528'', ''affiliation'': [{''name'':
+    ''Stanford University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00f54p054''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://pubmed.ncbi.nlm.nih.gov/?cmd=search&term=Lisa+M.+Giocomo'',
+      ''name'': ''Giocomo, Lisa M.'', ''email'': ''giocomo@gmail.com'', ''roleName'':
+      [''dcite:Author'', ''dcite:Supervision'', ''dcite:Researcher''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0003-0416-2528'', ''affiliation'': [{''name'':
+      ''Stanford University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00f54p054''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

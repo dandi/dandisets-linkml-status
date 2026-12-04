@@ -1,21 +1,6 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
-  severity: ERROR
-  source:
-    absolute_path: []
-    absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
-  type: jsonschema validation
-- context: []
-  instance_index: 0
-  instantiates: Dandiset
   message: '{''name'': ''Severson, Kyle'', ''email'': ''ksseverson57@gmail.com'',
     ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0002-7910-6304'', ''affiliation'': [], ''includeInCitation'':
@@ -154,10 +139,11 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Dichter, Ben'', ''email'': ''ben.dichter@gmail.com'', ''roleName'':
-    [''dcite:Other''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-5725-6910'',
-    ''affiliation'': [], ''includeInCitation'': False} is not of type ''string'' in
-    /contributor/6'
+  message: '{''name'': ''Dichter, Benjamin'', ''email'': ''ben.dichter@gmail.com'',
+    ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0001-5725-6910'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
@@ -168,9 +154,11 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Dichter, Ben'', ''email'': ''ben.dichter@gmail.com'', ''roleName'':
-      [''dcite:Other''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-5725-6910'',
-      ''affiliation'': [], ''includeInCitation'': False} is not of type ''string'''
+    message: '{''name'': ''Dichter, Benjamin'', ''email'': ''ben.dichter@gmail.com'',
+      ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-5725-6910'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'':
+      False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -178,8 +166,10 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Tauffer, Luiz'', ''email'': ''luiz_tauffer@hotmail.com'',
-    ''roleName'': [''dcite:Other''], ''schemaKey'': ''Person'', ''affiliation'': [],
-    ''includeInCitation'': False} is not of type ''string'' in /contributor/7'
+    ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''affiliation'':
+    [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/01d74sk53''}], ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -191,8 +181,10 @@
     - items
     - type
     message: '{''name'': ''Tauffer, Luiz'', ''email'': ''luiz_tauffer@hotmail.com'',
-      ''roleName'': [''dcite:Other''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': False} is not of type ''string'''
+      ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''affiliation'':
+      [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/01d74sk53''}], ''includeInCitation'': False} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

@@ -1,21 +1,6 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
-  severity: ERROR
-  source:
-    absolute_path: []
-    absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
-  type: jsonschema validation
-- context: []
-  instance_index: 0
-  instantiates: Dandiset
   message: '{''name'': ''Chang, Yi-Ting'', ''email'': ''ychang73@jhmi.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0001-5327-250X'', ''affiliation'': [], ''includeInCitation'': True} is
@@ -65,8 +50,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Tauffer, Luiz'', ''email'': ''luiz_tauffer@hotmail.com'',
-    ''roleName'': [''dcite:Other''], ''schemaKey'': ''Person'', ''affiliation'': [],
-    ''includeInCitation'': False} is not of type ''string'' in /contributor/2'
+    ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''affiliation'':
+    [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -78,17 +64,19 @@
     - items
     - type
     message: '{''name'': ''Tauffer, Luiz'', ''email'': ''luiz_tauffer@hotmail.com'',
-      ''roleName'': [''dcite:Other''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': False} is not of type ''string'''
+      ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''affiliation'':
+      [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+      False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Dichter, Ben'', ''email'': ''ben.dichter@gmail.com'', ''roleName'':
-    [''dcite:Other''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-5725-6910'',
-    ''affiliation'': [], ''includeInCitation'': False} is not of type ''string'' in
+  message: '{''name'': ''Dichter, Benjamin'', ''email'': ''ben.dichter@gmail.com'',
+    ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0001-5725-6910'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
+    ''Affiliation''}], ''includeInCitation'': False} is not of type ''string'' in
     /contributor/3'
   severity: ERROR
   source:
@@ -100,9 +88,10 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Dichter, Ben'', ''email'': ''ben.dichter@gmail.com'', ''roleName'':
-      [''dcite:Other''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-5725-6910'',
-      ''affiliation'': [], ''includeInCitation'': False} is not of type ''string'''
+    message: '{''name'': ''Dichter, Benjamin'', ''email'': ''ben.dichter@gmail.com'',
+      ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-5725-6910'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
+      ''Affiliation''}], ''includeInCitation'': False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -111,9 +100,8 @@
   instantiates: Dandiset
   message: '{''url'': ''http://www.nih.gov/'', ''name'': ''National Institute of Health'',
     ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
-    ''https://ror.org/01cwqze88'', ''awardNumber'': ''R01NS089652, 1R01NS104834-01'',
-    ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''
-    in /contributor/4'
+    ''https://ror.org/01cwqze88'', ''awardNumber'': ''R01NS089652'', ''contactPoint'':
+    [], ''includeInCitation'': False} is not of type ''string'' in /contributor/4'
   severity: ERROR
   source:
     absolute_path:
@@ -126,9 +114,32 @@
     - type
     message: '{''url'': ''http://www.nih.gov/'', ''name'': ''National Institute of
       Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
-      ''identifier'': ''https://ror.org/01cwqze88'', ''awardNumber'': ''R01NS089652,
-      1R01NS104834-01'', ''contactPoint'': [], ''includeInCitation'': False} is not
-      of type ''string'''
+      ''identifier'': ''https://ror.org/01cwqze88'', ''awardNumber'': ''R01NS089652'',
+      ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''http://www.nih.gov/'', ''name'': ''National Institute of Health'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01cwqze88'', ''awardNumber'': ''1R01NS104834-01'', ''contactPoint'':
+    [], ''includeInCitation'': False} is not of type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''http://www.nih.gov/'', ''name'': ''National Institute of
+      Health'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/01cwqze88'', ''awardNumber'': ''1R01NS104834-01'',
+      ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -138,12 +149,12 @@
   message: '{''url'': ''http://www.kavlifoundation.org/'', ''name'': ''The Kavli Foundation'',
     ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
     ''https://ror.org/00kztt736'', ''awardNumber'': ''S-2021-GR-045'', ''contactPoint'':
-    [], ''includeInCitation'': False} is not of type ''string'' in /contributor/5'
+    [], ''includeInCitation'': False} is not of type ''string'' in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
     - contributor
-    - 5
+    - 6
     absolute_schema_path:
     - properties
     - contributor
@@ -162,12 +173,12 @@
   message: '{''url'': ''https://english.moe.gov.tw/mp-1.html'', ''name'': ''Ministry
     of Education of Taiwan'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
     ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''
-    in /contributor/6'
+    in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
     - contributor
-    - 6
+    - 7
     absolute_schema_path:
     - properties
     - contributor

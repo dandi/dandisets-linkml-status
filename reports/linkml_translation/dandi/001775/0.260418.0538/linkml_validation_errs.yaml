@@ -1,0 +1,114 @@
+- context:
+  - '{''id'': ''urn:uuid:ae45957c-2701-4b16-9e9a-6a9ddadc8c8b'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-04-18T05:38:11.943292+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-04-18T05:38:11.943292+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:57949f62-4330-47e3-9098-7edd9ad9674a'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:57949f62-4330-47e3-9098-7edd9ad9674a'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:ae45957c-2701-4b16-9e9a-6a9ddadc8c8b'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-04-18T05:38:11.943292+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-04-18T05:38:11.943292+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:57949f62-4330-47e3-9098-7edd9ad9674a'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:57949f62-4330-47e3-9098-7edd9ad9674a'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:57949f62-4330-47e3-9098-7edd9ad9674a'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Omura, Yoshiyuki'', ''email'': ''Yoshiyuki.Omura@UTSouthwestern.edu'',
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'',
+    ''identifier'': ''0009-0006-5120-9439'', ''affiliation'': [{''name'': ''The University
+    of Texas Southwestern Medical Center'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/05byvp690''}], ''awardNumber'': ''19J20331'', ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Omura, Yoshiyuki'', ''email'': ''Yoshiyuki.Omura@UTSouthwestern.edu'',
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0009-0006-5120-9439'', ''affiliation'': [{''name'': ''The
+      University of Texas Southwestern Medical Center'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/05byvp690''}], ''awardNumber'': ''19J20331'',
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Endowed Scholar Program at UTSW (Takashi Kitamura)'', ''roleName'':
+    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05byvp690''}
+    is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Endowed Scholar Program at UTSW (Takashi Kitamura)'', ''roleName'':
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05byvp690''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Japan Society for the Promotion of Science grant 19J20331
+    (Yoshiyuki Omura)'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/00hhkn466''} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Japan Society for the Promotion of Science grant 19J20331
+      (Yoshiyuki Omura)'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/00hhkn466''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

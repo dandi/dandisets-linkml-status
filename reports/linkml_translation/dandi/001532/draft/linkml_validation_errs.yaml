@@ -1,6 +1,49 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''primary visual cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0002436''} is not of type ''string'' in
+    /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''primary visual cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0002436''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''cerebral cortex GABAergic interneuron'', ''schemaKey'': ''Anatomy'',
+    ''identifier'': ''http://purl.obolibrary.org/obo/CL_0010011''} is not of type
+    ''string'' in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''cerebral cortex GABAergic interneuron'', ''schemaKey'':
+      ''Anatomy'', ''identifier'': ''http://purl.obolibrary.org/obo/CL_0010011''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Arkhipov, Anton'', ''email'': ''antona@alleninstitute.org'',
     ''roleName'': [''dcite:ContactPerson'', ''dcite:ProjectLeader''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0003-1106-8310''} is not of type ''string''
@@ -104,8 +147,8 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Caldejon, Shiella'', ''schemaKey'': ''Person''} is not of
-    type ''string'' in /contributor/5'
+  message: '{''name'': ''Caldejon, Shiella'', ''schemaKey'': ''Person'', ''identifier'':
+    ''0009-0002-9734-5517''} is not of type ''string'' in /contributor/5'
   severity: ERROR
   source:
     absolute_path:
@@ -116,8 +159,8 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Caldejon, Shiella'', ''schemaKey'': ''Person''} is not
-      of type ''string'''
+    message: '{''name'': ''Caldejon, Shiella'', ''schemaKey'': ''Person'', ''identifier'':
+      ''0009-0002-9734-5517''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -225,8 +268,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
-    ''schemaKey'': ''Organization'', ''awardNumber'': ''1 U01 MH 130907-02''} is not
-    of type ''string'' in /contributor/11'
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''1 U01 MH 130907-02''} is not of type ''string'' in /contributor/11'
   severity: ERROR
   source:
     absolute_path:
@@ -238,8 +281,8 @@
     - items
     - type
     message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
-      ''schemaKey'': ''Organization'', ''awardNumber'': ''1 U01 MH 130907-02''} is
-      not of type ''string'''
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''1 U01 MH 130907-02''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

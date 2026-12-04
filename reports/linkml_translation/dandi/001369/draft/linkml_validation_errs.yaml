@@ -43,6 +43,24 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '''10.3389/fncir.2024.1437575'' is not a ''uri'' in /protocol/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - protocol
+    - 0
+    absolute_schema_path:
+    - properties
+    - protocol
+    - items
+    - format
+    message: '''10.3389/fncir.2024.1437575'' is not a ''uri'''
+    validator: format
+    validator_value: uri
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '''10.3389/fncir.2024.1437575'' does not match ''^(?i:http|https)://[^\\s]+$''
     in /protocol/0'
   severity: ERROR

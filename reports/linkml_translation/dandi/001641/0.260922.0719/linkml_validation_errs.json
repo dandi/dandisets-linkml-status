@@ -1,0 +1,80 @@
+[
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'id': 'urn:uuid:37991486-c255-47e9-8fb2-a9d5aaa3ebd0', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:914225d2-1d6e-46c1-a7ee-95c5fd146507', 'name': 'DANDI publish', 'endDate': '2026-09-22T07:19:25.395495+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-09-22T07:19:25.395495+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:37991486-c255-47e9-8fb2-a9d5aaa3ebd0', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:37991486-c255-47e9-8fb2-a9d5aaa3ebd0', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:914225d2-1d6e-46c1-a7ee-95c5fd146507', 'name': 'DANDI publish', 'endDate': '2026-09-22T07:19:25.395495+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-09-22T07:19:25.395495+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:37991486-c255-47e9-8fb2-a9d5aaa3ebd0', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
+    "source": {
+      "message": "{'id': 'urn:uuid:37991486-c255-47e9-8fb2-a9d5aaa3ebd0', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "absolute_path": [
+        "publishedBy",
+        "wasAssociatedWith",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'url': 'https://www.oist.jp/ncu', 'name': 'Doya, Kenji', 'email': 'doya@oist.jp', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:ContactPerson', 'dcite:ProjectLeader'], 'schemaKey': 'Person', 'identifier': '0000-0002-2446-6820', 'affiliation': [{'name': 'Okinawa Institute of Science and Technology Graduate University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02qg15b79'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'url': 'https://www.oist.jp/ncu', 'name': 'Doya, Kenji', 'email': 'doya@oist.jp', 'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:ContactPerson', 'dcite:ProjectLeader'], 'schemaKey': 'Person', 'identifier': '0000-0002-2446-6820', 'affiliation': [{'name': 'Okinawa Institute of Science and Technology Graduate University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02qg15b79'}], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Taniguchi, Masachika', 'email': 'mtanigu-vendor@oist.jp', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/1",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Taniguchi, Masachika', 'email': 'mtanigu-vendor@oist.jp', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        1
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  }
+]

@@ -1,0 +1,171 @@
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0002436
+  name: primary visual cortex
+  schemaKey: Anatomy
+access:
+- embargoedUntil: '2026-10-05'
+  schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach: []
+  dataStandard: []
+  measurementTechnique: []
+  numberOfBytes: 127786794289
+  numberOfFiles: 36
+  numberOfSubjects: 9
+  schemaKey: AssetsSummary
+  species: []
+  variableMeasured: []
+citation: Arkhipov, Anton; Garret, Marina; Groblewski, Peter; Zobeiri, Omid; Aloi,
+  Macarena; Caldejon, Shiella; Seid, Sam; Willford, Ali; Campos, Jazmin; Berry, Carson;
+  Davis, Matt (2026) Mouse V1 multiplane two-photon imaging with Xenium spatial transcriptomics
+  of the same neurons (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002015/draft
+contributor:
+- email: antona@alleninstitute.org
+  identifier: 0000-0003-1106-8310
+  includeInCitation: true
+  name: Arkhipov, Anton
+  roleName:
+  - dcite:ContactPerson
+  - dcite:ProjectLeader
+  schemaKey: Person
+- identifier: 0000-0002-5271-2291
+  includeInCitation: true
+  name: Garret, Marina
+  schemaKey: Person
+- includeInCitation: true
+  name: Groblewski, Peter
+  schemaKey: Person
+- affiliation: []
+  email: omidzobeiri@gmail.com
+  includeInCitation: true
+  name: Zobeiri, Omid
+  roleName:
+  - dcite:ContactPerson
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Allen Institute
+    schemaKey: Affiliation
+  email: hannah.schryver@alleninstitute.org
+  name: Schryver, Hannah
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- affiliation:
+  - name: Allen Institute
+    schemaKey: Affiliation
+  email: jinho.kim@alleninstitute.org
+  name: Kim, Jinho
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- includeInCitation: true
+  name: Aloi, Macarena
+  schemaKey: Person
+- includeInCitation: true
+  name: Caldejon, Shiella
+  schemaKey: Person
+- includeInCitation: true
+  name: Seid, Sam
+  schemaKey: Person
+- includeInCitation: true
+  name: Willford, Ali
+  schemaKey: Person
+- includeInCitation: true
+  name: Campos, Jazmin
+  schemaKey: Person
+- includeInCitation: true
+  name: Berry, Carson
+  schemaKey: Person
+- includeInCitation: true
+  name: Davis, Matt
+  schemaKey: Person
+- awardNumber: 1 U01 MH 130907-02
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2026-09-28T19:25:06.714717+00:00'
+description: 'This dataset connects the activity of neurons in mouse primary visual
+  cortex (VISp) to their molecular cell type.
+
+
+  We recorded the activity of neurons in awake, head-fixed mice with a multiplane
+  two-photon mesoscope. We recorded 8 imaging planes at about 10.7 Hz per plane. Each
+  mouse had 4 imaging sessions:
+
+
+  1 natural-movie session: 55 movie clips and one repeated test clip.
+
+  3 drifting-grating sessions: 2 s gratings in a contrast series and a temporal-frequency
+  series.
+
+  All sessions also include spontaneous (gray-screen) periods.
+
+  During each session we also recorded:
+
+
+  wheel running speed,
+
+  pupil, eye and corneal-reflection position and size (Lightning Pose keypoints with
+  ellipse fits),
+
+  face, nose and body motion (Facemap motion energy and motion SVD).
+
+  After the imaging, we measured gene expression in serial tissue sections with 10x
+  Xenium ([~300]-gene panel). We registered the Xenium cells to an in vivo cortical
+  z-stack and to the imaged neurons. We mapped the Xenium cells to the Allen Brain
+  Cell Atlas taxonomy (class, subclass, supertype and cluster).
+
+
+  Each NWB file contains one imaging session:
+
+
+  All ophys data: ROI masks, fluorescence, dF/F and detected events.
+
+  The stimulus: interval tables, and the movie frames in the movie session.
+
+  The behavior data.
+
+  For the ROIs that are coregistered in that session only: a cell-type table and a
+  cell-by-gene count table.
+
+  A cross-session cell ID lets you find the same neuron in the other sessions of the
+  mouse. Stimulus times are corrected with the monitor delay that we measured with
+  a photodiode.'
+ethicsApproval: []
+id: DANDI:002015/draft
+identifier: DANDI:002015
+keywords:
+- mouse
+- 2-photon calcium imaging
+- spatial transcriptomics
+- Visual cortex
+- drifting gratings
+- natural movies
+- multi-plane imaging
+- pan-neuronal
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/002015/versions/draft/assets/
+name: Mouse V1 multiplane two-photon imaging with Xenium spatial transcriptomics of
+  the same neurons
+relatedResource:
+- identifier: https://github.com/omidzobeiri/dandi-002015-v1-ophys-xenium
+  name: 'dandi-002015-v1-ophys-xenium: helper functions and notebook to read the NWB
+    files'
+  relation: dcite:IsSupplementedBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/omidzobeiri/dandi-002015-v1-ophys-xenium
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.7.0
+url: https://dandiarchive.org/dandiset/002015/draft
+version: draft
+wasGeneratedBy: []

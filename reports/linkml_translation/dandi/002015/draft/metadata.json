@@ -1,0 +1,175 @@
+{
+  "id": "DANDI:002015/draft",
+  "url": "https://dandiarchive.org/dandiset/002015/draft",
+  "name": "Mouse V1 multiplane two-photon imaging with Xenium spatial transcriptomics of the same neurons",
+  "about": [
+    {
+      "name": "primary visual cortex",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0002436"
+    }
+  ],
+  "access": [
+    {
+      "status": "dandi:OpenAccess",
+      "schemaKey": "AccessRequirements",
+      "embargoedUntil": "2026-10-05"
+    }
+  ],
+  "license": [
+    "spdx:CC-BY-4.0"
+  ],
+  "version": "draft",
+  "citation": "Arkhipov, Anton; Garret, Marina; Groblewski, Peter; Zobeiri, Omid; Aloi, Macarena; Caldejon, Shiella; Seid, Sam; Willford, Ali; Campos, Jazmin; Berry, Carson; Davis, Matt (2026) Mouse V1 multiplane two-photon imaging with Xenium spatial transcriptomics of the same neurons (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002015/draft",
+  "keywords": [
+    "mouse",
+    "2-photon calcium imaging",
+    "spatial transcriptomics",
+    "Visual cortex",
+    "drifting gratings",
+    "natural movies",
+    "multi-plane imaging",
+    "pan-neuronal"
+  ],
+  "schemaKey": "Dandiset",
+  "identifier": "DANDI:002015",
+  "repository": "https://dandiarchive.org",
+  "contributor": [
+    {
+      "name": "Arkhipov, Anton",
+      "email": "antona@alleninstitute.org",
+      "roleName": [
+        "dcite:ContactPerson",
+        "dcite:ProjectLeader"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0003-1106-8310",
+      "includeInCitation": true
+    },
+    {
+      "name": "Garret, Marina",
+      "schemaKey": "Person",
+      "identifier": "0000-0002-5271-2291",
+      "includeInCitation": true
+    },
+    {
+      "name": "Groblewski, Peter",
+      "schemaKey": "Person",
+      "includeInCitation": true
+    },
+    {
+      "name": "Zobeiri, Omid",
+      "email": "omidzobeiri@gmail.com",
+      "roleName": [
+        "dcite:ContactPerson",
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "affiliation": [],
+      "includeInCitation": true
+    },
+    {
+      "name": "Schryver, Hannah",
+      "email": "hannah.schryver@alleninstitute.org",
+      "roleName": [
+        "dcite:Researcher"
+      ],
+      "schemaKey": "Person",
+      "affiliation": [
+        {
+          "name": "Allen Institute",
+          "schemaKey": "Affiliation"
+        }
+      ]
+    },
+    {
+      "name": "Kim, Jinho",
+      "email": "jinho.kim@alleninstitute.org",
+      "roleName": [
+        "dcite:Researcher"
+      ],
+      "schemaKey": "Person",
+      "affiliation": [
+        {
+          "name": "Allen Institute",
+          "schemaKey": "Affiliation"
+        }
+      ]
+    },
+    {
+      "name": "Aloi, Macarena",
+      "schemaKey": "Person",
+      "includeInCitation": true
+    },
+    {
+      "name": "Caldejon, Shiella",
+      "schemaKey": "Person",
+      "includeInCitation": true
+    },
+    {
+      "name": "Seid, Sam",
+      "schemaKey": "Person",
+      "includeInCitation": true
+    },
+    {
+      "name": "Willford, Ali",
+      "schemaKey": "Person",
+      "includeInCitation": true
+    },
+    {
+      "name": "Campos, Jazmin",
+      "schemaKey": "Person",
+      "includeInCitation": true
+    },
+    {
+      "name": "Berry, Carson",
+      "schemaKey": "Person",
+      "includeInCitation": true
+    },
+    {
+      "name": "Davis, Matt",
+      "schemaKey": "Person",
+      "includeInCitation": true
+    },
+    {
+      "name": "National Institutes of Health (NIH)",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01cwqze88",
+      "awardNumber": "1 U01 MH 130907-02",
+      "includeInCitation": false
+    }
+  ],
+  "dateCreated": "2026-09-28T19:25:06.714717+00:00",
+  "description": "This dataset connects the activity of neurons in mouse primary visual cortex (VISp) to their molecular cell type.\n\nWe recorded the activity of neurons in awake, head-fixed mice with a multiplane two-photon mesoscope. We recorded 8 imaging planes at about 10.7 Hz per plane. Each mouse had 4 imaging sessions:\n\n1 natural-movie session: 55 movie clips and one repeated test clip.\n3 drifting-grating sessions: 2 s gratings in a contrast series and a temporal-frequency series.\nAll sessions also include spontaneous (gray-screen) periods.\nDuring each session we also recorded:\n\nwheel running speed,\npupil, eye and corneal-reflection position and size (Lightning Pose keypoints with ellipse fits),\nface, nose and body motion (Facemap motion energy and motion SVD).\nAfter the imaging, we measured gene expression in serial tissue sections with 10x Xenium ([~300]-gene panel). We registered the Xenium cells to an in vivo cortical z-stack and to the imaged neurons. We mapped the Xenium cells to the Allen Brain Cell Atlas taxonomy (class, subclass, supertype and cluster).\n\nEach NWB file contains one imaging session:\n\nAll ophys data: ROI masks, fluorescence, dF/F and detected events.\nThe stimulus: interval tables, and the movie frames in the movie session.\nThe behavior data.\nFor the ROIs that are coregistered in that session only: a cell-type table and a cell-by-gene count table.\nA cross-session cell ID lets you find the same neuron in the other sessions of the mouse. Stimulus times are corrected with the monitor delay that we measured with a photodiode.",
+  "assetsSummary": {
+    "species": [],
+    "approach": [],
+    "schemaKey": "AssetsSummary",
+    "dataStandard": [],
+    "numberOfBytes": 127786794289,
+    "numberOfFiles": 36,
+    "numberOfSubjects": 9,
+    "variableMeasured": [],
+    "measurementTechnique": []
+  },
+  "schemaVersion": "0.7.0",
+  "ethicsApproval": [],
+  "wasGeneratedBy": [],
+  "relatedResource": [
+    {
+      "url": "https://github.com/omidzobeiri/dandi-002015-v1-ophys-xenium",
+      "name": "dandi-002015-v1-ophys-xenium: helper functions and notebook to read the NWB files",
+      "relation": "dcite:IsSupplementedBy",
+      "schemaKey": "Resource",
+      "identifier": "https://github.com/omidzobeiri/dandi-002015-v1-ophys-xenium",
+      "repository": "GitHub",
+      "resourceType": "dcite:Software"
+    }
+  ],
+  "manifestLocation": [
+    "https://api.dandiarchive.org/api/dandisets/002015/versions/draft/assets/"
+  ]
+}

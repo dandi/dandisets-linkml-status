@@ -12,13 +12,39 @@ access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
-  numberOfBytes: 0
-  numberOfFiles: 0
+  approach:
+  - name: microscopy approach; cell population imaging
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: one-photon microscopy technique
+    schemaKey: MeasurementTechniqueType
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 4545686530577
+  numberOfFiles: 339
+  numberOfSubjects: 17
   schemaKey: AssetsSummary
-citation: Vu, Mai-Anh; Bouabid, Safa; Noggle, Christian; Vietti-Michelina, Stefania;
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - OpticalChannel
+  - ImagingPlane
+  - ProcessingModule
+  - OnePhotonSeries
+  - PlaneSegmentation
+citation: 'Vu, Mai-Anh; Bouabid, Safa; Noggle, Christian; Vietti-Michelina, Stefania;
   Brimblecombe, Katherine; Platt, Nicola; Zhang, Liangzhu; Joshi, Anil; Cragg, Stephanie;
   Howe, Mark (2026) An anatomical hotspot for striatal dopamine-acetylcholine interactions
-  during reward and movement (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001692/draft
+  during reward and movement: multi-fiber photometry data (Version draft) [Data set].
+  DANDI Archive. https://dandiarchive.org/dandiset/001692/draft'
 contributor:
 - affiliation:
   - identifier: https://ror.org/05qwgg493
@@ -173,15 +199,17 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2026-01-09T17:13:03.135765+00:00'
-description: "Dopamine (DA) and acetylcholine (ACh) are key neuromodulators that regulate
-  striatal circuits underlying movement and reinforcement learning. Evidence suggests
-  that DA and ACh systems interact, but where and how interactions are expressed across
+description: 'Multi-fiber photometry data in Bouabid, Vu, et al (2026) "An anatomical
+  hotspot for striatal dopamine-acetylcholine interactions during reward and movement":
+  Dopamine (DA) and acetylcholine (ACh) are key neuromodulators that regulate striatal
+  circuits underlying movement and reinforcement learning. Evidence suggests that
+  DA and ACh systems interact, but where and how interactions are expressed across
   striatal regions in behaviorally relevant release dynamics remains unknown. We applied
   micro-fiber arrays to simultaneously measure striatum-wide DA and ACh in behaving
   mice, revealing an anatomical organization in which DA-ACh anti-correlations were
   concentrated in a hotspot in the anterior dorsolateral striatum (aDLS). Anti-correlations
   resulted from temporally coincident pairs of spontaneous and event-locked transient
-  peak and dip events occurring in a DA\u2192ACh sequence. The aDLS localized hotspot
+  peak and dip events occurring in a DA-to-ACh sequence. The aDLS localized hotspot
   was consistently expressed within distinct signals associated with unpredicted rewards,
   learned and extinguished Pavlovian cues, and locomotion initiation and invigoration
   phases, for which we revealed novel, opposing DA-ACh dynamics. Optogenetic activation
@@ -190,7 +218,7 @@ description: "Dopamine (DA) and acetylcholine (ACh) are key neuromodulators that
   to ventral regions, suggesting a mechanistic basis for this spatial specificity.
   These findings demonstrate that DA-ACh interactions during behavior are spatially
   organized, rather than uniformly conserved, and shape behaviorally relevant dynamics
-  to regulate region-specific functions in learning and movement control.  "
+  to regulate region-specific functions in learning and movement control.  '
 ethicsApproval: []
 id: DANDI:001692/draft
 identifier: DANDI:001692
@@ -206,8 +234,10 @@ license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001692/versions/draft/assets/
-name: An anatomical hotspot for striatal dopamine-acetylcholine interactions during
-  reward and movement
+name: 'An anatomical hotspot for striatal dopamine-acetylcholine interactions during
+  reward and movement: multi-fiber photometry data'
+protocol:
+- https://doi.org/10.64898/2026.01.20.700614
 relatedResource:
 - identifier: https://doi.org/10.64898/2026.01.20.700614
   name: An anatomical hotspot for striatal dopamine-acetylcholine interactions during
@@ -229,6 +259,11 @@ relatedResource:
   resourceType: dcite:Software
   schemaKey: Resource
   url: https://github.com/HoweLab/howe-lab-to-nwb
+- name: BouabidVu2026
+  relation: dcite:IsSupplementedBy
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/HoweLab/BouabidVu2026
 - name: Howe Lab GitHub
   relation: dcite:IsSupplementedBy
   repository: GitHub
@@ -240,5 +275,4 @@ schemaKey: Dandiset
 schemaVersion: 0.7.0
 url: https://dandiarchive.org/dandiset/001692/draft
 version: draft
-wasGeneratedBy:
-- {}
+wasGeneratedBy: []

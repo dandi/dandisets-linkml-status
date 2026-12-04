@@ -1,0 +1,174 @@
+- context:
+  - '{''id'': ''urn:uuid:b30b5fd6-fb2b-40ce-ac73-73d5485df29a'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-11-22T02:21:01.565113+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-11-22T02:21:01.565113+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:23b801f1-b57f-4b37-bbf1-40be745ef0b2'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:23b801f1-b57f-4b37-bbf1-40be745ef0b2'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:b30b5fd6-fb2b-40ce-ac73-73d5485df29a'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-11-22T02:21:01.565113+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-11-22T02:21:01.565113+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:23b801f1-b57f-4b37-bbf1-40be745ef0b2'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:23b801f1-b57f-4b37-bbf1-40be745ef0b2'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:23b801f1-b57f-4b37-bbf1-40be745ef0b2'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Twedell, Emily'', ''email'': ''twedelle@gmail.com'', ''roleName'':
+    [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Twedell, Emily'', ''email'': ''twedelle@gmail.com'', ''roleName'':
+      [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Barnhill, Olivia'', ''email'': ''olivia.barnhill@ucsf.edu'',
+    ''roleName'': [''dcite:DataCollector''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0003-1597-9701''} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Barnhill, Olivia'', ''email'': ''olivia.barnhill@ucsf.edu'',
+      ''roleName'': [''dcite:DataCollector''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0003-1597-9701''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Nelson, Alexandra'', ''email'': ''alexandra.nelson@ucsf.edu'',
+    ''roleName'': [''dcite:DataCollector''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0002-9305-5662''} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Nelson, Alexandra'', ''email'': ''alexandra.nelson@ucsf.edu'',
+      ''roleName'': [''dcite:DataCollector''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0002-9305-5662''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+    ''awardNumber'': ''NSF GRFP 2034836''} is not of type ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+      ''awardNumber'': ''NSF GRFP 2034836''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': "Aligning Science Across Parkinson''s", ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''awardNumber'': ''ASAP020529''} is not of type
+    ''string'' in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': "Aligning Science Across Parkinson''s", ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''awardNumber'': ''ASAP020529''} is not of
+      type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01s5ya894'',
+    ''awardNumber'': ''R01NS101354''} is not of type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01s5ya894'',
+      ''awardNumber'': ''R01NS101354''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

@@ -10,9 +10,9 @@ access:
   status: dandi:OpenAccess
 assetsSummary:
   approach:
-  - name: behavioral approach
-    schemaKey: ApproachType
   - name: electrophysiological approach
+    schemaKey: ApproachType
+  - name: behavioral approach
     schemaKey: ApproachType
   dataStandard:
   - identifier: RRID:SCR_015242
@@ -21,32 +21,29 @@ assetsSummary:
   measurementTechnique:
   - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
-  - name: behavioral technique
-    schemaKey: MeasurementTechniqueType
-  - name: multi electrode extracellular electrophysiology recording technique
+  - name: surgical technique
     schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  - name: surgical technique
+  - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 53340156657
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 49986142125
   numberOfFiles: 10
   numberOfSubjects: 2
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_9544
-    name: Rhesus monkey
-    schemaKey: SpeciesType
-  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_9544
     name: Macaca mulatta - Rhesus monkey
     schemaKey: SpeciesType
   variableMeasured:
-  - Position
-  - Units
-  - ElectricalSeries
-  - ElectrodeGroup
   - ProcessingModule
   - SpatialSeries
+  - Position
+  - Units
+  - ElectrodeGroup
+  - ElectricalSeries
 citation: Churchland, Mark; Cunningham, John P.; Kaufman, Matthew T.; Foster, Justin
   D.; Nuyujukian, Paul; Ryu, Stephen I.; Shenoy, Krishna V. (2026) Neural population
   dynamics during reaching (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000070/draft
@@ -55,7 +52,7 @@ contributor:
   - identifier: https://ror.org/00f54p054
     name: Stanford University
     schemaKey: Affiliation
-  - identifier: https://ror.org/00hj8s172
+  - identifier: https://ror.org/01esghr10
     name: Columbia University Medical Center
     schemaKey: Affiliation
   email: mc3502@columbia.edu
@@ -116,6 +113,9 @@ contributor:
   - identifier: https://ror.org/00f54p054
     name: Stanford University
     schemaKey: Affiliation
+  - identifier: https://ror.org/02xf01n45
+    name: Palo Alto Institute
+    schemaKey: Affiliation
   identifier: 0000-0002-2009-8733
   includeInCitation: true
   name: Ryu, Stephen I.
@@ -143,13 +143,29 @@ contributor:
   schemaKey: Person
 - awardNumber: https://www.simonsfoundation.org/collaborations/global-brain/data-sharing-initiatives/
   contactPoint: []
+  identifier: https://ror.org/01cmst727
   includeInCitation: false
   name: Simons Foundation
   roleName:
   - dcite:Funder
   - dcite:Sponsor
+  - dcite:Funder
   schemaKey: Organization
   url: https://www.simonsfoundation.org/
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  name: Adkisson-Floro, Paul
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+- awardNumber: EP/H019472/1
+  identifier: https://ror.org/0439y7842
+  name: Engineering and Physical Sciences Research Council
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2021-05-05T10:28:31.757937+00:00'
 description: Monkeys recordings of Motor Cortex (M1) and dorsal Premotor Cortex (PMd)
   using two 96 channel high density Utah Arrays (Blackrock Microsystems) while performing
@@ -168,12 +184,12 @@ license:
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000070/versions/draft/assets/
 name: Neural population dynamics during reaching
-protocol: []
 relatedResource:
 - identifier: https://doi.org/10.1038/nature11129
   name: Neural Population dynamics during reaching
   relation: dcite:IsDescribedBy
   repository: Nature
+  resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://www.nature.com/articles/nature11129
 - identifier: 10.1016/j.neuron.2010.09.015
@@ -227,10 +243,15 @@ relatedResource:
   relation: dcite:IsReferencedBy
   schemaKey: Resource
   url: https://doi-org.stanford.idm.oclc.org/10.1038/s41592-018-0109-9
+- name: 'Conversion code: shenoy-lab-to-nwb'
+  relation: dcite:IsCompiledBy
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/shenoy-lab-to-nwb
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.0
-studyTarget: []
+studyTarget:
+- To characterize neural population dynamics in the motor cortex during reaching movements.
 url: https://dandiarchive.org/dandiset/000070/draft
 version: draft
 wasGeneratedBy: []

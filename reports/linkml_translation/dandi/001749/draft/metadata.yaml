@@ -1,4 +1,13 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_4450000
+  name: medial prefrontal cortex
+  schemaKey: Anatomy
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_295
+  name: Basolateral amygdalar nucleus
+  schemaKey: Anatomy
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_194
+  name: Lateral hypothalamic area
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -13,20 +22,54 @@ acknowledgement: "We thank C. Wildes, R. Revilla Orellano, S. Luo and C. Chang f
   by the AI Institute, SJTU, the Shanghai Qi Zhi Institute, Shanghai Municipal Science
   and Technology Major Project (2021SHZDZX0102) and the Meta Technology Group."
 assetsSummary:
-  numberOfBytes: 0
-  numberOfFiles: 0
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  - name: behavioral approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 226224531858
+  numberOfFiles: 105
+  numberOfSubjects: 53
   schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - Units
+  - ElectrodeGroup
+  - ElectricalSeries
+  - SpatialSeries
+  - Position
+  - ProcessingModule
+  - BehavioralTimeSeries
 citation: Keyes, Laurel; Padilla-Coreano, Nancy; Batra, Kanha; Patarino, Makenzie;
   Chen, Zexin; Rock, Rachel; Zhang, Ruihan; Hausmann, Sebastien B.; Weddington, Javier
   C.; Patel, Reesha; Zhang, Yu E.; Fang, Hao-Shu; Mishra, Srishti; LeDuke, Deryn O.;
   Revanna, Jasmin; Li, Hao; Borio, Matilde; Pamintuan, Rachelle; Bal, Aneesh; Libster,
   Avraham; Wichmann, Romy; Mills, Fergil; Taschbach, Felix H.; Matthews, Gillian A;
   Curley, James P.; Fiete, Ila R.; Lu, Cewu; Tye, Kay M. (2026) Data supporting "Cortical
-  ensembles orchestrate social competition through hypothalamic outputs" (Version
-  draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001749/draft
+  ensembles orchestrate social competition through hypothalamic outputs" (Padilla-Correano,
+  et al., Nature 2022) (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001749/draft
 contributor:
 - affiliation: []
   email: lkeyes@salk.edu
+  identifier: 0000-0001-5433-9948
   includeInCitation: true
   name: Keyes, Laurel
   roleName:
@@ -52,22 +95,26 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0009-0005-4770-7876
+  includeInCitation: true
   name: Chen, Zexin
   roleName:
   - dcite:Author
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0002-2835-3866
+  includeInCitation: true
   name: Rock, Rachel
   roleName:
   - dcite:Author
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0002-1564-5907
+  includeInCitation: true
   name: Zhang, Ruihan
   roleName:
   - dcite:Author
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0002-4728-6865
+  includeInCitation: true
   name: Hausmann, Sebastien B.
   roleName:
   - dcite:Author
@@ -224,7 +271,8 @@ contributor:
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- identifier: https://ror.org/04xeg9z08
+- awardNumber: R01-MH115920
+  identifier: https://ror.org/04xeg9z08
   includeInCitation: false
   name: National Institute of Mental Health
   roleName:
@@ -242,14 +290,33 @@ contributor:
   schemaKey: Organization
 dateCreated: '2026-02-12T21:26:41.280702+00:00'
 description: "This dataset contains in vivo electrophysiological recordings and simultaneous
-  behavioral data from male mice in NWB (Neurodata Without Borders) format.  See the
-  publication for protocol details: Padilla-Coreano, N., Batra, K., Patarino, M. et
-  al. Cortical ensembles orchestrate social competition  through hypothalamic outputs.
-  Nature 603, 667\u2013671 (2022). https://doi.org/10.1038/s41586-022-04507-5.  Neural
-  recordings were made in one of three brain regions: medial prefrontal cortex (mPFC),
-  mPFC projections to BLA, mPFC projections to LH. Metadata includes approximate age,
-  sex, species, strain, social rankings of each animal (assessed with tube test),
-  and competitor during reward competition task."
+  behavioral data from male mice in NWB (Neurodata Without Borders) format.   Recordings
+  were obtained during a reward competition task.  See the publication for protocol
+  details:  Padilla-Coreano, N., Batra, K., Patarino, M. et al. Cortical ensembles
+  orchestrate social competition through hypothalamic outputs. Nature 603, 667\u2013671
+  (2022).  https://doi.org/10.1038/s41586-022-04507-5.   Electrophysiological neural
+  recordings were taken in the medial prefrontal cortex (mPFC), mPFC projections to
+  BLA, mPFC projections to LH.  The mPFC recordings contain \"ephys\" in filename;
+  the mPFC to BLA contain \u201CBLA\u201D in file name, and mPFC to LH contain \u201Cchrimson\u201D
+  in the filename. Animals followed a consistent dye pattern across cages of 4 mice
+  to identify them in behavioral videos.  Animal 1 was dyed on left side of body.
+  \ Animal 2 was dyed on right side of body.  Animal 3 was dyed with three horizontal
+  stripes along body.  Animal 4 was dyed around the neck only.   Note that the animal
+  id is different from animal social rank; please see subject description for social
+  rank information. Raw behavioral videos are also included for the BLA and chrimson
+  files.  Animal pose tracking was performed with AlphaTracker and required manual
+  \ correction of animal identities. Identity-corrected AlphaTracker pose estimates
+  are included in this dataset.  Additionally, nine categories of  animal behavioral
+  data, as described in Figure 1f of the reference paper, was hand scored for each
+  trial from -2 s before tone onset to +12 seconds  after tone onset.  Note that there
+  is an offset between the start of the neural recording and the start of the behavioral
+  videos; this information  in contained in the video_gap variable in the behavioral
+  events.  In the behavioral videos, the LED is on whenever the CS-tone is played
+  and can be  used to verify the correct alignment between neural and behavioral data.
+  Metadata includes approximate age, sex, species, strain, social rankings  of each
+  animal and competitor (assessed with tube test), and port entries during reward
+  competition task.  Not every subject in the dataset has  their competitor\u2019s
+  session included; those that do are noted in the subject description."
 ethicsApproval:
 - contactPoint:
     email: chrlee@salk.edu
@@ -271,10 +338,23 @@ license:
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001749/versions/draft/assets/
 name: Data supporting "Cortical ensembles orchestrate social competition through hypothalamic
-  outputs"
+  outputs" (Padilla-Correano, et al., Nature 2022)
 protocol:
 - https://doi.org/10.1038/s41586-022-04507-5
-relatedResource: []
+relatedResource:
+- name: Cortical ensembles orchestrate social competition through hypothalamic outputs
+  relation: dcite:IsPublishedIn
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://www.nature.com/articles/s41586-022-04507-5
+- identifier: doi:10.1038/s41586-022-04507-5
+  name: Padilla-Coreano, N., Batra, K., Patarino, M. et al. (2022). Cortical ensembles
+    orchestrate social competition through hypothalamic outputs. Nature 603, 667-671.
+  relation: dcite:IsDescribedBy
+  repository: Nature
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1038/s41586-022-04507-5
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0

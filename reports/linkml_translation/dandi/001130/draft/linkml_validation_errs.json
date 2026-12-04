@@ -2,15 +2,38 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': \"Parkinson's disease\", 'schemaKey': 'Disorder'} is not of type 'string' in /about/0",
+    "message": "{'name': \"Parkinson's disease\", 'schemaKey': 'Disorder', 'identifier': 'http://purl.obolibrary.org/obo/DOID_14330'} is not of type 'string' in /about/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': \"Parkinson's disease\", 'schemaKey': 'Disorder'} is not of type 'string'",
+      "message": "{'name': \"Parkinson's disease\", 'schemaKey': 'Disorder', 'identifier': 'http://purl.obolibrary.org/obo/DOID_14330'} is not of type 'string'",
       "absolute_path": [
         "about",
         0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "about",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'striatum', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0002435'} is not of type 'string' in /about/1",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'striatum', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0002435'} is not of type 'string'",
+      "absolute_path": [
+        "about",
+        1
       ],
       "absolute_schema_path": [
         "properties",
@@ -48,12 +71,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Parkinson\u2019s Disease Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'awardNumber': 'PDF-JFA-1688', 'includeInCitation': False} is not of type 'string' in /contributor/1",
+    "message": "{'name': 'Parkinson\u2019s Disease Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05mx85j86', 'awardNumber': 'PDF-JFA-1688', 'includeInCitation': False} is not of type 'string' in /contributor/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Parkinson\u2019s Disease Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'awardNumber': 'PDF-JFA-1688', 'includeInCitation': False} is not of type 'string'",
+      "message": "{'name': 'Parkinson\u2019s Disease Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/05mx85j86', 'awardNumber': 'PDF-JFA-1688', 'includeInCitation': False} is not of type 'string'",
       "absolute_path": [
         "contributor",
         1
@@ -71,12 +94,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Ryan, Michael B.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-2650-0690', 'includeInCitation': True} is not of type 'string' in /contributor/2",
+    "message": "{'name': 'Ryan, Michael B.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-2650-0690', 'affiliation': [{'name': 'University of California, San Francisco', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/043mz5j54'}], 'includeInCitation': True} is not of type 'string' in /contributor/2",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Ryan, Michael B.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-2650-0690', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Ryan, Michael B.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-2650-0690', 'affiliation': [{'name': 'University of California, San Francisco', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/043mz5j54'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         2
@@ -94,12 +117,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Bair-Marshall, Chloe', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-6458-3266', 'includeInCitation': True} is not of type 'string' in /contributor/3",
+    "message": "{'name': 'Bair-Marshall, Chloe', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-6458-3266', 'affiliation': [{'name': 'University of California, San Francisco', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/043mz5j54'}], 'includeInCitation': True} is not of type 'string' in /contributor/3",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Bair-Marshall, Chloe', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-6458-3266', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Bair-Marshall, Chloe', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-6458-3266', 'affiliation': [{'name': 'University of California, San Francisco', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/043mz5j54'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         3
@@ -117,12 +140,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Nelson, Alexandra B.', 'email': 'alexandra.nelson@ucsf.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string' in /contributor/4",
+    "message": "{'name': 'Nelson, Alexandra B.', 'email': 'alexandra.nelson@ucsf.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-9305-5662', 'affiliation': [{'name': 'University of California, San Francisco', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/043mz5j54'}], 'includeInCitation': True} is not of type 'string' in /contributor/4",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Nelson, Alexandra B.', 'email': 'alexandra.nelson@ucsf.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Nelson, Alexandra B.', 'email': 'alexandra.nelson@ucsf.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-9305-5662', 'affiliation': [{'name': 'University of California, San Francisco', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/043mz5j54'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         4

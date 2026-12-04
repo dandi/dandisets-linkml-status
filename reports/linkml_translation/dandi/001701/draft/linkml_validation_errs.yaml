@@ -1,12 +1,56 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''Entorhinal area, medial part, dorsal zone'', ''schemaKey'':
+    ''Anatomy'', ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_926''}
+    is not of type ''string'' in /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Entorhinal area, medial part, dorsal zone'', ''schemaKey'':
+      ''Anatomy'', ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_926''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Field CA1'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_382''} is not of type ''string''
+    in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Field CA1'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_382''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Aery Jones, Emily'', ''email'': ''emily.aster.jones@gmail.com'',
     ''roleName'': [''dcite:ContactPerson'', ''dcite:Author'', ''dcite:Conceptualization'',
     ''dcite:DataCollector'', ''dcite:DataCurator'', ''dcite:FormalAnalysis'', ''dcite:FundingAcquisition'',
     ''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-8180-3267'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/0'
+    ''affiliation'': [{''name'': ''Stanford University'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/00f54p054''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -21,7 +65,9 @@
       ''roleName'': [''dcite:ContactPerson'', ''dcite:Author'', ''dcite:Conceptualization'',
       ''dcite:DataCollector'', ''dcite:DataCurator'', ''dcite:FormalAnalysis'', ''dcite:FundingAcquisition'',
       ''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-8180-3267'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''Stanford University'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/00f54p054''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -30,7 +76,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Low, Isabel'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
     ''dcite:FundingAcquisition''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6465-8459'',
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
+    ''affiliation'': [{''name'': ''Stanford University'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/00f54p054''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -43,7 +91,9 @@
     - type
     message: '{''name'': ''Low, Isabel'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
       ''dcite:FundingAcquisition''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6465-8459'',
-      ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''Stanford University'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/00f54p054''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -52,7 +102,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Cho, Frances'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
     ''dcite:FundingAcquisition''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2576-7801'',
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+    ''affiliation'': [{''name'': ''Stanford University'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/00f54p054''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -65,7 +117,9 @@
     - type
     message: '{''name'': ''Cho, Frances'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector'',
       ''dcite:FundingAcquisition''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2576-7801'',
-      ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''Stanford University'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/00f54p054''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -74,7 +128,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Giocomo, Lisa'', ''roleName'': [''dcite:Author'', ''dcite:FundingAcquisition'',
     ''dcite:Supervision''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0416-2528'',
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
+    ''affiliation'': [{''name'': ''Stanford University'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/00f54p054''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -87,7 +143,9 @@
     - type
     message: '{''name'': ''Giocomo, Lisa'', ''roleName'': [''dcite:Author'', ''dcite:FundingAcquisition'',
       ''dcite:Supervision''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0416-2528'',
-      ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''Stanford University'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/00f54p054''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -95,8 +153,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
-    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''awardNumber'':
-    ''K99NS134734, F32NS138225, U19NS118284''} is not of type ''string'' in /contributor/4'
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''K99NS134734, F32NS138225, U19NS118284''}
+    is not of type ''string'' in /contributor/4'
   severity: ERROR
   source:
     absolute_path:
@@ -108,8 +167,9 @@
     - items
     - type
     message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
-      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''awardNumber'':
-      ''K99NS134734, F32NS138225, U19NS118284''} is not of type ''string'''
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''K99NS134734, F32NS138225,
+      U19NS118284''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -117,8 +177,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
-    ''schemaKey'': ''Organization'', ''awardNumber'': ''R01MH106475, R01MS118284''}
-    is not of type ''string'' in /contributor/5'
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+    ''awardNumber'': ''R01MH106475, R01MS118284''} is not of type ''string'' in /contributor/5'
   severity: ERROR
   source:
     absolute_path:
@@ -130,8 +190,8 @@
     - items
     - type
     message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
-      ''schemaKey'': ''Organization'', ''awardNumber'': ''R01MH106475, R01MS118284''}
-      is not of type ''string'''
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+      ''awardNumber'': ''R01MH106475, R01MS118284''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -161,8 +221,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: "{'name': 'Stanford University', 'roleName': ['dcite:Funder'], 'schemaKey':
-    'Organization', 'awardNumber': 'Dean\u2019s Postdoctoral Fellowship, Jump Start
-    Award, Interdisciplinary Graduate Fellowship'} is not of type 'string' in /contributor/7"
+    'Organization', 'identifier': 'https://ror.org/00f54p054', 'awardNumber': 'Dean\u2019s
+    Postdoctoral Fellowship, Jump Start Award, Interdisciplinary Graduate Fellowship'}
+    is not of type 'string' in /contributor/7"
   severity: ERROR
   source:
     absolute_path:
@@ -174,8 +235,9 @@
     - items
     - type
     message: "{'name': 'Stanford University', 'roleName': ['dcite:Funder'], 'schemaKey':
-      'Organization', 'awardNumber': 'Dean\u2019s Postdoctoral Fellowship, Jump Start
-      Award, Interdisciplinary Graduate Fellowship'} is not of type 'string'"
+      'Organization', 'identifier': 'https://ror.org/00f54p054', 'awardNumber': 'Dean\u2019s
+      Postdoctoral Fellowship, Jump Start Award, Interdisciplinary Graduate Fellowship'}
+      is not of type 'string'"
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -183,8 +245,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''A.P. Giannini Foundation'', ''roleName'': [''dcite:Funder''],
-    ''schemaKey'': ''Organization'', ''awardNumber'': ''Postdoctoral Fellowship''}
-    is not of type ''string'' in /contributor/8'
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01e3cnp62'',
+    ''awardNumber'': ''Postdoctoral Fellowship''} is not of type ''string'' in /contributor/8'
   severity: ERROR
   source:
     absolute_path:
@@ -196,8 +258,8 @@
     - items
     - type
     message: '{''name'': ''A.P. Giannini Foundation'', ''roleName'': [''dcite:Funder''],
-      ''schemaKey'': ''Organization'', ''awardNumber'': ''Postdoctoral Fellowship''}
-      is not of type ''string'''
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01e3cnp62'',
+      ''awardNumber'': ''Postdoctoral Fellowship''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -205,8 +267,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''James S McDonnell Foundation'', ''roleName'': [''dcite:Funder''],
-    ''schemaKey'': ''Organization'', ''awardNumber'': ''Scholar Award''} is not of
-    type ''string'' in /contributor/9'
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03dy4aq19'',
+    ''awardNumber'': ''Scholar Award''} is not of type ''string'' in /contributor/9'
   severity: ERROR
   source:
     absolute_path:
@@ -218,8 +280,8 @@
     - items
     - type
     message: '{''name'': ''James S McDonnell Foundation'', ''roleName'': [''dcite:Funder''],
-      ''schemaKey'': ''Organization'', ''awardNumber'': ''Scholar Award''} is not
-      of type ''string'''
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03dy4aq19'',
+      ''awardNumber'': ''Scholar Award''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

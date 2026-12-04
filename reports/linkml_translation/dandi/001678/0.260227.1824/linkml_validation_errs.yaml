@@ -1,0 +1,295 @@
+- context:
+  - '{''id'': ''urn:uuid:16afea4b-db3e-40d8-a7ae-6591a18cca75'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-02-27T18:24:49.896213+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-02-27T18:24:49.896213+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:9f9036b6-979c-4d8b-a853-453ba8cd4f23'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:9f9036b6-979c-4d8b-a853-453ba8cd4f23'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:16afea4b-db3e-40d8-a7ae-6591a18cca75'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-02-27T18:24:49.896213+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-02-27T18:24:49.896213+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:9f9036b6-979c-4d8b-a853-453ba8cd4f23'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:9f9036b6-979c-4d8b-a853-453ba8cd4f23'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:9f9036b6-979c-4d8b-a853-453ba8cd4f23'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Bell Vila, Monica'', ''email'': ''monica.bellvila@mail.utoronto.ca'',
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataCurator'',
+    ''dcite:FormalAnalysis'', ''dcite:Investigation'', ''dcite:Methodology'', ''dcite:Researcher''],
+    ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University of Toronto'',
+    ''schemaKey'': ''Affiliation''}, {''name'': ''Sunnybrook Research Institute'',
+    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+    ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Bell Vila, Monica'', ''email'': ''monica.bellvila@mail.utoronto.ca'',
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataCurator'',
+      ''dcite:FormalAnalysis'', ''dcite:Investigation'', ''dcite:Methodology'', ''dcite:Researcher''],
+      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University of Toronto'',
+      ''schemaKey'': ''Affiliation''}, {''name'': ''Sunnybrook Research Institute'',
+      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Koletar, Margaret'', ''roleName'': [''dcite:Author'', ''dcite:Methodology'',
+    ''dcite:Investigation''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
+    ''Sunnybrook Research Institute'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Koletar, Margaret'', ''roleName'': [''dcite:Author'', ''dcite:Methodology'',
+      ''dcite:Investigation''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
+      ''Sunnybrook Research Institute'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Dorr, Adrienne'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''Sunnybrook Research Institute'', ''schemaKey'':
+    ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Dorr, Adrienne'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''affiliation'': [{''name'': ''Sunnybrook Research Institute'',
+      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Trevisiol, Andrea'', ''roleName'': [''dcite:Author'', ''dcite:Methodology''],
+    ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Sunnybrook Research
+    Institute'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is
+    not of type ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Trevisiol, Andrea'', ''roleName'': [''dcite:Author'', ''dcite:Methodology''],
+      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Sunnybrook Research
+      Institute'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Goubran, Maged'', ''roleName'': [''dcite:Author'', ''dcite:Methodology'',
+    ''dcite:Resources''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
+    ''Sunnybrook Research Institute'', ''schemaKey'': ''Affiliation''}, {''name'':
+    ''University of Toronto'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Goubran, Maged'', ''roleName'': [''dcite:Author'', ''dcite:Methodology'',
+      ''dcite:Resources''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
+      ''Sunnybrook Research Institute'', ''schemaKey'': ''Affiliation''}, {''name'':
+      ''University of Toronto'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Sled, John G.'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization''],
+    ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University of Toronto'',
+    ''schemaKey'': ''Affiliation''}, {''name'': ''Hospital for Sick Children'', ''schemaKey'':
+    ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Sled, John G.'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization''],
+      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''University of Toronto'',
+      ''schemaKey'': ''Affiliation''}, {''name'': ''Hospital for Sick Children'',
+      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Bazzigaluppi, Paolo'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
+    ''dcite:Investigation'', ''dcite:Methodology'', ''dcite:Supervision''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''Sunnybrook Research Institute'', ''schemaKey'':
+    ''Affiliation''}, {''name'': ''MetaCell'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/6'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 6
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Bazzigaluppi, Paolo'', ''roleName'': [''dcite:Author'',
+      ''dcite:Conceptualization'', ''dcite:Investigation'', ''dcite:Methodology'',
+      ''dcite:Supervision''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
+      ''Sunnybrook Research Institute'', ''schemaKey'': ''Affiliation''}, {''name'':
+      ''MetaCell'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Stefanovic, Bojana'', ''email'': ''bojana.stefanovic@utoronto.ca'',
+    ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'',
+    ''dcite:Methodology'', ''dcite:FundingAcquisition'', ''dcite:ProjectAdministration'',
+    ''dcite:ProjectLeader'', ''dcite:ProjectManager'', ''dcite:Supervision''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''Sunnybrook Research Institute'', ''schemaKey'':
+    ''Affiliation''}, {''name'': ''University of Toronto'', ''schemaKey'': ''Affiliation''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/7'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 7
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Stefanovic, Bojana'', ''email'': ''bojana.stefanovic@utoronto.ca'',
+      ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ContactPerson'',
+      ''dcite:Methodology'', ''dcite:FundingAcquisition'', ''dcite:ProjectAdministration'',
+      ''dcite:ProjectLeader'', ''dcite:ProjectManager'', ''dcite:Supervision''], ''schemaKey'':
+      ''Person'', ''affiliation'': [{''name'': ''Sunnybrook Research Institute'',
+      ''schemaKey'': ''Affiliation''}, {''name'': ''University of Toronto'', ''schemaKey'':
+      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Canadian Institutes of Health Research (CIHR)'', ''roleName'':
+    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''awardNumber'': ''PJT173409''}
+    is not of type ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Canadian Institutes of Health Research (CIHR)'', ''roleName'':
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''awardNumber'': ''PJT173409''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''awardNumber'': ''R01AG084681''} is not of type
+    ''string'' in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''awardNumber'': ''R01AG084681''} is not of
+      type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

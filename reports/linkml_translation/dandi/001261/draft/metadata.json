@@ -2,7 +2,28 @@
   "id": "DANDI:001261/draft",
   "url": "https://dandiarchive.org/dandiset/001261/draft",
   "name": "BLA-projecting NBM/SI neurons in mouse and macaque",
-  "about": [],
+  "about": [
+    {
+      "name": "basolateral amygdaloid nuclear complex",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0006107"
+    },
+    {
+      "name": "substantia innominata",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0003017"
+    },
+    {
+      "name": "basal nucleus of telencephalon",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0010010"
+    },
+    {
+      "name": "cholinergic neuron",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/CL_0000108"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,7 +34,7 @@
     "spdx:CC0-1.0"
   ],
   "version": "draft",
-  "citation": "Desai, Niraj; Luo, Feng; Jiang, Li; Watkins, Gabrielle; Talmage, David; Role, Lorna (2025) BLA-projecting NBM/SI neurons in mouse and macaque (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001261/draft",
+  "citation": "Desai, Niraj; Luo, Feng; Jiang, Li; Watkins, Gabrielle; Talmage, David; Role, Lorna (2026) BLA-projecting NBM/SI neurons in mouse and macaque (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001261/draft",
   "keywords": [
     "basal forebrain, cholinergic, mouse, nonhuman primate, patch clamp"
   ],
@@ -31,6 +52,7 @@
         "dcite:ContactPerson"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-9969-5206",
       "affiliation": [],
       "includeInCitation": true
     },
@@ -38,12 +60,14 @@
       "name": "Luo, Feng",
       "email": "feng.luo@nih.gov",
       "schemaKey": "Person",
+      "identifier": "0000-0002-4167-8980",
       "includeInCitation": true
     },
     {
       "name": "Jiang, Li",
       "email": "li.jiang2@nih.gov",
       "schemaKey": "Person",
+      "identifier": "0000-0001-9010-2534",
       "includeInCitation": true
     },
     {
@@ -56,33 +80,36 @@
       "name": "Talmage, David",
       "email": "david.talmage@nih.gov",
       "schemaKey": "Person",
+      "identifier": "0000-0003-4627-3007",
       "includeInCitation": true
     },
     {
       "name": "Role, Lorna",
       "email": "lorna.role@nih.gov",
       "schemaKey": "Person",
+      "identifier": "0000-0001-5851-212X",
       "includeInCitation": true
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "ZIAMH002928"
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894"
     }
   ],
   "dateCreated": "2024-11-24T18:49:33.627019+00:00",
   "description": "These are the physiology data for the paper: Luo et al., \"Comparative physiology and morphology of BLA-projecting NBM/SI cholinergic neurons in mouse and macaque\", J. Comp. Neurol. 532:e70001 (2024). PMID: 39576005 PMCID: PMC11583843 DOI: 10.1002/cne.70001",
-  "publishedBy": {
-    "id": "urn:uuid:11b3685f-68de-414c-9a23-16496cad1233",
-    "name": "DANDI publish",
-    "endDate": "2025-09-17T20:23:07.906183+00:00",
-    "schemaKey": "PublishActivity",
-    "startDate": "2025-09-17T20:23:07.906183+00:00",
-    "wasAssociatedWith": [
-      {
-        "id": "urn:uuid:a4db8b07-0786-4c88-8495-cec36c143943",
-        "name": "DANDI API",
-        "version": "0.1.0",
-        "schemaKey": "Software",
-        "identifier": "RRID:SCR_017571"
-      }
-    ]
-  },
   "studyTarget": [
     "This study compares the physiology of an identified class of neurons (BLA-projecting cholinergic neurons of the NBM/SI) in rodents and primates."
   ],
@@ -127,7 +154,6 @@
       }
     ]
   },
-  "datePublished": "2025-09-17T20:23:07.906183+00:00",
   "schemaVersion": "0.6.8",
   "ethicsApproval": [
     {
@@ -140,7 +166,17 @@
   ],
   "wasGeneratedBy": [],
   "acknowledgement": "NINDS and NIMH Intramural Research Programs",
-  "relatedResource": [],
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1002/cne.70001",
+      "name": "Comparative Physiology and Morphology of BLA-Projecting NBM/SI Cholinergic Neurons in Mouse and Macaque",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "doi:10.1002/cne.70001",
+      "repository": "Journal of Comparative Neurology",
+      "resourceType": "dcite:JournalArticle"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/001261/versions/draft/assets/"
   ]

@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:f5b95d97-fe00-41ea-8a6d-5217522769ae'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-09-04T15:54:35.839699+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-09-04T15:54:35.839699+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:5a15f589-d0b1-4fd9-9155-076086648a51'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:5a15f589-d0b1-4fd9-9155-076086648a51'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:f5b95d97-fe00-41ea-8a6d-5217522769ae'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-09-04T15:54:35.839699+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-09-04T15:54:35.839699+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:5a15f589-d0b1-4fd9-9155-076086648a51'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:f5b95d97-fe00-41ea-8a6d-5217522769ae'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2022-09-04T15:54:35.839699+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2022-09-04T15:54:35.839699+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:5a15f589-d0b1-4fd9-9155-076086648a51'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:5a15f589-d0b1-4fd9-9155-076086648a51'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:f5b95d97-fe00-41ea-8a6d-5217522769ae'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2022-09-04T15:54:35.839699+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2022-09-04T15:54:35.839699+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:5a15f589-d0b1-4fd9-9155-076086648a51'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:5a15f589-d0b1-4fd9-9155-076086648a51'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''https://chris-rodgers.com'', ''name'': ''Rodgers, Chris'',
     ''email'': ''xrodgers@gmail.com'', ''roleName'': [''dcite:Author'', ''dcite:ContactPerson'',
     ''dcite:DataCollector'', ''dcite:DataCurator'', ''dcite:DataManager'', ''dcite:FundingAcquisition'',
@@ -56,7 +72,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kavli Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
     ''Organization'', ''identifier'': ''https://ror.org/00kztt736'', ''awardNumber'':
     ''S-2021-GR-040'', ''contactPoint'': [], ''includeInCitation'': False} is not
@@ -80,7 +96,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Brain & Behavior Research Foundation'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03a63f080'',
     ''awardNumber'': ''28667'', ''contactPoint'': [], ''includeInCitation'': False}
@@ -104,7 +120,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''NIH/NINDS'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
     ''Organization'', ''identifier'': ''https://ror.org/01s5ya894'', ''awardNumber'':
     ''F32NS096819 '', ''contactPoint'': [], ''includeInCitation'': False} is not of

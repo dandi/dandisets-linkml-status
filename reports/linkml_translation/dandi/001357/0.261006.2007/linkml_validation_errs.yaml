@@ -1,0 +1,411 @@
+- context:
+  - '{''id'': ''urn:uuid:fdb9df84-9479-4786-bd42-4692ec3a52ee'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-06T20:07:44.378838+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-06T20:07:44.378838+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:04c82cf5-7993-43d3-a0bb-adfac8e5ecc0'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:04c82cf5-7993-43d3-a0bb-adfac8e5ecc0'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:fdb9df84-9479-4786-bd42-4692ec3a52ee'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-06T20:07:44.378838+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-06T20:07:44.378838+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:04c82cf5-7993-43d3-a0bb-adfac8e5ecc0'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:04c82cf5-7993-43d3-a0bb-adfac8e5ecc0'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:04c82cf5-7993-43d3-a0bb-adfac8e5ecc0'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''extrastriate cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0014370''} is not of type ''string'' in
+    /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''extrastriate cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0014370''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Kim, Taekjun'', ''email'': ''taekjunkim1223@gmail.com'',
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:DataManager''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-8376-8861'', ''affiliation'': [{''name'':
+    ''University of Washington'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/00cvxb145''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Kim, Taekjun'', ''email'': ''taekjunkim1223@gmail.com'',
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:DataManager''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-8376-8861'', ''affiliation'': [{''name'':
+      ''University of Washington'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/00cvxb145''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Namima, Tomoyuki'', ''email'': ''t.namima@gmail.com'', ''roleName'':
+    [''dcite:Author'', ''dcite:Researcher'', ''dcite:DataCollector'', ''dcite:ContactPerson''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-0914-3599'', ''affiliation'':
+    [{''name'': ''University of Washington'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/00cvxb145''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Namima, Tomoyuki'', ''email'': ''t.namima@gmail.com'',
+      ''roleName'': [''dcite:Author'', ''dcite:Researcher'', ''dcite:DataCollector'',
+      ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-0914-3599'',
+      ''affiliation'': [{''name'': ''University of Washington'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/00cvxb145''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Pasupathy, Anitha'', ''email'': ''pasupat@uw.edu'', ''roleName'':
+    [''dcite:Author'', ''dcite:ProjectLeader'', ''dcite:ContactPerson''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0003-3808-8063'', ''affiliation'': [{''name'':
+    ''University of Washington'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/00cvxb145''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Pasupathy, Anitha'', ''email'': ''pasupat@uw.edu'', ''roleName'':
+      [''dcite:Author'', ''dcite:ProjectLeader'', ''dcite:ContactPerson''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0003-3808-8063'', ''affiliation'': [{''name'':
+      ''University of Washington'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/00cvxb145''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Kempkes, Erin'', ''schemaKey'': ''Person'', ''identifier'':
+    ''0009-0006-4817-2938'', ''affiliation'': [{''name'': ''University of Washington'',
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00cvxb145''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Kempkes, Erin'', ''schemaKey'': ''Person'', ''identifier'':
+      ''0009-0006-4817-2938'', ''affiliation'': [{''name'': ''University of Washington'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00cvxb145''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Zamarashkina, Polina'', ''schemaKey'': ''Person'', ''affiliation'':
+    [{''name'': ''University of Washington'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/00cvxb145''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Zamarashkina, Polina'', ''schemaKey'': ''Person'', ''affiliation'':
+      [{''name'': ''University of Washington'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/00cvxb145''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Owen, Natalia'', ''schemaKey'': ''Person'', ''identifier'':
+    ''0009-0008-0089-9120'', ''affiliation'': [{''name'': ''University of Washington'',
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00cvxb145''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Owen, Natalia'', ''schemaKey'': ''Person'', ''identifier'':
+      ''0009-0008-0089-9120'', ''affiliation'': [{''name'': ''University of Washington'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00cvxb145''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Eye Institute'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03wkg3b53'',
+    ''awardNumber'': ''R01 EY018839'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/6'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 6
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Eye Institute'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03wkg3b53'',
+      ''awardNumber'': ''R01 EY018839'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Eye Institute'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03wkg3b53'',
+    ''awardNumber'': ''R01 EY029601'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/7'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 7
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Eye Institute'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03wkg3b53'',
+      ''awardNumber'': ''R01 EY029601'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Eye Institute'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03wkg3b53'',
+    ''awardNumber'': ''P30 EY01730'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Eye Institute'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03wkg3b53'',
+      ''awardNumber'': ''P30 EY01730'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''U01 NS131810-01'', ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''U01 NS131810-01'', ''includeInCitation'':
+      False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute OF Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''P51 OD010425'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/10'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 10
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute OF Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''P51 OD010425'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Japan Society for the Promotion of Science'', ''roleName'':
+    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00hhkn466'',
+    ''awardNumber'': ''23K06785'', ''includeInCitation'': False} is not of type ''string''
+    in /contributor/11'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 11
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Japan Society for the Promotion of Science'', ''roleName'':
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00hhkn466'',
+      ''awardNumber'': ''23K06785'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Japan Science and Technology'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00097mb19'',
+    ''awardNumber'': ''ERATO JPMJER1801'', ''includeInCitation'': False} is not of
+    type ''string'' in /contributor/12'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 12
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Japan Science and Technology'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00097mb19'',
+      ''awardNumber'': ''ERATO JPMJER1801'', ''includeInCitation'': False} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Japan Science and Technology'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00097mb19'',
+    ''awardNumber'': ''CREST JPMJCR18A5'', ''includeInCitation'': False} is not of
+    type ''string'' in /contributor/13'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 13
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Japan Science and Technology'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00097mb19'',
+      ''awardNumber'': ''CREST JPMJCR18A5'', ''includeInCitation'': False} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

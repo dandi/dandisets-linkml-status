@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:b959e7a2-93ad-4704-8d22-1d3df7b4a905'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2023-10-10T18:11:40.305685+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2023-10-10T18:11:40.305685+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:72183488-18c0-4da2-8dd8-a3a6dc42c33f'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:72183488-18c0-4da2-8dd8-a3a6dc42c33f'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:b959e7a2-93ad-4704-8d22-1d3df7b4a905'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2023-10-10T18:11:40.305685+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2023-10-10T18:11:40.305685+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:72183488-18c0-4da2-8dd8-a3a6dc42c33f'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:b959e7a2-93ad-4704-8d22-1d3df7b4a905'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2023-10-10T18:11:40.305685+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2023-10-10T18:11:40.305685+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:72183488-18c0-4da2-8dd8-a3a6dc42c33f'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:72183488-18c0-4da2-8dd8-a3a6dc42c33f'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:b959e7a2-93ad-4704-8d22-1d3df7b4a905'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2023-10-10T18:11:40.305685+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2023-10-10T18:11:40.305685+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:72183488-18c0-4da2-8dd8-a3a6dc42c33f'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:72183488-18c0-4da2-8dd8-a3a6dc42c33f'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Boran, Ece'', ''roleName'': [], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0002-0395-7575'', ''affiliation'': [{''name'': ''Department
     of Neurosurgery, University Hospital Zurich (USZ), University of Zurich, Zurich
@@ -52,7 +68,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Hilfiker, Peter'', ''roleName'': [], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0001-7729-4754'', ''affiliation'': [], ''includeInCitation'':
     True} is not of type ''string'' in /contributor/1'
@@ -74,7 +90,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Stieglitz, Lennart '', ''roleName'': [], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0002-3744-5105'', ''affiliation'': [{''name'': ''Department
     of Neurosurgery, University Hospital Zurich (USZ), University of Zurich, Zurich
@@ -101,7 +117,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Hohenheim, Jan'', ''email'': ''jan@hohenheim.ch'', ''roleName'':
     [''dcite:ContactPerson'', ''dcite:DataManager''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0001-9436-8348'', ''affiliation'': [], ''includeInCitation'': True} is
@@ -125,7 +141,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Klaver, Peter'', ''email'': ''peter.klaver@hfh.ch'', ''roleName'':
     [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0002-6541-9975'', ''affiliation'': [{''name'': ''University of Teacher
@@ -161,7 +177,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Sarnthein, Johannes '', ''email'': ''johannes.sarnthein@usz.ch'',
     ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0001-9141-381X'', ''affiliation'': [{''name'': ''Department
@@ -193,7 +209,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''http://www.snf.ch/en'', ''name'': '' Swiss National Science
     Foundation'', ''email'': ''projects.ls@snf.ch'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00yjd3n13'',
@@ -219,7 +235,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''url'': ''https://www.kavlifoundation.org/'', ''name'': '' The Kavli
     Foundation'', ''email'': ''communications@kavlifoundation.org'', ''roleName'':
     [''dcite:Sponsor''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00kztt736'',

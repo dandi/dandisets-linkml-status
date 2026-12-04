@@ -1,17 +1,90 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'publishedBy' were
-    unexpected) in /
+  message: '{''name'': ''Basolateral amygdalar nucleus'', ''schemaKey'': ''Anatomy'',
+    ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_295''} is not
+    of type ''string'' in /about/0'
   severity: ERROR
   source:
-    absolute_path: []
+    absolute_path:
+    - about
+    - 0
     absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Basolateral amygdalar nucleus'', ''schemaKey'': ''Anatomy'',
+      ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_295''} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Paraventricular nucleus of the thalamus'', ''schemaKey'':
+    ''Anatomy'', ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_149''}
+    is not of type ''string'' in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Paraventricular nucleus of the thalamus'', ''schemaKey'':
+      ''Anatomy'', ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_149''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''valence'', ''schemaKey'': ''GenericType'', ''identifier'':
+    ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b429''} is not of type
+    ''string'' in /about/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 2
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''valence'', ''schemaKey'': ''GenericType'', ''identifier'':
+      ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b429''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''pavlovian conditioning'', ''schemaKey'': ''GenericType'',
+    ''identifier'': ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0ab70''}
+    is not of type ''string'' in /about/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 3
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''pavlovian conditioning'', ''schemaKey'': ''GenericType'',
+      ''identifier'': ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0ab70''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
@@ -107,8 +180,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''McKnight Foundation'', ''roleName'': [''dcite:Funder''],
-    ''schemaKey'': ''Organization'', ''includeInCitation'': False} is not of type
-    ''string'' in /contributor/4'
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/003ghvj67'',
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/4'
   severity: ERROR
   source:
     absolute_path:
@@ -120,8 +193,8 @@
     - items
     - type
     message: '{''name'': ''McKnight Foundation'', ''roleName'': [''dcite:Funder''],
-      ''schemaKey'': ''Organization'', ''includeInCitation'': False} is not of type
-      ''string'''
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/003ghvj67'',
+      ''includeInCitation'': False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -150,7 +223,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Kavli Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
-    ''Organization'', ''includeInCitation'': False} is not of type ''string'' in /contributor/6'
+    ''Organization'', ''identifier'': ''https://ror.org/00kztt736'', ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
@@ -162,7 +236,8 @@
     - items
     - type
     message: '{''name'': ''Kavli Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
-      ''Organization'', ''includeInCitation'': False} is not of type ''string'''
+      ''Organization'', ''identifier'': ''https://ror.org/00kztt736'', ''includeInCitation'':
+      False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -279,8 +354,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''NIH Pathway to Independence Award (K99 DA055111)'', ''roleName'':
-    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''includeInCitation'': False}
-    is not of type ''string'' in /contributor/12'
+    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00fq5cm18'',
+    ''awardNumber'': ''K99 DA055111'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/12'
   severity: ERROR
   source:
     absolute_path:
@@ -292,8 +368,9 @@
     - items
     - type
     message: '{''name'': ''NIH Pathway to Independence Award (K99 DA055111)'', ''roleName'':
-      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''includeInCitation'':
-      False} is not of type ''string'''
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00fq5cm18'',
+      ''awardNumber'': ''K99 DA055111'', ''includeInCitation'': False} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -503,8 +580,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Olson, Jacob M. '', ''roleName'': [''dcite:DataCollector'',
-    ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''includeInCitation'': False}
-    is not of type ''string'' in /contributor/22'
+    ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6351-3274'',
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/22'
   severity: ERROR
   source:
     absolute_path:
@@ -516,8 +593,8 @@
     - items
     - type
     message: '{''name'': ''Olson, Jacob M. '', ''roleName'': [''dcite:DataCollector'',
-      ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''includeInCitation'':
-      False} is not of type ''string'''
+      ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6351-3274'',
+      ''includeInCitation'': False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -1030,8 +1107,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Wichmann, Romy'', ''roleName'': [''dcite:DataCollector'',
-    ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''includeInCitation'': True}
-    is not of type ''string'' in /contributor/47'
+    ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-4506-8813'',
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/47'
   severity: ERROR
   source:
     absolute_path:
@@ -1043,8 +1120,8 @@
     - items
     - type
     message: '{''name'': ''Wichmann, Romy'', ''roleName'': [''dcite:DataCollector'',
-      ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''includeInCitation'':
-      True} is not of type ''string'''
+      ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-4506-8813'',
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -1133,9 +1210,10 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Tye, Kay M. '', ''roleName'': [''dcite:Conceptualization'',
-    ''dcite:ContactPerson'', ''dcite:Supervision'', ''dcite:Author''], ''schemaKey'':
-    ''Person'', ''includeInCitation'': True} is not of type ''string'' in /contributor/52'
+  message: '{''name'': ''Tye, Kay M. '', ''email'': ''tye@salk.edu'', ''roleName'':
+    [''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:Supervision'',
+    ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2435-0182'',
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/52'
   severity: ERROR
   source:
     absolute_path:
@@ -1146,9 +1224,10 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Tye, Kay M. '', ''roleName'': [''dcite:Conceptualization'',
-      ''dcite:ContactPerson'', ''dcite:Supervision'', ''dcite:Author''], ''schemaKey'':
-      ''Person'', ''includeInCitation'': True} is not of type ''string'''
+    message: '{''name'': ''Tye, Kay M. '', ''email'': ''tye@salk.edu'', ''roleName'':
+      [''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:Supervision'',
+      ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2435-0182'',
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

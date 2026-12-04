@@ -25,22 +25,24 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "'Electrophysiology-Compatible Wearable Transcranial Focused Ultrasound Neuromodulation Array Probes (Ultrasound Characterizations: Computer Simulations)' does not match '^(?=.{,150}$)' in /name",
+    "message": "'Electrophysiology-Compatible Wearable Transcranial Focused Ultrasound Neuromodulation Array Probes (Ultrasound Characterizations: Computer Simulations)' does not match '^[\\\\s\\\\S]{,150}\\\\Z' in /name",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "'Electrophysiology-Compatible Wearable Transcranial Focused Ultrasound Neuromodulation Array Probes (Ultrasound Characterizations: Computer Simulations)' does not match '^(?=.{,150}$)'",
+      "message": "'Electrophysiology-Compatible Wearable Transcranial Focused Ultrasound Neuromodulation Array Probes (Ultrasound Characterizations: Computer Simulations)' does not match '^[\\\\s\\\\S]{,150}\\\\Z'",
       "absolute_path": [
         "name"
       ],
       "absolute_schema_path": [
         "properties",
         "name",
+        "allOf",
+        0,
         "pattern"
       ],
       "validator": "pattern",
-      "validator_value": "^(?=.{,150}$)"
+      "validator_value": "^[\\s\\S]{,150}\\Z"
     }
   }
 ]

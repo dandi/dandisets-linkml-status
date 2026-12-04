@@ -1,0 +1,169 @@
+about:
+- name: Parkinson's Disease
+  schemaKey: Disorder
+- name: SNr
+  schemaKey: Anatomy
+- name: STN
+  schemaKey: Anatomy
+- name: SNc
+  schemaKey: Anatomy
+- name: PPN
+  schemaKey: Anatomy
+access:
+- embargoedUntil: '2026-08-20'
+  schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach: []
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 43860638257
+  numberOfFiles: 261
+  numberOfSubjects: 126
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - ProcessingModule
+citation: Hadjas, Lotfi; Hollon, Nick; Hnasko, Thomas (2026) Fiber photometry of SNc/SNr
+  dopamine and GABA neuron responses to optogenetic STN and PPN stimulation in Parkinson's
+  disease (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001528/draft
+contributor:
+- awardNumber: 1 R01 NS 138598-01A1
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: ASAP-020600
+  identifier: https://ror.org/03zj4c476
+  name: Aligning Science Across Parkinson's (ASAP)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://parkinsonsroadmap.org/
+- email: lhadjas@health.ucsd.edu
+  identifier: 0000-0003-1605-3601
+  includeInCitation: true
+  name: Hadjas, Lotfi
+  roleName:
+  - dcite:Author
+  - dcite:DataCollector
+  - dcite:ContactPerson
+  - dcite:Methodology
+  - dcite:Conceptualization
+  - dcite:FormalAnalysis
+  schemaKey: Person
+  url: https://researcherprofiles.org/profile/204843534
+- email: nghollon@ucsd.edu
+  identifier: 0000-0003-4827-1582
+  includeInCitation: true
+  name: Hollon, Nick
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  - dcite:FormalAnalysis
+  - dcite:Conceptualization
+  - dcite:Methodology
+  - dcite:Investigation
+  schemaKey: Person
+  url: https://profiles.ucsd.edu/nicholas.hollon
+- email: thnasko@ucsd.edu
+  identifier: 0000-0001-6176-8513
+  includeInCitation: true
+  name: Hnasko, Thomas
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:ContactPerson
+  - dcite:Methodology
+  - dcite:FundingAcquisition
+  schemaKey: Person
+  url: https://profiles.ucsd.edu/thomas.hnasko
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  email: alessandramaria.trapani@gmail.com
+  identifier: 0000-0001-5182-0541
+  includeInCitation: false
+  name: Trapani, Alessandra
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+dateCreated: '2025-07-04T12:55:24.985404+00:00'
+description: 'This dataset contains fiber photometry recordings examining differential
+  responses of Parkinson''s disease (PD)-vulnerable and -resilient dopamine neuron
+  subtypes to excitatory input in freely-moving mice. The study investigates how excitatory
+  inputs from the subthalamic nucleus (STN) and pedunculopontine nucleus (PPN) differentially
+  modulate distinct dopaminergic and GABAergic populations in the substantia nigra
+  (SNc/SNr) and their striatal projections.  Using genetically-targeted calcium imaging
+  with GCaMP6f/8f indicators and GRAB_DA sensors, the dataset captures activity across
+  five experimental groups: (1) SNr GABAergic neurons, (2) SNc pan-dopaminergic neurons,
+  (3) Parkinson''s-vulnerable Anxa1+ and -resilient Vglut2+ dopamine subtypes, (4)
+  striatal dopamine release in dorsolateral and tail striatum, and (5) dopaminergic
+  axon terminals. ChrimsonR-mediated optogenetic stimulation (635nm, 5mW) was delivered
+  to STN and/or PPN at varying frequencies (5, 10, 20, 40 Hz) and durations (250ms,
+  1s, 4s) to probe circuit-specific responses.  Key findings demonstrate that excitatory
+  inputs evoke frequency-dependent excitation in SNr GABA neurons but heterogeneous,
+  multiphasic responses in dopamine populations. Critically, PD-resilient Vglut2+
+  dopamine neurons show excitatory responses to STN/PPN input, while vulnerable Anxa1+
+  neurons are inhibited, revealing opposite functional properties between these subtypes.
+  Striatal recordings show differential regional responses, with increased dopamine
+  release in caudal striatum but inhibition followed by rebound in dorsolateral striatum.  Each
+  session includes raw and processed fiber photometry signals (demodulated calcium/isosbestic
+  traces, downsampled signals, and DF/F), precisely-timed optogenetic stimulation
+  epochs, and behavioral videos where available.'
+ethicsApproval: []
+id: DANDI:001528/draft
+identifier: DANDI:001528
+keywords:
+- optogenetics
+- ' fiber photometry'
+- SNr
+- STN
+- PPN
+- GABAergic neuron
+- Parkinson's disease
+- SNc
+- DA neurons
+- DA subtype marker Anxa1
+- PD-resilient Vglut2+ DA neurons
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001528/versions/draft/assets/
+name: Fiber photometry of SNc/SNr dopamine and GABA neuron responses to optogenetic
+  STN and PPN stimulation in Parkinson's disease
+relatedResource:
+- name: "Parkinson\u2019s Disease-vulnerable and -resilient dopamine neurons display
+    opposite responses to excitatory input"
+  relation: dcite:IsDescribedBy
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://doi.org/10.1101/2025.06.03.657460
+- identifier: https://github.com/catalystneuro/hnasko-lab-to-nwb
+  name: hnasko-lab-to-nwb
+  relation: dcite:IsCompiledBy
+  repository: Github
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/hnasko-lab-to-nwb
+- name: Example Notebook
+  relation: dcite:IsSupplementedBy
+  repository: GitHub
+  resourceType: dcite:ComputationalNotebook
+  schemaKey: Resource
+  url: https://github.com/dandi/example-notebooks/tree/master/001528/HnaskoLab/Lotfi_2025
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.10
+url: https://dandiarchive.org/dandiset/001528/draft
+version: draft
+wasGeneratedBy: []

@@ -1,9 +1,34 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''CA1 field of hippocampus'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0003881''} is not of type ''string'' in
+    /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''CA1 field of hippocampus'', ''schemaKey'': ''Anatomy'',
+      ''identifier'': ''http://purl.obolibrary.org/obo/UBERON_0003881''} is not of
+      type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Coulter, Michael'', ''email'': ''michael.e.coulter@gmail.com'',
-    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
-    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'',
+    ''identifier'': ''0000-0003-0357-351X'', ''affiliation'': [{''name'': ''University
+    of California, San Francisco'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/043mz5j54''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -15,16 +40,21 @@
     - items
     - type
     message: '{''name'': ''Coulter, Michael'', ''email'': ''michael.e.coulter@gmail.com'',
-      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0000-0003-0357-351X'', ''affiliation'': [{''name'': ''University
+      of California, San Francisco'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/043mz5j54''}], ''includeInCitation'': True} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Frank, Loren'', ''schemaKey'': ''Person''} is not of type
-    ''string'' in /contributor/1'
+  message: '{''name'': ''Frank, Loren'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-1752-5677'', ''affiliation'': [{''name'':
+    ''University of California, San Francisco'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/043mz5j54''}]} is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -35,8 +65,10 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Frank, Loren'', ''schemaKey'': ''Person''} is not of type
-      ''string'''
+    message: '{''name'': ''Frank, Loren'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-1752-5677'', ''affiliation'': [{''name'':
+      ''University of California, San Francisco'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/043mz5j54''}]} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

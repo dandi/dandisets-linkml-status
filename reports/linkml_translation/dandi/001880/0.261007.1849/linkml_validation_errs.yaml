@@ -1,0 +1,64 @@
+- context:
+  - '{''id'': ''urn:uuid:047a756b-cb18-4c79-9bdf-f06c722a6749'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-07T18:49:07.109518+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-07T18:49:07.109518+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:deedfb9b-a442-4b1d-9242-3dff7c385b84'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:deedfb9b-a442-4b1d-9242-3dff7c385b84'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:047a756b-cb18-4c79-9bdf-f06c722a6749'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-07T18:49:07.109518+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-07T18:49:07.109518+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:deedfb9b-a442-4b1d-9242-3dff7c385b84'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:deedfb9b-a442-4b1d-9242-3dff7c385b84'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:deedfb9b-a442-4b1d-9242-3dff7c385b84'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Huszar, Roman'', ''email'': ''roman.huszar.17@dartmouth.edu'',
+    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
+    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Huszar, Roman'', ''email'': ''roman.huszar.17@dartmouth.edu'',
+      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
+      [], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

@@ -2,18 +2,29 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:0d1521cf-60f8-4b62-9e7a-75e77fd0c956', 'name': 'DANDI publish', 'endDate': '2025-09-03T18:02:06.324908+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-09-03T18:02:06.324908+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:f81bbf70-c8aa-4dfd-bb13-f5a0104ad6f8', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string' in /publishedBy",
+    "message": "{'id': 'urn:uuid:f81bbf70-c8aa-4dfd-bb13-f5a0104ad6f8', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
-    "context": [],
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:0d1521cf-60f8-4b62-9e7a-75e77fd0c956', 'name': 'DANDI publish', 'endDate': '2025-09-03T18:02:06.324908+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-09-03T18:02:06.324908+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:f81bbf70-c8aa-4dfd-bb13-f5a0104ad6f8', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:f81bbf70-c8aa-4dfd-bb13-f5a0104ad6f8', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:0d1521cf-60f8-4b62-9e7a-75e77fd0c956', 'name': 'DANDI publish', 'endDate': '2025-09-03T18:02:06.324908+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-09-03T18:02:06.324908+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:f81bbf70-c8aa-4dfd-bb13-f5a0104ad6f8', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "{'id': 'urn:uuid:0d1521cf-60f8-4b62-9e7a-75e77fd0c956', 'name': 'DANDI publish', 'endDate': '2025-09-03T18:02:06.324908+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2025-09-03T18:02:06.324908+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:f81bbf70-c8aa-4dfd-bb13-f5a0104ad6f8', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:f81bbf70-c8aa-4dfd-bb13-f5a0104ad6f8', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
-        "publishedBy"
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
       "absolute_schema_path": [
         "properties",
         "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
         "type"
       ],
       "validator": "type",
@@ -25,7 +36,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Floeder, Joseph R', 'email': 'jfloeder@fordham.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-6800-7730', 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Floeder, Joseph R', 'email': 'jfloeder@fordham.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-6800-7730', 'includeInCitation': True} is not of type 'string'",
@@ -48,7 +59,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Jeong, Huijeong', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-1219-4191', 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Jeong, Huijeong', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-1219-4191', 'includeInCitation': True} is not of type 'string'",
@@ -71,7 +82,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Mohebi, Ali', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-7291-3448', 'includeInCitation': True} is not of type 'string' in /contributor/2",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Mohebi, Ali', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-7291-3448', 'includeInCitation': True} is not of type 'string'",
@@ -94,7 +105,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Namboodiri, Vijay Mohan K', 'email': 'VijayMohan.KNamboodiri@ucsf.edu', 'roleName': ['dcite:ContactPerson', 'dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-6674-610X', 'includeInCitation': True} is not of type 'string' in /contributor/3",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Namboodiri, Vijay Mohan K', 'email': 'VijayMohan.KNamboodiri@ucsf.edu', 'roleName': ['dcite:ContactPerson', 'dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-6674-610X', 'includeInCitation': True} is not of type 'string'",
@@ -117,7 +128,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': 'R01MH129582'} is not of type 'string' in /contributor/4",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': 'R01MH129582'} is not of type 'string'",
@@ -140,7 +151,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': 'R00MH118422'} is not of type 'string' in /contributor/5",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Institute of Mental Health', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/04xeg9z08', 'awardNumber': 'R00MH118422'} is not of type 'string'",
@@ -163,7 +174,7 @@
     "severity": "ERROR",
     "message": "{'name': 'National Science Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/021nxhr62', 'awardNumber': 'GRFP'} is not of type 'string' in /contributor/6",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'National Science Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/021nxhr62', 'awardNumber': 'GRFP'} is not of type 'string'",
@@ -186,7 +197,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Alfred P. Sloan Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/052csg198', 'awardNumber': 'Alfred P Sloan Fellowship'} is not of type 'string' in /contributor/7",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Alfred P. Sloan Foundation', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/052csg198', 'awardNumber': 'Alfred P Sloan Fellowship'} is not of type 'string'",
@@ -209,7 +220,7 @@
     "severity": "ERROR",
     "message": "{'name': 'Pew Charitable Trusts', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'awardNumber': 'Pew Biomedical Scholarship'} is not of type 'string' in /contributor/8",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'Pew Charitable Trusts', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'awardNumber': 'Pew Biomedical Scholarship'} is not of type 'string'",
@@ -232,7 +243,7 @@
     "severity": "ERROR",
     "message": "{'name': 'UCSF', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/043mz5j54', 'awardNumber': 'Scott Alan Myers Endowed Professorship'} is not of type 'string' in /contributor/9",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'UCSF', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/043mz5j54', 'awardNumber': 'Scott Alan Myers Endowed Professorship'} is not of type 'string'",
@@ -255,7 +266,7 @@
     "severity": "ERROR",
     "message": "{'name': 'UCSF', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/043mz5j54', 'awardNumber': 'Discovery Fellowship'} is not of type 'string' in /contributor/10",
     "instance_index": 0,
-    "instantiates": "PublishedDandiset",
+    "instantiates": "Dandiset",
     "context": [],
     "source": {
       "message": "{'name': 'UCSF', 'roleName': ['dcite:Funder'], 'schemaKey': 'Organization', 'identifier': 'https://ror.org/043mz5j54', 'awardNumber': 'Discovery Fellowship'} is not of type 'string'",

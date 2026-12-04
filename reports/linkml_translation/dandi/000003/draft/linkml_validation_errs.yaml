@@ -54,8 +54,10 @@
   instantiates: Dandiset
   message: '{''name'': ''Fernandez-Ruiz, Antonio'', ''roleName'': [''dcite:Author'',
     ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-8481-0796'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/1'
+    ''affiliation'': [{''name'': ''New York University Langone Medical Center'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/005dvqh91''}, {''name'': ''New
+    York University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/0190ak572''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -68,7 +70,11 @@
     - type
     message: '{''name'': ''Fernandez-Ruiz, Antonio'', ''roleName'': [''dcite:Author'',
       ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-8481-0796'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''New York University Langone Medical Center'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/005dvqh91''},
+      {''name'': ''New York University'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/0190ak572''}], ''includeInCitation'': True} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -201,8 +207,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Baker, Cody'', ''roleName'': [''dcite:DataCurator''], ''schemaKey'':
-    ''Person'', ''identifier'': ''0000-0002-0829-4790''} is not of type ''string''
-    in /contributor/7'
+    ''Person'', ''identifier'': ''0000-0002-0829-4790'', ''affiliation'': [{''name'':
+    ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}],
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -214,7 +221,9 @@
     - items
     - type
     message: '{''name'': ''Baker, Cody'', ''roleName'': [''dcite:DataCurator''], ''schemaKey'':
-      ''Person'', ''identifier'': ''0000-0002-0829-4790''} is not of type ''string'''
+      ''Person'', ''identifier'': ''0000-0002-0829-4790'', ''affiliation'': [{''name'':
+      ''CatalystNeuro'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}],
+      ''includeInCitation'': False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

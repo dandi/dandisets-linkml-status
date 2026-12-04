@@ -1,3 +1,10 @@
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0002028
+  name: hindbrain
+  schemaKey: Anatomy
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_50eb692db57eb
+  name: locomotion
+  schemaKey: GenericType
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -25,19 +32,65 @@ assetsSummary:
   variableMeasured:
   - ProcessingModule
   - BehavioralTimeSeries
-citation: Fouke, Kaitlyn (2025) Neural circuits underlying divergent visuomotor strategies
-  of zebrafish and Danionella cerebrum (Version draft) [Data set]. DANDI Archive.
-  https://dandiarchive.org/dandiset/001453/draft
+citation: Fouke, Kaitlyn; He, Zichen; Loring, Matthew D.; Naumann, Eva A. (2026) Neural
+  circuits underlying divergent visuomotor strategies of zebrafish and Danionella
+  cerebrum (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001453/draft
 contributor:
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/00py81415
+    name: Duke University
+    schemaKey: Affiliation
   email: kaitlyn.fouke@duke.edu
+  identifier: 0000-0001-7341-0340
   includeInCitation: true
   name: Fouke, Kaitlyn
   roleName:
   - dcite:ContactPerson
+  - dcite:Author
   schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/00py81415
+    name: Duke University
+    schemaKey: Affiliation
+  identifier: 0000-0001-8315-9882
+  includeInCitation: true
+  name: He, Zichen
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/00py81415
+    name: Duke University
+    schemaKey: Affiliation
+  identifier: 0000-0003-0970-8323
+  includeInCitation: true
+  name: Loring, Matthew D.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/00py81415
+    name: Duke University
+    schemaKey: Affiliation
+  identifier: 0000-0002-7215-4717
+  includeInCitation: true
+  name: Naumann, Eva A.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- awardNumber: R01EY033845
+  identifier: https://ror.org/03wkg3b53
+  name: National Eye Institute
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: RF1NS128895
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2025-05-18T14:33:37.060787+00:00'
-datePublished: '2025-05-18T19:50:10.255848+00:00'
 description: 'This dataset was used in "Neural circuits underlying divergent visuomotor
   strategies of zebrafish and Danionella cerebrum" (Current Biology, 2025, https://doi.org/10.1016/j.cub.2025.04.027).
 
@@ -67,24 +120,29 @@ description: 'This dataset was used in "Neural circuits underlying divergent vis
   locomotion.'
 id: DANDI:001453/draft
 identifier: DANDI:001453
+keywords:
+- optomotor response
+- Danionella cerebrum
+- visuomotor behavior
+- two-photon calcium imaging
+- direction selectivity
+- closed-loop behavioral tracking
+- comparative neuroscience
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001453/versions/draft/assets/
 name: Neural circuits underlying divergent visuomotor strategies of zebrafish and
   Danionella cerebrum
-publishedBy:
-  endDate: '2025-05-18T19:50:10.255848+00:00'
-  id: urn:uuid:5dade24c-f7aa-4d58-83ed-71a7079f72c7
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-05-18T19:50:10.255848+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:002891d0-880e-41c8-a63d-b0e40d0e0636
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
+relatedResource:
+- identifier: doi:10.1016/j.cub.2025.04.027
+  name: Neural circuits underlying divergent visuomotor strategies of zebrafish and
+    Danionella cerebrum
+  relation: dcite:IsDescribedBy
+  repository: Current Biology
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1016/j.cub.2025.04.027
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.9

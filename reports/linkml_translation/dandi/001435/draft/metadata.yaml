@@ -1,29 +1,38 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0009835
+  name: anterior cingulate cortex
+  schemaKey: Anatomy
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a038
+  name: decision making
+  schemaKey: GenericType
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b13d
+  name: social cognition
+  schemaKey: GenericType
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
   approach:
-  - name: behavioral approach
-    schemaKey: ApproachType
   - name: electrophysiological approach
+    schemaKey: ApproachType
+  - name: behavioral approach
     schemaKey: ApproachType
   dataStandard:
   - identifier: RRID:SCR_015242
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: analytical technique
-    schemaKey: MeasurementTechniqueType
   - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
-  - name: behavioral technique
+  - name: analytical technique
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 863672254859
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 864290760126
   numberOfFiles: 101
   numberOfSubjects: 2
   schemaKey: AssetsSummary
@@ -33,19 +42,58 @@ assetsSummary:
     schemaKey: SpeciesType
   variableMeasured:
   - ProcessingModule
-  - SpatialSeries
   - Units
   - ElectricalSeries
   - ElectrodeGroup
-citation: Chen, Ruidong (2025) Evidence accumulation from experience and observation
-  in the cingulate cortex (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001435/draft
+  - SpatialSeries
+citation: Chen, Ruidong; Radkani, Setayesh; Yoo, Seng Bum Michael; Jazayeri, Mehrdad
+  (2026) Evidence accumulation from experience and observation in the cingulate cortex
+  (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001435/draft
 contributor:
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - identifier: https://ror.org/05ymca674
+    name: McGovern Institute for Brain Research
+    schemaKey: Affiliation
   email: chenruidong9@gmail.com
+  identifier: 0000-0003-0163-979X
   includeInCitation: true
   name: Chen, Ruidong
   roleName:
   - dcite:ContactPerson
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  identifier: 0000-0003-1619-2177
+  includeInCitation: true
+  name: Radkani, Setayesh
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/04q78tk20
+    name: Sungkyunkwan University
+    schemaKey: Affiliation
+  identifier: 0000-0003-0625-1874
+  includeInCitation: true
+  name: Yoo, Seng Bum Michael
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  identifier: 0000-0002-9764-6961
+  includeInCitation: true
+  name: Jazayeri, Mehrdad
+  roleName:
+  - dcite:Author
   schemaKey: Person
 dateCreated: '2025-05-06T00:48:21.171806+00:00'
 description: "We use our experiences to form and update beliefs about the hidden states
@@ -65,6 +113,13 @@ description: "We use our experiences to form and update beliefs about the hidden
 ethicsApproval: []
 id: DANDI:001435/draft
 identifier: DANDI:001435
+keywords:
+- evidence accumulation
+- belief updating
+- observational learning
+- two-player game
+- volatile hidden states
+- neural population geometry
 license:
 - spdx:CC-BY-4.0
 manifestLocation:

@@ -2,18 +2,33 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected) in /",
+    "message": "{'id': 'urn:uuid:9076b991-3729-4ad6-8b10-8c013d5554ef', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
-    "context": [],
+    "context": [
+      "{'id': 'urn:uuid:7b568e6a-4d38-4a19-b01b-c72c0b455160', 'name': 'DANDI publish', 'endDate': '2023-10-12T15:08:58.645902+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2023-10-12T15:08:58.645902+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:9076b991-3729-4ad6-8b10-8c013d5554ef', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:9076b991-3729-4ad6-8b10-8c013d5554ef', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:7b568e6a-4d38-4a19-b01b-c72c0b455160', 'name': 'DANDI publish', 'endDate': '2023-10-12T15:08:58.645902+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2023-10-12T15:08:58.645902+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:9076b991-3729-4ad6-8b10-8c013d5554ef', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
     "source": {
-      "message": "Additional properties are not allowed ('datePublished', 'publishedBy' were unexpected)",
-      "absolute_path": [],
-      "absolute_schema_path": [
-        "additionalProperties"
+      "message": "{'id': 'urn:uuid:9076b991-3729-4ad6-8b10-8c013d5554ef', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "absolute_path": [
+        "publishedBy",
+        "wasAssociatedWith",
+        0
       ],
-      "validator": "additionalProperties",
-      "validator_value": false
+      "absolute_schema_path": [
+        "properties",
+        "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
     }
   },
   {
@@ -141,7 +156,9 @@
       "{'roleName': [], 'schemaKey': 'Organization', 'contactPoint': [], 'includeInCitation': False} is not of type 'string'",
       "{'roleName': [], 'schemaKey': 'Organization', 'contactPoint': [], 'includeInCitation': False} is not of type 'string'",
       "{'roleName': [], 'schemaKey': 'Organization', 'contactPoint': [], 'includeInCitation': False} is not of type 'string'",
-      "{'roleName': [], 'schemaKey': 'Organization', 'contactPoint': [], 'includeInCitation': False} is not of type 'string'"
+      "'PublishActivity' was expected",
+      "{'roleName': [], 'schemaKey': 'Organization', 'contactPoint': [], 'includeInCitation': False} is not of type 'string'",
+      "'Session' was expected"
     ],
     "source": {
       "message": "{'name': 'Targeted Neuromodulation by Nanosecond Pulsed Electric Fields', 'used': [], 'endDate': '2023-07-31T00:00:00-04:00', 'schemaKey': 'Project', 'startDate': '2022-08-01T00:00:00-04:00', 'identifier': 'NIH 1R21EY034258', 'wasAssociatedWith': [{'roleName': [], 'schemaKey': 'Organization', 'contactPoint': [], 'includeInCitation': False}]} is not valid under any of the given schemas",

@@ -1,0 +1,66 @@
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''NIH'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/01cwqze88'', ''awardNumber'': ''UG3NS137364''}
+    is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''NIH'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+      ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'', ''awardNumber'':
+      ''UG3NS137364''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Telerman, Noah'', ''email'': ''n.telerman@gmail.com'', ''roleName'':
+    [], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Telerman, Noah'', ''email'': ''n.telerman@gmail.com'',
+      ''roleName'': [], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Schevon, Catherine'', ''email'': ''cschevon@gmail.com'',
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:ProjectLeader''], ''schemaKey'':
+    ''Person''} is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Schevon, Catherine'', ''email'': ''cschevon@gmail.com'',
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:ProjectLeader''], ''schemaKey'':
+      ''Person''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

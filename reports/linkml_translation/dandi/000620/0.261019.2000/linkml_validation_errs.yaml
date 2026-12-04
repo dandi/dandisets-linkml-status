@@ -1,0 +1,269 @@
+- context:
+  - '{''id'': ''urn:uuid:28ca935a-a210-4f4a-8e40-b39865d43f1e'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-19T20:00:36.247428+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-19T20:00:36.247428+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:b861f5c5-d942-4a6c-adb7-8a19082911d7'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:b861f5c5-d942-4a6c-adb7-8a19082911d7'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:28ca935a-a210-4f4a-8e40-b39865d43f1e'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-19T20:00:36.247428+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-19T20:00:36.247428+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:b861f5c5-d942-4a6c-adb7-8a19082911d7'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:b861f5c5-d942-4a6c-adb7-8a19082911d7'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:b861f5c5-d942-4a6c-adb7-8a19082911d7'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''frontal cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0001870''} is not of type ''string'' in
+    /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''frontal cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0001870''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Watters, Nick'', ''email'': ''nwatters@mit.edu'', ''roleName'':
+    [''dcite:Author'', ''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataManager'',
+    ''dcite:FormalAnalysis'', ''dcite:Maintainer'', ''dcite:Investigation'', ''dcite:Methodology'',
+    ''dcite:ProjectLeader'', ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0002-7757-7700'', ''affiliation'': [{''name'': ''Massachusetts Institute
+    of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''},
+    {''name'': ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/05ymca674''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Watters, Nick'', ''email'': ''nwatters@mit.edu'', ''roleName'':
+      [''dcite:Author'', ''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataManager'',
+      ''dcite:FormalAnalysis'', ''dcite:Maintainer'', ''dcite:Investigation'', ''dcite:Methodology'',
+      ''dcite:ProjectLeader'', ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0002-7757-7700'', ''affiliation'': [{''name'': ''Massachusetts Institute
+      of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''},
+      {''name'': ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/05ymca674''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Gabel, John'', ''email'': ''gabel@mit.edu'', ''roleName'':
+    [''dcite:Author'', ''dcite:DataCollector''], ''schemaKey'': ''Person'', ''affiliation'':
+    [{''name'': ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/042nb2s44''}, {''name'': ''McGovern Institute
+    for Brain Research'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05ymca674''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Gabel, John'', ''email'': ''gabel@mit.edu'', ''roleName'':
+      [''dcite:Author'', ''dcite:DataCollector''], ''schemaKey'': ''Person'', ''affiliation'':
+      [{''name'': ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/042nb2s44''}, {''name'': ''McGovern Institute
+      for Brain Research'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05ymca674''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Jazayeri, Mehrdad'', ''email'': ''mjaz@mit.edu'', ''roleName'':
+    [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:FundingAcquisition''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9764-6961'', ''affiliation'':
+    [{''name'': ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/042nb2s44''}, {''name'': ''McGovern Institute
+    for Brain Research'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05ymca674''},
+    {''name'': ''Howard Hughes Medical Institute'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/006w34k90''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Jazayeri, Mehrdad'', ''email'': ''mjaz@mit.edu'', ''roleName'':
+      [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:FundingAcquisition''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9764-6961'', ''affiliation'':
+      [{''name'': ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/042nb2s44''}, {''name'': ''McGovern Institute
+      for Brain Research'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05ymca674''},
+      {''name'': ''Howard Hughes Medical Institute'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/006w34k90''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''NIH Common Fund'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+    ''Organization'', ''identifier'': ''https://ror.org/001d55x84'', ''awardNumber'':
+    ''5 R01 NS 119519-03''} is not of type ''string'' in /contributor/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''NIH Common Fund'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+      ''Organization'', ''identifier'': ''https://ror.org/001d55x84'', ''awardNumber'':
+      ''5 R01 NS 119519-03''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''U.S. National Science Foundation (NSF)'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62''}
+    is not of type ''string'' in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''U.S. National Science Foundation (NSF)'', ''roleName'':
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Howard Hughes Medical Institute (HHMI)'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/006w34k90''}
+    is not of type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Howard Hughes Medical Institute (HHMI)'', ''roleName'':
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/006w34k90''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''McGovern Institute for Brain Research at MIT'', ''roleName'':
+    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05ymca674''}
+    is not of type ''string'' in /contributor/6'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 6
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''McGovern Institute for Brain Research at MIT'', ''roleName'':
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05ymca674''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Simons Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+    ''Organization'', ''identifier'': ''https://ror.org/01cmst727''} is not of type
+    ''string'' in /contributor/7'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 7
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Simons Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cmst727''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

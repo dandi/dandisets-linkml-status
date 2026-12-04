@@ -2,7 +2,18 @@
   "id": "DANDI:000294/draft",
   "url": "https://dandiarchive.org/dandiset/000294/draft",
   "name": "A multi-modal fitting approach to construct single-neuron models with patch-clamp and high-density microelectrode arrays",
-  "about": [],
+  "about": [
+    {
+      "name": "neocortex",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0001950"
+    },
+    {
+      "name": "Rattus norvegicus",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_10116"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,11 +24,10 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Buccino, Alessio Paolo; Damart, Tanguy; Bartram, Julian; Mandge, Darshan; Xue, Xiaohan; Zbili, Mickael; G\u00e4nswein, Tobias; Jaquier, Aurelien; Emmenegger, Vishalini; Markram, Henry; Hierlemann, Andreas; Van Geit, Werner (2023) A multi-modal fitting approach to construct single-neuron models with patch-clamp and high-density microelectrode arrays (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000294/draft",
+  "citation": "Buccino, Alessio Paolo; Damart, Tanguy; Bartram, Julian; Mandge, Darshan; Xue, Xiaohan; Zbili, Mickael; G\u00e4nswein, Tobias; Jaquier, Aurelien; Emmenegger, Vishalini; Markram, Henry; Hierlemann, Andreas; Van Geit, Werner (2026) A multi-modal fitting approach to construct single-neuron models with patch-clamp and high-density microelectrode arrays (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000294/draft",
   "keywords": [
     "HD-MEA, patch-clamp, multimodal"
   ],
-  "protocol": [],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:000294",
   "repository": "https://dandiarchive.org",
@@ -141,6 +151,7 @@
         "dcite:Author"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0001-6202-6175",
       "affiliation": [
         {
           "name": "EPFL - Blue Brain Project",
@@ -214,11 +225,47 @@
       ],
       "includeInCitation": true
     },
-    {}
+    {
+      "name": "ETH Zurich",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/05a28rw58",
+      "awardNumber": "19-2 FEL-17",
+      "includeInCitation": false
+    },
+    {
+      "name": "European Research Council",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/0472cxd90",
+      "awardNumber": "694829",
+      "includeInCitation": false
+    },
+    {
+      "name": "China Scholarship Council",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04atp4p48",
+      "includeInCitation": false
+    },
+    {
+      "name": "Ecole Polytechnique F\u00e9d\u00e9rale de Lausanne",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/02s376052",
+      "includeInCitation": false
+    }
   ],
   "dateCreated": "2022-07-15T11:27:46.490921+00:00",
   "description": "This dataset contains simultaneous intracellular whole-cell patch clamp and extracellular high-density microelectrode array (HD-MEA) recordings.\nIt includes data from two files, corresponding to two recorded neurons. Each NWB file contains several runs of 8 eCode protocols, with syncronized intracellular voltages, stimulus currents, and extracellular voltages.",
-  "studyTarget": [],
   "assetsSummary": {
     "species": [
       {
@@ -271,10 +318,32 @@
     ]
   },
   "schemaVersion": "0.6.3",
-  "ethicsApproval": [],
+  "ethicsApproval": [
+    {
+      "schemaKey": "EthicsApproval",
+      "identifier": "Cantonal Veterinary Office of Basel-Stadt (protocol number not specified)"
+    }
+  ],
   "wasGeneratedBy": [],
-  "acknowledgement": "This study was supported by the ETH Zurich Postdoctoral Fellowship 19-2 FEL-17 (APB), the ERC Advanced Grant 694829 \"neuroXscales\" (JB, XX, TG, VE, AH), the China Scholarship Council (XX), and by funding to the Blue Brain Project, a research center of the \u00c9cole polytechnique f\u00e9d\u00e9rale de Lausanne (EPFL), from the Swiss government\u2019s ETH Board of the Swiss Federal Institutes of Technology (TD, DM, MZ, AJ, HM, WVG).",
-  "relatedResource": [],
+  "acknowledgement": "This study was supported by the ETH Zurich Postdoctoral Fellowship 19-2 FEL-17 (APB), the ERC Advanced Grant 694829 \\\"neuroXscales\\\" (JB, XX, TG, VE, AH), the China Scholarship Council (XX), and by funding to the Blue Brain Project, a research center of the \u00c9cole polytechnique f\u00e9d\u00e9rale de Lausanne (EPFL), from the Swiss government\u2019s ETH Board of the Swiss Federal Institutes of Technology (TD, DM, MZ, AJ, HM, WVG).",
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1162/neco_a_01676",
+      "name": "A Multi-Modal Fitting Approach to Construct Single-Neuron Models with Patch-Clamp and High-Density Microelectrode Arrays",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "repository": "Neural Computation",
+      "resourceType": "dcite:JournalArticle"
+    },
+    {
+      "url": "https://github.com/alejoe91/multimodalfitting/blob/main/notebooks/experimental/0-export-to-nwb.ipynb",
+      "name": "NWB conversion notebook",
+      "relation": "dcite:IsDocumentedBy",
+      "schemaKey": "Resource",
+      "repository": "GitHub",
+      "resourceType": "dcite:ComputationalNotebook"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/000294/versions/draft/assets/"
   ]

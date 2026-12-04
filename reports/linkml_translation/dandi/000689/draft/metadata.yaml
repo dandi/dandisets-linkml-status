@@ -1,4 +1,16 @@
-about: []
+about:
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_295
+  name: Basolateral amygdalar nucleus
+  schemaKey: Anatomy
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_149
+  name: Paraventricular nucleus of the thalamus
+  schemaKey: Anatomy
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b429
+  name: valence
+  schemaKey: GenericType
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0ab70
+  name: pavlovian conditioning
+  schemaKey: GenericType
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -38,9 +50,9 @@ citation: Keyes, Laurel R.; Li, Hao; Namburi, Praneeth; Borio, Matilde; Lemieux,
   Sourav R.; Shi, Xi; Felix-Ortiz, Ada C.; de la Fuente, Veronica; Barth, Vanessa
   P.; King, Hunter O. ; Izadmehr, Ehsan M. ; Revanna, Jasmin S.; Batra, Kanha; Fischer,
   Kyle B.; Padilla-Coreano, Nancy; Siciliano, Cody A. ; McCullough, Kenneth M. ; Wichmann,
-  Romy; Ressler, Kerry J. ; Fiete, Ila R. ; Zhang, Feng; Li, Yulong; Tye, Kay M.  (2024)
+  Romy; Ressler, Kerry J. ; Fiete, Ila R. ; Zhang, Feng; Li, Yulong; Tye, Kay M.  (2026)
   Data supporting Neurotensin orchestrates valence  assignment in the amygdala (Version
-  draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000689/draft
+  draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000689/draft
 contributor:
 - affiliation: []
   email: lkeyes@salk.edu
@@ -68,7 +80,8 @@ contributor:
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- includeInCitation: false
+- identifier: https://ror.org/003ghvj67
+  includeInCitation: false
   name: McKnight Foundation
   roleName:
   - dcite:Funder
@@ -78,7 +91,8 @@ contributor:
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- includeInCitation: false
+- identifier: https://ror.org/00kztt736
+  includeInCitation: false
   name: Kavli Foundation
   roleName:
   - dcite:Funder
@@ -112,7 +126,9 @@ contributor:
   roleName:
   - dcite:Sponsor
   schemaKey: Organization
-- includeInCitation: false
+- awardNumber: K99 DA055111
+  identifier: https://ror.org/00fq5cm18
+  includeInCitation: false
   name: NIH Pathway to Independence Award (K99 DA055111)
   roleName:
   - dcite:Funder
@@ -172,7 +188,8 @@ contributor:
   - dcite:Software
   - dcite:Author
   schemaKey: Person
-- includeInCitation: false
+- identifier: 0000-0001-6351-3274
+  includeInCitation: false
   name: 'Olson, Jacob M. '
   roleName:
   - dcite:DataCollector
@@ -304,7 +321,8 @@ contributor:
   - dcite:DataCollector
   - dcite:Methodology
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0002-4506-8813
+  includeInCitation: true
   name: Wichmann, Romy
   roleName:
   - dcite:DataCollector
@@ -330,7 +348,9 @@ contributor:
   roleName:
   - dcite:Methodology
   schemaKey: Person
-- includeInCitation: true
+- email: tye@salk.edu
+  identifier: 0000-0002-2435-0182
+  includeInCitation: true
   name: 'Tye, Kay M. '
   roleName:
   - dcite:Conceptualization
@@ -359,7 +379,6 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2023-10-23T20:27:48.564158+00:00'
-datePublished: '2024-05-30T19:23:45.674336+00:00'
 description: "This dandiset contains the data used in the paper, Li, H., Namburi,
   P., Olson, J.M. et al. Neurotensin orchestrates valence assignment in the amygdala.
   Nature 608, 586\u2013592 (2022). https://doi.org/10.1038/s41586-022-04964-y.  It
@@ -383,6 +402,8 @@ keywords:
 - paraventricular nucleus of the thalamus (PVT)
 - neutotensin
 - valence assignment
+- neurotensin
+- fiber photometry
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
@@ -390,19 +411,15 @@ manifestLocation:
 name: Data supporting Neurotensin orchestrates valence  assignment in the amygdala
 protocol:
 - https://doi.org/10.1038/s41586-022-04964-y
-publishedBy:
-  endDate: '2024-05-30T19:23:45.674336+00:00'
-  id: urn:uuid:f3d85fee-6c57-4935-b23c-4520df630ad0
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2024-05-30T19:23:45.674336+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:5c403132-f8f4-49b7-bbfd-ab13b4268f1e
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
-relatedResource: []
+relatedResource:
+- identifier: doi:10.1038/s41586-022-04964-y
+  name: Li, H., Namburi, P., Olson, J.M. et al. Neurotensin orchestrates valence assignment
+    in the amygdala. Nature 608, 586-592 (2022).
+  relation: dcite:IsDescribedBy
+  repository: Nature
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1038/s41586-022-04964-y
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4

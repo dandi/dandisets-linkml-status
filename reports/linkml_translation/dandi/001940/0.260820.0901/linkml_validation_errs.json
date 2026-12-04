@@ -1,0 +1,57 @@
+[
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'id': 'urn:uuid:d949ecb8-c10a-4bfa-8f16-949561ffff1f', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:13e8b019-1e7f-4187-85ea-f65bca5ea148', 'name': 'DANDI publish', 'endDate': '2026-08-20T09:01:17.513785+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-08-20T09:01:17.513785+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:d949ecb8-c10a-4bfa-8f16-949561ffff1f', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:d949ecb8-c10a-4bfa-8f16-949561ffff1f', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:13e8b019-1e7f-4187-85ea-f65bca5ea148', 'name': 'DANDI publish', 'endDate': '2026-08-20T09:01:17.513785+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-08-20T09:01:17.513785+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:d949ecb8-c10a-4bfa-8f16-949561ffff1f', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
+    "source": {
+      "message": "{'id': 'urn:uuid:d949ecb8-c10a-4bfa-8f16-949561ffff1f', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "absolute_path": [
+        "publishedBy",
+        "wasAssociatedWith",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Jin, Lu', 'email': 'ljin041@ucr.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Jin, Lu', 'email': 'ljin041@ucr.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  }
+]

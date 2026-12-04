@@ -1,21 +1,6 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: Additional properties are not allowed ('datePublished', 'doi', 'publishedBy'
-    were unexpected) in /
-  severity: ERROR
-  source:
-    absolute_path: []
-    absolute_schema_path:
-    - additionalProperties
-    message: Additional properties are not allowed ('datePublished', 'doi', 'publishedBy'
-      were unexpected)
-    validator: additionalProperties
-    validator_value: false
-  type: jsonschema validation
-- context: []
-  instance_index: 0
-  instantiates: Dandiset
   message: '{''name'': ''Medial Temporal Lobe'', ''schemaKey'': ''GenericType''} is
     not of type ''string'' in /about/0'
   severity: ERROR
@@ -50,6 +35,90 @@
     - type
     message: '{''name'': ''Medial Frontal Cortex'', ''schemaKey'': ''Anatomy''} is
       not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''amygdala'', ''schemaKey'': ''Anatomy'', ''identifier'': ''http://purl.obolibrary.org/obo/UBERON_0001876''}
+    is not of type ''string'' in /about/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 2
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''amygdala'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0001876''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''anterior cingulate cortex'', ''schemaKey'': ''Anatomy'',
+    ''identifier'': ''http://purl.obolibrary.org/obo/UBERON_0009835''} is not of type
+    ''string'' in /about/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 3
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''anterior cingulate cortex'', ''schemaKey'': ''Anatomy'',
+      ''identifier'': ''http://purl.obolibrary.org/obo/UBERON_0009835''} is not of
+      type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''working memory'', ''schemaKey'': ''GenericType'', ''identifier'':
+    ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b5a7''} is not of type
+    ''string'' in /about/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 4
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''working memory'', ''schemaKey'': ''GenericType'', ''identifier'':
+      ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b5a7''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''epilepsy'', ''schemaKey'': ''Disorder'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/DOID_1826''} is not of type ''string'' in /about/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 5
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''epilepsy'', ''schemaKey'': ''Disorder'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/DOID_1826''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -91,8 +160,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Kaminski, Jan'', ''roleName'': [], ''schemaKey'': ''Person'',
-    ''identifier'': ''0000-0002-8663-7314'', ''affiliation'': [], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/1'
+    ''identifier'': ''0000-0002-8663-7314'', ''affiliation'': [{''name'': ''Cedars-Sinai
+    Medical Center'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02pammg90''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -104,8 +174,9 @@
     - items
     - type
     message: '{''name'': ''Kaminski, Jan'', ''roleName'': [], ''schemaKey'': ''Person'',
-      ''identifier'': ''0000-0002-8663-7314'', ''affiliation'': [], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''identifier'': ''0000-0002-8663-7314'', ''affiliation'': [{''name'': ''Cedars-Sinai
+      Medical Center'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02pammg90''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -114,7 +185,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Brzezicka, Aneta'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-1950-4180'', ''affiliation'':
-    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+    [{''name'': ''Uniwersytet SWPS'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/0407f1r36''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -127,7 +200,9 @@
     - type
     message: '{''name'': ''Brzezicka, Aneta'', ''roleName'': [''dcite:Author'', ''dcite:DataCollector''],
       ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-1950-4180'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      [{''name'': ''Uniwersytet SWPS'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/0407f1r36''}], ''includeInCitation'': True} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -135,8 +210,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Reed, Chrystal M.'', ''roleName'': [], ''schemaKey'': ''Person'',
-    ''identifier'': ''0000-0002-7157-3645'', ''affiliation'': [], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/3'
+    ''identifier'': ''0000-0002-7157-3645'', ''affiliation'': [{''name'': ''Cedars-Sinai
+    Medical Center'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02pammg90''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -148,8 +224,9 @@
     - items
     - type
     message: '{''name'': ''Reed, Chrystal M.'', ''roleName'': [], ''schemaKey'': ''Person'',
-      ''identifier'': ''0000-0002-7157-3645'', ''affiliation'': [], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''identifier'': ''0000-0002-7157-3645'', ''affiliation'': [{''name'': ''Cedars-Sinai
+      Medical Center'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02pammg90''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -157,8 +234,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Chung, Jeffrey M. '', ''roleName'': [], ''schemaKey'': ''Person'',
-    ''identifier'': ''0000-0002-4989-0994'', ''affiliation'': [], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/4'
+    ''identifier'': ''0000-0002-4989-0994'', ''affiliation'': [{''name'': ''Cedars-Sinai
+    Medical Center'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02pammg90''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/4'
   severity: ERROR
   source:
     absolute_path:
@@ -170,8 +248,10 @@
     - items
     - type
     message: '{''name'': ''Chung, Jeffrey M. '', ''roleName'': [], ''schemaKey'':
-      ''Person'', ''identifier'': ''0000-0002-4989-0994'', ''affiliation'': [], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''Person'', ''identifier'': ''0000-0002-4989-0994'', ''affiliation'': [{''name'':
+      ''Cedars-Sinai Medical Center'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/02pammg90''}], ''includeInCitation'': True} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -179,8 +259,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Mamelak, Adam M.'', ''roleName'': [], ''schemaKey'': ''Person'',
-    ''identifier'': ''0000-0002-4245-6431'', ''affiliation'': [], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/5'
+    ''identifier'': ''0000-0002-4245-6431'', ''affiliation'': [{''name'': ''Cedars-Sinai
+    Medical Center'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02pammg90''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/5'
   severity: ERROR
   source:
     absolute_path:
@@ -192,8 +273,9 @@
     - items
     - type
     message: '{''name'': ''Mamelak, Adam M.'', ''roleName'': [], ''schemaKey'': ''Person'',
-      ''identifier'': ''0000-0002-4245-6431'', ''affiliation'': [], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''identifier'': ''0000-0002-4245-6431'', ''affiliation'': [{''name'': ''Cedars-Sinai
+      Medical Center'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02pammg90''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -247,8 +329,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Sponsor''],
-    ''schemaKey'': ''Organization'', ''awardNumber'': ''R01MH110831'', ''contactPoint'':
-    [], ''includeInCitation'': False} is not of type ''string'' in /contributor/7'
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+    ''awardNumber'': ''R01MH110831'', ''contactPoint'': [], ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -260,8 +343,9 @@
     - items
     - type
     message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Sponsor''],
-      ''schemaKey'': ''Organization'', ''awardNumber'': ''R01MH110831'', ''contactPoint'':
-      [], ''includeInCitation'': False} is not of type ''string'''
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+      ''awardNumber'': ''R01MH110831'', ''contactPoint'': [], ''includeInCitation'':
+      False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -292,9 +376,10 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''National Insitute of Neurological Disorders and Stroke'',
-    ''roleName'': [''dcite:Sponsor''], ''schemaKey'': ''Organization'', ''awardNumber'':
-    ''U01NS117839, U01NS098961'', ''contactPoint'': [], ''includeInCitation'': False}
-    is not of type ''string'' in /contributor/9'
+    ''roleName'': [''dcite:Sponsor''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''U01NS117839, U01NS098961'',
+    ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''
+    in /contributor/9'
   severity: ERROR
   source:
     absolute_path:
@@ -306,9 +391,9 @@
     - items
     - type
     message: '{''name'': ''National Insitute of Neurological Disorders and Stroke'',
-      ''roleName'': [''dcite:Sponsor''], ''schemaKey'': ''Organization'', ''awardNumber'':
-      ''U01NS117839, U01NS098961'', ''contactPoint'': [], ''includeInCitation'': False}
-      is not of type ''string'''
+      ''roleName'': [''dcite:Sponsor''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''U01NS117839, U01NS098961'',
+      ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

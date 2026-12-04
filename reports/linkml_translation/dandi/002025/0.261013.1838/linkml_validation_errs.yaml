@@ -1,0 +1,114 @@
+- context:
+  - '{''id'': ''urn:uuid:db80b64b-d4fb-4fd4-89a0-5596578aa711'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-13T18:38:29.181982+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-13T18:38:29.181982+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:cfc6f54c-db02-42f9-a188-8822df548530'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:cfc6f54c-db02-42f9-a188-8822df548530'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:db80b64b-d4fb-4fd4-89a0-5596578aa711'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-10-13T18:38:29.181982+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-10-13T18:38:29.181982+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:cfc6f54c-db02-42f9-a188-8822df548530'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:cfc6f54c-db02-42f9-a188-8822df548530'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:cfc6f54c-db02-42f9-a188-8822df548530'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Haesemeyer, Martin'', ''email'': ''haesemeyer.1@osu.edu'',
+    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0003-2704-3601'', ''affiliation'': [{''name'': ''The Ohio State University'',
+    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+    ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Haesemeyer, Martin'', ''email'': ''haesemeyer.1@osu.edu'',
+      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0003-2704-3601'', ''affiliation'': [{''name'': ''The Ohio State University'',
+      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''awardNumber'': ''R01NS123887''} is not of type
+    ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''awardNumber'': ''R01NS123887''} is not of
+      type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Cutler, Bradley'', ''roleName'': [''dcite:DataCollector''],
+    ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''The Ohio State University'',
+    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+    ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Cutler, Bradley'', ''roleName'': [''dcite:DataCollector''],
+      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''The Ohio State University'',
+      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

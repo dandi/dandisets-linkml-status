@@ -1,4 +1,7 @@
-about: []
+about:
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a17f
+  name: emotion
+  schemaKey: GenericType
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -40,38 +43,53 @@ assetsSummary:
   - ProcessingModule
   - ElectrodeGroup
   - BehavioralTimeSeries
-citation: Liu, Tony X; Kauvar, Isaac; Richman, Ethan (2025) Brain-wide human electrophysiology
+citation: Liu, Tony X; Kauvar, Isaac; Richman, Ethan (2026) Brain-wide human electrophysiology
   during aversive stimuli and ketamine (Version draft) [Data set]. DANDI Archive.
   https://dandiarchive.org/dandiset/001347/draft
 contributor:
 - awardNumber: 1 P50 DA 042012-01A1
+  identifier: https://ror.org/01cwqze88
   name: National Institutes of Health (NIH)
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- email: txliu@stanford.edu
+- affiliation:
+  - identifier: https://ror.org/00f54p054
+    name: Stanford University
+    schemaKey: Affiliation
+  email: txliu@stanford.edu
   identifier: 0000-0001-9334-8492
   includeInCitation: true
   name: Liu, Tony X
   roleName:
   - dcite:ContactPerson
+  - dcite:Author
   schemaKey: Person
-- email: ikauvar@stanford.edu
+- affiliation:
+  - identifier: https://ror.org/00f54p054
+    name: Stanford University
+    schemaKey: Affiliation
+  email: ikauvar@stanford.edu
   identifier: 0000-0002-1336-0721
   includeInCitation: true
   name: Kauvar, Isaac
   roleName:
   - dcite:ContactPerson
+  - dcite:Author
   schemaKey: Person
-- email: erichamc@gmail.com
+- affiliation:
+  - identifier: https://ror.org/00f54p054
+    name: Stanford University
+    schemaKey: Affiliation
+  email: erichamc@gmail.com
   identifier: 0000-0001-8471-266X
   includeInCitation: true
   name: Richman, Ethan
   roleName:
   - dcite:ContactPerson
+  - dcite:Author
   schemaKey: Person
 dateCreated: '2025-02-23T22:42:03.000744+00:00'
-datePublished: '2025-05-28T07:02:16.149392+00:00'
 description: "Brain-wide human electrophysiology associated with Kauvar*, Richman*,
   Liu* et al Science (2025). \n\nRegarding data folders, subjects with prefix \"SD\"
   indicate iEEG human participants, \"h\" indicate non-iEEG eyepuff human participants,
@@ -80,26 +98,28 @@ description: "Brain-wide human electrophysiology associated with Kauvar*, Richma
 ethicsApproval: []
 id: DANDI:001347/draft
 identifier: DANDI:001347
-keywords: []
+keywords:
+- ketamine
+- aversive stimuli
+- intracranial EEG
+- air puff
+- emotional response
+- cross-species comparison
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001347/versions/draft/assets/
 name: Brain-wide human electrophysiology during aversive stimuli and ketamine
 protocol: []
-publishedBy:
-  endDate: '2025-05-28T07:02:16.149392+00:00'
-  id: urn:uuid:0ac6051c-9aaa-4228-9292-848349f424d7
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2025-05-28T07:02:16.149392+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:afe011c5-7831-45e6-9727-1367027ab954
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
-relatedResource: []
+relatedResource:
+- identifier: doi:10.1126/science.adt3971
+  name: Conserved brain-wide emergence of emotional response from sensory experience
+    in humans and mice
+  relation: dcite:IsDescribedBy
+  repository: Science
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1126/science.adt3971
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.9

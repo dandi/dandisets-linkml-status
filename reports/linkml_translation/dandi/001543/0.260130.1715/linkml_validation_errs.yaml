@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:b1c1ab09-62cd-4146-bbdd-6c3590c3a7dd'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-01-30T17:15:55.370526+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-01-30T17:15:55.370526+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:818b30a5-f932-4c08-893f-c61ba59b000c'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:818b30a5-f932-4c08-893f-c61ba59b000c'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:b1c1ab09-62cd-4146-bbdd-6c3590c3a7dd'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-01-30T17:15:55.370526+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-01-30T17:15:55.370526+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:818b30a5-f932-4c08-893f-c61ba59b000c'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:b1c1ab09-62cd-4146-bbdd-6c3590c3a7dd'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2026-01-30T17:15:55.370526+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2026-01-30T17:15:55.370526+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:818b30a5-f932-4c08-893f-c61ba59b000c'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:818b30a5-f932-4c08-893f-c61ba59b000c'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:b1c1ab09-62cd-4146-bbdd-6c3590c3a7dd'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2026-01-30T17:15:55.370526+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2026-01-30T17:15:55.370526+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:818b30a5-f932-4c08-893f-c61ba59b000c'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:818b30a5-f932-4c08-893f-c61ba59b000c'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Rauscher, Bradley'', ''email'': ''bcraus@bu.edu'', ''roleName'':
     [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
     True} is not of type ''string'' in /contributor/0'
@@ -48,7 +64,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Fomin-Thunemann, Natalie'', ''schemaKey'': ''Person''} is
     not of type ''string'' in /contributor/1'
   severity: ERROR
@@ -68,7 +84,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kura, Sreekanth'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/2'
   severity: ERROR
@@ -88,7 +104,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Doran, Patrick'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/3'
   severity: ERROR
@@ -108,7 +124,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Perez, Pablo'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/4'
   severity: ERROR
@@ -128,7 +144,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: "{'name': 'K\u0131l\u0131\xE7, K\u0131v\u0131lc\u0131m', 'schemaKey': 'Person'}
     is not of type 'string' in /contributor/5"
   severity: ERROR
@@ -148,7 +164,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Martin, Emily'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/6'
   severity: ERROR
@@ -168,7 +184,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Balog, Dora'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/7'
   severity: ERROR
@@ -188,7 +204,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Chai, Nathan'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/8'
   severity: ERROR
@@ -208,7 +224,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Froio, Francesca'', ''schemaKey'': ''Person''} is not of
     type ''string'' in /contributor/9'
   severity: ERROR
@@ -228,7 +244,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Bloniasz, Patrick'', ''schemaKey'': ''Person''} is not of
     type ''string'' in /contributor/10'
   severity: ERROR
@@ -248,7 +264,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Herrema, Kate'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/11'
   severity: ERROR
@@ -268,7 +284,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Tang, Rockwell'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/12'
   severity: ERROR
@@ -288,7 +304,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Knudstrup, Scott'', ''schemaKey'': ''Person''} is not of
     type ''string'' in /contributor/13'
   severity: ERROR
@@ -308,7 +324,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Garcia, Andrew'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/14'
   severity: ERROR
@@ -328,7 +344,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Jiang, John'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/15'
   severity: ERROR
@@ -348,7 +364,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Gavornik, Jeffrey'', ''schemaKey'': ''Person''} is not of
     type ''string'' in /contributor/16'
   severity: ERROR
@@ -368,7 +384,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''London, Michael'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/17'
   severity: ERROR
@@ -388,7 +404,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kleinfeld, David'', ''schemaKey'': ''Person''} is not of
     type ''string'' in /contributor/18'
   severity: ERROR
@@ -408,7 +424,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Hasselmo, Michael'', ''schemaKey'': ''Person''} is not of
     type ''string'' in /contributor/19'
   severity: ERROR
@@ -428,7 +444,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Lewis, Laura'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/20'
   severity: ERROR
@@ -448,7 +464,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Sakadzic, Sava'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/21'
   severity: ERROR
@@ -468,7 +484,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Tian, Lei'', ''schemaKey'': ''Person''} is not of type ''string''
     in /contributor/22'
   severity: ERROR
@@ -488,7 +504,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Mishne, Gal'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/23'
   severity: ERROR
@@ -508,7 +524,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Stephen, Emily'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/24'
   severity: ERROR
@@ -528,7 +544,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Thunemann, Martin'', ''schemaKey'': ''Person''} is not of
     type ''string'' in /contributor/25'
   severity: ERROR
@@ -548,7 +564,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Boas, David'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/26'
   severity: ERROR
@@ -568,7 +584,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Devor, Anna'', ''schemaKey'': ''Person''} is not of type
     ''string'' in /contributor/27'
   severity: ERROR

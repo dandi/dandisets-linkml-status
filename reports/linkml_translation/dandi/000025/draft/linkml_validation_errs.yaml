@@ -22,3 +22,27 @@
     validator: type
     validator_value: string
   type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Soltuzu, Liviu'', ''email'': ''liviusoltuzu@yahoo.com'',
+    ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
+    ''contactPoint'': [{''email'': ''liviusoltuzu@yahoo.com'', ''schemaKey'': ''ContactPoint''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Soltuzu, Liviu'', ''email'': ''liviusoltuzu@yahoo.com'',
+      ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
+      ''contactPoint'': [{''email'': ''liviusoltuzu@yahoo.com'', ''schemaKey'': ''ContactPoint''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

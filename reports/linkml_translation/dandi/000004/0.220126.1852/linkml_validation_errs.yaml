@@ -1,32 +1,48 @@
-- context: []
+- context:
+  - '{''id'': ''urn:uuid:b03339f2-16b9-44bf-b0b7-3da1f323ac95'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-01-26T18:51:18.860919+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-01-26T18:51:18.860919+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:566b874c-f7f1-41e3-b540-9b017d06db72'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:566b874c-f7f1-41e3-b540-9b017d06db72'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:b03339f2-16b9-44bf-b0b7-3da1f323ac95'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2022-01-26T18:51:18.860919+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2022-01-26T18:51:18.860919+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:566b874c-f7f1-41e3-b540-9b017d06db72'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
   instance_index: 0
-  instantiates: PublishedDandiset
-  message: '{''id'': ''urn:uuid:b03339f2-16b9-44bf-b0b7-3da1f323ac95'', ''name'':
-    ''DANDI publish'', ''endDate'': ''2022-01-26T18:51:18.860919+00:00'', ''schemaKey'':
-    ''PublishActivity'', ''startDate'': ''2022-01-26T18:51:18.860919+00:00'', ''wasAssociatedWith'':
-    [{''id'': ''urn:uuid:566b874c-f7f1-41e3-b540-9b017d06db72'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'' in /publishedBy'
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:566b874c-f7f1-41e3-b540-9b017d06db72'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
   severity: ERROR
   source:
     absolute_path:
     - publishedBy
+    - wasAssociatedWith
+    - 0
     absolute_schema_path:
     - properties
     - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
     - type
-    message: '{''id'': ''urn:uuid:b03339f2-16b9-44bf-b0b7-3da1f323ac95'', ''name'':
-      ''DANDI publish'', ''endDate'': ''2022-01-26T18:51:18.860919+00:00'', ''schemaKey'':
-      ''PublishActivity'', ''startDate'': ''2022-01-26T18:51:18.860919+00:00'', ''wasAssociatedWith'':
-      [{''id'': ''urn:uuid:566b874c-f7f1-41e3-b540-9b017d06db72'', ''name'': ''DANDI
-      API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''}]} is not of type ''string'''
+    message: '{''id'': ''urn:uuid:566b874c-f7f1-41e3-b540-9b017d06db72'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Medial Temporal Lobe'', ''schemaKey'': ''GenericType''} is
     not of type ''string'' in /about/0'
   severity: ERROR
@@ -46,7 +62,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Chandravadia, Nand'', ''email'': ''nandc10@gmail.com'', ''roleName'':
     [''dcite:Author'', ''dcite:ContactPerson'', ''dcite:DataCurator'', ''dcite:DataManager'',
     ''dcite:FormalAnalysis'', ''dcite:Investigation'', ''dcite:Maintainer'', ''dcite:Methodology'',
@@ -80,7 +96,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Liang, Dehua'', ''email'': ''liang134@mail.chapman.edu'',
     ''roleName'': [''dcite:Author'', ''dcite:Methodology'', ''dcite:ProjectMember'',
     ''dcite:Software'', ''dcite:Validation''], ''schemaKey'': ''Person'', ''affiliation'':
@@ -111,7 +127,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Schjetnan, Andrea Gomez Palacio'', ''email'': ''Andrea.Schjetan@uhnresearch.ca'',
     ''roleName'': [''dcite:Author'', ''dcite:DataCollector'', ''dcite:ProjectMember'',
     ''dcite:Validation''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-4319-7689'',
@@ -139,7 +155,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Carlson, April'', ''email'': ''april.carlson@tufts.edu'',
     ''roleName'': [''dcite:Author'', ''dcite:DataCurator'', ''dcite:ProjectMember'',
     ''dcite:Validation''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-9207-7069'',
@@ -167,7 +183,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Faraut, Mailys'', ''email'': ''mailyscm.faraut@gmail.com'',
     ''roleName'': [''dcite:Author'', ''dcite:DataCollector'', ''dcite:ProjectMember'',
     ''dcite:Validation''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
@@ -195,7 +211,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Chung, Jeffrey M.'', ''email'': ''Jeffrey.Chung@cshs.org'',
     ''roleName'': [''dcite:Author'', ''dcite:ProjectMember'', ''dcite:Validation''],
     ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Department of Neurology,
@@ -223,7 +239,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Reed, Chrystal M.'', ''email'': ''Chrystal.Reed@csmc.edu'',
     ''roleName'': [''dcite:Author'', ''dcite:ProjectMember'', ''dcite:Validation''],
     ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Department of Neurology,
@@ -251,7 +267,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Dichter, Ben'', ''email'': ''ben.dichter@gmail.com'', ''roleName'':
     [''dcite:Author'', ''dcite:Software'', ''dcite:ProjectMember'', ''dcite:Validation''],
     ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Biological Systems &
@@ -283,7 +299,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Maoz, Uri'', ''email'': ''maoz.uri@gmail.com'', ''roleName'':
     [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:ProjectMember'', ''dcite:Validation''],
     ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Institute for Interdisciplinary
@@ -317,7 +333,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kalia, Suneil K.'', ''email'': ''suneil.kalia@uhn.ca'', ''roleName'':
     [''dcite:Author'', ''dcite:ProjectMember'', ''dcite:Validation''], ''schemaKey'':
     ''Person'', ''affiliation'': [{''name'': ''Division of Neurosurgery, Department
@@ -348,7 +364,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Valiante, Taufik A.'', ''email'': ''Taufik.Valiante@uhn.ca'',
     ''roleName'': [''dcite:Author'', ''dcite:ProjectMember'', ''dcite:Validation''],
     ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Krembil Brain Institute,
@@ -379,7 +395,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Mamelak, Adam N.'', ''email'': ''Adam.Mamelak@cshs.org'',
     ''roleName'': [''dcite:Author'', ''dcite:ProjectMember'', ''dcite:Validation''],
     ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Department of Neurosurgery,
@@ -407,7 +423,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Rutishauser, Ueli'', ''email'': ''Ueli.Rutishauser@cshs.org'',
     ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'', ''dcite:FundingAcquisition'',
     ''dcite:ProjectMember'', ''dcite:Resources'', ''dcite:Software'', ''dcite:Supervision'',
@@ -455,7 +471,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
     ''roleName'': [''dcite:Sponsor''], ''schemaKey'': ''Organization'', ''awardNumber'':
     ''U01NS103792'', ''contactPoint'': [], ''includeInCitation'': False} is not of
@@ -479,7 +495,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Sponsor''],
     ''schemaKey'': ''Organization'', ''awardNumber'': ''1554105'', ''contactPoint'':
     [], ''includeInCitation'': False} is not of type ''string'' in /contributor/14'
@@ -501,7 +517,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Sponsor''],
     ''schemaKey'': ''Organization'', ''awardNumber'': ''R01MH110831'', ''contactPoint'':
     [], ''includeInCitation'': False} is not of type ''string'' in /contributor/15'
@@ -523,7 +539,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''McKnight Endowment for Neuroscience'', ''roleName'': [''dcite:Sponsor''],
     ''schemaKey'': ''Organization'', ''contactPoint'': [], ''includeInCitation'':
     False} is not of type ''string'' in /contributor/16'
@@ -545,7 +561,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''NARSAD Young Investigator grant from the Brain & Behavior
     Research Foundation'', ''roleName'': [''dcite:Sponsor''], ''schemaKey'': ''Organization'',
     ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''
@@ -568,7 +584,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''Kavli Foundation'', ''roleName'': [''dcite:Sponsor''], ''schemaKey'':
     ''Organization'', ''contactPoint'': [], ''includeInCitation'': False} is not of
     type ''string'' in /contributor/18'
@@ -590,7 +606,7 @@
   type: jsonschema validation
 - context: []
   instance_index: 0
-  instantiates: PublishedDandiset
+  instantiates: Dandiset
   message: '{''name'': ''BRAIN initiative'', ''roleName'': [''dcite:Sponsor''], ''schemaKey'':
     ''Organization'', ''awardNumber'': ''U19NS104590'', ''contactPoint'': [], ''includeInCitation'':
     False} is not of type ''string'' in /contributor/19'

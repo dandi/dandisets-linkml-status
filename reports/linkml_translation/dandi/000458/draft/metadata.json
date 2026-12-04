@@ -2,7 +2,23 @@
   "id": "DANDI:000458/draft",
   "url": "https://dandiarchive.org/dandiset/000458/draft",
   "name": "Simultaneous electroencephalography, extracellular electrophysiology, and cortical electrical stimulation in head-fixed mice",
-  "about": [],
+  "about": [
+    {
+      "name": "Isocortex",
+      "schemaKey": "Anatomy",
+      "identifier": "https://purl.brain-bican.org/ontology/mbao/MBA_315"
+    },
+    {
+      "name": "Thalamus",
+      "schemaKey": "Anatomy",
+      "identifier": "https://purl.brain-bican.org/ontology/mbao/MBA_549"
+    },
+    {
+      "name": "consciousness",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d09e35"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,14 +29,15 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Claar, Leslie D; Rembado, Irene; Kuyat, Jacqulyn R; Russo, Simone; Marks, Lydia C; Olsen, Shawn R; Koch, Christof (2023) Simultaneous electroencephalography, extracellular electrophysiology, and cortical electrical stimulation in head-fixed mice (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000458/draft",
+  "citation": "Claar, Leslie D; Rembado, Irene; Kuyat, Jacqulyn R; Russo, Simone; Marks, Lydia C; Olsen, Shawn R; Koch, Christof (2026) Simultaneous electroencephalography, extracellular electrophysiology, and cortical electrical stimulation in head-fixed mice (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000458/draft",
   "keywords": [
     "EEG",
     "Neuropixels",
     "electrical stimulation",
     "brain states",
     "cortico-thalamic interactions",
-    "extracellular electrophysiology"
+    "extracellular electrophysiology",
+    "isoflurane anesthesia"
   ],
   "protocol": [],
   "schemaKey": "Dandiset",
@@ -53,6 +70,7 @@
         "dcite:ContactPerson"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0001-7121-4442",
       "affiliation": [
         {
           "name": "Allen Institute",
@@ -83,6 +101,7 @@
         "dcite:Author"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-7762-1900",
       "affiliation": [
         {
           "name": "Allen Institute",
@@ -98,6 +117,7 @@
         "dcite:Author"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-7270-2680",
       "affiliation": [
         {
           "name": "Allen Institute",
@@ -113,6 +133,7 @@
         "dcite:Author"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-9568-7057",
       "affiliation": [
         {
           "name": "Allen Institute",
@@ -128,6 +149,7 @@
         "dcite:Author"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0001-6482-8067",
       "affiliation": [
         {
           "name": "Allen Institute",
@@ -144,6 +166,7 @@
         "dcite:Funder"
       ],
       "schemaKey": "Organization",
+      "identifier": "https://ror.org/01a4es322",
       "contactPoint": [],
       "includeInCitation": false
     },
@@ -166,22 +189,6 @@
   ],
   "dateCreated": "2023-03-16T16:02:14.771820+00:00",
   "description": "In this set of experiments, we recorded neural signals using an electroencephalography (EEG) array and Neuropixels probes while directly electrically stimulating the cortex in awake and anesthetized head-fixed mice. Details of the experiments can be found in the associated manuscript (Claar, Rembado et al., 2023). Briefly, the recordings and stimulation commenced while the mouse was awake, free to rest or move on a rotating disc. After delivering a series of stimuli, anesthesia was induced with isoflurane (5% via inhalation). Once a surgical level of anesthesia was reached, the mouse was maintained unconscious (1-1.5% isoflurane) during the delivery of another series of stimuli. In some subjects another series of stimuli was delivered after the isoflurane was turned off, this epoch/state is referred to as \u201crecovery\u201d in the dataset.\n\nEach session file includes the following data: raw EEG signals from all 30 surface electrodes and the associated electrode information; raw LFP signals from all electrodes on all Neuropixels probes (if used) and the associated electrode information; spike times for all units (spike sorted with Kilosort 2.0) that passed our quality threshold with associated information (brain region, spike waveform duration, etc.); subject\u2019s speed computed from the rotation of the disc for the entire session; epochs marking when isoflurane was induced and when it was maintained; and a trial table containing information about every stimulus delivered throughout the session.\n\nAll sessions included an awake and an isoflurane epoch, but not all sessions included a recovery epoch. Some subjects received visual stimulation trials (visual stimuli presented on a screen in the subject\u2019s right field of view) interleaved with the electrical stimulation trials.",
-  "publishedBy": {
-    "id": "urn:uuid:9365f375-532b-46e6-92bb-b6587df796f0",
-    "name": "DANDI publish",
-    "endDate": "2023-03-17T00:39:49.682458+00:00",
-    "schemaKey": "PublishActivity",
-    "startDate": "2023-03-17T00:39:49.682458+00:00",
-    "wasAssociatedWith": [
-      {
-        "id": "urn:uuid:67d2b19b-0f63-4846-891c-894c7cde6086",
-        "name": "DANDI API",
-        "version": "0.1.0",
-        "schemaKey": "Software",
-        "identifier": "RRID:SCR_017571"
-      }
-    ]
-  },
   "studyTarget": [],
   "assetsSummary": {
     "species": [
@@ -214,19 +221,15 @@
     "numberOfSubjects": 23,
     "variableMeasured": [
       "BehavioralTimeSeries",
-      "Units",
       "ElectricalSeries",
       "ElectrodeGroup",
-      "LFP",
-      "ProcessingModule"
+      "ProcessingModule",
+      "Units",
+      "LFP"
     ],
     "measurementTechnique": [
       {
         "name": "surgical technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
-      {
-        "name": "spike sorting technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
@@ -238,16 +241,19 @@
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "signal filtering technique",
+        "name": "multi electrode extracellular electrophysiology recording technique",
         "schemaKey": "MeasurementTechniqueType"
       },
       {
-        "name": "multi electrode extracellular electrophysiology recording technique",
+        "name": "spike sorting technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "signal filtering technique",
         "schemaKey": "MeasurementTechniqueType"
       }
     ]
   },
-  "datePublished": "2023-03-17T00:39:49.682458+00:00",
   "schemaVersion": "0.6.4",
   "ethicsApproval": [],
   "wasGeneratedBy": [],
@@ -257,7 +263,7 @@
       "name": "Cortico-thalamo-cortical interactions modulate electrically evoked EEG responses in mice",
       "relation": "dcite:IsDescribedBy",
       "schemaKey": "Resource",
-      "identifier": "Reviewed preprint (eLife)",
+      "identifier": "doi:10.7554/elife.84630",
       "repository": "eLife"
     },
     {

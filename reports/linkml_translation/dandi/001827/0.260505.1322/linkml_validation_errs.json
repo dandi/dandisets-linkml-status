@@ -1,0 +1,57 @@
+[
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'id': 'urn:uuid:38cc7ee7-d9c3-45ad-8cd8-54419a1a51e2', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:e73ed64c-8d21-41e8-b843-efff2da9c70a', 'name': 'DANDI publish', 'endDate': '2026-05-05T13:22:49.557944+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-05-05T13:22:49.557944+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:38cc7ee7-d9c3-45ad-8cd8-54419a1a51e2', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:38cc7ee7-d9c3-45ad-8cd8-54419a1a51e2', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:e73ed64c-8d21-41e8-b843-efff2da9c70a', 'name': 'DANDI publish', 'endDate': '2026-05-05T13:22:49.557944+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-05-05T13:22:49.557944+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:38cc7ee7-d9c3-45ad-8cd8-54419a1a51e2', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
+    "source": {
+      "message": "{'id': 'urn:uuid:38cc7ee7-d9c3-45ad-8cd8-54419a1a51e2', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "absolute_path": [
+        "publishedBy",
+        "wasAssociatedWith",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Gutekundt, Claire-Anne', 'email': 'cguteku@emory.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Gutekundt, Claire-Anne', 'email': 'cguteku@emory.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  }
+]

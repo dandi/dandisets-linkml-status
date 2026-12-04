@@ -1,0 +1,104 @@
+- context:
+  - '{''id'': ''urn:uuid:0981c787-4b7b-4501-b838-17d0feee9af2'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-04-14T13:16:37.105624+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-04-14T13:16:37.105624+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c5c75dea-22bf-4a74-9cfe-cb36697a6ee6'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:c5c75dea-22bf-4a74-9cfe-cb36697a6ee6'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:0981c787-4b7b-4501-b838-17d0feee9af2'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-04-14T13:16:37.105624+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-04-14T13:16:37.105624+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:c5c75dea-22bf-4a74-9cfe-cb36697a6ee6'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:c5c75dea-22bf-4a74-9cfe-cb36697a6ee6'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:c5c75dea-22bf-4a74-9cfe-cb36697a6ee6'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''schemaKey'': ''GenericType''} is not of type ''string'' in /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''schemaKey'': ''GenericType''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Armstrong, Alex'', ''email'': ''alexga2@illinois.edu'', ''roleName'':
+    [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Armstrong, Alex'', ''email'': ''alexga2@illinois.edu'',
+      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
+      [], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Vlasov, Yurii'', ''email'': ''yvlasov@illinois.edu'', ''roleName'':
+    [''dcite:ProjectLeader''], ''schemaKey'': ''Person'', ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Vlasov, Yurii'', ''email'': ''yvlasov@illinois.edu'', ''roleName'':
+      [''dcite:ProjectLeader''], ''schemaKey'': ''Person'', ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

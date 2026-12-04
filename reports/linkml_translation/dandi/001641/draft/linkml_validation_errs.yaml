@@ -1,14 +1,44 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Taniguchi, Masachika'', ''email'': ''mtanigu-vendor@oist.jp'',
-    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
-    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+  message: '{''url'': ''https://www.oist.jp/ncu'', ''name'': ''Doya, Kenji'', ''email'':
+    ''doya@oist.jp'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
+    ''dcite:ContactPerson'', ''dcite:ProjectLeader''], ''schemaKey'': ''Person'',
+    ''identifier'': ''0000-0002-2446-6820'', ''affiliation'': [{''name'': ''Okinawa
+    Institute of Science and Technology Graduate University'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/02qg15b79''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
     - contributor
     - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''url'': ''https://www.oist.jp/ncu'', ''name'': ''Doya, Kenji'', ''email'':
+      ''doya@oist.jp'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
+      ''dcite:ContactPerson'', ''dcite:ProjectLeader''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0000-0002-2446-6820'', ''affiliation'': [{''name'': ''Okinawa
+      Institute of Science and Technology Graduate University'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/02qg15b79''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Taniguchi, Masachika'', ''email'': ''mtanigu-vendor@oist.jp'',
+    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
+    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
     absolute_schema_path:
     - properties
     - contributor
