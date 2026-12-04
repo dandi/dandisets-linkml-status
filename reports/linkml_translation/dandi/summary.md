@@ -449,8 +449,8 @@
 | [000617](./000617/) | [draft](./000617/draft/metadata.yaml) | [2 (2 value_error)](./000617/draft/pydantic_validation_errs.yaml) | [19 (19)](./000617/draft/linkml_validation_errs.yaml) | 2025-03-12T01:31:02.024054+00:00 | Published | 0.6.4 |
 | [000618](./000618/) | [draft](./000618/draft/metadata.yaml) | 0 | [14 (14)](./000618/draft/linkml_validation_errs.yaml) | 2026-09-27T22:50:24.830098+00:00 | Valid | 0.6.4 |
 | [000619](./000619/) | [draft](./000619/draft/metadata.yaml) | 0 | [1 (1)](./000619/draft/linkml_validation_errs.yaml) | 2023-08-07T13:16:15.908261+00:00 | Invalid | 0.6.4 |
-| [000620](./000620/) | [0.261019.2000](./000620/0.261019.2000/metadata.yaml) | 0 | [10 (10)](./000620/0.261019.2000/linkml_validation_errs.yaml) | 2026-10-19T20:00:39.182621+00:00 | Valid | 0.6.4 |
-| [000620](./000620/) | [draft](./000620/draft/metadata.yaml) | 0 | [9 (9)](./000620/draft/linkml_validation_errs.yaml) | 2026-12-03T01:17:19.290933+00:00 | Valid | 0.6.4 |
+| [000620](./000620/) | [0.261204.0247](./000620/0.261204.0247/metadata.yaml) | 0 | [10 (10)](./000620/0.261204.0247/linkml_validation_errs.yaml) | 2026-12-04T02:47:07.657318+00:00 | Valid | 0.6.4 |
+| [000620](./000620/) | [draft](./000620/draft/metadata.yaml) | 0 | [9 (9)](./000620/draft/linkml_validation_errs.yaml) | 2026-12-04T02:47:06.622951+00:00 | Published | 0.6.4 |
 | [000623](./000623/) | [0.240227.2023](./000623/0.240227.2023/metadata.yaml) | [1 (1 value_error)](./000623/0.240227.2023/pydantic_validation_errs.yaml) | [12 (12)](./000623/0.240227.2023/linkml_validation_errs.yaml) | 2024-02-27T20:23:40.470466+00:00 | Valid | 0.6.4 |
 | [000623](./000623/) | [draft](./000623/draft/metadata.yaml) | 0 | [11 (11)](./000623/draft/linkml_validation_errs.yaml) | 2026-10-31T01:47:08.660634+00:00 | Valid | 0.6.4 |
 | [000624](./000624/) | [draft](./000624/draft/metadata.yaml) | [1 (1 string_pattern_mismatch)](./000624/draft/pydantic_validation_errs.yaml) | [11 (11)](./000624/draft/linkml_validation_errs.yaml) | 2023-10-13T20:53:55.688652+00:00 | Invalid | 0.6.4 |
@@ -941,7 +941,7 @@
 | [001376](./001376/) | [draft](./001376/draft/metadata.yaml) | 0 | [1 (1)](./001376/draft/linkml_validation_errs.yaml) | 2025-04-07T14:30:43.904267+00:00 | Invalid | 0.6.9 |
 | [001409](./001409/) | [draft](./001409/draft/metadata.yaml) | 0 | [1 (1)](./001409/draft/linkml_validation_errs.yaml) | 2025-04-08T14:41:48.077378+00:00 | Invalid | 0.6.9 |
 | [001410](./001410/) | [draft](./001410/draft/metadata.yaml) | 0 | [2 (2)](./001410/draft/linkml_validation_errs.yaml) | 2025-04-08T14:49:48.032356+00:00 | Invalid | 0.6.9 |
-| [001412](./001412/) | [draft](./001412/draft/metadata.yaml) | 0 | [2 (2)](./001412/draft/linkml_validation_errs.yaml) | 2026-12-04T01:35:26.967861+00:00 | Valid | 0.6.9 |
+| [001412](./001412/) | [draft](./001412/draft/metadata.yaml) | 0 | [2 (2)](./001412/draft/linkml_validation_errs.yaml) | 2026-12-04T06:57:09.799827+00:00 | Valid | 0.6.9 |
 | [001413](./001413/) | [0.260916.0158](./001413/0.260916.0158/metadata.yaml) | 0 | [2 (2)](./001413/0.260916.0158/linkml_validation_errs.yaml) | 2026-09-16T01:58:04.200830+00:00 | Valid | 0.6.9 |
 | [001413](./001413/) | [draft](./001413/draft/metadata.yaml) | 0 | [1 (1)](./001413/draft/linkml_validation_errs.yaml) | 2026-09-16T01:58:03.275767+00:00 | Published | 0.6.9 |
 | [001414](./001414/) | [0.250603.1324](./001414/0.250603.1324/metadata.yaml) | 0 | [22 (22)](./001414/0.250603.1324/linkml_validation_errs.yaml) | 2025-06-03T13:24:45.363121+00:00 | Valid | 0.6.9 |
@@ -1178,7 +1178,7 @@
 | [001694](./001694/) | [draft](./001694/draft/metadata.yaml) | 0 | [1 (1)](./001694/draft/linkml_validation_errs.yaml) | 2026-01-12T21:36:08.600867+00:00 | Invalid | 0.7.0 |
 | [001695](./001695/) | [0.260319.2023](./001695/0.260319.2023/metadata.yaml) | 0 | [9 (9)](./001695/0.260319.2023/linkml_validation_errs.yaml) | 2026-03-19T20:23:11.161033+00:00 | Valid | 0.7.0 |
 | [001695](./001695/) | [draft](./001695/draft/metadata.yaml) | 0 | [8 (8)](./001695/draft/linkml_validation_errs.yaml) | 2026-03-19T20:23:09.974875+00:00 | Published | 0.7.0 |
-| [001697](./001697/) | [draft](./001697/draft/metadata.yaml) | 0 | [3 (3)](./001697/draft/linkml_validation_errs.yaml) | 2026-12-04T00:20:09.781221+00:00 | Valid | 0.7.0 |
+| [001697](./001697/) | [draft](./001697/draft/metadata.yaml) | 0 | [3 (3)](./001697/draft/linkml_validation_errs.yaml) | 2026-12-04T06:35:12.227913+00:00 | Valid | 0.7.0 |
 | [001698](./001698/) | [draft](./001698/draft/metadata.yaml) | 0 | [1 (1)](./001698/draft/linkml_validation_errs.yaml) | 2026-01-16T20:18:23.230725+00:00 | Invalid | 0.7.0 |
 | [001699](./001699/) | [0.260917.2322](./001699/0.260917.2322/metadata.yaml) | 0 | [17 (17)](./001699/0.260917.2322/linkml_validation_errs.yaml) | 2026-09-17T23:22:18.238245+00:00 | Valid | 0.7.0 |
 | [001699](./001699/) | [draft](./001699/draft/metadata.yaml) | 0 | [16 (16)](./001699/draft/linkml_validation_errs.yaml) | 2026-09-17T23:22:17.350128+00:00 | Published | 0.7.0 |
@@ -1314,7 +1314,7 @@
 | [001871](./001871/) | [draft](./001871/draft/metadata.yaml) | 0 | [2 (2)](./001871/draft/linkml_validation_errs.yaml) | 2026-06-30T16:57:08.366829+00:00 | Published | 0.7.0 |
 | [001872](./001872/) | [0.260630.1038](./001872/0.260630.1038/metadata.yaml) | 0 | [3 (3)](./001872/0.260630.1038/linkml_validation_errs.yaml) | 2026-06-30T10:38:38.523657+00:00 | Valid | 0.7.0 |
 | [001872](./001872/) | [draft](./001872/draft/metadata.yaml) | 0 | [2 (2)](./001872/draft/linkml_validation_errs.yaml) | 2026-06-30T10:38:37.808968+00:00 | Published | 0.7.0 |
-| [001873](./001873/) | [draft](./001873/draft/metadata.yaml) | 0 | [3 (3)](./001873/draft/linkml_validation_errs.yaml) | 2026-12-03T16:21:24.359760+00:00 | Valid | 0.7.0 |
+| [001873](./001873/) | [draft](./001873/draft/metadata.yaml) | 0 | [3 (3)](./001873/draft/linkml_validation_errs.yaml) | 2026-12-04T06:07:13.156903+00:00 | Valid | 0.7.0 |
 | [001874](./001874/) | [draft](./001874/draft/metadata.yaml) | 0 | [4 (4)](./001874/draft/linkml_validation_errs.yaml) | 2026-06-30T14:44:12.483567+00:00 | Valid | 0.7.0 |
 | [001875](./001875/) | [draft](./001875/draft/metadata.yaml) | 0 | [1 (1)](./001875/draft/linkml_validation_errs.yaml) | 2026-06-25T02:10:09.144395+00:00 | Valid | 0.7.0 |
 | [001876](./001876/) | [0.261014.0414](./001876/0.261014.0414/metadata.yaml) | 0 | [4 (4)](./001876/0.261014.0414/linkml_validation_errs.yaml) | 2026-10-14T04:14:35.716808+00:00 | Valid | 0.7.0 |

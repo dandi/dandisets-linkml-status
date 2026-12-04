@@ -21,9 +21,9 @@ assetsSummary:
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: surgical technique
-    schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
     schemaKey: MeasurementTechniqueType
   - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
@@ -31,7 +31,7 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 5490107572879
+  numberOfBytes: 5490108121119
   numberOfFiles: 142
   numberOfSubjects: 2
   schemaKey: AssetsSummary
@@ -40,14 +40,14 @@ assetsSummary:
     name: Macaca mulatta - Rhesus monkey
     schemaKey: SpeciesType
   variableMeasured:
-  - ElectricalSeries
   - ElectrodeGroup
+  - ElectricalSeries
   - ProcessingModule
   - Units
   - SpatialSeries
 citation: Watters, Nick; Gabel, John; Jazayeri, Mehrdad (2026) Multi-object working
   memory in macaque frontal cortex (N. Watters, J. Gabel, J. Tenenbaum, M. Jazayeri)
-  (Version 0.261019.2000) [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.000620/0.261019.2000
+  (Version 0.261204.0247) [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.000620/0.261204.0247
 contributor:
 - affiliation:
   - identifier: https://ror.org/042nb2s44
@@ -132,12 +132,12 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2023-08-09T18:02:50.024110+00:00'
-datePublished: '2026-10-19T20:00:36.247428+00:00'
+datePublished: '2026-12-04T02:47:03.711958+00:00'
 description: Dataset for macaque multi-object working memory task with frontal cortex
   neurophysiology recordings.
-doi: 10.48324/dandi.000620/0.261019.2000
+doi: 10.48324/dandi.000620/0.261204.0247
 ethicsApproval: []
-id: DANDI:000620/0.261019.2000
+id: DANDI:000620/0.261204.0247
 identifier: DANDI:000620
 keywords:
 - macaque
@@ -151,17 +151,17 @@ keywords:
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://dandiarchive.s3.amazonaws.com/dandisets/000620/0.261019.2000/assets.yaml
+- https://dandiarchive.s3.amazonaws.com/dandisets/000620/0.261204.0247/assets.yaml
 name: Multi-object working memory in macaque frontal cortex (N. Watters, J. Gabel,
   J. Tenenbaum, M. Jazayeri)
 publishedBy:
-  endDate: '2026-10-19T20:00:36.247428+00:00'
-  id: urn:uuid:28ca935a-a210-4f4a-8e40-b39865d43f1e
+  endDate: '2026-12-04T02:47:03.711958+00:00'
+  id: urn:uuid:578d94e3-8f7b-4d32-8fde-4f55f1ef66d1
   name: DANDI publish
   schemaKey: PublishActivity
-  startDate: '2026-10-19T20:00:36.247428+00:00'
+  startDate: '2026-12-04T02:47:03.711958+00:00'
   wasAssociatedWith:
-  - id: urn:uuid:b861f5c5-d942-4a6c-adb7-8a19082911d7
+  - id: urn:uuid:79a152e6-2f67-40cf-adcf-623fca37badf
     identifier: RRID:SCR_017571
     name: DANDI API
     schemaKey: Software
@@ -202,11 +202,36 @@ relatedResource:
   resourceType: dcite:Dataset
   schemaKey: Resource
   url: https://osf.io/8vmqg
-releaseNotes: Added related resources for new preprint and codebase.  No changes to
-  data.
+releaseNotes: "**Correction (December 2026): electrode references in the Neuropixels
+  and V-Probe files.**\n\nVersions up to and including 0.261019.2000 have errors in
+  how the voltage series and the units point at the electrode table. The voltage data,
+  timestamps, spike times and unit labels are not affected; only the indices that
+  link columns and units to electrode rows, and the Neuropixels channel names in the
+  spike-sorting files, are. Versions published after 0.261019.2000 correct all affected
+  files.\n\n1. *Electrode regions.* In every `_ecephys.nwb` file, the `electrodes`
+  region of each ElectricalSeries holds row numbers counted within its own probe (0
+  to n\u22121) instead of rows of the whole electrode table. As a result, `ElectricalSeriesLF`
+  points at the wrong rows in all 45 sessions with a Neuropixels probe; `ElectricalSeriesAP`
+  points at the wrong rows in the 40 sessions that also have V-Probes; and `ElectricalSeriesVP1`
+  points at V-Probe 0's rows in the 18 sessions with two V-Probes. In the old versions,
+  use the rows named `AP{i}` / `LF{i}` (by `channel_name`) for column i, and the rows
+  of group `vprobe0` / `vprobe1` in table order for the V-Probes.\n2. *LF channel
+  order.* In 7 sessions, column i of `ElectricalSeriesLF` records site `24*(i//24)
+  + ((i%24) + k) % 24`, with k: Perle 2022-05-28: \u22122; 05-29: \u22128; 05-30:
+  +12; 06-01: +8; 06-03: +6; 06-07: \u22126; 06-19: \u22126. In all other sessions
+  LF column i records site i. The AP and V-Probe columns are in order.\n3. *Spike-sorting
+  files.* In `_spikesorting.nwb`, the units' `mean_waveform_electrodes` hold row numbers
+  within the unit's probe instead of rows of the file's electrode table (wrong for
+  Neuropixels units in sessions with V-Probes and for V-Probe 1 units). The Neuropixels
+  rows' `channel_name`s are numbered from the first kept channel (`AP0`, ...) rather
+  than by their true channel; their `rel_x`/`rel_y` are correct.\n\nIn those versions,
+  the regions point at the right rows (for the 7 sessions above, LF column i points
+  at the row of the site it records), `mean_waveform_electrodes` hold table rows,
+  and the Neuropixels rows of the spike-sorting files are named by their true channel.
+  Each corrected file says so in `/general/notes`."
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4
-url: https://dandiarchive.org/dandiset/000620/0.261019.2000
-version: 0.261019.2000
+url: https://dandiarchive.org/dandiset/000620/0.261204.0247
+version: 0.261204.0247
 wasGeneratedBy: []
