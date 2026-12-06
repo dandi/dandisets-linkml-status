@@ -14,34 +14,11 @@ test_schema:Agent a owl:Class,
             owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:url ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "Agent" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
-                                owl:onDatatype xsd:string ;
-                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
-            owl:onProperty test_schema:url ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:url ],
@@ -49,8 +26,31 @@ test_schema:Agent a owl:Class,
             owl:minCardinality 1 ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "Agent" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
+                                owl:onDatatype xsd:string ;
+                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
+            owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:url ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -58,26 +58,14 @@ test_schema:Asset a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "Asset" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:datePublished ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:id ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:datePublished ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty test_schema:publishedBy ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:contentUrl ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ owl:intersectionOf ( [ owl:unionOf ( [ a rdfs:Datatype ;
                                             owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
@@ -85,29 +73,26 @@ test_schema:Asset a owl:Class,
                                                         owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] test_schema:PublishActivity ) ] test_schema:Any ) ] ;
             owl:onProperty test_schema:publishedBy ],
         [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
-                                owl:onDatatype xsd:string ;
-                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
-            owl:onProperty test_schema:contentUrl ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:id ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:publishedBy ],
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:Datetime ;
             owl:onProperty test_schema:datePublished ],
         [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:datePublished ],
+        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
+            owl:onProperty test_schema:id ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:id ],
+        [ a owl:Restriction ;
             owl:minCardinality 1 ;
-            owl:onProperty test_schema:contentUrl ],
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( linkml:String [ a rdfs:Datatype ;
@@ -116,7 +101,22 @@ test_schema:Asset a owl:Class,
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty test_schema:publishedBy ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:datePublished ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
             owl:onProperty test_schema:id ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
+                                owl:onDatatype xsd:string ;
+                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
+            owl:onProperty test_schema:contentUrl ],
         test_schema:BareAsset ;
     skos:definition "Metadata used to describe an asset on the server." ;
     skos:inScheme <http://example.org/test-schema> .
@@ -125,6 +125,58 @@ test_schema:Dandiset a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "Dandiset" ;
     rdfs:subClassOf [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:assetsSummary ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:version ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:AssetsSummary ;
+            owl:onProperty test_schema:assetsSummary ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:doi ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "Dandiset" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:dateModified ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "^[\\s\\S]{,10000}\\Z" ] ) ] ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:citation ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:releaseNotes ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:releaseNotes ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Datetime ;
+            owl:onProperty test_schema:dateModified ],
+        [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( linkml:String [ a rdfs:Datatype ;
                                 owl:onDatatype xsd:string ;
@@ -132,34 +184,108 @@ test_schema:Dandiset a owl:Class,
             owl:onProperty test_schema:sameAs ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Datetime ;
+            owl:onProperty test_schema:datePublished ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:doi ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:citation ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:citation ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:version ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:releaseNotes ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:dateModified ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:license ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:intersectionOf ( linkml:String [ a rdfs:Datatype ;
+                                owl:onDatatype xsd:string ;
+                                owl:withRestrictions ( [ xsd:pattern "^(10\\.\\d{4,}/[a-z][-a-z]*\\.\\d{6}/\\d+\\.\\d+\\.\\d+|)$" ] ) ] ) ] ;
+            owl:onProperty test_schema:doi ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Datetime ;
+            owl:onProperty test_schema:dateCreated ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "^([A-Z][-A-Z]*|[a-z][-a-z]*):\\d{6}(/(draft|\\d+\\.\\d+\\.\\d+))$" ] ) ] ;
+            owl:onProperty test_schema:id ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:license ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom owl:Thing ;
+            owl:onProperty test_schema:wasGeneratedBy ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:sameAs ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:dateCreated ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
+                                owl:onDatatype xsd:string ;
+                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
+            owl:onProperty test_schema:manifestLocation ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:datePublished ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:intersectionOf ( linkml:String [ a rdfs:Datatype ;
+                                owl:onDatatype xsd:string ;
+                                owl:withRestrictions ( [ xsd:pattern "^[A-Z][-A-Z]*:\\d{6}$" ] ) ] ) ] ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:wasGeneratedBy ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:datePublished ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:id ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:publishedBy ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:contributor ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:citation ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:url ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:dateCreated ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Datetime ;
-            owl:onProperty test_schema:dateModified ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:citation ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:dateModified ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
             owl:onProperty test_schema:assetsSummary ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:releaseNotes ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:citation ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ owl:intersectionOf ( [ owl:unionOf ( [ a rdfs:Datatype ;
                                             owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
@@ -168,148 +294,22 @@ test_schema:Dandiset a owl:Class,
             owl:onProperty test_schema:publishedBy ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
-            owl:onProperty test_schema:license ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:id ],
+            owl:onProperty test_schema:manifestLocation ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:url ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:releaseNotes ],
+            owl:onProperty test_schema:publishedBy ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty test_schema:contributor ],
         [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "^([A-Z][-A-Z]*|[a-z][-a-z]*):\\d{6}(/(draft|\\d+\\.\\d+\\.\\d+))$" ] ) ] ;
-            owl:onProperty test_schema:id ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:assetsSummary ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:version ],
         [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
-                                owl:onDatatype xsd:string ;
-                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
-            owl:onProperty test_schema:manifestLocation ],
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:dateCreated ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty test_schema:id ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:sameAs ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:url ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:manifestLocation ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:publishedBy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:version ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:AssetsSummary ;
-            owl:onProperty test_schema:assetsSummary ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom owl:Thing ;
-            owl:onProperty test_schema:wasGeneratedBy ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Datetime ;
-            owl:onProperty test_schema:dateCreated ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "Dandiset" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:dateCreated ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:intersectionOf ( linkml:String [ a rdfs:Datatype ;
-                                owl:onDatatype xsd:string ;
-                                owl:withRestrictions ( [ xsd:pattern "^[A-Z][-A-Z]*:\\d{6}$" ] ) ] ) ] ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:datePublished ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:doi ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:doi ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:publishedBy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:releaseNotes ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:license ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:datePublished ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:version ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:dateModified ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "^[\\s\\S]{,10000}\\Z" ] ) ] ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:wasGeneratedBy ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:intersectionOf ( linkml:String [ a rdfs:Datatype ;
-                                owl:onDatatype xsd:string ;
-                                owl:withRestrictions ( [ xsd:pattern "^(10\\.\\d{4,}/[a-z][-a-z]*\\.\\d{6}/\\d+\\.\\d+\\.\\d+|)$" ] ) ] ) ] ;
-            owl:onProperty test_schema:doi ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Datetime ;
-            owl:onProperty test_schema:datePublished ],
         test_schema:CommonModel ;
     skos:definition "A body of structured information describing a DANDI dataset." ;
     skos:inScheme <http://example.org/test-schema> .
@@ -318,12 +318,12 @@ test_schema:GenericType a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "GenericType" ;
     rdfs:subClassOf [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "GenericType" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
@@ -336,44 +336,44 @@ test_schema:Person a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "Person" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "Person" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:Affiliation ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:affiliation ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "^([\\w\\s\\-\\.']+),\\s+([\\w\\s\\-\\.']+)$" ] ) ] ;
+            owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "^\\d{4}-\\d{4}-\\d{4}-(\\d{3}X|\\d{4})$" ] ) ] ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:allValuesFrom test_schema:Affiliation ;
             owl:onProperty test_schema:affiliation ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:identifier ],
+            owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:name ],
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "^([\\w\\s\\-\\.']+),\\s+([\\w\\s\\-\\.']+)$" ] ) ] ;
-            owl:onProperty test_schema:name ],
+                    owl:withRestrictions ( [ xsd:pattern "Person" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
         test_schema:Contributor ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -382,50 +382,11 @@ test_schema:Software a owl:Class,
     rdfs:label "Software" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:version ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:version ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:url ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "Software" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:version ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:url ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:intersectionOf ( linkml:String [ a rdfs:Datatype ;
-                                owl:onDatatype xsd:string ;
-                                owl:withRestrictions ( [ xsd:pattern "^RRID:.*" ] ) ] ) ] ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
@@ -433,6 +394,45 @@ test_schema:Software a owl:Class,
                                 owl:onDatatype xsd:string ;
                                 owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
             owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:version ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:version ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:version ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:intersectionOf ( linkml:String [ a rdfs:Datatype ;
+                                owl:onDatatype xsd:string ;
+                                owl:withRestrictions ( [ xsd:pattern "^RRID:.*" ] ) ] ) ] ;
+            owl:onProperty test_schema:identifier ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -440,20 +440,64 @@ test_schema:BareAsset a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "BareAsset" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
+                                owl:onDatatype xsd:string ;
+                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
+            owl:onProperty test_schema:dataType ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "BareAsset" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
             owl:onProperty test_schema:digest ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:variableMeasured ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:contentSize ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:PropertyValue ;
+            owl:onProperty test_schema:variableMeasured ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:ApproachType ;
+            owl:onProperty test_schema:approach ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:dataType ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:contentSize ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:approach ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:Participant ;
+            owl:onProperty test_schema:wasAttributedTo ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:blobDateModified ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:encodingFormat ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:dataType ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:blobDateModified ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:dateModified ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
-            owl:onProperty test_schema:digest ],
+            owl:onProperty test_schema:encodingFormat ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:dateModified ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:access ],
+            owl:allValuesFrom test_schema:BioSample ;
+            owl:onProperty test_schema:wasDerivedFrom ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ owl:intersectionOf ( [ a rdfs:Datatype ;
                                 owl:unionOf ( [ a rdfs:Datatype ;
@@ -462,35 +506,41 @@ test_schema:BareAsset a owl:Class,
                                                         owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] linkml:String ) ] test_schema:Any ) ] ;
             owl:onProperty test_schema:encodingFormat ],
         [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:BioSample ;
-            owl:onProperty test_schema:wasDerivedFrom ],
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:dateModified ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:wasGeneratedBy ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:MeasurementTechniqueType ;
+            owl:onProperty test_schema:measurementTechnique ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ owl:unionOf ( test_schema:Session test_schema:Project test_schema:Activity ) ] ;
+            owl:onProperty test_schema:wasGeneratedBy ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:encodingFormat ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
-                                owl:onDatatype xsd:string ;
-                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
-            owl:onProperty test_schema:dataType ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:approach ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:sameAs ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:wasDerivedFrom ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:path ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:path ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:measurementTechnique ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom owl:Thing ;
+            owl:onProperty test_schema:access ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:wasAttributedTo ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:path ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:Participant ;
-            owl:onProperty test_schema:wasAttributedTo ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ owl:intersectionOf ( [ a rdfs:Datatype ;
                                 owl:unionOf ( [ a rdfs:Datatype ;
@@ -502,55 +552,11 @@ test_schema:BareAsset a owl:Class,
                                                         owl:withRestrictions ( [ xsd:minInclusive 0 ] ) ] ) ] ) ] test_schema:Any ) ] ;
             owl:onProperty test_schema:contentSize ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:variableMeasured ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:path ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:PropertyValue ;
-            owl:onProperty test_schema:variableMeasured ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "BareAsset" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:contentSize ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:path ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ owl:unionOf ( test_schema:Session test_schema:Project test_schema:Activity ) ] ;
-            owl:onProperty test_schema:wasGeneratedBy ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:MeasurementTechniqueType ;
-            owl:onProperty test_schema:measurementTechnique ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:ApproachType ;
-            owl:onProperty test_schema:approach ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:digest ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom owl:Thing ;
-            owl:onProperty test_schema:access ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:blobDateModified ],
-        [ a owl:Restriction ;
             owl:allValuesFrom linkml:Datetime ;
-            owl:onProperty test_schema:blobDateModified ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:dataType ],
+            owl:onProperty test_schema:dateModified ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:blobDateModified ],
+            owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
@@ -558,29 +564,23 @@ test_schema:BareAsset a owl:Class,
                                 owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
             owl:onProperty test_schema:sameAs ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:encodingFormat ],
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:digest ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:digest ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Datetime ;
+            owl:onProperty test_schema:blobDateModified ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:measurementTechnique ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:wasGeneratedBy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:dataType ],
+            owl:onProperty test_schema:access ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:access ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:wasAttributedTo ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Datetime ;
-            owl:onProperty test_schema:dateModified ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:contentSize ],
+            owl:onProperty test_schema:sameAs ],
         test_schema:CommonModel ;
     skos:definition "Metadata used to describe an asset anywhere (local or server). Derived from C2M2 (Level 0 and 1) and schema.org" ;
     skos:inScheme <http://example.org/test-schema> .
@@ -590,32 +590,32 @@ test_schema:Project a owl:Class,
     rdfs:label "Project" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "Project" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         test_schema:Activity ;
     skos:inScheme <http://example.org/test-schema> .
@@ -1174,11 +1174,37 @@ test_schema:AccessRequirements a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "AccessRequirements" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:AccessType ;
-            owl:onProperty test_schema:status ],
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:contactPoint ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:contactPoint ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:embargoedUntil ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:status ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Date ;
+            owl:onProperty test_schema:embargoedUntil ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "AccessRequirements" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:embargoedUntil ],
         [ a owl:Restriction ;
             owl:allValuesFrom test_schema:ContactPoint ;
             owl:onProperty test_schema:contactPoint ],
@@ -1187,39 +1213,13 @@ test_schema:AccessRequirements a owl:Class,
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:embargoedUntil ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Date ;
-            owl:onProperty test_schema:embargoedUntil ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:contactPoint ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:description ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:embargoedUntil ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "AccessRequirements" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
+            owl:allValuesFrom test_schema:AccessType ;
+            owl:onProperty test_schema:status ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty test_schema:status ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:status ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:description ],
         test_schema:DandiBaseModel ;
     skos:definition "Information about access options for the dataset" ;
     skos:inScheme <http://example.org/test-schema> .
@@ -1229,29 +1229,24 @@ test_schema:Affiliation a owl:Class,
     rdfs:label "Affiliation" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
+            owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "Affiliation" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
@@ -1259,6 +1254,11 @@ test_schema:Affiliation a owl:Class,
                                 owl:onDatatype xsd:string ;
                                 owl:withRestrictions ( [ xsd:pattern "^https://ror.org/[a-z0-9]+$" ] ) ] ) ] ;
             owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "Affiliation" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -1266,32 +1266,22 @@ test_schema:Allele a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "Allele" ;
     rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:alleleType ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:alleleSymbol ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:alleleType ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ owl:intersectionOf ( [ a rdfs:Datatype ;
-                                owl:unionOf ( linkml:String linkml:String ) ] test_schema:Any ) ] ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:alleleType ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:alleleType ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:alleleSymbol ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
@@ -1299,11 +1289,21 @@ test_schema:Allele a owl:Class,
                     owl:withRestrictions ( [ xsd:pattern "Allele" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:alleleSymbol ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:alleleType ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ owl:intersectionOf ( [ a rdfs:Datatype ;
+                                owl:unionOf ( linkml:String linkml:String ) ] test_schema:Any ) ] ;
             owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:alleleType ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -1329,10 +1329,10 @@ test_schema:AssayType a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "AssayType" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
@@ -1348,90 +1348,90 @@ test_schema:AssetsSummary a owl:Class,
     rdfs:label "AssetsSummary" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:numberOfBytes ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:variableMeasured ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Integer ;
-            owl:onProperty test_schema:numberOfSubjects ],
+            owl:onProperty test_schema:numberOfSamples ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:numberOfCells ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Integer ;
-            owl:onProperty test_schema:numberOfFiles ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "AssetsSummary" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:ApproachType ;
-            owl:onProperty test_schema:approach ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:numberOfFiles ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:dataStandard ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:SpeciesType ;
-            owl:onProperty test_schema:species ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Integer ;
-            owl:onProperty test_schema:numberOfCells ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:species ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:numberOfSamples ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
+            owl:onProperty test_schema:numberOfSubjects ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:numberOfFiles ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:StandardsType ;
-            owl:onProperty test_schema:dataStandard ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:approach ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:numberOfBytes ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:numberOfSamples ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:numberOfCells ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:numberOfSubjects ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Integer ;
-            owl:onProperty test_schema:numberOfSamples ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:numberOfSubjects ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:measurementTechnique ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:variableMeasured ],
         [ a owl:Restriction ;
             owl:allValuesFrom test_schema:MeasurementTechniqueType ;
             owl:onProperty test_schema:measurementTechnique ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:Integer ;
             owl:onProperty test_schema:numberOfBytes ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:species ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Integer ;
+            owl:onProperty test_schema:numberOfFiles ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:numberOfFiles ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:approach ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:numberOfSubjects ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Integer ;
+            owl:onProperty test_schema:numberOfCells ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:dataStandard ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:variableMeasured ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:numberOfBytes ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Integer ;
+            owl:onProperty test_schema:numberOfSubjects ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:measurementTechnique ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:numberOfBytes ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:numberOfCells ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:StandardsType ;
+            owl:onProperty test_schema:dataStandard ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "AssetsSummary" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:numberOfFiles ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Integer ;
+            owl:onProperty test_schema:numberOfSamples ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:SpeciesType ;
+            owl:onProperty test_schema:species ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:variableMeasured ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:ApproachType ;
+            owl:onProperty test_schema:approach ],
         test_schema:DandiBaseModel ;
     skos:definition "Summary over assets contained in a dandiset (published or not)" ;
     skos:inScheme <http://example.org/test-schema> .
@@ -1440,65 +1440,74 @@ test_schema:CommonModel a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "CommonModel" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaVersion ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
-                                owl:onDatatype xsd:string ;
-                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
-            owl:onProperty test_schema:repository ],
+            owl:allValuesFrom test_schema:AccessRequirements ;
+            owl:onProperty test_schema:access ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:repository ],
+            owl:onProperty test_schema:url ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:name ],
+            owl:allValuesFrom test_schema:EthicsApproval ;
+            owl:onProperty test_schema:ethicsApproval ],
         [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:Resource ;
-            owl:onProperty test_schema:relatedResource ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:url ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:acknowledgement ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:acknowledgement ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:description ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:keywords ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:studyTarget ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:keywords ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:url ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
-                                owl:onDatatype xsd:string ;
-                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
-            owl:onProperty test_schema:url ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:about ],
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:repository ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
                                 owl:onDatatype xsd:string ;
                                 owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
             owl:onProperty test_schema:protocol ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:repository ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:ethicsApproval ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:acknowledgement ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:schemaVersion ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:wasGeneratedBy ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:contributor ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaVersion ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:keywords ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:about ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:access ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaVersion ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:studyTarget ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( [ a rdfs:Datatype ;
@@ -1506,83 +1515,23 @@ test_schema:CommonModel a owl:Class,
                                 owl:withRestrictions ( [ xsd:pattern "^[\\s\\S]{,150}\\Z" ] ) ] linkml:String ) ] ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:license ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:studyTarget ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:protocol ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:acknowledgement ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:relatedResource ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaVersion ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:schemaVersion ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:access ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:ethicsApproval ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
             owl:allValuesFrom test_schema:Activity ;
             owl:onProperty test_schema:wasGeneratedBy ],
         [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:AccessRequirements ;
-            owl:onProperty test_schema:access ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:about ],
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:acknowledgement ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:contributor ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:EthicsApproval ;
-            owl:onProperty test_schema:ethicsApproval ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:contributor ],
+            owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:allValuesFrom test_schema:LicenseType ;
             owl:onProperty test_schema:license ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:wasGeneratedBy ],
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:keywords ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:repository ],
-        test_schema:DandiBaseModel ;
-    skos:inScheme <http://example.org/test-schema> .
-
-test_schema:Contributor a owl:Class,
-        linkml:ClassDefinition ;
-    rdfs:label "Contributor" ;
-    rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Boolean ;
-            owl:onProperty test_schema:includeInCitation ],
+            owl:onProperty test_schema:contributor ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
@@ -1590,42 +1539,48 @@ test_schema:Contributor a owl:Class,
                                 owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
             owl:onProperty test_schema:url ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:email ],
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:license ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:url ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:awardNumber ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:RoleType ;
-            owl:onProperty test_schema:roleName ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:awardNumber ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:includeInCitation ],
+            owl:allValuesFrom test_schema:Resource ;
+            owl:onProperty test_schema:relatedResource ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:url ],
+            owl:onProperty test_schema:about ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:includeInCitation ],
+            owl:onProperty test_schema:protocol ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:roleName ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
+                                owl:onDatatype xsd:string ;
+                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
+            owl:onProperty test_schema:repository ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:relatedResource ],
+        test_schema:DandiBaseModel ;
+    skos:inScheme <http://example.org/test-schema> .
+
+test_schema:Contributor a owl:Class,
+        linkml:ClassDefinition ;
+    rdfs:label "Contributor" ;
+    rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:unionOf ( [ a rdfs:Datatype ;
                                 owl:onDatatype xsd:string ;
@@ -1637,27 +1592,72 @@ test_schema:Contributor a owl:Class,
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty test_schema:email ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:includeInCitation ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:awardNumber ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:awardNumber ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
+                                owl:onDatatype xsd:string ;
+                                owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
+            owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:email ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:name ],
+            owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:includeInCitation ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:email ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:RoleType ;
+            owl:onProperty test_schema:roleName ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:email ],
+            owl:onProperty test_schema:roleName ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Boolean ;
+            owl:onProperty test_schema:includeInCitation ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:identifier ],
+            owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:awardNumber ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
@@ -1666,23 +1666,23 @@ test_schema:Disorder a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "Disorder" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "Disorder" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:allValuesFrom [ owl:intersectionOf ( [ a rdfs:Datatype ;
-                                owl:unionOf ( linkml:Date linkml:Datetime ) ] test_schema:Any ) ] ;
-            owl:onProperty test_schema:dxdate ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:dxdate ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ owl:intersectionOf ( [ a rdfs:Datatype ;
+                                owl:unionOf ( linkml:Date linkml:Datetime ) ] test_schema:Any ) ] ;
+            owl:onProperty test_schema:dxdate ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
         test_schema:BaseType ;
     skos:definition "Biolink, SNOMED, or other identifier for disorder studied" ;
     skos:inScheme <http://example.org/test-schema> .
@@ -1691,31 +1691,22 @@ test_schema:Equipment a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "Equipment" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "Equipment" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
             owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( [ a rdfs:Datatype ;
@@ -1723,14 +1714,23 @@ test_schema:Equipment a owl:Class,
                                 owl:withRestrictions ( [ xsd:pattern "^[\\s\\S]{,150}\\Z" ] ) ] linkml:String ) ] ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:name ],
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -1742,19 +1742,22 @@ test_schema:EthicsApproval a owl:Class,
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
             owl:onProperty test_schema:contactPoint ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:allValuesFrom test_schema:ContactPoint ;
             owl:onProperty test_schema:contactPoint ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:contactPoint ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
@@ -1762,10 +1765,7 @@ test_schema:EthicsApproval a owl:Class,
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:contactPoint ],
+            owl:onProperty test_schema:identifier ],
         test_schema:DandiBaseModel ;
     skos:definition "Information about ethics committee approval for project" ;
     skos:inScheme <http://example.org/test-schema> .
@@ -1774,16 +1774,22 @@ test_schema:GenotypeInfo a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "GenotypeInfo" ;
     rdfs:subClassOf [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:wasGeneratedBy ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:Session ;
+            owl:onProperty test_schema:wasGeneratedBy ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:locus ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:Locus ;
+            owl:onProperty test_schema:locus ],
+        [ a owl:Restriction ;
             owl:allValuesFrom test_schema:Allele ;
             owl:onProperty test_schema:alleles ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:wasGeneratedBy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
@@ -1791,20 +1797,14 @@ test_schema:GenotypeInfo a owl:Class,
                     owl:withRestrictions ( [ xsd:pattern "GenotypeInfo" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:locus ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:Locus ;
-            owl:onProperty test_schema:locus ],
-        [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty test_schema:alleles ],
         [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:Session ;
-            owl:onProperty test_schema:wasGeneratedBy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:locus ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -1812,6 +1812,9 @@ test_schema:Locus a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "Locus" ;
     rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
             owl:allValuesFrom [ owl:intersectionOf ( [ a rdfs:Datatype ;
                                 owl:unionOf ( linkml:String linkml:String ) ] test_schema:Any ) ] ;
             owl:onProperty test_schema:identifier ],
@@ -1819,8 +1822,8 @@ test_schema:Locus a owl:Class,
             owl:minCardinality 0 ;
             owl:onProperty test_schema:locusType ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:locusType ],
@@ -1828,18 +1831,15 @@ test_schema:Locus a owl:Class,
             owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "Locus" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:locusType ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "Locus" ] ) ] ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
@@ -1848,42 +1848,42 @@ test_schema:Organization a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "Organization" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:includeInCitation ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:includeInCitation ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
+            owl:onProperty test_schema:contactPoint ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:includeInCitation ],
         [ a owl:Restriction ;
             owl:allValuesFrom test_schema:ContactPoint ;
             owl:onProperty test_schema:contactPoint ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:contactPoint ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:includeInCitation ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "Organization" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:includeInCitation ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "^https://ror.org/[a-z0-9]+$" ] ) ] ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:includeInCitation ],
+        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:identifier ],
+            owl:onProperty test_schema:schemaKey ],
         test_schema:Contributor ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -1908,19 +1908,23 @@ test_schema:RelatedParticipant a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "RelatedParticipant" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:ParticipantRelationType ;
-            owl:onProperty test_schema:relation ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "RelatedParticipant" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:relation ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:ParticipantRelationType ;
+            owl:onProperty test_schema:relation ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
@@ -1928,35 +1932,31 @@ test_schema:RelatedParticipant a owl:Class,
                                 owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
             owl:onProperty test_schema:url ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:relation ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "RelatedParticipant" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:url ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty test_schema:relation ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:url ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -1964,41 +1964,6 @@ test_schema:Resource a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "Resource" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:relation ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "Resource" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:resourceType ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:repository ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:RelationType ;
-            owl:onProperty test_schema:relation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:repository ],
-        [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
                                 owl:onDatatype xsd:string ;
@@ -2006,31 +1971,66 @@ test_schema:Resource a owl:Class,
             owl:onProperty test_schema:url ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:url ],
+            owl:onProperty test_schema:repository ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:name ],
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:ResourceType ;
-            owl:onProperty test_schema:resourceType ],
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "Resource" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
+            owl:allValuesFrom test_schema:RelationType ;
             owl:onProperty test_schema:relation ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:url ],
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:resourceType ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:relation ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:relation ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:resourceType ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
+            owl:onProperty test_schema:repository ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:url ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:repository ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:ResourceType ;
+            owl:onProperty test_schema:resourceType ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -2038,15 +2038,15 @@ test_schema:SampleType a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "SampleType" ;
     rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "SampleType" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "SampleType" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         test_schema:BaseType ;
     skos:definition "OBI based identifier for the sample type used" ;
@@ -2056,33 +2056,33 @@ test_schema:Session a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "Session" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:description ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:description ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "Session" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:name ],
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:description ],
         test_schema:Activity ;
     skos:inScheme <http://example.org/test-schema> .
@@ -2091,12 +2091,12 @@ test_schema:SexType a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "SexType" ;
     rdfs:subClassOf [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "SexType" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
@@ -2109,15 +2109,15 @@ test_schema:StandardsType a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "StandardsType" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "StandardsType" ] ) ] ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "StandardsType" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         test_schema:BaseType ;
     skos:definition "Identifier for data standard used" ;
@@ -2127,15 +2127,15 @@ test_schema:StrainType a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "StrainType" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "StrainType" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "StrainType" ] ) ] ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         test_schema:BaseType ;
     skos:definition "Identifier for the strain of the sample" ;
@@ -2190,7 +2190,7 @@ test_schema:contentUrl a owl:ObjectProperty,
             owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
                         owl:onDatatype xsd:string ;
                         owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
-    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the wrap validation function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x72cfb8ef32e0>." ;
+    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the wrap validation function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x7b4201a3f2e0>." ;
     skos:inScheme <http://example.org/test-schema> .
 
 test_schema:dataStandard a owl:ObjectProperty,
@@ -2242,7 +2242,7 @@ test_schema:manifestLocation a owl:ObjectProperty,
             owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
                         owl:onDatatype xsd:string ;
                         owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
-    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the wrap validation function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x72cfb8d4e480>." ;
+    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the wrap validation function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x7b420189e480>." ;
     skos:inScheme <http://example.org/test-schema> .
 
 test_schema:protocol a owl:ObjectProperty,
@@ -2253,7 +2253,7 @@ test_schema:protocol a owl:ObjectProperty,
                         owl:onDatatype xsd:string ;
                         owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
     skos:definition "A list of persistent URLs describing the protocol (e.g. protocols.io, or other DOIs)." ;
-    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the wrap validation function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x72cfb8d4dee0>." ;
+    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the wrap validation function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x7b420189dee0>." ;
     skos:inScheme <http://example.org/test-schema> .
 
 test_schema:relatedParticipant a owl:ObjectProperty,
@@ -2267,7 +2267,7 @@ test_schema:relatedResource a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "relatedResource" ;
     rdfs:range test_schema:Resource ;
-    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the after validation function, <function Resource.identifier_or_url at 0x72cfb8d4dbc0>." ;
+    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the after validation function, <function Resource.identifier_or_url at 0x7b420189dbc0>." ;
     skos:inScheme <http://example.org/test-schema> .
 
 test_schema:roleName a owl:ObjectProperty,
@@ -2312,15 +2312,15 @@ test_schema:ApproachType a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "ApproachType" ;
     rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "ApproachType" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         test_schema:BaseType ;
     skos:definition "Identifier for approach used" ;
@@ -2330,70 +2330,70 @@ test_schema:BioSample a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "BioSample" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:sampleType ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:assayType ],
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:hasMember ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:wasDerivedFrom ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:hasMember ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:anatomy ],
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:sameAs ],
         [ a owl:Restriction ;
             owl:allValuesFrom test_schema:SampleType ;
             owl:onProperty test_schema:sampleType ],
         [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:AssayType ;
+            owl:onProperty test_schema:assayType ],
+        [ a owl:Restriction ;
             owl:allValuesFrom test_schema:BioSample ;
             owl:onProperty test_schema:wasDerivedFrom ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:Anatomy ;
-            owl:onProperty test_schema:anatomy ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:AssayType ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:assayType ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:wasAttributedTo ],
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:sampleType ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:hasMember ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:sameAs ],
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:sampleType ],
         [ a owl:Restriction ;
             owl:allValuesFrom test_schema:Participant ;
             owl:onProperty test_schema:wasAttributedTo ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:hasMember ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:sameAs ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:sampleType ],
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "BioSample" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:anatomy ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:sameAs ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:Anatomy ;
+            owl:onProperty test_schema:anatomy ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:wasAttributedTo ],
         test_schema:DandiBaseModel ;
     skos:definition "Description of the sample that was studied" ;
     skos:inScheme <http://example.org/test-schema> .
@@ -2421,111 +2421,111 @@ test_schema:Participant a owl:Class,
     rdfs:label "Participant" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:genotype ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:cellLine ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:species ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:sameAs ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:cellLine ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:strain ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:altName ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "Participant" ] ) ] ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ owl:intersectionOf ( [ owl:unionOf ( test_schema:GenotypeInfo linkml:String ) ] test_schema:Any ) ] ;
-            owl:onProperty test_schema:genotype ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:Organization ;
-            owl:onProperty test_schema:vendor ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:StrainType ;
-            owl:onProperty test_schema:strain ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:Disorder ;
-            owl:onProperty test_schema:disorder ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:SpeciesType ;
-            owl:onProperty test_schema:species ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:genotype ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:age ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:vendor ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty test_schema:sameAs ],
         [ a owl:Restriction ;
             owl:allValuesFrom test_schema:SexType ;
             owl:onProperty test_schema:sex ],
         [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:Disorder ;
+            owl:onProperty test_schema:disorder ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:genotype ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:age ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:sex ],
+            owl:allValuesFrom test_schema:SpeciesType ;
+            owl:onProperty test_schema:species ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:StrainType ;
+            owl:onProperty test_schema:strain ],
         [ a owl:Restriction ;
             owl:allValuesFrom test_schema:RelatedParticipant ;
             owl:onProperty test_schema:relatedParticipant ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:disorder ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:strain ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:sex ],
         [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:sex ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ owl:intersectionOf ( [ owl:unionOf ( test_schema:GenotypeInfo linkml:String ) ] test_schema:Any ) ] ;
+            owl:onProperty test_schema:genotype ],
+        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty test_schema:vendor ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:cellLine ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:PropertyValue ;
+            owl:onProperty test_schema:age ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:species ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:relatedParticipant ],
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:vendor ],
+            owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:cellLine ],
         [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:PropertyValue ;
-            owl:onProperty test_schema:age ],
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:altName ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:strain ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty test_schema:cellLine ],
         [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:genotype ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom test_schema:Organization ;
+            owl:onProperty test_schema:vendor ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:disorder ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:species ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:sameAs ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:strain ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:relatedParticipant ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:age ],
+        [ a owl:Restriction ;
             owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:altName ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:vendor ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "Participant" ] ) ] ;
+            owl:onProperty test_schema:schemaKey ],
         test_schema:DandiBaseModel ;
     skos:definition "Description about the Participant or Subject studied. The Participant or Subject can be any individual or synthesized Agent. The properties of the Participant or Subject refers to information at the timepoint when the Participant or Subject engaged in the production of data being described." ;
     skos:inScheme <http://example.org/test-schema> .
@@ -2539,10 +2539,10 @@ test_schema:SpeciesType a owl:Class,
                     owl:withRestrictions ( [ xsd:pattern "SpeciesType" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:schemaKey ],
         test_schema:BaseType ;
     skos:definition "Identifier for species of the sample" ;
@@ -2629,7 +2629,7 @@ test_schema:dataType a owl:ObjectProperty,
             owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
                         owl:onDatatype xsd:string ;
                         owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ;
-    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the wrap validation function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x72cfb8edb240>." ;
+    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the wrap validation function, <function _BaseUrl.__get_pydantic_core_schema__.<locals>.wrap_val at 0x7b4201a2b240>." ;
     skos:inScheme <http://example.org/test-schema> .
 
 test_schema:dateCreated a owl:ObjectProperty,
@@ -2841,7 +2841,7 @@ test_schema:vendor a owl:ObjectProperty,
         linkml:SlotDefinition ;
     rdfs:label "vendor" ;
     rdfs:range test_schema:Organization ;
-    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the after validation function, <function Contributor.ensure_contact_person_has_email at 0x72cfb8d4d300>." ;
+    skos:editorialNote "pydantic2linkml: Unable to translate the logic contained in the after validation function, <function Contributor.ensure_contact_person_has_email at 0x7b420189d300>." ;
     skos:inScheme <http://example.org/test-schema> .
 
 <dcite:Other> a test_schema:ResourceType,
@@ -2872,16 +2872,16 @@ test_schema:ContactPoint a owl:Class,
     rdfs:label "ContactPoint" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:email ],
+            owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:url ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:email ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:url ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( linkml:Uri [ a rdfs:Datatype ;
@@ -2890,18 +2890,18 @@ test_schema:ContactPoint a owl:Class,
             owl:onProperty test_schema:url ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
+            owl:onProperty test_schema:url ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:url ],
+            owl:onProperty test_schema:email ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:email ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "ContactPoint" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:email ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -2951,31 +2951,22 @@ test_schema:Activity a owl:Class,
     rdfs:label "Activity" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:startDate ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:endDate ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:description ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:wasAssociatedWith ],
+            owl:onProperty test_schema:startDate ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:wasAssociatedWith ],
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:description ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
+            owl:allValuesFrom test_schema:Equipment ;
+            owl:onProperty test_schema:used ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:wasAssociatedWith ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:unionOf ( [ a rdfs:Datatype ;
@@ -2989,32 +2980,17 @@ test_schema:Activity a owl:Class,
                                 owl:withRestrictions ( [ xsd:pattern "PublishActivity" ] ) ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:allValuesFrom test_schema:Equipment ;
-            owl:onProperty test_schema:used ],
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:wasAssociatedWith ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:startDate ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Datetime ;
-            owl:onProperty test_schema:startDate ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:used ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty test_schema:name ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
             owl:onProperty test_schema:endDate ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Datetime ;
-            owl:onProperty test_schema:endDate ],
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:description ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( [ a rdfs:Datatype ;
@@ -3022,10 +2998,34 @@ test_schema:Activity a owl:Class,
                                 owl:withRestrictions ( [ xsd:pattern "^[\\s\\S]{,150}\\Z" ] ) ] linkml:String ) ] ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:used ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:endDate ],
+        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:description ],
         [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
             owl:minCardinality 0 ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Datetime ;
+            owl:onProperty test_schema:endDate ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Datetime ;
+            owl:onProperty test_schema:startDate ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:identifier ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:schemaKey ],
         test_schema:DandiBaseModel ;
     skos:definition "Information about the Project activity" ;
@@ -3035,64 +3035,67 @@ test_schema:PropertyValue a owl:Class,
         linkml:ClassDefinition ;
     rdfs:label "PropertyValue" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:unitText ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Float ;
-            owl:onProperty test_schema:minValue ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:valueReference ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:value ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ owl:intersectionOf ( [ owl:unionOf ( test_schema:Any test_schema:Any ) ] test_schema:Any ) ] ;
-            owl:onProperty test_schema:value ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:value ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Float ;
-            owl:onProperty test_schema:maxValue ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:propertyID ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:propertyID ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:maxValue ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:valueReference ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:unitText ],
         [ a owl:Restriction ;
             owl:allValuesFrom test_schema:PropertyValue ;
             owl:onProperty test_schema:valueReference ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:unitText ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:maxValue ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:maxValue ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "PropertyValue" ] ) ] ;
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:maxValue ],
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:value ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:minValue ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
+            owl:onProperty test_schema:unitText ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Float ;
+            owl:onProperty test_schema:maxValue ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:propertyID ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:unitText ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
             owl:onProperty test_schema:minValue ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:Float ;
+            owl:onProperty test_schema:minValue ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ owl:intersectionOf ( [ owl:unionOf ( test_schema:Any test_schema:Any ) ] test_schema:Any ) ] ;
+            owl:onProperty test_schema:value ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:propertyID ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:valueReference ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty test_schema:value ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ owl:intersectionOf ( [ a rdfs:Datatype ;
                                 owl:unionOf ( test_schema:IdentifierType [ a rdfs:Datatype ;
@@ -3100,9 +3103,6 @@ test_schema:PropertyValue a owl:Class,
                                                         owl:onDatatype xsd:string ;
                                                         owl:withRestrictions ( [ xsd:pattern "^(?i:http|https)://[^\\s]+$" ] ) ] ) ] ) ] test_schema:Any ) ] ;
             owl:onProperty test_schema:propertyID ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:unitText ],
         test_schema:DandiBaseModel ;
     skos:inScheme <http://example.org/test-schema> .
 
@@ -3212,25 +3212,13 @@ test_schema:BaseType a owl:Class,
     rdfs:label "BaseType" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:intersectionOf ( [ a rdfs:Datatype ;
-                                owl:onDatatype xsd:string ;
-                                owl:withRestrictions ( [ xsd:pattern "^[\\s\\S]{,150}\\Z" ] ) ] linkml:String ) ] ;
             owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
             owl:onProperty test_schema:identifier ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty test_schema:name ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ owl:intersectionOf ( [ a rdfs:Datatype ;
                                 owl:unionOf ( [ a rdfs:Datatype ;
@@ -3242,11 +3230,23 @@ test_schema:BaseType a owl:Class,
                                                         owl:withRestrictions ( [ xsd:pattern "^[a-zA-Z0-9-]+:[a-zA-Z0-9-/\\._]+$" ] ) ] ) ] ) ] test_schema:Any ) ] ;
             owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty test_schema:name ],
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:identifier ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty test_schema:identifier ],
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty test_schema:name ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:intersectionOf ( [ a rdfs:Datatype ;
+                                owl:onDatatype xsd:string ;
+                                owl:withRestrictions ( [ xsd:pattern "^[\\s\\S]{,150}\\Z" ] ) ] linkml:String ) ] ;
+            owl:onProperty test_schema:name ],
         test_schema:DandiBaseModel ;
     skos:definition "Base class for enumerated types" ;
     skos:inScheme <http://example.org/test-schema> .
@@ -3297,11 +3297,8 @@ test_schema:DandiBaseModel a owl:Class,
             owl:maxCardinality 1 ;
             owl:onProperty test_schema:id ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:String ;
-            owl:onProperty test_schema:schemaKey ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:schemaKey ],
+            owl:onProperty test_schema:id ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:String ;
             owl:onProperty test_schema:id ],
@@ -3310,7 +3307,10 @@ test_schema:DandiBaseModel a owl:Class,
             owl:onProperty test_schema:schemaKey ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty test_schema:id ] ;
+            owl:onProperty test_schema:schemaKey ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom linkml:String ;
+            owl:onProperty test_schema:schemaKey ] ;
     skos:inScheme <http://example.org/test-schema> .
 
 test_schema:description a owl:ObjectProperty,
