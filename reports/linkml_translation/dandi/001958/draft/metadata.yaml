@@ -1,4 +1,10 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0002436
+  name: primary visual cortex
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0003881
+  name: CA1 field of hippocampus
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -39,16 +45,57 @@ assetsSummary:
   - ElectricalSeries
   - SpatialSeries
   - BehavioralEvents
-citation: "Lee, Kyu Hyun (2026) Lee V1\u2013CA1 project (Version draft) [Data set].
-  DANDI Archive. https://dandiarchive.org/dandiset/001958/draft"
+citation: "Lee, Kyu Hyun; Frank, Loren M.; Scanziani, Massimo; Kay, Kenneth (2026)
+  Lee V1\u2013CA1 project (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001958/draft"
 contributor:
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/043mz5j54
+    name: University of California, San Francisco
+    schemaKey: Affiliation
   email: kyuhyun9056@gmail.com
+  identifier: 0000-0001-6483-9444
   includeInCitation: true
   name: Lee, Kyu Hyun
   roleName:
   - dcite:ContactPerson
+  - dcite:Author
   schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/043mz5j54
+    name: University of California, San Francisco
+    schemaKey: Affiliation
+  identifier: 0000-0002-1752-5677
+  includeInCitation: true
+  name: Frank, Loren M.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/043mz5j54
+    name: University of California, San Francisco
+    schemaKey: Affiliation
+  identifier: 0000-0002-5331-9686
+  includeInCitation: true
+  name: Scanziani, Massimo
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/022kthw22
+    name: University of Rochester
+    schemaKey: Affiliation
+  identifier: 0000-0003-3161-7217
+  includeInCitation: true
+  name: Kay, Kenneth
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- awardNumber: 1k99ey036953-01
+  identifier: https://ror.org/01cwqze88
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2026-08-28T06:38:15.056882+00:00'
 description: Data for "A cognitive representation in primary visual cortex modulated
   by vision" by Kyu Hyun Lee, Philip Adenekan, Fan Gao, Jenny Zhou, Jose Hernandez,
@@ -70,7 +117,14 @@ license:
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001958/versions/draft/assets/
 name: "Lee V1\u2013CA1 project"
-relatedResource: []
+relatedResource:
+- identifier: doi:10.64898/2026.08.29.748029
+  name: A cognitive representation in primary visual cortex modulated by vision
+  relation: dcite:IsDescribedBy
+  repository: bioRxiv
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://doi.org/10.64898/2026.08.29.748029
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
