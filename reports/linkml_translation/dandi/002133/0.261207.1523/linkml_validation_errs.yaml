@@ -1,0 +1,246 @@
+- context:
+  - '{''id'': ''urn:uuid:be7543a7-3b34-4e54-bf7b-da2e1bc6e7f4'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-12-07T15:23:29.507901+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-12-07T15:23:29.507901+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:cf15f110-b60f-4415-bcab-9271cf91516c'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:cf15f110-b60f-4415-bcab-9271cf91516c'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:be7543a7-3b34-4e54-bf7b-da2e1bc6e7f4'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-12-07T15:23:29.507901+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-12-07T15:23:29.507901+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:cf15f110-b60f-4415-bcab-9271cf91516c'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:cf15f110-b60f-4415-bcab-9271cf91516c'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:cf15f110-b60f-4415-bcab-9271cf91516c'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''mushroom body'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0001058''} is not of type ''string'' in
+    /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''mushroom body'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0001058''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Aliyam Veetil Zynudheen, Athil Althaf'', ''email'': ''athil.aliyam@uni-bielefeld.de'',
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataCurator'',
+    ''dcite:FormalAnalysis'', ''dcite:Methodology'', ''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0009-0005-5299-3440'', ''affiliation'': [{''name'':
+    ''Bielefeld University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02hpadn98''}],
+    ''awardNumber'': '''', ''includeInCitation'': True} is not of type ''string''
+    in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Aliyam Veetil Zynudheen, Athil Althaf'', ''email'': ''athil.aliyam@uni-bielefeld.de'',
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:DataCollector'', ''dcite:DataCurator'',
+      ''dcite:FormalAnalysis'', ''dcite:Methodology'', ''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0009-0005-5299-3440'', ''affiliation'': [{''name'':
+      ''Bielefeld University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02hpadn98''}],
+      ''awardNumber'': '''', ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Nicolaidou, Andrea Rafaela', 'email': 'andrea-rafaela.nicolaidou@uni-wuerzburg.de',
+    'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0004-1389-1372',
+    'affiliation': [{'name': 'University of W\xFCrzburg', 'schemaKey': 'Affiliation',
+    'identifier': 'https://ror.org/00fbnyb24'}], 'includeInCitation': True} is not
+    of type 'string' in /contributor/1"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Nicolaidou, Andrea Rafaela', 'email': 'andrea-rafaela.nicolaidou@uni-wuerzburg.de',
+      'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0004-1389-1372',
+      'affiliation': [{'name': 'University of W\xFCrzburg', 'schemaKey': 'Affiliation',
+      'identifier': 'https://ror.org/00fbnyb24'}], 'includeInCitation': True} is not
+      of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'Groh, Claudia', 'email': 'claudia.groh-baumann@uni-wuerzburg.de',
+    'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-1113-0148',
+    'affiliation': [{'name': 'University of W\xFCrzburg', 'schemaKey': 'Affiliation',
+    'identifier': 'https://ror.org/00fbnyb24'}], 'includeInCitation': True} is not
+    of type 'string' in /contributor/2"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'Groh, Claudia', 'email': 'claudia.groh-baumann@uni-wuerzburg.de',
+      'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-1113-0148',
+      'affiliation': [{'name': 'University of W\xFCrzburg', 'schemaKey': 'Affiliation',
+      'identifier': 'https://ror.org/00fbnyb24'}], 'includeInCitation': True} is not
+      of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'D\xFCrr, Volker', 'email': 'volker.duerr@uni-bielefeld.de',
+    'roleName': ['dcite:Author', 'dcite:Conceptualization'], 'schemaKey': 'Person',
+    'identifier': '0000-0001-9239-4964', 'affiliation': [{'name': 'Bielefeld University',
+    'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02hpadn98'}], 'includeInCitation':
+    True} is not of type 'string' in /contributor/3"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 3
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'D\xFCrr, Volker', 'email': 'volker.duerr@uni-bielefeld.de',
+      'roleName': ['dcite:Author', 'dcite:Conceptualization'], 'schemaKey': 'Person',
+      'identifier': '0000-0001-9239-4964', 'affiliation': [{'name': 'Bielefeld University',
+      'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02hpadn98'}], 'includeInCitation':
+      True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: "{'name': 'R\xF6ssler, Wolfgang', 'email': 'wolfgang.roessler@uni-wuerzburg.de',
+    'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:FundingAcquisition'],
+    'schemaKey': 'Person', 'identifier': '0000-0002-6182-2476', 'affiliation': [{'name':
+    'University of W\xFCrzburg', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/00fbnyb24'}],
+    'includeInCitation': True} is not of type 'string' in /contributor/4"
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: "{'name': 'R\xF6ssler, Wolfgang', 'email': 'wolfgang.roessler@uni-wuerzburg.de',
+      'roleName': ['dcite:Author', 'dcite:Conceptualization', 'dcite:FundingAcquisition'],
+      'schemaKey': 'Person', 'identifier': '0000-0002-6182-2476', 'affiliation': [{'name':
+      'University of W\xFCrzburg', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/00fbnyb24'}],
+      'includeInCitation': True} is not of type 'string'"
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Strube-Bloss, Martin'', ''email'': ''martin.strube-bloss@uni-bielefeld.de'',
+    ''roleName'': [''dcite:ContactPerson'', ''dcite:Author'', ''dcite:FundingAcquisition'',
+    ''dcite:Supervision''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-8264-7534'',
+    ''affiliation'': [{''name'': ''Bielefeld University'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/02hpadn98''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 5
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Strube-Bloss, Martin'', ''email'': ''martin.strube-bloss@uni-bielefeld.de'',
+      ''roleName'': [''dcite:ContactPerson'', ''dcite:Author'', ''dcite:FundingAcquisition'',
+      ''dcite:Supervision''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-8264-7534'',
+      ''affiliation'': [{''name'': ''Bielefeld University'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/02hpadn98''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Deutsche Forschungsgemeinschaft FOR5424'', ''roleName'':
+    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/018mejw64'',
+    ''awardNumber'': ''1334/4-1''} is not of type ''string'' in /contributor/6'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 6
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Deutsche Forschungsgemeinschaft FOR5424'', ''roleName'':
+      [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/018mejw64'',
+      ''awardNumber'': ''1334/4-1''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
