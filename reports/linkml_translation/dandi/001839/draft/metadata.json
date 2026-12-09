@@ -1,7 +1,7 @@
 {
   "id": "DANDI:001839/draft",
   "url": "https://dandiarchive.org/dandiset/001839/draft",
-  "name": "Data supporting \"Social Exclusion Amplifies Behavioral Responses to Physical Pain via Insular Neuromodulation\"",
+  "name": "Data supporting \"The insular cortex tracks the socially-inferred value of  inaccessible reward\"",
   "about": [
     {
       "name": "insular cortex",
@@ -19,7 +19,7 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Keyes, Laurel; Jia, Caroline; Tran, Andrea; Nono, Nathaniel N.; Aloboudi, Faith; Say, Ella; Thao, Nick; Arinel, Minel; O'Neil, Darik A.; Cressy, Jianna; Joo, Bitna; Stokes, Eric G.; Lee, Christopher R. ; Batra, Kanha; Nguyen, Amanda; Bal, Aneesh; Delahanty, Jeremy; Chan, May G. ; Patel, Reesha R.; Wichmann, Romy; Geng, Lan; Li, Yulong; Pereira, Talmo D.; Li, Hao; Tye, Kay M. (2026) Data supporting \"Social Exclusion Amplifies Behavioral Responses to Physical Pain via Insular Neuromodulation\" (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001839/draft",
+  "citation": "Keyes, Laurel; Jia, Caroline; Tran, Andrea; Nono, Nathaniel N.; Aloboudi, Faith; Say, Ella; Thao, Nick; Arinel, Minel; O'Neil, Darik A.; Cressy, Jianna; Joo, Bitna; Stokes, Eric G.; Lee, Christopher R. ; Batra, Kanha; Nguyen, Amanda; Bal, Aneesh; Delahanty, Jeremy; Chan, May G. ; Patel, Reesha R.; Wichmann, Romy; Geng, Lan; Li, Yulong; Pereira, Talmo D.; Li, Hao; Tye, Kay M. (2026) Data supporting \"The insular cortex tracks the socially-inferred value of  inaccessible reward\" (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001839/draft",
   "keywords": [
     "aIC",
     "C57BL/6J mice",
@@ -28,7 +28,7 @@
     "neuromodulator"
   ],
   "protocol": [
-    "https://www.biorxiv.org/content/10.1101/2025.05.09.653162v1"
+    "https://www.biorxiv.org/content/10.1101/2025.05.09.653162"
   ],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:001839",
@@ -78,6 +78,7 @@
         "dcite:DataCollector"
       ],
       "schemaKey": "Person",
+      "identifier": "0009-0006-9332-7572",
       "includeInCitation": true
     },
     {
@@ -181,6 +182,7 @@
         "dcite:Author"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-4200-3352",
       "includeInCitation": true
     },
     {
@@ -306,7 +308,7 @@
     }
   ],
   "dateCreated": "2026-05-12T23:02:01.488781+00:00",
-  "description": "This dataset contains calcium imaging, simultaneous behavioral data, and fiber photometry data from male mice in NWB format.  The calcium imaging was performed in the anterior insular cortex (aIC) and simultaneously recorded behavioral data were obtained during a social exclusion task. Fiber photometry was used to capture oxytocinergic, dopaminergic and endocannabinoid dynamics within the aIC while mice underwent the same social exclusion task or a secondary task to monitor responses to either innocuous or nociceptive stimuli.  See preprint for protocol details: Jia, C. et al. \"Social Exclusion Amplifies Behavioral Responses to Physical Pain via Insular Neuromodulation\" bioRxiv, 2025.05.09. https://www.biorxiv.org/content/10.1101/2025.05.09.653162v.",
+  "description": "This dataset contains in vivo calcium imaging recordings, simultaneous behavioral data videos, and fiber photometry GRAB sensor data from male mice in NWB formats.  The calcium imaging was performed in the anterior insular cortex (aIC) and simultaneously recorded behavioral data were obtained during a social exclusion task:  the FOMO task, where mice were trained to associate a cue with delivery of a chocolate milkshake reward and then tested in one of four conditions: No Access (reward inaccessible with no mice having access), Single Access (reward inaccessible while one conspecific can access reward), Group Access (reward inaccessible while three others can access reward), or Free Access (reward freely available while three others can access reward). Fiber photometry was used to capture oxytocinergic, dopaminergic and endocannabinoid dynamics within the aIC while mice underwent the same FOMO task, immediately followed by a secondary task to monitor responses to either innocuous or nociceptive stimuli.  See preprint for protocol details: Jia, C. et al. \"The insular cortex tracks the socially-inferred value of inaccessible reward\" bioRxiv, 2025.05.09. https://www.biorxiv.org/content/10.1101/2025.05.09.653162.",
   "assetsSummary": {
     "species": [
       {
@@ -329,9 +331,9 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 112771064760,
-    "numberOfFiles": 723,
-    "numberOfSubjects": 74,
+    "numberOfBytes": 114964203234,
+    "numberOfFiles": 756,
+    "numberOfSubjects": 77,
     "variableMeasured": [
       "PlaneSegmentation",
       "OpticalChannel",
@@ -355,10 +357,36 @@
     ]
   },
   "schemaVersion": "0.7.0",
-  "ethicsApproval": [],
+  "ethicsApproval": [
+    {
+      "schemaKey": "EthicsApproval",
+      "identifier": "SIACUC18-00060",
+      "contactPoint": {
+        "email": "iacuc@salk.edu",
+        "schemaKey": "ContactPoint"
+      }
+    }
+  ],
   "wasGeneratedBy": [],
-  "acknowledgement": "This work was supported by the Machine Shop of the Salk Institute and Bryan Nielsen. This preprint used the zHenriquesLab template for Overleaf and diagrams from Biorender. Funding: Salk Institute for Biological Sciences (KMT) HHMI (KMT) Kavli Foundation (KMT) Clayton Foundation (KMT) Dolby Family Fund (KMT) NIMH R01-MH115920 (KMT) NIMH R37-MH102441 (KMT) NICCIH Pioneer Award DP1-AT009925 (KMT) Salk Women in Science (CJ) NIMH 1RF1MH132653-01 (TDP) NIDA R00DA055111 (HL) Author Contributions: Conceptualization: CJ, KMT Stereotaxic Surgeries: CJ, AT Behavioral Experiments: CJ, AT, FA, NT, ES, NNN Fiber Photometry and Calcium Imaging Experiments: CJ, AT, FA, AN SLEAP automated pose tracking analysis: CJ, MGC, AT, FA, NT, ES, NNN Keypoint-Moseq Analysis: CJ, ES Histological Verification: CJ, AT, FA, ES, NT Code Scripts: CRL, RRP, KB, JD, LRK Intellectual contributions: FT, KB, RW, MKB, TDP, HL AlphaClass architecture: AB Data analysis: CJ, AT, ES, NT, FA, AN Data preparation and sharing: CJ, AT, RW, LRK Materials: YL Writing \u2013 original draft: CJ, KMT Writing \u2013 review and editing: all authors contributed to editing the manuscript",
-  "relatedResource": [],
+  "acknowledgement": "This work was supported by the Machine Shop of the Salk Institute and B. Nielsen, and intellectual contributions by F. Taschbach and M. Benna.",
+  "relatedResource": [
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.05.09.653162",
+      "name": "The insular cortex tracks the socially-inferred value of  inaccessible reward",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "repository": "bioRxiv",
+      "resourceType": "dcite:Preprint"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.05.09.653162v1",
+      "name": "Social Exclusion Amplifies Behavioral Responses to Physical Pain via Insular Neuromodulation",
+      "relation": "dcite:IsPreviousVersionOf",
+      "schemaKey": "Resource",
+      "repository": "bioRxiv",
+      "resourceType": "dcite:Preprint"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/001839/versions/draft/assets/"
   ]

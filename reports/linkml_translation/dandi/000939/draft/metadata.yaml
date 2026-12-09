@@ -10,47 +10,49 @@ access:
   status: dandi:OpenAccess
 assetsSummary:
   approach:
-  - name: behavioral approach
+  - name: optogenetic approach
     schemaKey: ApproachType
   - name: electrophysiological approach
     schemaKey: ApproachType
-  - name: optogenetic approach
+  - name: behavioral approach
     schemaKey: ApproachType
   dataStandard:
   - identifier: RRID:SCR_015242
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: spike sorting technique
+  - name: surgical technique
     schemaKey: MeasurementTechniqueType
   - name: signal filtering technique
     schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  - name: surgical technique
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  - name: multi electrode extracellular electrophysiology recording technique
-    schemaKey: MeasurementTechniqueType
-  numberOfBytes: 731361135982
-  numberOfFiles: 31
-  numberOfSubjects: 31
+  numberOfBytes: 708289277008
+  numberOfFiles: 30
+  numberOfSamples: 1
+  numberOfSubjects: 30
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
     name: Mus musculus - House mouse
     schemaKey: SpeciesType
   variableMeasured:
-  - LFP
   - OptogeneticSeries
-  - SpatialSeries
-  - ElectrodeGroup
-  - CompassDirection
   - Units
-  - ProcessingModule
+  - LFP
   - Position
+  - ElectrodeGroup
   - ElectricalSeries
+  - ProcessingModule
+  - OptogeneticStimulusSite
+  - CompassDirection
+  - SpatialSeries
 citation: Duszkiewicz, Adrian; Skromne Carrasco, Sofia; Peyrache, Adrien (2026) Large-scale
   recordings of head direction cells in mouse postsubiculum (Version draft) [Data
   set]. DANDI Archive. https://dandiarchive.org/dandiset/000939/draft

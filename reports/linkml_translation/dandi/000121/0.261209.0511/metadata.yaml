@@ -1,0 +1,311 @@
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0016634
+  name: premotor cortex
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0001384
+  name: Motor Cortex
+  schemaKey: Anatomy
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach:
+  - name: behavioral approach
+    schemaKey: ApproachType
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  - name: signal filtering technique
+    schemaKey: MeasurementTechniqueType
+  - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 43992777216
+  numberOfFiles: 15
+  numberOfSubjects: 2
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_9544
+    name: Macaca mulatta - Rhesus monkey
+    schemaKey: SpeciesType
+  variableMeasured:
+  - Units
+  - ElectrodeGroup
+  - ElectricalSeries
+  - SpatialSeries
+  - Position
+  - LFP
+  - ProcessingModule
+citation: Even-Chen, Nir; Sheffer, Blue; Vyas, Saurabh; Ryu, Stephen; Shenoy, Krishna
+  (2026) Structure and variability of delay activity in premotor cortex (Version 0.261209.0511)
+  [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.000121/0.261209.0511
+contributor:
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  email: saksham20.sharda@gmail.com
+  includeInCitation: false
+  name: Sharda, Saksham
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/00f54p054
+    name: Department of Electrical Engineering, Stanford University, Stanford, CA,
+      United States of America
+    schemaKey: Affiliation
+  email: ' nirec@stanford.edu'
+  identifier: 0000-0003-2186-5567
+  includeInCitation: true
+  name: Even-Chen, Nir
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:DataCurator
+  - dcite:FormalAnalysis
+  - dcite:ContactPerson
+  schemaKey: Person
+  url: http://orcid.org/0000-0003-2186-5567
+- affiliation:
+  - identifier: https://ror.org/03mtd9a03
+    name: Department of Computer Science, Stanford University, Stanford, CA, United
+      States of America
+    schemaKey: Affiliation
+  email: bsheffer@stanford.edu
+  identifier: 0000-0003-2753-7150
+  includeInCitation: true
+  name: Sheffer, Blue
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:DataCurator
+  - dcite:FormalAnalysis
+  schemaKey: Person
+  url: http://orcid.org/0000-0003-2753-7150
+- affiliation:
+  - identifier: https://ror.org/03mtd9a03
+    name: Department of Bioengineering, Stanford University, Stanford, CA, United
+      States of America
+    schemaKey: Affiliation
+  email: smvyas@stanford.edu
+  includeInCitation: true
+  name: Vyas, Saurabh
+  roleName:
+  - dcite:DataCurator
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/03mtd9a03
+    name: Department of Neurosurgery, Palo Alto Medical Foundation, Palo Alto, CA,
+      United States of America
+    schemaKey: Affiliation
+  identifier: 0000-0002-4607-7447
+  includeInCitation: true
+  name: Ryu, Stephen
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+  url: http://orcid.org/0000-0002-4607-7447
+- affiliation:
+  - identifier: https://ror.org/03mtd9a03
+    name: Stanford University
+    schemaKey: Affiliation
+  email: shenoy@stanford.edu
+  identifier: 0000-0003-1534-9240
+  includeInCitation: true
+  name: Shenoy, Krishna
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:DataCurator
+  - dcite:ContactPerson
+  schemaKey: Person
+  url: https://orcid.org/0000-0003-1534-9240
+- awardNumber: https://www.simonsfoundation.org/collaborations/global-brain/data-sharing-initiatives/
+  contactPoint: []
+  includeInCitation: false
+  name: Simons Foundation
+  roleName:
+  - dcite:Funder
+  - dcite:Sponsor
+  schemaKey: Organization
+  url: https://www.simonsfoundation.org/
+dateCreated: '2021-08-04T06:06:44.632096+00:00'
+datePublished: '2026-12-09T05:11:02.169616+00:00'
+description: 'Extracellular physiology data of monkeys implanted with 96 channel Blackrock
+  Utah arrays in the Motor cortex and Premotor cortex. Each file contains a sessions
+  worth of data for one monkey (total 2) performing 1 of the four cursor movement
+  task designs. The data contains hand, eye and cursor position data, LFP, multiunit
+  threshold crossings (unsorted, one unit per electrode) and other task related trialized
+  data.
+
+
+  Notes on matching the paper (Even-Chen et al., 2019). Targets on the x axis are
+  horizontal and targets on the y axis are vertical. By this reading, Reggie''s sessions
+  of 2017-01-15 and 2017-01-16 are the horizontal line and those of 2017-01-17 and
+  2017-01-18 are the vertical line; the paper lists these dates the other way round.
+  The 912 trials the paper reports for Reggie''s 3-rings session (2017-01-19) match
+  the successful delayed trials of save_tag blocks 6, 8 and 10. Both points are inferred
+  from the data and were not confirmed by the authors.'
+doi: 10.48324/dandi.000121/0.261209.0511
+ethicsApproval: []
+id: DANDI:000121/0.261209.0511
+identifier: DANDI:000121
+keywords: []
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://dandiarchive.s3.amazonaws.com/dandisets/000121/0.261209.0511/assets.yaml
+name: Structure and variability of delay activity in premotor cortex
+protocol: []
+publishedBy:
+  endDate: '2026-12-09T05:11:02.169616+00:00'
+  id: urn:uuid:3a16ad57-e448-4035-aff5-755c10b87bb7
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-12-09T05:11:02.169616+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:4f358f3f-a9aa-4071-819c-6aa83f4102b6
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
+relatedResource:
+- identifier: 10.1371/journal.pcbi.1006808
+  name: Structure and variability of delay activity in premotor cortex
+  relation: dcite:IsDescribedBy
+  repository: PLOS Computational Biology
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1371/journal.pcbi.1006808
+releaseNotes: '## Changes since version 0.220124.2156
+
+
+  All twelve session files were re-converted with the corrected conversion ([catalystneuro/shenoy-lab-to-nwb](https://github.com/catalystneuro/shenoy-lab-to-nwb),
+  PRs [#14](https://github.com/catalystneuro/shenoy-lab-to-nwb/pull/14), [#16](https://github.com/catalystneuro/shenoy-lab-to-nwb/pull/16)
+  and [#17](https://github.com/catalystneuro/shenoy-lab-to-nwb/pull/17), issues [#11](https://github.com/catalystneuro/shenoy-lab-to-nwb/issues/11)
+  and [#13](https://github.com/catalystneuro/shenoy-lab-to-nwb/issues/13)). The twelve
+  file names are unchanged. Three Jenkins sessions are new.
+
+
+  **Corrections**
+
+
+  - **Array labels.** Each unit''s `electrode_group` now matches its electrode. Before,
+  the M1 and PMd labels of the units were swapped. Units 0 to 95 are M1 and units
+  96 to 191 are PMd.
+
+  - **Units.** The units are now described as unsorted threshold crossings, one unit
+  per electrode. In the Jenkins files the first unit now holds all its spikes. Before,
+  its spikes past the 65,536th were in the second unit.
+
+  - **LFP timing.** Each LFP series now has a starting time and a sampling rate on
+  the clock of the trials, fitted from the Cerebus timestamps the rig saved with every
+  trial. Before, the LFP was not aligned. The rate is near 1999.46 Hz, since the Cerebus
+  clocks run about 270 ppm fast.
+
+  - **Positions.** Hand, cursor and decoded positions are now in mm (a conversion
+  of 0.001 to meters). Eye position is described as raw eye tracker units.
+
+  - **Missing position samples.** Where the rig had no hand, cursor or eye reading,
+  the files now hold NaN. Before, they held a constant value: (0, 0) for the eye,
+  and a point about 1.3 m from the screen center for the hand and cursor. This is
+  0.02% to 28% of the hand samples and 2% to 23% of the eye samples, depending on
+  the session. Each series'' description gives the share.
+
+  - **Juice signal.** `juice_reward` now holds the on and off signal. Before, it held
+  unrelated index values.
+
+  - **Descriptions.** `is_successful` is described as the rig''s trial success flag.
+  `fail_time`, `reach_time` and `target_hold_time` are described as the trial''s start
+  time plus a rig setting, not event times. `target_shown_time` is described as equal
+  to `go_cue_time` in trials without a delay. `target_pos` is described in mm. Each
+  file''s session description gives the target layout.
+
+  - **Time zone.** Session start times are now marked as US Pacific time. The clock
+  times are unchanged.
+
+
+  **Additions**
+
+
+  - **Sessions.** Three Jenkins sessions are added: 2015-09-24 and 2015-09-25 (24
+  targets on a line) and 2015-10-09 (24 targets on a ring).
+
+  - **Time between trials.** Positions, the juice signal and spikes now cover the
+  whole session, including the time between trials and pauses of the task. Before,
+  only the samples inside trials were stored. Trial start and stop times are unchanged.
+  The new column `post_trial_stop_time` gives the last sample before the next trial.
+
+  - **Trial columns.** `save_tag` gives the rig''s block number, `decode_on` marks
+  trials where the cursor followed the decoder, and `is_delay_task` holds the rig''s
+  task setting.
+
+  - **Value meanings and HED.** The trials columns `is_successful`, `decode_on` and
+  `is_delay_task` each have a table that gives the meaning of every value. The first
+  two also carry HED tags (HED 8.4.0).
+
+  - **HERD references.** The species is linked to NCBITaxon:9544. The two array locations
+  are linked to UBERON:0001384 and UBERON:0016634.
+
+  - **Metadata.** Each file now has `session_id`, `keywords`, an experiment description
+  and the publication''s DOI URL. The subjects'' age is marked as unknown ("/").
+
+  - **Format.** The files are now NWB 2.11.0. Position series have a starting time
+  and a rate of 1000 Hz in place of a timestamp for every sample.
+
+
+  **Changes of name**
+
+
+  - The trials column `target_acquire_time` is now `target_acquire_times`.
+
+  - The electrodes table loses its placeholder position, impedance, gain, offset and
+  filtering columns and gains `channel_name`.
+
+
+  **Known gaps**
+
+
+  - The dandiset holds 8 of the 16 Jenkins sessions the paper used. The other 8 are
+  not in the source we hold.
+
+  - Reggie 2017-01-17 has no LFP for its first 5 minutes, and Jenkins 2016-01-27 has
+  none for its first 59 to 90 s. No 2 kHz file was recorded then. Each file''s `notes`
+  say so.
+
+  - The last PMd LFP series of Jenkins 2015-10-01 was recorded after the rig stopped
+  saving, so its starting time is not measured.
+
+  - LFP starting times are negative where a recording began before the first trial.
+
+  - Electrode positions and impedances are not in the source.
+
+  - `task_id` and `version_id` do not identify the target layout. The session description
+  does.
+
+  - The files give the target axis of the line sessions as x or y. Our reading of
+  which sessions are horizontal, and of the paper''s 912 trials, is in the dandiset
+  description. The authors did not confirm it.
+
+  - Positions are stored at 1000 Hz, but the hand and cursor update about 60 times
+  per second and the eye about 120.'
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.0
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000121/0.261209.0511
+version: 0.261209.0511
+wasGeneratedBy: []

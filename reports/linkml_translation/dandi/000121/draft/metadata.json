@@ -159,12 +159,72 @@
     }
   ],
   "dateCreated": "2021-08-04T06:06:44.632096+00:00",
-  "description": "Extracellular physiology data of monkeys implanted with 96 channel Blackrock Utah arrays in the Motor cortex and Premotor cortex. Each file contains a sessions worth of data for one monkey (total 2) performing 1 of the four cursor movement task designs. The data contains hand, eye and cursor position data, LFP, sorted spikes and other task related trialized data.",
+  "description": "Extracellular physiology data of monkeys implanted with 96 channel Blackrock Utah arrays in the Motor cortex and Premotor cortex. Each file contains a sessions worth of data for one monkey (total 2) performing 1 of the four cursor movement task designs. The data contains hand, eye and cursor position data, LFP, multiunit threshold crossings (unsorted, one unit per electrode) and other task related trialized data.\n\nNotes on matching the paper (Even-Chen et al., 2019). Targets on the x axis are horizontal and targets on the y axis are vertical. By this reading, Reggie's sessions of 2017-01-15 and 2017-01-16 are the horizontal line and those of 2017-01-17 and 2017-01-18 are the vertical line; the paper lists these dates the other way round. The 912 trials the paper reports for Reggie's 3-rings session (2017-01-19) match the successful delayed trials of save_tag blocks 6, 8 and 10. Both points are inferred from the data and were not confirmed by the authors.",
   "studyTarget": [],
   "assetsSummary": {
+    "species": [
+      {
+        "name": "Macaca mulatta - Rhesus monkey",
+        "schemaKey": "SpeciesType",
+        "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_9544"
+      }
+    ],
+    "approach": [
+      {
+        "name": "behavioral approach",
+        "schemaKey": "ApproachType"
+      },
+      {
+        "name": "electrophysiological approach",
+        "schemaKey": "ApproachType"
+      }
+    ],
     "schemaKey": "AssetsSummary",
-    "numberOfBytes": 0,
-    "numberOfFiles": 0
+    "dataStandard": [
+      {
+        "name": "Neurodata Without Borders (NWB)",
+        "schemaKey": "StandardsType",
+        "identifier": "RRID:SCR_015242"
+      }
+    ],
+    "numberOfBytes": 43992777216,
+    "numberOfFiles": 15,
+    "numberOfSubjects": 2,
+    "variableMeasured": [
+      "Units",
+      "ElectrodeGroup",
+      "ElectricalSeries",
+      "SpatialSeries",
+      "Position",
+      "LFP",
+      "ProcessingModule"
+    ],
+    "measurementTechnique": [
+      {
+        "name": "analytical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "behavioral technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "signal filtering technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "spike sorting technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "multi electrode extracellular electrophysiology recording technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "surgical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      }
+    ]
   },
   "schemaVersion": "0.6.0",
   "ethicsApproval": [],
