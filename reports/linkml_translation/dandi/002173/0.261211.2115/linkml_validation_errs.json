@@ -1,0 +1,57 @@
+[
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'id': 'urn:uuid:8d9ac452-d40b-4869-b372-bd17d80248ad', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [
+      "{'id': 'urn:uuid:945ce000-a91b-4b1f-9aa4-b5ec91cf69eb', 'name': 'DANDI publish', 'endDate': '2026-12-11T21:15:06.385856+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-12-11T21:15:06.385856+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:8d9ac452-d40b-4869-b372-bd17d80248ad', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:8d9ac452-d40b-4869-b372-bd17d80248ad', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:945ce000-a91b-4b1f-9aa4-b5ec91cf69eb', 'name': 'DANDI publish', 'endDate': '2026-12-11T21:15:06.385856+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-12-11T21:15:06.385856+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:8d9ac452-d40b-4869-b372-bd17d80248ad', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+    ],
+    "source": {
+      "message": "{'id': 'urn:uuid:8d9ac452-d40b-4869-b372-bd17d80248ad', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "absolute_path": [
+        "publishedBy",
+        "wasAssociatedWith",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "publishedBy",
+        "anyOf",
+        1,
+        "properties",
+        "wasAssociatedWith",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Fletcher, David', 'email': 'dmf00013@mix.wvu.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Fletcher, David', 'email': 'dmf00013@mix.wvu.edu', 'roleName': ['dcite:ContactPerson'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        0
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  }
+]

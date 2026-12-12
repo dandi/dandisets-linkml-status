@@ -19,10 +19,13 @@ assetsSummary:
   measurementTechnique:
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
+  - name: one-photon microscopy technique
+    schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 826752561643
-  numberOfFiles: 180
+  numberOfBytes: 829856166457
+  numberOfFiles: 181
+  numberOfSamples: 1
   numberOfSubjects: 16
   schemaKey: AssetsSummary
   species:
@@ -31,15 +34,16 @@ assetsSummary:
     schemaKey: SpeciesType
   variableMeasured:
   - OpticalChannel
-  - ImagingPlane
-  - PlaneSegmentation
   - ProcessingModule
+  - PlaneSegmentation
+  - OnePhotonSeries
+  - ImagingPlane
 citation: Vu, Mai-Anh T.; Brown, Eleanor H.; Wen, Michelle J.; Noggle, Christian A.;
   Zhang, Zicheng; Monk, Kevin J.; Bouabid, Safa; Mroz, Lydia; Graham, Benjamin M.;
   Zhuo, Yizhou; Li, Yulong; Otchy, Timothy M.; Tian, Lin; Davison, Ian G.; Boas, David
-  A.; Howe, Mark W. (2024) Targeted micro-fiber arrays for measuring and manipulating
+  A.; Howe, Mark W. (2026) Targeted micro-fiber arrays for measuring and manipulating
   localized multi-scale neural dynamics over large, deep brain volumes during behavior
-  (Version 0.241023.2011) [Data set]. DANDI archive. https://doi.org/10.48324/dandi.001084/0.241023.2011
+  (Version 0.261211.1238) [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.001084/0.261211.1238
 contributor:
 - affiliation: []
   email: maianhvu@bu.edu
@@ -193,7 +197,7 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2024-07-09T09:02:04.023305+00:00'
-datePublished: '2024-10-23T20:11:48.114699+00:00'
+datePublished: '2026-12-11T12:38:35.960089+00:00'
 description: Neural population dynamics relevant to behavior vary over multiple spatial
   and temporal scales across three-dimensional volumes. Current optical approaches
   lack the spatial coverage and resolution necessary to measure and manipulate naturally
@@ -206,9 +210,9 @@ description: Neural population dynamics relevant to behavior vary over multiple 
   We applied this method to resolve rapid dopamine release dynamics across the striatum,
   revealing distinct, modality-specific spatiotemporal patterns in response to salient
   sensory stimuli extending over millimeters of tissue.
-doi: 10.48324/dandi.001084/0.241023.2011
+doi: 10.48324/dandi.001084/0.261211.1238
 ethicsApproval: []
-id: DANDI:001084/0.241023.2011
+id: DANDI:001084/0.261211.1238
 identifier: DANDI:001084
 keywords:
 - multi-site photometry
@@ -220,19 +224,19 @@ keywords:
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://dandiarchive.s3.amazonaws.com/dandisets/001084/0.241023.2011/assets.yaml
+- https://dandiarchive.s3.amazonaws.com/dandisets/001084/0.261211.1238/assets.yaml
 name: Targeted micro-fiber arrays for measuring and manipulating localized multi-scale
   neural dynamics over large, deep brain volumes during behavior
 protocol:
 - https://doi.org/10.17504/protocols.io.bp2l6xyrklqe/v1
 publishedBy:
-  endDate: '2024-10-23T20:11:48.114699+00:00'
-  id: urn:uuid:88d7cfee-4aee-41e4-87ed-5ed9bf63e896
+  endDate: '2026-12-11T12:38:35.960089+00:00'
+  id: urn:uuid:84f500e0-37fe-4d4a-8822-da64e9552c82
   name: DANDI publish
   schemaKey: PublishActivity
-  startDate: '2024-10-23T20:11:48.114699+00:00'
+  startDate: '2026-12-11T12:38:35.960089+00:00'
   wasAssociatedWith:
-  - id: urn:uuid:a11a8934-6287-404b-87a1-6af492e85090
+  - id: urn:uuid:fc67173b-954f-4ea7-8fbe-4938aa5c86d9
     identifier: RRID:SCR_017571
     name: DANDI API
     schemaKey: Software
@@ -264,10 +268,91 @@ relatedResource:
   resourceType: dcite:Software
   schemaKey: Resource
   url: https://github.com/howelab
+releaseNotes: 'Changes since version 0.241023.2011
+
+
+  All sessions were re-converted to correct problems found by a reproduction attempt
+  of Vu et al. 2024 (https://github.com/catalystneuro/howe-lab-to-nwb/issues/19).
+  The conversion code is at https://github.com/catalystneuro/howe-lab-to-nwb. The
+  dandiset now holds 117 sessions: the 116 of the previous version and DL15 210910a.
+
+
+  Timing
+
+
+  - The imaging and fiber photometry series now carry the frame times recorded in
+  the .cxd files. They were written at the nominal rate before, which drifted from
+  the behavior by up to 0.54 s over a session in DL31 and DL32.
+
+  - The first frame of each movie is timed from the frame pulses of its camera in
+  the behavior recording. In Grid9 210821 the red channel was 1.82 s late in the previous
+  version. In DL15 210921 the photometry was about 60 s early.
+
+  - Behavior samples that have no time are no longer written. This affects the last
+  sample of six DL15 sessions.
+
+
+  Added data
+
+
+  - Optogenetic stimulation is written as ''OptogeneticStimulation'' events (Opto2,
+  Opto4, Opto9, UG21), and a ''stimulated'' column in the fiber photometry table marks
+  the stimulated fiber. The column is absent in Opto2 230316f, where the stimulated
+  fiber is not known. The events mark the gate signal of the laser, which can last
+  longer than the stimulation itself.
+
+  - The two sound channels of 11 DL15 sessions are written as ''Tone1'' and ''Tone2''
+  events.
+
+  - The ViRMEn task variables of DL15 are written as time series in the behavior module.
+
+
+  Corrected descriptions
+
+
+  - The ''included'' column of the fiber photometry table marks the fibers localized
+  to the striatum. It was described as marking successfully implanted fibers.
+
+  - The ''allen_atlas_coordinates'' column is described as voxel indices in the Allen
+  CCF at 10 micrometer resolution.
+
+  - The tone times are described as the unshifted times of the sound trigger. The
+  analysis code of the paper moves the tone onsets later by 11 imaging frames at 30
+  Hz, and by 6 frames at 18 Hz.
+
+
+  Videos
+
+
+  - The video files were uploaded again under new file names, since the NWB files
+  were re-created.
+
+  - The behavior recordings of Opto4 and Opto9 hold no frame pulses of the cameras.
+  Their videos are written at a nominal 30 frames per second with a starting time
+  of NaN, because they cannot be aligned to the other data.
+
+
+  Known limitations
+
+
+  - The frequency of each tone is not in the files. In DL18 211110 the paper analyzed
+  only the 12 kHz tones.
+
+  - UG21 is labelled with the indicator tdTomato, following the lab''s data table.
+  It matches the rDAm3.0 mouse without opsin of the paper, and the label is being
+  checked with the lab.
+
+  - In DL15 210921 the behavior data cover only the first 33 s of the recording and
+  end before the photometry starts at 65 s. The source holds no binned behavior file
+  for the movie that the photometry comes from.
+
+  - The fiber photometry table does not give the diameter of each fiber.
+
+  - Session Opto9 231006b is not included because its imaging movie could not be read.'
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.7
 studyTarget: []
-url: https://dandiarchive.org/dandiset/001084/0.241023.2011
-version: 0.241023.2011
+url: https://dandiarchive.org/dandiset/001084/0.261211.1238
+version: 0.261211.1238
 wasGeneratedBy: []
