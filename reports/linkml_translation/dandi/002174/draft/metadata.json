@@ -117,10 +117,97 @@
       "schemaKey": "Person",
       "identifier": "0000-0003-4445-7478",
       "includeInCitation": true
+    },
+    {
+      "name": "Else Kr\u00f6ner-Fresenius-Stiftung",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/03zcxha54",
+      "includeInCitation": false
+    },
+    {
+      "name": "German Academic Scholarship Foundation (Studienstiftung des Deutschen Volkes)",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/05xwwfy96",
+      "includeInCitation": false
+    },
+    {
+      "name": "Boehringer Ingelheim Foundation",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/03tx8dq56",
+      "includeInCitation": false
+    },
+    {
+      "name": "Federal Ministry of Education and Research (BMBF)",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04pz7b180",
+      "awardNumber": "01GQ0811",
+      "includeInCitation": false
+    },
+    {
+      "name": "Federal Ministry of Education and Research (BMBF)",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04pz7b180",
+      "awardNumber": "01GQ1005B",
+      "includeInCitation": false
+    },
+    {
+      "name": "Federal Ministry of Education and Research (BMBF)",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04pz7b180",
+      "awardNumber": "01GQ0922",
+      "includeInCitation": false
+    },
+    {
+      "name": "Volkswagen Foundation (Nieders\u00e4chsisches Vorab)",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/03bsmfz84",
+      "awardNumber": "ZN2632",
+      "includeInCitation": false
+    },
+    {
+      "name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/018mejw64",
+      "awardNumber": "EXC 2067/1 - 390729940",
+      "includeInCitation": false
+    },
+    {
+      "name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/018mejw64",
+      "awardNumber": "528760423 (CRC 1690)",
+      "includeInCitation": false
     }
   ],
   "dateCreated": "2026-12-12T00:52:14.821444+00:00",
-  "description": "Spike-sorted units of the nine recordings behind the data figures of the NeuroDisco preprint. Primary cortical cultures of newborn mice (P0), transduced with AAV2/9-hSyn-hChR2(H134R)-EYFP, were recorded on microelectrode arrays while a 16 x 16 LED panel showed light patterns. One NWB file per recording holds the spike times and names of the sorted units, every frame the LED panel showed, synced to the recording, and the stimulation blocks with the voltage of the LED driver, which sets the light power. The code that makes the figures from these files is https://github.com/goecidbn/neurodisco_paper.\n\nVersion 1 holds what the figures need: the waveform columns of the units table are NaN. A later version might add the waveforms in volts.",
+  "description": "Spike-sorted units of the nine recordings behind the data figures of the NeuroDisco preprint. Primary cortical cultures of newborn mice (P0), transduced with AAV2/9-hSyn-hChR2(H134R)-EYFP, were recorded on microelectrode arrays while a 16 x 16 LED panel showed light patterns. One NWB file per recording holds the spike times and names of the sorted units, every frame the LED panel showed, synced to the recording, and the stimulation blocks with the voltage of the LED driver, which sets the light power. The code that makes the figures from these files is https://github.com/goecidbn/neurodisco_paper.\n\nVersion 1 holds what the figures need: the waveform columns of the units table are NaN. A later version might add the waveforms in volts.\n\nAll procedures were performed in accordance with German law on animal research and registered with the animal protection offices of the University Medical Center G\u00f6ttingen and the University of G\u00f6ttingen under the licenses T 23.13 and T2-2025.",
   "assetsSummary": {
     "species": [
       {
@@ -162,8 +249,18 @@
     ]
   },
   "schemaVersion": "0.7.0",
-  "ethicsApproval": [],
+  "ethicsApproval": [
+    {
+      "schemaKey": "EthicsApproval",
+      "identifier": "T 23.13"
+    },
+    {
+      "schemaKey": "EthicsApproval",
+      "identifier": "T2-2025"
+    }
+  ],
   "wasGeneratedBy": [],
+  "acknowledgement": "CSA and FS were supported by the Else-Kr\u00f6ner-Fresenius Doctoral College of the University Medical Center G\u00f6ttingen. CSA, FS and HZK were supported by the German Academic Scholarship Foundation (Studienstiftung des Deutschen Volkes). MS was supported by the Boehringer Ingelheim Foundation.\nThis work was supported by the Bundesministerium f\u00fcr Bildung und Forschung (BMBF, Federal Ministry of Education and Research) grant 01GQ0811, 01GQ1005B, 01GQ0922; Volkswagen Foundation ZN2632 & \"Nieders\u00e4chsisches Vorab\". Deutsche Forschungsgemeinschaft (DFG, German Research Foundation https://www.dfg.de/en) under Germany's Excellence Strategy - EXC 2067/1- 390729940 (to FW), and Project ID 528760423 (CRC 1690) (to AN and FW).",
   "relatedResource": [
     {
       "url": "https://doi.org/10.64898/2026.11.08.764989",
@@ -180,6 +277,15 @@
       "relation": "dcite:IsReferencedBy",
       "schemaKey": "Resource",
       "repository": "GitHub",
+      "resourceType": "dcite:Software"
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.25140158",
+      "name": "NeuroDisco: code of the figures (all versions)",
+      "relation": "dcite:IsReferencedBy",
+      "schemaKey": "Resource",
+      "identifier": "doi:10.5281/zenodo.25140158",
+      "repository": "Zenodo",
       "resourceType": "dcite:Software"
     }
   ],
