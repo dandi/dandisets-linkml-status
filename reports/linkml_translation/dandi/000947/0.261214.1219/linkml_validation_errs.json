@@ -2,16 +2,16 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
+    "message": "{'id': 'urn:uuid:6e182ed0-f092-4191-9242-c1ff1c56d22d', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [
-      "{'id': 'urn:uuid:59c6a3e1-d124-42ac-9435-a9bd5b7745c7', 'name': 'DANDI publish', 'endDate': '2024-05-10T22:11:16.460019+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-05-10T22:11:16.460019+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
-      "{'id': 'urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
-      "{'id': 'urn:uuid:59c6a3e1-d124-42ac-9435-a9bd5b7745c7', 'name': 'DANDI publish', 'endDate': '2024-05-10T22:11:16.460019+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-05-10T22:11:16.460019+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
+      "{'id': 'urn:uuid:f286ef94-5c25-4555-9272-4dab8a26d4e9', 'name': 'DANDI publish', 'endDate': '2026-12-14T12:19:31.082949+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-12-14T12:19:31.082949+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:6e182ed0-f092-4191-9242-c1ff1c56d22d', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
+      "{'id': 'urn:uuid:6e182ed0-f092-4191-9242-c1ff1c56d22d', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "{'id': 'urn:uuid:f286ef94-5c25-4555-9272-4dab8a26d4e9', 'name': 'DANDI publish', 'endDate': '2026-12-14T12:19:31.082949+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2026-12-14T12:19:31.082949+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:6e182ed0-f092-4191-9242-c1ff1c56d22d', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
     ],
     "source": {
-      "message": "{'id': 'urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
+      "message": "{'id': 'urn:uuid:6e182ed0-f092-4191-9242-c1ff1c56d22d', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
       "absolute_path": [
         "publishedBy",
         "wasAssociatedWith",
@@ -273,6 +273,29 @@
       "absolute_path": [
         "contributor",
         7
+      ],
+      "absolute_schema_path": [
+        "properties",
+        "contributor",
+        "items",
+        "type"
+      ],
+      "validator": "type",
+      "validator_value": "string"
+    }
+  },
+  {
+    "type": "jsonschema validation",
+    "severity": "ERROR",
+    "message": "{'name': 'Mayorquin, Heberto', 'roleName': ['dcite:DataCurator'], 'schemaKey': 'Person', 'identifier': '0000-0002-5937-7537', 'affiliation': [{'name': 'CatalystNeuro', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01d74sk53'}], 'includeInCitation': False} is not of type 'string' in /contributor/8",
+    "instance_index": 0,
+    "instantiates": "Dandiset",
+    "context": [],
+    "source": {
+      "message": "{'name': 'Mayorquin, Heberto', 'roleName': ['dcite:DataCurator'], 'schemaKey': 'Person', 'identifier': '0000-0002-5937-7537', 'affiliation': [{'name': 'CatalystNeuro', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/01d74sk53'}], 'includeInCitation': False} is not of type 'string'",
+      "absolute_path": [
+        "contributor",
+        8
       ],
       "absolute_schema_path": [
         "properties",

@@ -20,15 +20,15 @@ assetsSummary:
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: analytical technique
-    schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
   - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 1048819909625
+  numberOfBytes: 1048821596505
   numberOfFiles: 378
   numberOfSubjects: 2
   schemaKey: AssetsSummary
@@ -37,13 +37,13 @@ assetsSummary:
     name: Macaca mulatta - Rhesus monkey
     schemaKey: SpeciesType
   variableMeasured:
-  - Units
   - ElectrodeGroup
   - ProcessingModule
+  - Units
   - ElectricalSeries
-citation: Kase, Daisuke; Han, Yan; Zimnik, Andrew; Cox, Karin; Turner, Robert (2024)
-  Reach-related Single Unit Activity in the Parkinsonian Macaque (Version 0.240510.2211)
-  [Data set]. DANDI archive. https://doi.org/10.48324/dandi.000947/0.240510.2211
+citation: Kase, Daisuke; Han, Yan; Zimnik, Andrew; Cox, Karin; Turner, Robert (2026)
+  Reach-related Single Unit Activity in the Parkinsonian Macaque (Version 0.261214.1219)
+  [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.000947/0.261214.1219
 contributor:
 - email: daisuke.kase@pitt.edu
   identifier: 0000-0002-3837-162X
@@ -101,8 +101,18 @@ contributor:
   roleName:
   - dcite:Funder
   schemaKey: Organization
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0002-5937-7537
+  includeInCitation: false
+  name: Mayorquin, Heberto
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
 dateCreated: '2024-03-30T12:27:06.991378+00:00'
-datePublished: '2024-05-10T22:11:16.460019+00:00'
+datePublished: '2026-12-14T12:19:31.082949+00:00'
 description: "This dataset contains recordings of single-unit activity from from multiple
   brain areas,  including globus pallidus-internus (GPi), ventrolateral nucleus of
   the thalamus (VLa and VLp) and the arm-related regions of primary motor cortex,
@@ -124,9 +134,9 @@ description: "This dataset contains recordings of single-unit activity from from
   were collected by Yan Han (\u97E9\u598D).\nThe recordings for subject Gaia (pre-MPTP,
   \ post-MPTP) from 2015 were collected by Andrew J. Zimnik.\nThe recordings for subject
   Gaia (post-MPTP) from 2016-2017 were also collected by Daisuke Kase."
-doi: 10.48324/dandi.000947/0.240510.2211
+doi: 10.48324/dandi.000947/0.261214.1219
 ethicsApproval: []
-id: DANDI:000947/0.240510.2211
+id: DANDI:000947/0.261214.1219
 identifier: DANDI:000947
 keywords:
 - extracellular electrophysiology
@@ -140,17 +150,17 @@ keywords:
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://dandiarchive.s3.amazonaws.com/dandisets/000947/0.240510.2211/assets.yaml
+- https://dandiarchive.s3.amazonaws.com/dandisets/000947/0.261214.1219/assets.yaml
 name: Reach-related Single Unit Activity in the Parkinsonian Macaque
 protocol: []
 publishedBy:
-  endDate: '2024-05-10T22:11:16.460019+00:00'
-  id: urn:uuid:59c6a3e1-d124-42ac-9435-a9bd5b7745c7
+  endDate: '2026-12-14T12:19:31.082949+00:00'
+  id: urn:uuid:f286ef94-5c25-4555-9272-4dab8a26d4e9
   name: DANDI publish
   schemaKey: PublishActivity
-  startDate: '2024-05-10T22:11:16.460019+00:00'
+  startDate: '2026-12-14T12:19:31.082949+00:00'
   wasAssociatedWith:
-  - id: urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219
+  - id: urn:uuid:6e182ed0-f092-4191-9242-c1ff1c56d22d
     identifier: RRID:SCR_017571
     name: DANDI API
     schemaKey: Software
@@ -179,10 +189,71 @@ relatedResource:
   resourceType: dcite:Preprint
   schemaKey: Resource
   url: https://www.biorxiv.org/content/10.1101/2023.09.08.556120v2
+- identifier: catalystneuro/turner-lab-to-nwb
+  name: turner-lab-to-nwb
+  relation: dcite:IsCompiledBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/turner-lab-to-nwb
+releaseNotes: 'This version replaces all 378 files with a corrected conversion of
+  the same source data. File paths are unchanged. The raw and filtered recordings
+  and the spike times are the same as in 0.240510.2211. The corrections follow an
+  independent reproduction attempt of https://github.com/catalystneuro/turner-lab-to-nwb/issues/32
+
+
+  Corrections:
+
+  - Units: in sessions where two probes each had a unit with the same Plexon name,
+  84 units had the channel, location, sort label and quality of another unit, or none.
+  In the pre-MPTP files this labelled 33 thalamic units as GPi. Each unit now has
+  its own values.
+
+  - Session start time: every file was dated two days after the recording, in US/Pacific.
+  The date is corrected and the time zone is US/Eastern.
+
+  - Unit location: spelled as in the electrodes table (GPi, VLa), and read from the
+  lab''s spreadsheet where the session file has none.
+
+  - Sort label and quality: the sort label is always a letter. The sorting quality
+  is filled in from the lab''s spreadsheet for 90 files that lacked it, and the column
+  description explains its values.
+
+  - Trials: movement_stop_time is added to 89 sessions of Gaia, computed as the lab''s
+  analysis code defines it.
+
+  - Electrodes: the descriptions of acx_x, acx_z and chamber_x state the correct axis
+  direction. The coordinate values are unchanged.
+
+  - Related publication: the pre-MPTP files cite Schwab et al. 2020 (https://doi.org/10.1371/journal.pbio.3000829).
+
+
+  Additions:
+
+  - Units column recording_site_unit_id, shared by units recorded on the same day,
+  channel and depth with the same sort label. The lab''s analysis combines these as
+  one neuron across sessions.
+
+  - The table of all sorted units has the channel and the sort label of each unit.
+
+
+  Known limitations:
+
+  - 18 units in ten stimulation sessions of Gaia have the location "Thalamus", as
+  in the lab''s spreadsheet.
+
+  - The quality codes F, M, W, Z and "?" are kept as they are in the source.
+
+  - EMG and stimulation times are in the source data and not in these files.
+
+  - 21 pre-MPTP sessions have no curated units in the source.
+
+
+  Conversion code: https://github.com/catalystneuro/turner-lab-to-nwb/pull/34'
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.7
 studyTarget: []
-url: https://dandiarchive.org/dandiset/000947/0.240510.2211
-version: 0.240510.2211
+url: https://dandiarchive.org/dandiset/000947/0.261214.1219
+version: 0.261214.1219
 wasGeneratedBy: []

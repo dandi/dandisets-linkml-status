@@ -1,7 +1,7 @@
 {
-  "id": "DANDI:000947/0.240510.2211",
-  "doi": "10.48324/dandi.000947/0.240510.2211",
-  "url": "https://dandiarchive.org/dandiset/000947/0.240510.2211",
+  "id": "DANDI:000947/0.261214.1219",
+  "doi": "10.48324/dandi.000947/0.261214.1219",
+  "url": "https://dandiarchive.org/dandiset/000947/0.261214.1219",
   "name": "Reach-related Single Unit Activity in the Parkinsonian Macaque",
   "about": [
     {
@@ -29,8 +29,8 @@
   "license": [
     "spdx:CC-BY-4.0"
   ],
-  "version": "0.240510.2211",
-  "citation": "Kase, Daisuke; Han, Yan; Zimnik, Andrew; Cox, Karin; Turner, Robert (2024) Reach-related Single Unit Activity in the Parkinsonian Macaque (Version 0.240510.2211) [Data set]. DANDI archive. https://doi.org/10.48324/dandi.000947/0.240510.2211",
+  "version": "0.261214.1219",
+  "citation": "Kase, Daisuke; Han, Yan; Zimnik, Andrew; Cox, Karin; Turner, Robert (2026) Reach-related Single Unit Activity in the Parkinsonian Macaque (Version 0.261214.1219) [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.000947/0.261214.1219",
   "keywords": [
     "extracellular electrophysiology",
     "single-unit activity",
@@ -125,19 +125,35 @@
       "identifier": "https://ror.org/01cwqze88",
       "awardNumber": "1 R01 NS 070865-01A1",
       "includeInCitation": false
+    },
+    {
+      "name": "Mayorquin, Heberto",
+      "roleName": [
+        "dcite:DataCurator"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-5937-7537",
+      "affiliation": [
+        {
+          "name": "CatalystNeuro",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/01d74sk53"
+        }
+      ],
+      "includeInCitation": false
     }
   ],
   "dateCreated": "2024-03-30T12:27:06.991378+00:00",
   "description": "This dataset contains recordings of single-unit activity from from multiple brain areas,  including globus pallidus-internus (GPi), ventrolateral nucleus of the thalamus (VLa and VLp) and the arm-related regions of primary motor cortex, including sulcus (M1-S) and gyrus (M1-G) subregions, in monkeys performing a choice reaction time reaching task. Small numbers of recordings were also obtained from supplementary motor area (SMA), external globus pallidus (GPe), the thalamic reticular nucleus (RTN), striatum (STR) and the region between RTN and VL thalamus (R-V). It contains data from two monkeys before and after the administration of MPTP (1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine), which induces Parkinsonism. The neuronal activity was recorded using 16-contact linear probes (0.5\u20131.0 M\u03a9, V-probe, Plexon) or glass-insulated tungsten microelectrodes (0.5\u20131.5 M\u03a9, Alpha Omega). The neuronal data were amplified (4\u00d7, 2 Hz\u20137.5 kHz) and digitized at 24.414 kHz (approx., 16-bit resolution; Tucker Davis Technologies). The neuronal data were high-pass filtered (Fpass: 200 Hz, Matlab FIRPM) and thresholded, and candidate action potentials were sorted into clusters in principal components space (Off-line Sorter, Plexon or custom algorithm, TomSort, https://zenodo.org/doi/10.5281/zenodo.11176978).\n\nThe recordings for subject Isis before the administration of MPTP (pre-MPTP) were collected by Daisuke Kase.\nThe recordings for subject Isis after the administration of MPTP (post-MPTP) were collected by Yan Han (\u97e9\u598d).\nThe recordings for subject Gaia (pre-MPTP,  post-MPTP) from 2015 were collected by Andrew J. Zimnik.\nThe recordings for subject Gaia (post-MPTP) from 2016-2017 were also collected by Daisuke Kase.",
   "publishedBy": {
-    "id": "urn:uuid:59c6a3e1-d124-42ac-9435-a9bd5b7745c7",
+    "id": "urn:uuid:f286ef94-5c25-4555-9272-4dab8a26d4e9",
     "name": "DANDI publish",
-    "endDate": "2024-05-10T22:11:16.460019+00:00",
+    "endDate": "2026-12-14T12:19:31.082949+00:00",
     "schemaKey": "PublishActivity",
-    "startDate": "2024-05-10T22:11:16.460019+00:00",
+    "startDate": "2026-12-14T12:19:31.082949+00:00",
     "wasAssociatedWith": [
       {
-        "id": "urn:uuid:bd0f4acc-ec2f-4068-8d59-01284df29219",
+        "id": "urn:uuid:6e182ed0-f092-4191-9242-c1ff1c56d22d",
         "name": "DANDI API",
         "version": "0.1.0",
         "schemaKey": "Software",
@@ -146,6 +162,7 @@
     ]
   },
   "studyTarget": [],
+  "releaseNotes": "This version replaces all 378 files with a corrected conversion of the same source data. File paths are unchanged. The raw and filtered recordings and the spike times are the same as in 0.240510.2211. The corrections follow an independent reproduction attempt of https://github.com/catalystneuro/turner-lab-to-nwb/issues/32\n\nCorrections:\n- Units: in sessions where two probes each had a unit with the same Plexon name, 84 units had the channel, location, sort label and quality of another unit, or none. In the pre-MPTP files this labelled 33 thalamic units as GPi. Each unit now has its own values.\n- Session start time: every file was dated two days after the recording, in US/Pacific. The date is corrected and the time zone is US/Eastern.\n- Unit location: spelled as in the electrodes table (GPi, VLa), and read from the lab's spreadsheet where the session file has none.\n- Sort label and quality: the sort label is always a letter. The sorting quality is filled in from the lab's spreadsheet for 90 files that lacked it, and the column description explains its values.\n- Trials: movement_stop_time is added to 89 sessions of Gaia, computed as the lab's analysis code defines it.\n- Electrodes: the descriptions of acx_x, acx_z and chamber_x state the correct axis direction. The coordinate values are unchanged.\n- Related publication: the pre-MPTP files cite Schwab et al. 2020 (https://doi.org/10.1371/journal.pbio.3000829).\n\nAdditions:\n- Units column recording_site_unit_id, shared by units recorded on the same day, channel and depth with the same sort label. The lab's analysis combines these as one neuron across sessions.\n- The table of all sorted units has the channel and the sort label of each unit.\n\nKnown limitations:\n- 18 units in ten stimulation sessions of Gaia have the location \"Thalamus\", as in the lab's spreadsheet.\n- The quality codes F, M, W, Z and \"?\" are kept as they are in the source.\n- EMG and stimulation times are in the source data and not in these files.\n- 21 pre-MPTP sessions have no curated units in the source.\n\nConversion code: https://github.com/catalystneuro/turner-lab-to-nwb/pull/34",
   "assetsSummary": {
     "species": [
       {
@@ -168,20 +185,16 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 1048819909625,
+    "numberOfBytes": 1048821596505,
     "numberOfFiles": 378,
     "numberOfSubjects": 2,
     "variableMeasured": [
-      "Units",
       "ElectrodeGroup",
       "ProcessingModule",
+      "Units",
       "ElectricalSeries"
     ],
     "measurementTechnique": [
-      {
-        "name": "analytical technique",
-        "schemaKey": "MeasurementTechniqueType"
-      },
       {
         "name": "surgical technique",
         "schemaKey": "MeasurementTechniqueType"
@@ -191,12 +204,16 @@
         "schemaKey": "MeasurementTechniqueType"
       },
       {
+        "name": "analytical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
         "name": "spike sorting technique",
         "schemaKey": "MeasurementTechniqueType"
       }
     ]
   },
-  "datePublished": "2024-05-10T22:11:16.460019+00:00",
+  "datePublished": "2026-12-14T12:19:31.082949+00:00",
   "schemaVersion": "0.6.7",
   "ethicsApproval": [],
   "wasGeneratedBy": [],
@@ -227,9 +244,18 @@
       "identifier": "https://doi.org/10.1101/2023.09.08.556120",
       "repository": "bioRxiv",
       "resourceType": "dcite:Preprint"
+    },
+    {
+      "url": "https://github.com/catalystneuro/turner-lab-to-nwb",
+      "name": "turner-lab-to-nwb",
+      "relation": "dcite:IsCompiledBy",
+      "schemaKey": "Resource",
+      "identifier": "catalystneuro/turner-lab-to-nwb",
+      "repository": "GitHub",
+      "resourceType": "dcite:Software"
     }
   ],
   "manifestLocation": [
-    "https://dandiarchive.s3.amazonaws.com/dandisets/000947/0.240510.2211/assets.yaml"
+    "https://dandiarchive.s3.amazonaws.com/dandisets/000947/0.261214.1219/assets.yaml"
   ]
 }
