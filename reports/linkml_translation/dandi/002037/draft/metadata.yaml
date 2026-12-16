@@ -9,8 +9,8 @@ assetsSummary:
     name: Brain Imaging Data Structure (BIDS)
     schemaKey: StandardsType
   measurementTechnique: []
-  numberOfBytes: 5454675374
-  numberOfFiles: 5981
+  numberOfBytes: 5454680139
+  numberOfFiles: 5984
   numberOfSamples: 1
   numberOfSubjects: 24
   schemaKey: AssetsSummary
@@ -20,7 +20,8 @@ citation: "Wehr, Michael (2026) Ketamine Does Not Rescue Plaque Load Gap Detecti
   in the 5XFAD Mouse Model of Alzheimer\u2019s Disease: Histology data (Version draft)
   [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002037/draft"
 contributor:
-- name: Wright, Alexa L
+- email: alexawriight@gmail.com
+  name: Wright, Alexa L
   roleName:
   - dcite:Author
   schemaKey: Person
@@ -60,14 +61,14 @@ description: "Raw widefield fluorescence images of A\u03B242 immunolabeling and 
   5XFAD mouse model of Alzheimer's disease,\" Frontiers in Aging Neuroscience 17:1505908
   (doi:10.3389/fnagi.2025.1505908; PMCID PMC11830726). The histology validates the
   study's primary behavioral result (acoustic startle gap detection), which is shared
-  in a separate Dandiset.\n\nMice received sub-anesthetic ketamine (10 mg/kg i.p.)
-  or saline, either as a single injection on P119 (Acute protocol: 12 mice, 6 ketamine
-  / 6 saline) or daily from P45 to P156 (Chronic protocol: 14 mice, 7 ketamine / 7
-  saline); 26 mice in total (14 male, 12 female). Mice were perfused within 24 h of
+  separately in DANDI: 002175. Mice received sub-anesthetic ketamine (10 mg/kg i.p.)
+  or saline, either as a single injection on P119 (Acute protocol: 10 mice, 6 ketamine
+  / 4 saline) or daily from P45 to P156 (Chronic protocol: 14 mice, 7 ketamine / 7
+  saline); 24 mice in total (13 male, 11 female). Mice were perfused within 24 h of
   their final behavioral session (P134 acute, P156 chronic). Brains were cut in 30
   \xB5m coronal sections and labeled with rabbit anti-A\u03B242 (Invitrogen 700254;
   Alexa Fluor 488 secondary) and DAPI. Plaques were quantified in primary auditory
-  cortex (layers 5a\u20136b) and the caudal pontine reticular nucleus (PRNc).\n\nImages
+  cortex (layers 5a\u20136b) and the caudal pontine reticular nucleus (PRNc).Images
   (3,237) were acquired on a Zeiss Axio Imager A2 with an AxioCam MRm3 camera in ZEN
   3.1, one channel per image, and are organized as BIDS-Microscopy: single-channel
   OME-TIFF holding the original 12-bit data. Each image sequence begins with low-magnification
@@ -77,8 +78,16 @@ description: "Raw widefield fluorescence images of A\u03B242 immunolabeling and 
   checked by visual review; each image's sidecar records how. Protocol, treatment,
   sex and age are given in participants.tsv; acquisition times and original file names
   in each subject's scans.tsv. See the README for details, including a note on mouse
-  1531, whose metadata were re-linked by acquisition timestamp."
-ethicsApproval: []
+  1531, whose metadata were re-linked by acquisition timestamp. Includes all mice
+  in the published analysis; counts may differ from the paper's Methods due to mice
+  excluded for Pde6b genotype."
+ethicsApproval:
+- contactPoint:
+    email: iacuc@uoregon.edu
+    schemaKey: ContactPoint
+    url: http://iacuc.uoregon.edu
+  identifier: 'IPROTO202400000003 '
+  schemaKey: EthicsApproval
 id: DANDI:002037/draft
 identifier: DANDI:002037
 keywords:
@@ -91,13 +100,22 @@ manifestLocation:
 name: "Ketamine Does Not Rescue Plaque Load Gap Detection in the 5XFAD Mouse Model
   of Alzheimer\u2019s Disease: Histology data"
 relatedResource:
-- identifier: doi:10.3389/fnagi.2025.1505908
-  name: Amyloid Pathology in the Central Auditory Pathway of 5XFAD Mice Appears First
-    in Auditory Cortex
+- identifier: doi.org/10.3389/fnagi.2025.1505908
+  name: Ketamine does not rescue plaque load or gap detection in the 5XFAD mouse model
+    of Alzheimer's disease.
   relation: dcite:IsDescribedBy
+  repository: Frontiers in Aging Neuroscience
   resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://doi.org/10.3389/fnagi.2025.1505908
+- identifier: 'DANDI: 002175'
+  name: "Ketamine Does Not Rescue Plaque Load Gap Detection in the 5XFAD Mouse Model
+    of Alzheimer\u2019s Disease: Behavior data"
+  relation: dcite:References
+  repository: Wright et al. 2025, gap-detection behavior
+  resourceType: dcite:Dataset
+  schemaKey: Resource
+  url: https://dandiarchive.org/dandiset/002175
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0

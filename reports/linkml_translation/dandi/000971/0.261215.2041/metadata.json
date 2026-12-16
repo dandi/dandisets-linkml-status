@@ -1,7 +1,7 @@
 {
-  "id": "DANDI:000971/0.261013.1707",
-  "doi": "10.48324/dandi.000971/0.261013.1707",
-  "url": "https://dandiarchive.org/dandiset/000971/0.261013.1707",
+  "id": "DANDI:000971/0.261215.2041",
+  "doi": "10.48324/dandi.000971/0.261215.2041",
+  "url": "https://dandiarchive.org/dandiset/000971/0.261215.2041",
   "name": "Dopamine signaling in the dorsomedial striatum promotes compulsive behavior",
   "about": [
     {
@@ -44,8 +44,8 @@
   "license": [
     "spdx:CC-BY-4.0"
   ],
-  "version": "0.261013.1707",
-  "citation": "Seiler, Jillian L.; Cosme, Caitlin V.; Sherathiya, Venus N.; Schaid, Michael D.; Bianco, Joseph M.; Bridgemohan, Abigael S.; Lerner, Talia N. (2026) Dopamine signaling in the dorsomedial striatum promotes compulsive behavior (Version 0.261013.1707) [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.000971/0.261013.1707",
+  "version": "0.261215.2041",
+  "citation": "Seiler, Jillian L.; Cosme, Caitlin V.; Sherathiya, Venus N.; Schaid, Michael D.; Bianco, Joseph M.; Bridgemohan, Abigael S.; Lerner, Talia N. (2026) Dopamine signaling in the dorsomedial striatum promotes compulsive behavior (Version 0.261215.2041) [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.000971/0.261215.2041",
   "keywords": [
     "dorsal striatum",
     "dopamine",
@@ -274,14 +274,14 @@
   "dateCreated": "2024-04-27T01:45:05.960750+00:00",
   "description": "Compulsive behavior is a defining feature of disorders such as substance use disorders. Current evidence\nsuggests that corticostriatal circuits control the expression of established compulsions, but little is known\nabout the mechanisms regulating the development of compulsions. We hypothesized that dopamine, a critical modulator of striatal synaptic plasticity, could control alterations in corticostriatal circuits leading to the\ndevelopment of compulsions (defined here as continued reward seeking in the face of punishment). We used\ndual-site fiber photometry to measure dopamine axon activity in the dorsomedial striatum (DMS) and the\ndorsolateral striatum (DLS) as compulsions emerged. Individual variability in the speed with which compulsions emerged was predicted by DMS dopamine axon activity. Amplifying this dopamine signal accelerated\nanimals\u2019 transitions to compulsion, whereas inhibition delayed it. In contrast, amplifying DLS dopamine\nsignaling had no effect on the emergence of compulsions. These results establish DMS dopamine signaling\nas a key controller of the development of compulsive reward seeking.",
   "publishedBy": {
-    "id": "urn:uuid:8a8a932a-6870-4752-ad05-d3678ea1cbd8",
+    "id": "urn:uuid:2cc335a9-9e9c-4104-8998-21deed346b6c",
     "name": "DANDI publish",
-    "endDate": "2026-10-13T17:07:11.923104+00:00",
+    "endDate": "2026-12-15T20:41:08.068856+00:00",
     "schemaKey": "PublishActivity",
-    "startDate": "2026-10-13T17:07:11.923104+00:00",
+    "startDate": "2026-12-15T20:41:08.068856+00:00",
     "wasAssociatedWith": [
       {
-        "id": "urn:uuid:169db2b5-9be0-477f-bddb-a7d8592d2672",
+        "id": "urn:uuid:0b71f81f-2b02-433b-aedd-3e73fe23847d",
         "name": "DANDI API",
         "version": "0.1.0",
         "schemaKey": "Software",
@@ -296,7 +296,7 @@
     "Collect and provide dual\u2011site fiber photometry, behavioral (nosepoke/shock/omission probes), and optogenetic stimulation data in Mus musculus for reuse and reanalysis",
     "Characterize individual variability in punishment\u2011resistant phenotypes (PR, DPR, PS)"
   ],
-  "releaseNotes": "Updated metadata to include the ORCID for Abigael Bridgemohan",
+  "releaseNotes": "This release updates Dandiset 000971 to fix various issues identified by the Encore system (https://encorescience.org/). In addition, these release notes identify a number of known limitations in the dataset, which could not be fixed by simply reconverting existing source data.\n\nFixes\nPR numbers refer to pull requests in https://github.com/catalystneuro/lerner-lab-to-nwb.\nFix session start time zone (PR #46)\nSkip duplicated DLS Excitatory sessions (PR #48)\nFix port entry duration fallback for single-line E (PR #50)\nRead the file's own mouse's run when runs share a start time (PR #52)\nRead footshock times from CSV exports (PR #54)\nAdd optogenetic stimulation only for LED programs (PR #56)\nStop shifting the second TDT block's reward TTLs twice (PR #58)\nFile 290.407 and 291.407's first days under DMS Excitatory (PR #60)\nConvert mouse 262.478 (PR #62)\nPlace each TDT block of a split session at its own start time (PR #66)\nFix the institution name (PR #68)\nAssign six misfiled runs to the mouse they belong to (PR #69)\nConvert eight runs that share a start time with another run in the same file (PR #71)\nStore the rewards of left footshock probes as left rewards (PR #75)\nAdd the signs to the photometry fiber and injection coordinates (PR #76)\nRestore the micro sign in injection volumes and fiber core diameters (PR #78)\nStore the MedPC session counters (PR #82)\nStore session counts only in sessions without photometry (PR #83)\nConvert the RR20 cohort's FR1 days from the date-organized MED-PC files (PR #87)\nStart scrambled stimulation onsets at Z(1) (PR #88)\nConvert two dropped runs and file 479's 06/13/19 omission probe under 480 (PR #90)\nMatch the sheet's experiment names when setting the virus (PR #92)\nCorrect the FR1_BOTH_SCRAMBLED session and DMS Excitatory site descriptions (PR #94)\nSet the Western blot genotype and descriptions from each file's name (PR #96)\nWrite port entries as Events when their durations do not pair with them (PR #98)\nMention fiber photometry in session descriptions only for sessions with a recording (PR #100)\nConvert 89.247's 03/08/19 footshock probe photometry from its TTLs (PR #107)\nState each fiber's site and hemisphere in the subject notes (PR #109)\nSay in each photometry session whether it is the early or late recording (PR #110)\nUse RNnR alone for 88.239's 2019-02-19 right nose pokes (PR #112)\nDescribe the skipped left-port run in 88.239's 2019-02-19 session (PR #113)\nStore omission probe rewards under port-neutral names (PR #115)\nSay which footshock run is the probe on days with more than one run (PR #117)\nConvert 99.257's RR20 early recording from its TTLs (PR #119)\n\nMajor Limitations (affect figure reproduction)\nThe Dandiset has no fiber photometry from RI30 training or the shock probes, apart from one shock probe.\nThe Dandiset has fewer mice than the paper in three groups.\nThe optogenetics mice dropped for not learning are not in the Dandiset.\nEleven mice have only one shock probe.\nThe Dandiset has no body weights, fear conditioning, open field or histology.\nThe male Western blots have no band intensities.\n20 RR20 sessions have session totals but no event times.\nOn two optogenetics probe days, the footshock program was run twice and both runs delivered shocks, with no record of which run is the probe used in analysis.\nThe dataset is missing four omission probes, one from an RI60 mouse and three from RR20 mice.\nFour optogenetics mice have no RI30 training.\nThe paper's rule for punishment-resistant mice does not match the lab's label for 048.392.\nTen optogenetics mice moved on in training without meeting the paper's criteria.\nThe Dandiset has fewer late RI60 photometry recordings than Figures 3E-F and 4E-F.\n\nMinor Limitations (do not affect figure reproduction)\nSome port entry durations run past the start of the next port entry.\n18 sessions have a placeholder start time of midnight and no program or box.\nThe optogenetics mice have no punishment phenotype in the Dandiset.\n13 mice have shock probes on three or more dates.\nThe RR20 mice's subject descriptions give their punishment group as \"Punishment Sensitive\", although the paper does not classify RR20 mice.\nMost left nose poke times of 141.308's omission probe are missing.\nSome omission probe sessions do not have port entry times.\nThe scrambled-stimulation sessions have event times only to the second.\n112.283's early photometry session was recorded on RI60 day 12, where the other early sessions come from RI60 days 1 to 4.\n\nFor more details on these limitations, see https://github.com/catalystneuro/lerner-lab-to-nwb/issues/108.",
   "assetsSummary": {
     "species": [
       {
@@ -307,11 +307,11 @@
     ],
     "approach": [
       {
-        "name": "behavioral approach",
+        "name": "optogenetic approach",
         "schemaKey": "ApproachType"
       },
       {
-        "name": "optogenetic approach",
+        "name": "behavioral approach",
         "schemaKey": "ApproachType"
       }
     ],
@@ -323,13 +323,14 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 23491138657,
-    "numberOfFiles": 4139,
+    "numberOfBytes": 25044523484,
+    "numberOfFiles": 4066,
     "numberOfSubjects": 168,
     "variableMeasured": [
       "ProcessingModule",
-      "BehavioralEpochs",
-      "OptogeneticSeries"
+      "OptogeneticSeries",
+      "OptogeneticStimulusSite",
+      "BehavioralEpochs"
     ],
     "measurementTechnique": [
       {
@@ -342,7 +343,7 @@
       }
     ]
   },
-  "datePublished": "2026-10-13T17:07:11.923104+00:00",
+  "datePublished": "2026-12-15T20:41:08.068856+00:00",
   "schemaVersion": "0.6.7",
   "ethicsApproval": [],
   "wasGeneratedBy": [],
@@ -358,11 +359,11 @@
       "resourceType": "dcite:JournalArticle"
     },
     {
-      "url": "https://zenodo.org/uploads/11266654",
+      "url": "https://zenodo.org/records/11266653",
       "name": "Dopamine signaling in the dorsomedial striatum promotes compulsive behavior -- Western Blot Supplement",
       "relation": "dcite:IsSupplementedBy",
       "schemaKey": "Resource",
-      "identifier": "10.5281/zenodo.11266654",
+      "identifier": "10.5281/zenodo.11266653",
       "repository": "Zenodo",
       "resourceType": "dcite:Dataset"
     },
@@ -382,6 +383,6 @@
     }
   ],
   "manifestLocation": [
-    "https://dandiarchive.s3.amazonaws.com/dandisets/000971/0.261013.1707/assets.yaml"
+    "https://dandiarchive.s3.amazonaws.com/dandisets/000971/0.261215.2041/assets.yaml"
   ]
 }
