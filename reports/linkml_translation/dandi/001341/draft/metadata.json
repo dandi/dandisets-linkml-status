@@ -1,10 +1,17 @@
 {
   "id": "DANDI:001341/draft",
   "url": "https://dandiarchive.org/dandiset/001341/draft",
-  "name": "Barrel cortex electrophysiology during tactile VR whisker-guided navigation",
+  "name": "**READ DESCRIPTION** Barrel cortex electrophysiology during tactile VR whisker-guided navigation",
   "about": [
     {
-      "schemaKey": "GenericType"
+      "name": "Primary somatosensory area, barrel field",
+      "schemaKey": "Anatomy",
+      "identifier": "https://purl.brain-bican.org/ontology/mbao/MBA_329"
+    },
+    {
+      "name": "decision making",
+      "schemaKey": "GenericType",
+      "identifier": "https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a038"
     }
   ],
   "access": [
@@ -17,9 +24,14 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Armstrong, Alex; Vlasov, Yurii (2026) Barrel cortex electrophysiology during tactile VR whisker-guided navigation (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001341/draft",
+  "citation": "Armstrong, Alex; Vlasov, Yurii (2026) **READ DESCRIPTION** Barrel cortex electrophysiology during tactile VR whisker-guided navigation (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001341/draft",
   "keywords": [
-    "barrel cortex; S1; behavior; decision making; VR "
+    "barrel cortex; S1; behavior; decision making; VR ",
+    "tactile virtual reality",
+    "whisker-guided navigation",
+    "C2 whisker",
+    "two-alternative forced choice",
+    "closed-loop"
   ],
   "protocol": [],
   "schemaKey": "Dandiset",
@@ -30,24 +42,41 @@
       "name": "Armstrong, Alex",
       "email": "alexga2@illinois.edu",
       "roleName": [
-        "dcite:ContactPerson"
+        "dcite:ContactPerson",
+        "dcite:Author"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0009-0000-0688-5151",
+      "affiliation": [
+        {
+          "name": "University of Illinois Urbana-Champaign",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/047426m28"
+        }
+      ],
       "includeInCitation": true
     },
     {
       "name": "Vlasov, Yurii",
       "email": "yvlasov@illinois.edu",
       "roleName": [
-        "dcite:ProjectLeader"
+        "dcite:ProjectLeader",
+        "dcite:Author"
       ],
       "schemaKey": "Person",
+      "identifier": "0000-0002-5864-3346",
+      "affiliation": [
+        {
+          "name": "University of Illinois Urbana-Champaign",
+          "schemaKey": "Affiliation",
+          "identifier": "https://ror.org/047426m28"
+        }
+      ],
       "includeInCitation": true
     }
   ],
   "dateCreated": "2025-02-21T16:55:21.578649+00:00",
-  "description": "Electrophysiology in the C2 barrel column of wS1 in mice during continuous tactile VR navigation using only the C2 whiskers. Mice are head-fixed on a suspended ball, with two walls placed either side of the mouse. The lateral movement of these walls is coupled in a closed loop real time system to the trajectory of the mouse so that when the mouse moves to the left, the walls move in from the left. This causes them to orient themselves in the middle of the virtual corridor. Mice are presented with turns to the left (contralateral stimulation to recording site) and right (ipsilateral to recording site) in the virtual environment in a completely unrewarded form of a 2AFC task. Trial structure consists of a 100cm closed loop baseline straight running trial, before an open loop 2 second turn to either the left or right. Mouse trajectories (forward and lateral distance and speed) calculated from ball tracking cameras using custom LabVIEW program.",
+  "description": "** PLEASE NOTE** since publishing this Dandiset we have noticed formatting errors regarding trials and alignment of triggers when packaging the data into .nwb, for original raw data files used for the paper in .csv or .pkl format please contact yvlasov@illinois.edu.\n\nElectrophysiology in the C2 barrel column of wS1 in mice during continuous tactile VR navigation using only the C2 whiskers. Mice are head-fixed on a suspended ball, with two walls placed either side of the mouse. The lateral movement of these walls is coupled in a closed loop real time system to the trajectory of the mouse so that when the mouse moves to the left, the walls move in from the left. This causes them to orient themselves in the middle of the virtual corridor. Mice are presented with turns to the left (contralateral stimulation to recording site) and right (ipsilateral to recording site) in the virtual environment in a completely unrewarded form of a 2AFC task. Trial structure consists of a 100cm closed loop baseline straight running trial, before an open loop 2 second turn to either the left or right. Mouse trajectories (forward and lateral distance and speed) calculated from ball tracking cameras using custom LabVIEW program.",
   "studyTarget": [],
   "assetsSummary": {
     "species": [
@@ -109,6 +138,15 @@
       "relation": "dcite:IsPublishedIn",
       "schemaKey": "Resource",
       "resourceType": "dcite:Preprint"
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.2514107123",
+      "name": "Neural correlates of perceptual decision-making in the primary somatosensory cortex",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "identifier": "doi:10.1073/pnas.2514107123",
+      "repository": "Proceedings of the National Academy of Sciences",
+      "resourceType": "dcite:JournalArticle"
     }
   ],
   "manifestLocation": [
