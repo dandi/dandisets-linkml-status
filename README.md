@@ -2,10 +2,13 @@
 
 [Open the dashboard](./reports/linkml_translation/dandi/summary.md)
 
-Start with direct JSON Schema on migrated metadata.
-The **Only source accepts** column identifies records that might stop validating after conversion.
-**Only candidate accepts** identifies records where the candidate may have lost a constraint.
-Open a disagreement list to compare all four validators for each Dandiset version, then follow **Comparison** for error paths and messages.
+Start with **migrated metadata** to compare validators against the current DANDI schema.
+Check **raw metadata** for compatibility with archived records and **normalized metadata** to see whether the conversion accepts what the original Pydantic model produces.
+
+The **Original Pydantic** column shows which records the original DANDI model accepts.
+Compare it with **Direct JSON Schema** and **LinkML** to see whether the JSON Schema generated from LinkML and LinkML’s own validator preserve those decisions.
+**Generated Pydantic** shows whether converting back to Pydantic changes the result.
+Open **Comparison** for the errors behind each disagreement.
 
 The daily workflow checks drafts and the latest published version of each public Dandiset.
 It uses the original Pydantic models from the second parent of the [generated conversion](https://github.com/dandi/dandi-schema/tree/linkml-auto-converted).
