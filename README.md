@@ -9,7 +9,7 @@ Open a disagreement list to compare all four validators for each Dandiset versio
 
 The daily workflow checks drafts and the latest published version of each public Dandiset.
 It uses the original Pydantic models from the second parent of the [generated conversion](https://github.com/dandi/dandi-schema/tree/linkml-auto-converted).
-It downloads the LinkML schema, direct JSON Schema and generated Python from the same conversion commit.
+It reads the LinkML schema, direct JSON Schema and generated Python from that checkout.
 The job that runs generated Python has read-only repository access.
 A separate job publishes the reports, run logs and tools revision together.
 A failed comparison leaves the previous dashboard in place.

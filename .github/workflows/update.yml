@@ -24,18 +24,6 @@ jobs:
         with:
           python-version: '3.12'
 
-      # The conversion workflow records the original source as the second parent.
-      - name: Resolve the conversion and its source together
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api repos/dandi/dandi-schema/commits/linkml-auto-converted > "$RUNNER_TEMP/conversion.json"
-          converted=$(jq -er '.sha' "$RUNNER_TEMP/conversion.json")
-          source=$(jq -er '.parents[1].sha' "$RUNNER_TEMP/conversion.json")
-          [[ "$converted" =~ ^[0-9a-f]{40}$ && "$source" =~ ^[0-9a-f]{40}$ ]]
-          echo "CONVERTED=$converted" >> "$GITHUB_ENV"
-          echo "SOURCE=$source" >> "$GITHUB_ENV"
-
       - name: Install the tools and original DANDI models
         run: |
           git config --global user.email "team@dandiarchive.org"
@@ -47,13 +35,16 @@ jobs:
           fi
           sudo apt-get update
           sudo apt-get install -y datalad
-          python -m pip install con-duct ./tools "dandischema @ git+https://github.com/dandi/dandi-schema.git@$SOURCE"
+          git clone --single-branch --branch linkml-auto-converted https://github.com/dandi/dandi-schema.git ../converted
+          # The second parent contains the original models before conversion patches.
+          source=$(git -C ../converted rev-parse HEAD^2)
+          python -m pip install con-duct ./tools "dandischema @ git+file://$(realpath ../converted)@$source"
 
       - name: Compare Dandiset versions
         timeout-minutes: 120
         run: |
           datalad run -m "Compare Dandiset validators" duct dandisets-report-tools -l INFO \
-            linkml-translation --include-unpublished --dandi-instance dandi --converted-commit "$CONVERTED"
+            linkml-translation --include-unpublished --dandi-instance dandi --converted-dir ../converted
           git diff --binary --no-renames "$GITHUB_SHA" HEAD -- reports/linkml_translation/dandi .duct tools > "$RUNNER_TEMP/report.patch"
           git log -1 --format=%B > "$RUNNER_TEMP/message.txt"
 
