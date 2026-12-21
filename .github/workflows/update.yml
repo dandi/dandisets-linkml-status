@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   generate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v6
         with:
@@ -79,7 +79,7 @@ jobs:
 
   publish:
     needs: generate
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     permissions:
       contents: write
     steps:
@@ -99,7 +99,7 @@ jobs:
   notify:
     needs: [generate, publish]
     if: always() && !cancelled() && (github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     permissions:
       contents: read
       issues: write
