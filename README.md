@@ -2,26 +2,34 @@
 
 [Open the dashboard](./reports/linkml_translation/dandi/summary.md)
 
-Start with **migrated metadata** to compare validators against the current DANDI schema.
-Check **raw metadata** for compatibility with archived records and **normalized metadata** to see whether the conversion accepts what the original Pydantic model produces.
+Start with **Migrated metadata** to see whether converting the current DANDI schema to LinkML changes which Dandiset versions pass validation.
+Follow a number in **Disagreements** to find the affected versions.
+Open **Comparison** beside a version to read the validation errors.
 
-The **Original Pydantic** column shows which records the original DANDI model accepts.
-**Original JSON Schema** shows which differences already exist when DANDI exports that model.
-Compare **Direct JSON Schema** with **JSON Schema from generated Pydantic** to see whether going through Pydantic changes which records pass.
-All three JSON Schemas use the same format checks.
-**Generated Pydantic** shows whether converting back to Pydantic changes the result.
-Open **Comparison** for the errors behind each disagreement.
+**Raw metadata** shows how the validators handle the archived record.
+**Normalized metadata** shows whether they accept the JSON that DANDI’s original Pydantic model writes.
+This stage skips any migrated record that the model rejects.
 
-## Which JSON Schema export should we maintain?
+## Does the choice of JSON Schema export matter?
 
-In the migrated table, find the row that pairs **Direct JSON Schema** with **JSON Schema from generated Pydantic**.
-**Only A accepts** counts records accepted by the direct export alone in this pair.
-**Only B accepts** counts the reverse.
-Follow the disagreement count to the affected versions and compare both original validators before attributing a difference to LinkML.
-A skipped check or execution error gives no verdict.
+In the first table under **Migrated metadata**, find the row that compares **Direct JSON Schema** (A) with **JSON Schema from generated Pydantic** (B).
+LinkML generates the first schema directly.
+For the second, LinkML generates a Python model and DANDI exports that model’s JSON Schema.
+All three JSON Schemas in the table use the same format checks.
 
-When comparing runs for [issue #18](https://github.com/dandi/dandisets-linkml-status/issues/18), check the metadata digest in `summary.json` first.
-If it changed, replay the same saved metadata against both conversions to isolate the effect of the schema change.
+[Issue #18](https://github.com/dandi/dandisets-linkml-status/issues/18) gives an example from draft `000362`, which had a 161-character title.
+The direct export enforced the 150-character limit, while the export through Pydantic accepted the title.
+That draft counted under **Only B accepts**.
+**Only A accepts** counts the reverse case.
+Skipped checks and execution errors count separately.
+
+Where did the limit stop working?
+In this example, **Original Pydantic** and **Original JSON Schema** both rejected the title.
+**Generated Pydantic** accepted it.
+Changing the JSON export alone would still leave the generated Python model accepting titles over the limit.
+
+When comparing runs, check `provenance.metadata_sha256` in each `summary.json`.
+If the checksums differ, replay the same saved metadata against both conversions to isolate the effect of the schema change.
 
 ## What runs each day?
 
@@ -34,8 +42,12 @@ A failed comparison leaves the previous dashboard in place.
 
 ## What can I check locally?
 
-The [reporting tools](./tools/README.md) can replay saved metadata or include older published releases.
-Use a [versioned Asset manifest](https://github.com/dandi/dandisets-linkml-status/issues/19) to check Asset metadata.
-Use [simulated publication](https://github.com/dandi/dandisets-linkml-status/issues/20) to check how supplying publication fields changes the results for saved drafts.
-Both are optional and run separately from the daily dashboard.
-See the [replay commands](https://github.com/dandi/dandisets-linkml-status-tools/blob/60c40a3d3f65b192730e0b562ff09988e8e9610a/README.md#replay-saved-metadata-locally) in [tools PR #68](https://github.com/dandi/dandisets-linkml-status-tools/pull/68).
+Use the [reporting tools](./tools/README.md) to replay saved metadata or include older published releases.
+Two optional checks run separately from the daily dashboard.
+
+- To check individual Assets, use a [saved manifest](https://github.com/dandi/dandisets-linkml-status/issues/19).
+  It lists the metadata for each Asset, so you can compare validators without downloading the files.
+- [Simulate publication](https://github.com/dandi/dandisets-linkml-status/issues/20) to see which disagreements appear or disappear when the tools add publication fields to copies of saved drafts.
+  The simulation cannot tell you whether the Archive would publish a draft.
+
+See the [replay commands](https://github.com/dandi/dandisets-linkml-status-tools/blob/ae13a9dec8f15ba1a0c139582cb6b49343c4d36c/README.md#replay-saved-metadata-locally) in [tools PR #68](https://github.com/dandi/dandisets-linkml-status-tools/pull/68).
