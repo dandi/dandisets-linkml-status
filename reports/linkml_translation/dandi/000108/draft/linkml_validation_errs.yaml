@@ -1,101 +1,75 @@
-- context:
-  - '{''id'': ''urn:uuid:915cf197-79ed-4471-b4cb-28894e9676c5'', ''name'': ''DANDI
-    publish'', ''endDate'': ''2023-10-28T07:36:51.554373+00:00'', ''schemaKey'': ''PublishActivity'',
-    ''startDate'': ''2023-10-28T07:36:51.554373+00:00'', ''wasAssociatedWith'': [{''id'':
-    ''urn:uuid:fa374805-b86c-42bf-88a5-35c22825eaa4'', ''name'': ''DANDI API'', ''version'':
-    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'''
-  - '{''id'': ''urn:uuid:fa374805-b86c-42bf-88a5-35c22825eaa4'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
-    is not of type ''string'''
-  - '{''id'': ''urn:uuid:915cf197-79ed-4471-b4cb-28894e9676c5'', ''name'': ''DANDI
-    publish'', ''endDate'': ''2023-10-28T07:36:51.554373+00:00'', ''schemaKey'': ''PublishActivity'',
-    ''startDate'': ''2023-10-28T07:36:51.554373+00:00'', ''wasAssociatedWith'': [{''id'':
-    ''urn:uuid:fa374805-b86c-42bf-88a5-35c22825eaa4'', ''name'': ''DANDI API'', ''version'':
-    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''null'''
-  instance_index: 0
-  instantiates: Dandiset
-  message: '{''id'': ''urn:uuid:fa374805-b86c-42bf-88a5-35c22825eaa4'', ''name'':
-    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
-  severity: ERROR
-  source:
-    absolute_path:
-    - publishedBy
-    - wasAssociatedWith
-    - 0
-    absolute_schema_path:
-    - properties
-    - publishedBy
-    - anyOf
-    - 1
-    - properties
-    - wasAssociatedWith
-    - items
-    - type
-    message: '{''id'': ''urn:uuid:fa374805-b86c-42bf-88a5-35c22825eaa4'', ''name'':
-      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''} is not of type ''string'''
-    validator: type
-    validator_value: string
-  type: jsonschema validation
-- context: []
-  instance_index: 0
-  instantiates: Dandiset
-  message: '{''name'': ''Kamentsky, Lee'', ''roleName'': [], ''schemaKey'': ''Person'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/0'
-  severity: ERROR
-  source:
-    absolute_path:
-    - contributor
-    - 0
-    absolute_schema_path:
-    - properties
-    - contributor
-    - items
-    - type
-    message: '{''name'': ''Kamentsky, Lee'', ''roleName'': [], ''schemaKey'': ''Person'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
-    validator: type
-    validator_value: string
-  type: jsonschema validation
-- context: []
-  instance_index: 0
-  instantiates: Dandiset
-  message: '{''name'': ''Marx, Slayton'', ''email'': ''smarx@mit.edu'', ''roleName'':
-    [''dcite:DataManager'', ''dcite:DataCurator'', ''dcite:Investigation'', ''dcite:ProjectMember'',
-    ''dcite:Researcher'', ''dcite:Software'', ''dcite:Supervision'', ''dcite:Visualization'',
-    ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8209-0059'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/1'
-  severity: ERROR
-  source:
-    absolute_path:
-    - contributor
-    - 1
-    absolute_schema_path:
-    - properties
-    - contributor
-    - items
-    - type
-    message: '{''name'': ''Marx, Slayton'', ''email'': ''smarx@mit.edu'', ''roleName'':
-      [''dcite:DataManager'', ''dcite:DataCurator'', ''dcite:Investigation'', ''dcite:ProjectMember'',
-      ''dcite:Researcher'', ''dcite:Software'', ''dcite:Supervision'', ''dcite:Visualization'',
-      ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8209-0059'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
-    validator: type
-    validator_value: string
-  type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Park, Juhyuk'', ''email'': ''juhyuk@mit.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:DataCollector'', ''dcite:Investigation'', ''dcite:ProjectMember'',
     ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-1429-3399'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/2'
+    ''affiliation'': [{''name'': ''Institute for Basic Science'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/00y0zf565''}, {''name'': ''Department of Chemical
+    Engineering, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''},
+    {''name'': ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/042nb2s44''}, {''name'': ''Picower Institute
+    for Learning and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Park, Juhyuk'', ''email'': ''juhyuk@mit.edu'', ''roleName'':
+      [''dcite:Author'', ''dcite:DataCollector'', ''dcite:Investigation'', ''dcite:ProjectMember'',
+      ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-1429-3399'',
+      ''affiliation'': [{''name'': ''Institute for Basic Science'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/00y0zf565''}, {''name'':
+      ''Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA'', ''schemaKey'':
+      ''Affiliation''}, {''name'': ''Massachusetts Institute of Technology'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''}, {''name'':
+      ''Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139, USA'',
+      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Wang, Ji'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-2657-9132'', ''affiliation'': [{''name'':
+    ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/042nb2s44''}, {''name'': ''Picower Institute for Learning and
+    Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Wang, Ji'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-2657-9132'', ''affiliation'': [{''name'':
+      ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/042nb2s44''}, {''name'': ''Picower Institute for Learning
+      and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Guan, Webster'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-9115-9070'', ''affiliation'': [{''name'':
+    ''Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA'', ''schemaKey'':
+    ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -106,21 +80,20 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Park, Juhyuk'', ''email'': ''juhyuk@mit.edu'', ''roleName'':
-      [''dcite:Author'', ''dcite:DataCollector'', ''dcite:Investigation'', ''dcite:ProjectMember'',
-      ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-1429-3399'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+    message: '{''name'': ''Guan, Webster'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-9115-9070'', ''affiliation'': [{''name'':
+      ''Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA'', ''schemaKey'':
+      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Su-Arcaro, Clover'', ''email'': ''clover13@mit.edu'', ''roleName'':
-    [''dcite:DataCollector'', ''dcite:ProjectManager'', ''dcite:ProjectMember'', ''dcite:ProjectAdministration'',
-    ''dcite:Supervision'', ''dcite:Researcher''], ''schemaKey'': ''Person'', ''identifier'':
-    ''0000-0001-5658-5800'', ''affiliation'': [], ''includeInCitation'': True} is
-    not of type ''string'' in /contributor/3'
+  message: '{''name'': ''Gjesteby, Lars'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-5021-7705'', ''affiliation'': [{''name'':
+    ''MIT Lincoln Laboratory'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/022z6jk58''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -131,21 +104,21 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Su-Arcaro, Clover'', ''email'': ''clover13@mit.edu'', ''roleName'':
-      [''dcite:DataCollector'', ''dcite:ProjectManager'', ''dcite:ProjectMember'',
-      ''dcite:ProjectAdministration'', ''dcite:Supervision'', ''dcite:Researcher''],
-      ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-5658-5800'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+    message: '{''name'': ''Gjesteby, Lars'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-5021-7705'', ''affiliation'': [{''name'':
+      ''MIT Lincoln Laboratory'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/022z6jk58''}], ''includeInCitation'': True} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Moukheiber, Mira'', ''email'': ''miram@mit.edu'', ''roleName'':
-    [''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-8475-6048'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/4'
+  message: '{''name'': ''Pollack, Dylan'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''MIT Lincoln Laboratory'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/022z6jk58''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/4'
   severity: ERROR
   source:
     absolute_path:
@@ -156,19 +129,22 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Moukheiber, Mira'', ''email'': ''miram@mit.edu'', ''roleName'':
-      [''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-8475-6048'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+    message: '{''name'': ''Pollack, Dylan'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''affiliation'': [{''name'': ''MIT Lincoln Laboratory'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/022z6jk58''}], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Zhao, Victor'', ''email'': ''viczhao@mit.edu'', ''roleName'':
-    [''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9694-7132'',
-    ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'' in
-    /contributor/5'
+  message: '{''name'': ''Kamentsky, Lee'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-8161-3604'', ''affiliation'': [{''name'':
+    ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/042nb2s44''}, {''name'': ''Picower Institute for Learning and
+    Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/5'
   severity: ERROR
   source:
     absolute_path:
@@ -179,19 +155,24 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Zhao, Victor'', ''email'': ''viczhao@mit.edu'', ''roleName'':
-      [''dcite:Software''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9694-7132'',
-      ''affiliation'': [], ''includeInCitation'': True} is not of type ''string'''
+    message: '{''name'': ''Kamentsky, Lee'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-8161-3604'', ''affiliation'': [{''name'':
+      ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/042nb2s44''}, {''name'': ''Picower Institute for Learning
+      and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''url'': ''http://www.nih.gov/'', ''name'': ''NIH'', ''roleName'': [''dcite:Funder''],
-    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
-    ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''
-    in /contributor/6'
+  message: '{''name'': ''Evans, Nicholas B.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''Massachusetts Institute of Technology'',
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''},
+    {''name'': ''Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139,
+    USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of
+    type ''string'' in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
@@ -202,9 +183,998 @@
     - contributor
     - items
     - type
+    message: '{''name'': ''Evans, Nicholas B.'', ''roleName'': [''dcite:Author''],
+      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Massachusetts Institute
+      of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''},
+      {''name'': ''Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139,
+      USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Stirman, Jeff'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''LifeCanvas Technologies, Cambridge,
+    MA 02141, USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/7'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 7
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Stirman, Jeff'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''affiliation'': [{''name'': ''LifeCanvas Technologies, Cambridge,
+      MA 02141, USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Gu, Xinyi'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0001-9062-7146'', ''affiliation'': [{''name'':
+    ''Department of Electrical Engineering and Computer Science, MIT, Cambridge, MA
+    02139, USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is
+    not of type ''string'' in /contributor/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 8
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Gu, Xinyi'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0001-9062-7146'', ''affiliation'': [{''name'':
+      ''Department of Electrical Engineering and Computer Science, MIT, Cambridge,
+      MA 02139, USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Zhao, Victor'', ''email'': ''viczhao@mit.edu'', ''roleName'':
+    [''dcite:Software'', ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0001-9694-7132'', ''affiliation'': [{''name'': ''Picower Institute for
+    Learning and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 9
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Zhao, Victor'', ''email'': ''viczhao@mit.edu'', ''roleName'':
+      [''dcite:Software'', ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-9694-7132'', ''affiliation'': [{''name'': ''Picower Institute for
+      Learning and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Marx, Slayton'', ''email'': ''smarx@mit.edu'', ''roleName'':
+    [''dcite:DataManager'', ''dcite:DataCurator'', ''dcite:Investigation'', ''dcite:ProjectMember'',
+    ''dcite:Researcher'', ''dcite:Software'', ''dcite:Supervision'', ''dcite:Visualization'',
+    ''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0002-8209-0059'', ''affiliation'': [{''name'': ''Picower Institute for
+    Learning and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/10'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 10
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Marx, Slayton'', ''email'': ''smarx@mit.edu'', ''roleName'':
+      [''dcite:DataManager'', ''dcite:DataCurator'', ''dcite:Investigation'', ''dcite:ProjectMember'',
+      ''dcite:Researcher'', ''dcite:Software'', ''dcite:Supervision'', ''dcite:Visualization'',
+      ''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0002-8209-0059'', ''affiliation'': [{''name'': ''Picower Institute for
+      Learning and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Kim, Minyoung E.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-8101-1259'', ''affiliation'': [{''name'':
+    ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA'',
+    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+    ''string'' in /contributor/11'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 11
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Kim, Minyoung E.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-8101-1259'', ''affiliation'': [{''name'':
+      ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA'',
+      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Choi, Seo Woo'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-5682-3714'', ''affiliation'': [{''name'':
+    ''Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA'', ''schemaKey'':
+    ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'' in /contributor/12'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 12
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Choi, Seo Woo'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-5682-3714'', ''affiliation'': [{''name'':
+      ''Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA'', ''schemaKey'':
+      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Snyder, Michael'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''MIT Lincoln Laboratory'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/022z6jk58''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/13'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 13
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Snyder, Michael'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''affiliation'': [{''name'': ''MIT Lincoln Laboratory'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/022z6jk58''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Chavez, David'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''affiliation'': [{''name'': ''MIT Lincoln Laboratory'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/022z6jk58''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/14'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 14
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Chavez, David'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''affiliation'': [{''name'': ''MIT Lincoln Laboratory'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/022z6jk58''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Su-Arcaro, Clover'', ''email'': ''clover13@mit.edu'', ''roleName'':
+    [''dcite:DataCollector'', ''dcite:ProjectManager'', ''dcite:ProjectMember'', ''dcite:ProjectAdministration'',
+    ''dcite:Supervision'', ''dcite:Researcher'', ''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0001-5658-5800'', ''affiliation'': [{''name'':
+    ''Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139, USA'',
+    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+    ''string'' in /contributor/15'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 15
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Su-Arcaro, Clover'', ''email'': ''clover13@mit.edu'', ''roleName'':
+      [''dcite:DataCollector'', ''dcite:ProjectManager'', ''dcite:ProjectMember'',
+      ''dcite:ProjectAdministration'', ''dcite:Supervision'', ''dcite:Researcher'',
+      ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-5658-5800'',
+      ''affiliation'': [{''name'': ''Picower Institute for Learning and Memory, MIT,
+      Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Tian, Yuxuan'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-0695-5743'', ''affiliation'': [{''name'':
+    ''Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA'', ''schemaKey'':
+    ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'' in /contributor/16'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 16
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Tian, Yuxuan'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-0695-5743'', ''affiliation'': [{''name'':
+      ''Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA'', ''schemaKey'':
+      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Park, Chang Sin'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-8851-7236'', ''affiliation'': [{''name'':
+    ''University of California, Los Angeles'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/046rm7j60''}, {''name'': ''Department of Psychiatry and Biobehavioral
+    Sciences, David Geffen School of Medicine at UCLA, Los Angeles, CA 90095, USA'',
+    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+    ''string'' in /contributor/17'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 17
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Park, Chang Sin'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-8851-7236'', ''affiliation'': [{''name'':
+      ''University of California, Los Angeles'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/046rm7j60''}, {''name'': ''Department of Psychiatry and Biobehavioral
+      Sciences, David Geffen School of Medicine at UCLA, Los Angeles, CA 90095, USA'',
+      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Zhang, Qiangge'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0001-7297-0717'', ''affiliation'': [{''name'':
+    ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/05ymca674''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/18'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 18
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Zhang, Qiangge'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0001-7297-0717'', ''affiliation'': [{''name'':
+      ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/05ymca674''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Yun, Dae Hee'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0003-2247-0081'', ''affiliation'': [{''name'':
+    ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA'',
+    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+    ''string'' in /contributor/19'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 19
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Yun, Dae Hee'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0003-2247-0081'', ''affiliation'': [{''name'':
+      ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA'',
+      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Moukheiber, Mira'', ''email'': ''miram@mit.edu'', ''roleName'':
+    [''dcite:Software'', ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0001-8475-6048'', ''affiliation'': [{''name'': ''Picower Institute for
+    Learning and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/20'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 20
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Moukheiber, Mira'', ''email'': ''miram@mit.edu'', ''roleName'':
+      [''dcite:Software'', ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-8475-6048'', ''affiliation'': [{''name'': ''Picower Institute for
+      Learning and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Feng, Guoping'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-8021-277X'', ''affiliation'': [{''name'':
+    ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA'',
+    ''schemaKey'': ''Affiliation''}, {''name'': ''McGovern Institute for Brain Research'',
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05ymca674''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/21'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 21
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Feng, Guoping'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-8021-277X'', ''affiliation'': [{''name'':
+      ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA'',
+      ''schemaKey'': ''Affiliation''}, {''name'': ''McGovern Institute for Brain Research'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05ymca674''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Yang, X. William'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0003-3705-7935'', ''affiliation'': [{''name'':
+    ''University of California, Los Angeles'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/046rm7j60''}, {''name'': ''Department of Psychiatry and Biobehavioral
+    Sciences, David Geffen School of Medicine at UCLA, Los Angeles, CA 90095, USA'',
+    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+    ''string'' in /contributor/22'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 22
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Yang, X. William'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0003-3705-7935'', ''affiliation'': [{''name'':
+      ''University of California, Los Angeles'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/046rm7j60''}, {''name'': ''Department of Psychiatry and Biobehavioral
+      Sciences, David Geffen School of Medicine at UCLA, Los Angeles, CA 90095, USA'',
+      ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Keene, Christopher Dirk'', ''roleName'': [''dcite:Author''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5291-1469'', ''affiliation'':
+    [{''name'': ''University of Washington'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/00cvxb145''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/23'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 23
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Keene, Christopher Dirk'', ''roleName'': [''dcite:Author''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5291-1469'', ''affiliation'':
+      [{''name'': ''University of Washington'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/00cvxb145''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Hof, Patrick R.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-3208-1154'', ''affiliation'': [{''name'':
+    ''Icahn School of Medicine at Mount Sinai'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/04a9tmd77''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/24'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 24
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Hof, Patrick R.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-3208-1154'', ''affiliation'': [{''name'':
+      ''Icahn School of Medicine at Mount Sinai'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/04a9tmd77''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Ghosh, Satrajit S.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-5312-6729'', ''affiliation'': [{''name'':
+    ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA'',
+    ''schemaKey'': ''Affiliation''}, {''name'': ''Department of Otolaryngology, Harvard
+    Medical School, Boston, MA 02114, USA'', ''schemaKey'': ''Affiliation''}, {''name'':
+    ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/05ymca674''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/25'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 25
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Ghosh, Satrajit S.'', ''roleName'': [''dcite:Author''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5312-6729'', ''affiliation'':
+      [{''name'': ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA
+      02139, USA'', ''schemaKey'': ''Affiliation''}, {''name'': ''Department of Otolaryngology,
+      Harvard Medical School, Boston, MA 02114, USA'', ''schemaKey'': ''Affiliation''},
+      {''name'': ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/05ymca674''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Frosch, Matthew P.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-3940-9861'', ''affiliation'': [{''name'':
+    ''Massachusetts General Hospital'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/002pd6e78''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/26'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 26
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Frosch, Matthew P.'', ''roleName'': [''dcite:Author''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-3940-9861'', ''affiliation'':
+      [{''name'': ''Massachusetts General Hospital'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/002pd6e78''}], ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Brattain, Laura J.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0009-0003-3097-990X'', ''affiliation'': [{''name'':
+    ''MIT Lincoln Laboratory'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/022z6jk58''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/27'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 27
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Brattain, Laura J.'', ''roleName'': [''dcite:Author''],
+      ''schemaKey'': ''Person'', ''identifier'': ''0009-0003-3097-990X'', ''affiliation'':
+      [{''name'': ''MIT Lincoln Laboratory'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/022z6jk58''}], ''includeInCitation'': True} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Chung, Kwanghun'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+    ''Person'', ''identifier'': ''0000-0002-8167-3340'', ''affiliation'': [{''name'':
+    ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA'',
+    ''schemaKey'': ''Affiliation''}, {''name'': ''Department of Chemical Engineering,
+    MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}, {''name'': ''Massachusetts
+    Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''},
+    {''name'': ''Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139,
+    USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of
+    type ''string'' in /contributor/28'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 28
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Chung, Kwanghun'', ''roleName'': [''dcite:Author''], ''schemaKey'':
+      ''Person'', ''identifier'': ''0000-0002-8167-3340'', ''affiliation'': [{''name'':
+      ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA'',
+      ''schemaKey'': ''Affiliation''}, {''name'': ''Department of Chemical Engineering,
+      MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}, {''name'':
+      ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/042nb2s44''}, {''name'': ''Picower Institute for Learning
+      and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
+      ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''url'': ''http://www.nih.gov/'', ''name'': ''NIH'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''
+    in /contributor/29'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 29
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
     message: '{''url'': ''http://www.nih.gov/'', ''name'': ''NIH'', ''roleName'':
       [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
       ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+    ''awardNumber'': ''1122374'', ''includeInCitation'': False} is not of type ''string''
+    in /contributor/30'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 30
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+      ''awardNumber'': ''1122374'', ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Burroughs Wellcome Fund'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01d35cw23'',
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/31'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 31
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Burroughs Wellcome Fund'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01d35cw23'',
+      ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''McKnight Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/003ghvj67'',
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/32'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 32
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''McKnight Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/003ghvj67'',
+      ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''JPB Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+    ''Organization'', ''identifier'': ''https://ror.org/05nzwyq50'', ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/33'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 33
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''JPB Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+      ''Organization'', ''identifier'': ''https://ror.org/05nzwyq50'', ''includeInCitation'':
+      False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Nancy and Buster Alvord Endowment'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/34'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 34
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Nancy and Buster Alvord Endowment'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Brain & Behavior Research Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03a63f080'',
+    ''includeInCitation'': False} is not of type ''string'' in /contributor/35'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 35
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Brain & Behavior Research Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03a63f080'',
+      ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Searle Scholars Program'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/36'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 36
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Searle Scholars Program'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Institute for Basic Science'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00y0zf565'',
+    ''awardNumber'': ''IBS-R026-D1'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/37'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 37
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Institute for Basic Science'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00y0zf565'',
+      ''awardNumber'': ''IBS-R026-D1'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Institute for Basic Science'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00y0zf565'',
+    ''awardNumber'': ''R026-D1'', ''includeInCitation'': False} is not of type ''string''
+    in /contributor/38'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 38
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Institute for Basic Science'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00y0zf565'',
+      ''awardNumber'': ''R026-D1'', ''includeInCitation'': False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute on Aging'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/049v75w11'',
+    ''awardNumber'': ''P50AG005134'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/39'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 39
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute on Aging'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/049v75w11'',
+      ''awardNumber'': ''P50AG005134'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute on Aging'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/049v75w11'',
+    ''awardNumber'': ''P30AG066509'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/40'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 40
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute on Aging'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/049v75w11'',
+      ''awardNumber'': ''P30AG066509'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+    ''awardNumber'': ''U01MH117072'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/41'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 41
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+      ''awardNumber'': ''U01MH117072'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+    ''awardNumber'': ''RF1MH121270'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/42'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 42
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+      ''awardNumber'': ''RF1MH121270'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+    ''awardNumber'': ''RF1MH128888'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/43'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 43
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+      ''awardNumber'': ''RF1MH128888'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+    ''awardNumber'': ''R24MH117295'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/44'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 44
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+      ''awardNumber'': ''R24MH117295'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Environmental Health Sciences'', ''roleName'':
+    [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/00j4k1h63'',
+    ''awardNumber'': ''DP2ES027992'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/45'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 45
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Environmental Health Sciences'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/00j4k1h63'', ''awardNumber'': ''DP2ES027992'', ''includeInCitation'':
+      False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
