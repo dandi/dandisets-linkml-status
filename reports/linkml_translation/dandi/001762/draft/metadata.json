@@ -2,7 +2,18 @@
   "id": "DANDI:001762/draft",
   "url": "https://dandiarchive.org/dandiset/001762/draft",
   "name": "Haber Lab Connectome - Public data",
-  "about": [],
+  "about": [
+    {
+      "name": "brain",
+      "schemaKey": "Anatomy",
+      "identifier": "http://purl.obolibrary.org/obo/UBERON_0000955"
+    },
+    {
+      "name": "Macaca mulatta",
+      "schemaKey": "GenericType",
+      "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_9544"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -13,52 +24,203 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Haber, Suzanne; Lehman, Julia (2026) Haber Lab Connectome - Public data (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001762/draft",
+  "citation": "Celestine, Marina Rita; Ghosh, Satrajit; Gunalan, Kabilar; Haber, Suzanne; Lehman, Julia; Maffei, Chiara (2026) Haber Lab Connectome - Public data (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001762/draft",
+  "keywords": [
+    "rhesus macaque",
+    "histology",
+    "brain sections",
+    "Nissl stain",
+    "neuronal tracer",
+    "Fluorescein Dextran",
+    "bright-field microscopy",
+    "dark-field microscopy",
+    "whole-slide imaging",
+    "OME-Zarr",
+    "BIDS",
+    "brain atlas"
+  ],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:001762",
   "repository": "https://dandiarchive.org",
   "contributor": [
     {
-      "name": "National Institutes of Health (NIH)",
+      "name": "Celestine, Marina Rita",
       "roleName": [
-        "dcite:Funder"
+        "dcite:Author"
       ],
-      "schemaKey": "Organization",
-      "awardNumber": "5 P50 MH 106435",
-      "includeInCitation": false
+      "schemaKey": "Person",
+      "includeInCitation": true
     },
     {
-      "name": "Gunalan, Kabilar",
-      "email": "kabi@mit.edu",
+      "name": "Ghosh, Satrajit",
+      "email": "satra@mit.edu",
       "roleName": [
+        "dcite:Author",
         "dcite:ContactPerson"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
-      "includeInCitation": false
+      "identifier": "0000-0002-5312-6729",
+      "includeInCitation": true
+    },
+    {
+      "name": "Gunalan, Kabilar",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0001-6964-4865",
+      "includeInCitation": true
     },
     {
       "name": "Haber, Suzanne",
+      "roleName": [
+        "dcite:Author"
+      ],
       "schemaKey": "Person",
       "includeInCitation": true
     },
     {
       "name": "Lehman, Julia",
+      "roleName": [
+        "dcite:Author"
+      ],
       "schemaKey": "Person",
       "includeInCitation": true
+    },
+    {
+      "name": "Maffei, Chiara",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-3837-0635",
+      "includeInCitation": true
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "P50MH106435",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/04xeg9z08",
+      "awardNumber": "R24MH117295",
+      "includeInCitation": false
+    },
+    {
+      "name": "National Institute of Neurological Disorders and Stroke",
+      "roleName": [
+        "dcite:Funder"
+      ],
+      "schemaKey": "Organization",
+      "identifier": "https://ror.org/01s5ya894",
+      "awardNumber": "UM1NS132358",
+      "includeInCitation": false
     }
   ],
   "dateCreated": "2026-03-06T20:22:27.775687+00:00",
-  "description": "Work in progress data release from the Haber Lab.",
+  "description": "**WORK IN PROGRESS.** Files, names and region maps may still change.\n\nMicroscope images of brain sections of one rhesus macaque (*Macaca mulatta*), MR243: 77 bright-field images of Nissl-stained sections, and 102 bright-field and 74 dark-field images of sections with the tracer Fluorescein Dextran. The pixel size is 0.44 \u00b5m.\n\nThe 253 images are OME-Zarr 0.6 files in a BIDS study. They are compressed with JPEG XL, with some loss. They open in the browser in [allineate](https://sensein.group/allineate/?data=001762).\n\nAlso included: the order of the sections along the brain, transforms from bright field to dark field, and maps of a few brain regions, such as caudate nucleus, putamen and thalamus, from public atlases (CHARM, SARM, HOMBA). Order and maps come from automatic registration; no person checked them.\n\nAdditional details, for example on the animal and the sections, will be added to the metadata.\n\nStart with `rawbids/README.md`. It explains the file names, the limits of the data, and how to open the files.",
   "assetsSummary": {
+    "species": [],
+    "approach": [],
     "schemaKey": "AssetsSummary",
-    "numberOfBytes": 0,
-    "numberOfFiles": 0
+    "dataStandard": [
+      {
+        "name": "Brain Imaging Data Structure (BIDS)",
+        "schemaKey": "StandardsType",
+        "identifier": "RRID:SCR_016124"
+      },
+      {
+        "name": "OME/NGFF Standard",
+        "schemaKey": "StandardsType",
+        "identifier": "DOI:10.25504/FAIRsharing.9af712"
+      }
+    ],
+    "numberOfBytes": 224146385083,
+    "numberOfFiles": 2277,
+    "numberOfSamples": 149,
+    "numberOfSubjects": 1,
+    "variableMeasured": [],
+    "measurementTechnique": []
   },
   "schemaVersion": "0.7.0",
   "ethicsApproval": [],
   "wasGeneratedBy": [],
-  "relatedResource": [],
+  "relatedResource": [
+    {
+      "url": "https://github.com/sensein/dandi-001762",
+      "name": "Scripts that made this dataset",
+      "relation": "dcite:IsCompiledBy",
+      "schemaKey": "Resource",
+      "repository": "GitHub",
+      "resourceType": "dcite:Software"
+    },
+    {
+      "url": "https://sensein.group/allineate/?data=001762",
+      "name": "allineate: browser viewer to open, compare and annotate these images",
+      "relation": "dcite:References",
+      "schemaKey": "Resource",
+      "repository": "GitHub: sensein/allineate",
+      "resourceType": "dcite:Software"
+    },
+    {
+      "url": "https://dandiarchive.org/dandiset/001372",
+      "name": "LINC macaque template",
+      "relation": "dcite:References",
+      "schemaKey": "Resource",
+      "repository": "DANDI",
+      "resourceType": "dcite:Dataset"
+    },
+    {
+      "url": "https://afni.nimh.nih.gov/NMT",
+      "name": "NMT v2.0 symmetric macaque template, with the atlases CHARM and SARM",
+      "relation": "dcite:References",
+      "schemaKey": "Resource",
+      "repository": "AFNI",
+      "resourceType": "dcite:Dataset"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.neuroimage.2021.117997",
+      "name": "A comprehensive macaque fMRI pipeline and hierarchical atlas (NMT v2, CHARM)",
+      "relation": "dcite:Cites",
+      "schemaKey": "Resource",
+      "repository": "NeuroImage",
+      "resourceType": "dcite:JournalArticle"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.neuroimage.2021.117996",
+      "name": "The Subcortical Atlas of the Rhesus Macaque (SARM) for neuroimaging",
+      "relation": "dcite:Cites",
+      "schemaKey": "Resource",
+      "repository": "NeuroImage",
+      "resourceType": "dcite:JournalArticle"
+    },
+    {
+      "url": "https://alleninstitute.github.io/CCF-MAP/descriptions/rhesus_macaque_ccf.html",
+      "name": "HMBA Adult Rhesus Macaque Brain Atlas, with HOMBA regions",
+      "relation": "dcite:References",
+      "schemaKey": "Resource",
+      "repository": "Allen Institute",
+      "resourceType": "dcite:Dataset"
+    },
+    {
+      "url": "https://doi.org/10.64898/2026.07.30.741796",
+      "name": "Iterative co-creation of harmonized human and non-human primate cellular and structural ontologies and 3D common coordinate frameworks for the basal ganglia (HOMBA)",
+      "relation": "dcite:Cites",
+      "schemaKey": "Resource",
+      "repository": "bioRxiv",
+      "resourceType": "dcite:Preprint"
+    }
+  ],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/001762/versions/draft/assets/"
   ]

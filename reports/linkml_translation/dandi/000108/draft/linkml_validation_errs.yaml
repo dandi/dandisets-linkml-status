@@ -274,10 +274,10 @@
   message: '{''name'': ''Marx, Slayton'', ''email'': ''smarx@mit.edu'', ''roleName'':
     [''dcite:DataManager'', ''dcite:DataCurator'', ''dcite:Investigation'', ''dcite:ProjectMember'',
     ''dcite:Researcher'', ''dcite:Software'', ''dcite:Supervision'', ''dcite:Visualization'',
-    ''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
-    ''0000-0002-8209-0059'', ''affiliation'': [{''name'': ''Picower Institute for
-    Learning and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/10'
+    ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8209-0059'',
+    ''affiliation'': [{''name'': ''Picower Institute for Learning and Memory, MIT,
+    Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/10'
   severity: ERROR
   source:
     absolute_path:
@@ -291,10 +291,10 @@
     message: '{''name'': ''Marx, Slayton'', ''email'': ''smarx@mit.edu'', ''roleName'':
       [''dcite:DataManager'', ''dcite:DataCurator'', ''dcite:Investigation'', ''dcite:ProjectMember'',
       ''dcite:Researcher'', ''dcite:Software'', ''dcite:Supervision'', ''dcite:Visualization'',
-      ''dcite:ContactPerson'', ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
-      ''0000-0002-8209-0059'', ''affiliation'': [{''name'': ''Picower Institute for
-      Learning and Memory, MIT, Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}],
-      ''includeInCitation'': True} is not of type ''string'''
+      ''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8209-0059'',
+      ''affiliation'': [{''name'': ''Picower Institute for Learning and Memory, MIT,
+      Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -671,14 +671,14 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''name'': ''Ghosh, Satrajit S.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''identifier'': ''0000-0002-5312-6729'', ''affiliation'': [{''name'':
-    ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA'',
-    ''schemaKey'': ''Affiliation''}, {''name'': ''Department of Otolaryngology, Harvard
-    Medical School, Boston, MA 02114, USA'', ''schemaKey'': ''Affiliation''}, {''name'':
-    ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'', ''identifier'':
-    ''https://ror.org/05ymca674''}], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/25'
+  message: '{''name'': ''Ghosh, Satrajit S.'', ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''],
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5312-6729'', ''affiliation'':
+    [{''name'': ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139,
+    USA'', ''schemaKey'': ''Affiliation''}, {''name'': ''Department of Otolaryngology,
+    Harvard Medical School, Boston, MA 02114, USA'', ''schemaKey'': ''Affiliation''},
+    {''name'': ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/05ymca674''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/25'
   severity: ERROR
   source:
     absolute_path:
@@ -689,14 +689,14 @@
     - contributor
     - items
     - type
-    message: '{''name'': ''Ghosh, Satrajit S.'', ''roleName'': [''dcite:Author''],
-      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5312-6729'', ''affiliation'':
-      [{''name'': ''Department of Brain and Cognitive Sciences, MIT, Cambridge, MA
-      02139, USA'', ''schemaKey'': ''Affiliation''}, {''name'': ''Department of Otolaryngology,
-      Harvard Medical School, Boston, MA 02114, USA'', ''schemaKey'': ''Affiliation''},
-      {''name'': ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'',
-      ''identifier'': ''https://ror.org/05ymca674''}], ''includeInCitation'': True}
-      is not of type ''string'''
+    message: '{''name'': ''Ghosh, Satrajit S.'', ''roleName'': [''dcite:Author'',
+      ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5312-6729'',
+      ''affiliation'': [{''name'': ''Department of Brain and Cognitive Sciences, MIT,
+      Cambridge, MA 02139, USA'', ''schemaKey'': ''Affiliation''}, {''name'': ''Department
+      of Otolaryngology, Harvard Medical School, Boston, MA 02114, USA'', ''schemaKey'':
+      ''Affiliation''}, {''name'': ''McGovern Institute for Brain Research'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/05ymca674''}], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
