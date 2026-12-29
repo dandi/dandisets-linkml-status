@@ -1,0 +1,111 @@
+- context:
+  - '{''id'': ''urn:uuid:d8f1e91d-2c08-497e-8cf7-c16184228b4c'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-12-28T15:06:46.245993+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-12-28T15:06:46.245993+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:152a2f2f-caba-4152-ba7b-c1280154d532'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:152a2f2f-caba-4152-ba7b-c1280154d532'', ''name'': ''DANDI
+    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
+    is not of type ''string'''
+  - '{''id'': ''urn:uuid:d8f1e91d-2c08-497e-8cf7-c16184228b4c'', ''name'': ''DANDI
+    publish'', ''endDate'': ''2026-12-28T15:06:46.245993+00:00'', ''schemaKey'': ''PublishActivity'',
+    ''startDate'': ''2026-12-28T15:06:46.245993+00:00'', ''wasAssociatedWith'': [{''id'':
+    ''urn:uuid:152a2f2f-caba-4152-ba7b-c1280154d532'', ''name'': ''DANDI API'', ''version'':
+    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
+    is not of type ''null'''
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''id'': ''urn:uuid:152a2f2f-caba-4152-ba7b-c1280154d532'', ''name'':
+    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - publishedBy
+    - wasAssociatedWith
+    - 0
+    absolute_schema_path:
+    - properties
+    - publishedBy
+    - anyOf
+    - 1
+    - properties
+    - wasAssociatedWith
+    - items
+    - type
+    message: '{''id'': ''urn:uuid:152a2f2f-caba-4152-ba7b-c1280154d532'', ''name'':
+      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
+      ''RRID:SCR_017571''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Ye, Joel'', ''email'': ''joelye9@gmail.com'', ''roleName'':
+    [''dcite:ContactPerson'', ''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0002-1149-6035'', ''affiliation'': [], ''includeInCitation'': True} is
+    not of type ''string'' in /contributor/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 0
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Ye, Joel'', ''email'': ''joelye9@gmail.com'', ''roleName'':
+      [''dcite:ContactPerson'', ''dcite:DataCurator''], ''schemaKey'': ''Person'',
+      ''identifier'': ''0000-0002-1149-6035'', ''affiliation'': [], ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Collinger, Jennifer L.'', ''email'': ''collinger@pitt.edu'',
+    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0002-4517-5395'', ''includeInCitation'': True} is not of type ''string''
+    in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Collinger, Jennifer L.'', ''email'': ''collinger@pitt.edu'',
+      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0002-4517-5395'', ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Gaunt, Robert'', ''email'': ''rag53@pitt.edu'', ''roleName'':
+    [''dcite:Supervision''], ''schemaKey'': ''Person'', ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Gaunt, Robert'', ''email'': ''rag53@pitt.edu'', ''roleName'':
+      [''dcite:Supervision''], ''schemaKey'': ''Person'', ''includeInCitation'': True}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation

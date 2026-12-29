@@ -1,0 +1,166 @@
+{
+  "id": "DANDI:000953/0.261228.1506",
+  "doi": "10.48324/dandi.000953/0.261228.1506",
+  "url": "https://dandiarchive.org/dandiset/000953/0.261228.1506",
+  "name": "FALCON Benchmark M2: primary motor cortex recordings in primate during finger movement",
+  "about": [],
+  "access": [
+    {
+      "status": "dandi:OpenAccess",
+      "schemaKey": "AccessRequirements"
+    }
+  ],
+  "license": [
+    "spdx:CC-BY-4.0"
+  ],
+  "version": "0.261228.1506",
+  "citation": "Nason-Tomaszewski, Samuel R; Mender, Matthew J.; Chestek, Cynthia (2026) FALCON Benchmark M2: primary motor cortex recordings in primate during finger movement (Version 0.261228.1506) [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.000953/0.261228.1506",
+  "schemaKey": "Dandiset",
+  "identifier": "DANDI:000953",
+  "repository": "https://dandiarchive.org",
+  "contributor": [
+    {
+      "name": "Nason-Tomaszewski, Samuel R",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-7127-0986",
+      "includeInCitation": true
+    },
+    {
+      "name": "Mender, Matthew J.",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0003-1562-3289",
+      "includeInCitation": true
+    },
+    {
+      "name": "Chestek, Cynthia",
+      "roleName": [
+        "dcite:Author"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-9671-7051",
+      "includeInCitation": true
+    },
+    {
+      "name": "Ye, Joel",
+      "email": "joelye9@gmail.com",
+      "roleName": [
+        "dcite:DataCurator",
+        "dcite:ContactPerson"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-1149-6035",
+      "includeInCitation": false
+    }
+  ],
+  "dateCreated": "2024-04-02T04:28:59.353797+00:00",
+  "description": "This dataset contains multiunit spiking times and behavioral data from a macaque in a finger movement task. The experimental task was to move two finger groups according to targets cued on a screen. Neural activity was recorded from electrode arrays implanted in primary motor cortex (M1). Finger positions as recorded by the manipulandum state, and normalized between full flexion and full extension, are provided. \n\nThis dataset is part of the FALCON benchmark: https://snel-repo.github.io/falcon. The datafile contains the following data in the acquisition fields: 2D kinematics (`finger_vel`) and metadata for FALCON evaluation (`eval_mask`). The datafile also contains multi-unit spiking activity in the `units` field.\n\nAs part of the FALCON challenge, dataset files are released in three ways. The held-in-calib data includes many trials of data intended for calibration of decoders in the FALCON challenge. The held-in-minival data is a small subset of the held-in-calib data intended for FALCON models to validate submission format. Lastly, held-out-calib data are separate sessions of data from held-in-calib, but have much fewer trials, intended to be used for few-shot recalibration. Please bear in mind these factors if making use of this dataset for purposes outside of the FALCON Benchmark. Each dataset split is considered one \"subject\" by the DANDI repository; only data from one monkey is included.",
+  "publishedBy": {
+    "id": "urn:uuid:46952815-eaa4-453c-ac03-c29ad70198a0",
+    "name": "DANDI publish",
+    "endDate": "2026-12-28T15:06:38.946231+00:00",
+    "schemaKey": "PublishActivity",
+    "startDate": "2026-12-28T15:06:38.946231+00:00",
+    "wasAssociatedWith": [
+      {
+        "id": "urn:uuid:67101fbc-076c-4794-bc26-38d07118cd44",
+        "name": "DANDI API",
+        "version": "0.1.0",
+        "schemaKey": "Software",
+        "identifier": "RRID:SCR_017571"
+      }
+    ]
+  },
+  "releaseNotes": "Initial published release of the FALCON Benchmark M2 dataset. Corrected contributor name formatting and Matthew J. Mender's ORCID, and designated Joel Ye as the contact person.",
+  "assetsSummary": {
+    "species": [
+      {
+        "name": "Macaca mulatta - Rhesus monkey",
+        "schemaKey": "SpeciesType",
+        "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_9544"
+      }
+    ],
+    "approach": [
+      {
+        "name": "electrophysiological approach",
+        "schemaKey": "ApproachType"
+      },
+      {
+        "name": "behavioral approach",
+        "schemaKey": "ApproachType"
+      }
+    ],
+    "schemaKey": "AssetsSummary",
+    "dataStandard": [
+      {
+        "name": "Neurodata Without Borders (NWB)",
+        "schemaKey": "StandardsType",
+        "identifier": "RRID:SCR_015242"
+      }
+    ],
+    "numberOfBytes": 15916372200,
+    "numberOfFiles": 20,
+    "numberOfSubjects": 3,
+    "variableMeasured": [
+      "ElectricalSeries",
+      "ElectrodeGroup",
+      "BehavioralTimeSeries",
+      "Units"
+    ],
+    "measurementTechnique": [
+      {
+        "name": "multi electrode extracellular electrophysiology recording technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "surgical technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "behavioral technique",
+        "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "spike sorting technique",
+        "schemaKey": "MeasurementTechniqueType"
+      }
+    ]
+  },
+  "datePublished": "2026-12-28T15:06:38.946231+00:00",
+  "schemaVersion": "0.6.7",
+  "ethicsApproval": [
+    {
+      "schemaKey": "EthicsApproval",
+      "identifier": "PRO00008138 (University of Michigan IACUC)",
+      "contactPoint": {
+        "schemaKey": "ContactPoint"
+      }
+    }
+  ],
+  "wasGeneratedBy": [],
+  "relatedResource": [
+    {
+      "url": "https://doi.org/10.1016/j.neuron.2021.08.009",
+      "name": "Real-time linear prediction of simultaneous and independent movements of two finger groups using an intracortical brain-machine interface",
+      "relation": "dcite:IsDescribedBy",
+      "schemaKey": "Resource",
+      "resourceType": "dcite:JournalArticle"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38370697/",
+      "name": "A real-time, high-performance brain-computer interface for finger decoding and quadcopter control",
+      "relation": "dcite:Cites",
+      "schemaKey": "Resource",
+      "identifier": "10.1101/2024.02.06.578107",
+      "resourceType": "dcite:Preprint"
+    }
+  ],
+  "manifestLocation": [
+    "https://dandiarchive.s3.amazonaws.com/dandisets/000953/0.261228.1506/assets.yaml"
+  ]
+}
