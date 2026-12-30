@@ -42,6 +42,28 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''reinforcement learning'', ''schemaKey'': ''GenericType'',
+    ''identifier'': ''https://www.cognitiveatlas.org/concept/id/trm_557b4993a0fdd''}
+    is not of type ''string'' in /about/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 2
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''reinforcement learning'', ''schemaKey'': ''GenericType'',
+      ''identifier'': ''https://www.cognitiveatlas.org/concept/id/trm_557b4993a0fdd''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Markowitz, Jeffrey E.'', ''roleName'': [''dcite:Author''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-2362-1937'', ''affiliation'':
     [{''name'': ''Harvard Medical School'', ''schemaKey'': ''Affiliation'', ''identifier'':
@@ -121,9 +143,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Wood, Jeffrey'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [{''name'': ''Harvard Medical School'', ''schemaKey'':
-    ''Affiliation'', ''identifier'': ''https://ror.org/03vek6s52''}], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/3'
+    ''Person'', ''identifier'': ''0000-0002-0759-6156'', ''affiliation'': [{''name'':
+    ''Harvard Medical School'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/03vek6s52''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -135,9 +157,10 @@
     - items
     - type
     message: '{''name'': ''Wood, Jeffrey'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [{''name'': ''Harvard Medical School'', ''schemaKey'':
-      ''Affiliation'', ''identifier'': ''https://ror.org/03vek6s52''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''Person'', ''identifier'': ''0000-0002-0759-6156'', ''affiliation'': [{''name'':
+      ''Harvard Medical School'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/03vek6s52''}], ''includeInCitation'': True} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -909,8 +932,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Baker, Cody'', ''email'': ''cody.baker@catalystneuro.com'',
     ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'':
-    ''0000-0002-0829-4790'', ''affiliation'': [], ''includeInCitation'': False} is
-    not of type ''string'' in /contributor/36'
+    ''0000-0002-0829-4790'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/36'
   severity: ERROR
   source:
     absolute_path:
@@ -923,8 +947,9 @@
     - type
     message: '{''name'': ''Baker, Cody'', ''email'': ''cody.baker@catalystneuro.com'',
       ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'':
-      ''0000-0002-0829-4790'', ''affiliation'': [], ''includeInCitation'': False}
-      is not of type ''string'''
+      ''0000-0002-0829-4790'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/01d74sk53''}], ''includeInCitation'':
+      False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -1021,6 +1046,52 @@
       ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
       ''awardNumber'': ''F31NS122155'', ''contactPoint'': [], ''includeInCitation'':
       False} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Eunice Kennedy Shriver National Institute of Child Health
+    and Human Development'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+    ''identifier'': ''https://ror.org/04byxyr05'', ''awardNumber'': ''P50HD105351''}
+    is not of type ''string'' in /contributor/41'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 41
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Eunice Kennedy Shriver National Institute of Child Health
+      and Human Development'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/04byxyr05'', ''awardNumber'': ''P50HD105351''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Eye Institute'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03wkg3b53'',
+    ''awardNumber'': ''P30EY026877''} is not of type ''string'' in /contributor/42'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 42
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Eye Institute'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03wkg3b53'',
+      ''awardNumber'': ''P30EY026877''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

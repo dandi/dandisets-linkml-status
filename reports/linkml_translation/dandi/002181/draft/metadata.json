@@ -2,6 +2,13 @@
   "id": "DANDI:002181/draft",
   "url": "https://dandiarchive.org/dandiset/002181/draft",
   "name": "in vitro patch-clamp electrophysiology recordings of Inferior Olive neurons",
+  "about": [
+    {
+      "name": "inferior olive",
+      "schemaKey": "Anatomy",
+      "identifier": "UBERON:0002127"
+    }
+  ],
   "access": [
     {
       "status": "dandi:OpenAccess",
@@ -12,7 +19,29 @@
     "spdx:CC-BY-4.0"
   ],
   "version": "draft",
-  "citation": "Vrieler, Nora (2026) in vitro patch-clamp electrophysiology recordings of Inferior Olive neurons (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002181/draft",
+  "citation": "Vrieler, Nora; Yarom, Yosef; Uusisaari, Marylka (2026) in vitro patch-clamp electrophysiology recordings of Inferior Olive neurons (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002181/draft",
+  "keywords": [
+    "patch-clamp",
+    "intracellular recordings",
+    "current clamp",
+    "brainstem slices",
+    "inferior olive",
+    "inferior olivary nucleus",
+    "olivary neurons",
+    "Mus musculus",
+    "mouse",
+    "patch-clamp electrophysiology",
+    "whole-cell patch clamp",
+    "current-clamp recording",
+    "voltage-clamp recording",
+    "cell-attached recording",
+    "paired recordings",
+    "electrical coupling",
+    "subthreshold oscillations",
+    "intrinsic excitability",
+    "optogenetics",
+    "acute brain slices"
+  ],
   "schemaKey": "Dandiset",
   "identifier": "DANDI:002181",
   "repository": "https://dandiarchive.org",
@@ -21,15 +50,68 @@
       "name": "Vrieler, Nora",
       "email": "nora.vrieler@mail.huji.ac.il",
       "roleName": [
-        "dcite:ContactPerson"
+        "dcite:Author",
+        "dcite:Conceptualization",
+        "dcite:FormalAnalysis",
+        "dcite:ContactPerson",
+        "dcite:DataCollector",
+        "dcite:DataCurator",
+        "dcite:DataManager",
+        "dcite:Maintainer",
+        "dcite:Investigation",
+        "dcite:Methodology",
+        "dcite:Researcher",
+        "dcite:ProjectManager",
+        "dcite:ProjectMember",
+        "dcite:Validation",
+        "dcite:Visualization"
       ],
       "schemaKey": "Person",
-      "affiliation": [],
+      "identifier": "0000-0002-8008-7884",
+      "affiliation": [
+        {
+          "name": "Hebrew University of Jerusalem",
+          "schemaKey": "Affiliation"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "Yarom, Yosef",
+      "roleName": [
+        "dcite:Supervision"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0002-5483-1972",
+      "affiliation": [
+        {
+          "name": "Hebrew University of Jerusalem",
+          "schemaKey": "Affiliation"
+        }
+      ],
+      "includeInCitation": true
+    },
+    {
+      "name": "Uusisaari, Marylka",
+      "roleName": [
+        "dcite:Supervision"
+      ],
+      "schemaKey": "Person",
+      "identifier": "0000-0001-6639-2789",
+      "affiliation": [
+        {
+          "name": "Okinawa Institute of Science and Technology Graduate University",
+          "schemaKey": "Affiliation"
+        }
+      ],
       "includeInCitation": true
     }
   ],
   "dateCreated": "2026-12-18T17:17:32.871648+00:00",
-  "description": "This DANDIset brings together recordings from inferior olive neurons collected during my graduate studies across multiple research projects. \nIt is not curated around a single experimental question, and includes partial recordings and unsuccessful attempts as well as successful electrophysiological recordings.\nThe extent and quality of electrophysiological characterization vary across recordings. Measurements of passive membrane properties were generally attempted, but are not available for every cell. Some attempts yielded no usable electrophysiological data yet remain relevant for interpreting anatomical experiments: dye introduced during an unsuccessful recording attempt can label a cell, including a nonviable cell, that may subsequently be recovered anatomically. Retaining these records helps account for labeled cells and preserves the context of each experiment.\n\nThe collection is unified by its focus on inferior olive neurons, while experimental aims, protocols, and recording completeness vary. Users should assess individual recordings and their associated metadata for suitability for a given analysis. \nMost of these recordings are intracellular patch-clamp records in current-clamp mode, but voltage-clamp and cell-attached measurements are also present.",
+  "description": "This DANDIset brings together recordings from inferior olive neurons collected during my graduate studies across multiple research projects. It includes successful electrophysiological recordings, partial recordings, and unsuccessful recording attempts. Most recordings were obtained using intracellular patch clamp in current-clamp mode; voltage-clamp and cell-attached recordings are also included.  The extent and quality of electrophysiological characterization vary. Measurements of passive membrane properties were generally attempted but are not available for every cell. Some attempts yielded no usable electrophysiological data yet remain relevant for interpreting anatomical experiments: dye introduced during an unsuccessful recording attempt can label a cell, including a nonviable cell, that may subsequently be recovered anatomically. Retaining these records helps account for labeled cells and preserves the context of each experiment. A corresponding anatomical dataset will be uploaded separately.  The collection is unified by its focus on inferior olive neurons and spans multiple experimental questions, protocols, and levels of recording completeness. Users should assess individual recordings and their associated metadata for suitability for a given analysis.\n\nFor anatomical detail, match each neuron ID to the name column in IO_recordings_metadata.csv. Most rows explicitly labeled inferior_olive have a more specific location in location_subdivision_details. Anatomical_location_subdivisions_index.pdf at the Dandiset root explains the classical and Altman-Bayer classifications and how uncertainty is marked.",
+  "studyTarget": [
+    "Inferior Olive"
+  ],
   "assetsSummary": {
     "species": [
       {
@@ -52,20 +134,28 @@
         "identifier": "RRID:SCR_015242"
       }
     ],
-    "numberOfBytes": 190362330866,
-    "numberOfFiles": 2457,
-    "numberOfSubjects": 83,
+    "numberOfBytes": 229330542848,
+    "numberOfFiles": 3227,
+    "numberOfSubjects": 112,
     "variableMeasured": [
-      "CurrentClampSeries"
+      "CurrentClampSeries",
+      "VoltageClampSeries"
     ],
     "measurementTechnique": [
       {
         "name": "current clamp technique",
         "schemaKey": "MeasurementTechniqueType"
+      },
+      {
+        "name": "voltage clamp technique",
+        "schemaKey": "MeasurementTechniqueType"
       }
     ]
   },
   "schemaVersion": "0.7.0",
+  "ethicsApproval": [],
+  "wasGeneratedBy": [],
+  "relatedResource": [],
   "manifestLocation": [
     "https://api.dandiarchive.org/api/dandisets/002181/versions/draft/assets/"
   ]
