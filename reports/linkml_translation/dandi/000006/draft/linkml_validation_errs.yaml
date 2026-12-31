@@ -43,6 +43,71 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''Secondary motor area'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_993''} is not of type ''string''
+    in /about/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 2
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Secondary motor area'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_993''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''L5 extratelencephalic projecting glutamatergic cortical neuron'',
+    ''schemaKey'': ''Anatomy'', ''identifier'': ''http://purl.obolibrary.org/obo/CL_4023041''}
+    is not of type ''string'' in /about/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 3
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''L5 extratelencephalic projecting glutamatergic cortical
+      neuron'', ''schemaKey'': ''Anatomy'', ''identifier'': ''http://purl.obolibrary.org/obo/CL_4023041''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''motor planning'', ''schemaKey'': ''GenericType'', ''identifier'':
+    ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a9a1''} is not of type
+    ''string'' in /about/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 4
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''motor planning'', ''schemaKey'': ''GenericType'', ''identifier'':
+      ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a9a1''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Economo, Michael N.'', ''roleName'': [''dcite:Author''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9893-1505'', ''affiliation'':
     [{''name'': ''Janelia Research Campus, Howard Hughes Medical Institute'', ''schemaKey'':
@@ -121,7 +186,8 @@
   instantiates: Dandiset
   message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
-    ''includeInCitation'': False} is not of type ''string'' in /contributor/3'
+    ''awardNumber'': ''U01MH105982'', ''includeInCitation'': False} is not of type
+    ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -134,7 +200,30 @@
     - type
     message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
       ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
-      ''includeInCitation'': False} is not of type ''string'''
+      ''awardNumber'': ''U01MH105982'', ''includeInCitation'': False} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+    ''awardNumber'': ''ZIAMH002497''} is not of type ''string'' in /contributor/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 4
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Mental Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/04xeg9z08'',
+      ''awardNumber'': ''ZIAMH002497''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

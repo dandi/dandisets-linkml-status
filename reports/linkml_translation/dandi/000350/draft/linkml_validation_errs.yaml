@@ -1,42 +1,61 @@
-- context:
-  - '{''id'': ''urn:uuid:19088d33-db8c-40f1-8af5-e554b0a852ad'', ''name'': ''DANDI
-    publish'', ''endDate'': ''2024-08-22T17:59:27.040376+00:00'', ''schemaKey'': ''PublishActivity'',
-    ''startDate'': ''2024-08-22T17:59:27.040376+00:00'', ''wasAssociatedWith'': [{''id'':
-    ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'': ''DANDI API'', ''version'':
-    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'''
-  - '{''id'': ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
-    is not of type ''string'''
-  - '{''id'': ''urn:uuid:19088d33-db8c-40f1-8af5-e554b0a852ad'', ''name'': ''DANDI
-    publish'', ''endDate'': ''2024-08-22T17:59:27.040376+00:00'', ''schemaKey'': ''PublishActivity'',
-    ''startDate'': ''2024-08-22T17:59:27.040376+00:00'', ''wasAssociatedWith'': [{''id'':
-    ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'': ''DANDI API'', ''version'':
-    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''null'''
+- context: []
   instance_index: 0
   instantiates: Dandiset
-  message: '{''id'': ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'':
-    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
+  message: '{''name'': ''noradrenergic neuron'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/CL_0008025''} is not of type ''string'' in /about/0'
   severity: ERROR
   source:
     absolute_path:
-    - publishedBy
-    - wasAssociatedWith
+    - about
     - 0
     absolute_schema_path:
     - properties
-    - publishedBy
-    - anyOf
-    - 1
-    - properties
-    - wasAssociatedWith
+    - about
     - items
     - type
-    message: '{''id'': ''urn:uuid:fa2ce8cb-86e0-48cb-9c9c-593a6bd3d874'', ''name'':
-      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''} is not of type ''string'''
+    message: '{''name'': ''noradrenergic neuron'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/CL_0008025''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''astrocyte'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/CL_0000127''} is not of type ''string'' in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''astrocyte'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/CL_0000127''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''brainstem'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0002298''} is not of type ''string'' in
+    /about/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 2
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''brainstem'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0002298''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

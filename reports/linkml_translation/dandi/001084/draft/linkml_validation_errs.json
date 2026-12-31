@@ -2,38 +2,6 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string' in /publishedBy/wasAssociatedWith/0",
-    "instance_index": 0,
-    "instantiates": "Dandiset",
-    "context": [
-      "{'id': 'urn:uuid:88d7cfee-4aee-41e4-87ed-5ed9bf63e896', 'name': 'DANDI publish', 'endDate': '2024-10-23T20:11:48.114699+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-10-23T20:11:48.114699+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'string'",
-      "{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
-      "{'id': 'urn:uuid:88d7cfee-4aee-41e4-87ed-5ed9bf63e896', 'name': 'DANDI publish', 'endDate': '2024-10-23T20:11:48.114699+00:00', 'schemaKey': 'PublishActivity', 'startDate': '2024-10-23T20:11:48.114699+00:00', 'wasAssociatedWith': [{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'}]} is not of type 'null'"
-    ],
-    "source": {
-      "message": "{'id': 'urn:uuid:a11a8934-6287-404b-87a1-6af492e85090', 'name': 'DANDI API', 'version': '0.1.0', 'schemaKey': 'Software', 'identifier': 'RRID:SCR_017571'} is not of type 'string'",
-      "absolute_path": [
-        "publishedBy",
-        "wasAssociatedWith",
-        0
-      ],
-      "absolute_schema_path": [
-        "properties",
-        "publishedBy",
-        "anyOf",
-        1,
-        "properties",
-        "wasAssociatedWith",
-        "items",
-        "type"
-      ],
-      "validator": "type",
-      "validator_value": "string"
-    }
-  },
-  {
-    "type": "jsonschema validation",
-    "severity": "ERROR",
     "message": "{'name': 'striatum', 'schemaKey': 'Anatomy', 'identifier': 'http://purl.obolibrary.org/obo/UBERON_0002435'} is not of type 'string' in /about/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
@@ -80,12 +48,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Vu, Mai-Anh T.', 'email': 'maianhvu@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-4766-1159', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/0",
+    "message": "{'name': 'Vu, Mai-Anh T.', 'email': 'maianhvu@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-4766-1159', 'affiliation': [{'name': 'Boston University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05qwgg493'}], 'includeInCitation': True} is not of type 'string' in /contributor/0",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Vu, Mai-Anh T.', 'email': 'maianhvu@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-4766-1159', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Vu, Mai-Anh T.', 'email': 'maianhvu@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0003-4766-1159', 'affiliation': [{'name': 'Boston University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05qwgg493'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         0
@@ -103,12 +71,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Brown, Eleanor H.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/1",
+    "message": "{'name': 'Brown, Eleanor H.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-9564-9213', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/1",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Brown, Eleanor H.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Brown, Eleanor H.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-9564-9213', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         1
@@ -149,12 +117,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Noggle, Christian A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/3",
+    "message": "{'name': 'Noggle, Christian A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0003-0225-3677', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/3",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Noggle, Christian A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Noggle, Christian A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0009-0003-0225-3677', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         3
@@ -218,12 +186,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Bouabid, Safa', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/6",
+    "message": "{'name': 'Bouabid, Safa', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-4184-3795', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/6",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Bouabid, Safa', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Bouabid, Safa', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-4184-3795', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         6
@@ -287,12 +255,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Zhuo, Yizhou', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/9",
+    "message": "{'name': 'Zhuo, Yizhou', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-5359-8489', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/9",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Zhuo, Yizhou', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Zhuo, Yizhou', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-5359-8489', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         9
@@ -310,12 +278,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Li, Yulong', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/10",
+    "message": "{'name': 'Li, Yulong', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-9166-9919', 'affiliation': [{'name': 'Peking University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02v51f717'}], 'includeInCitation': True} is not of type 'string' in /contributor/10",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Li, Yulong', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Li, Yulong', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-9166-9919', 'affiliation': [{'name': 'Peking University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/02v51f717'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         10
@@ -333,12 +301,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Otchy, Timothy M.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/11",
+    "message": "{'name': 'Otchy, Timothy M.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-8259-3628', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/11",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Otchy, Timothy M.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Otchy, Timothy M.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-8259-3628', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         11
@@ -356,12 +324,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Tian, Lin', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/12",
+    "message": "{'name': 'Tian, Lin', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-7012-6926', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/12",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Tian, Lin', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Tian, Lin', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0001-7012-6926', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         12
@@ -379,12 +347,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Davison, Ian G.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/13",
+    "message": "{'name': 'Davison, Ian G.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-0998-7676', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/13",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Davison, Ian G.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Davison, Ian G.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0003-0998-7676', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         13
@@ -402,12 +370,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Boas, David A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/14",
+    "message": "{'name': 'Boas, David A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-6709-7711', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/14",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Boas, David A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Boas, David A.', 'roleName': ['dcite:Author'], 'schemaKey': 'Person', 'identifier': '0000-0002-6709-7711', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         14
@@ -425,12 +393,12 @@
   {
     "type": "jsonschema validation",
     "severity": "ERROR",
-    "message": "{'name': 'Howe, Mark W.', 'email': 'mwhowe@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-6865-5084', 'affiliation': [], 'includeInCitation': True} is not of type 'string' in /contributor/15",
+    "message": "{'name': 'Howe, Mark W.', 'email': 'mwhowe@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-6865-5084', 'affiliation': [{'name': 'Boston University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05qwgg493'}], 'includeInCitation': True} is not of type 'string' in /contributor/15",
     "instance_index": 0,
     "instantiates": "Dandiset",
     "context": [],
     "source": {
-      "message": "{'name': 'Howe, Mark W.', 'email': 'mwhowe@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-6865-5084', 'affiliation': [], 'includeInCitation': True} is not of type 'string'",
+      "message": "{'name': 'Howe, Mark W.', 'email': 'mwhowe@bu.edu', 'roleName': ['dcite:Author', 'dcite:ContactPerson'], 'schemaKey': 'Person', 'identifier': '0000-0002-6865-5084', 'affiliation': [{'name': 'Boston University', 'schemaKey': 'Affiliation', 'identifier': 'https://ror.org/05qwgg493'}], 'includeInCitation': True} is not of type 'string'",
       "absolute_path": [
         "contributor",
         15

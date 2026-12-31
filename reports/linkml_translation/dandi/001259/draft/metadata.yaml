@@ -2,6 +2,18 @@ about:
 - identifier: UBERON:0034751
   name: primary auditory cortex (A1) & secondary motor cortex (M2)
   schemaKey: Anatomy
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_993
+  name: Secondary motor area
+  schemaKey: Anatomy
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_1002
+  name: Primary auditory area
+  schemaKey: Anatomy
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a9a1
+  name: motor planning
+  schemaKey: GenericType
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0a218
+  name: error signal
+  schemaKey: GenericType
 access:
 - embargoedUntil: '2026-10-13'
   schemaKey: AccessRequirements
@@ -47,13 +59,21 @@ assetsSummary:
 citation: Zempolich, Grant; Schneider, David (2026) A shared cortical manifold links
   sensory error to motor planning (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001259/draft
 contributor:
-- identifier: 0000-0002-6036-9278
+- affiliation:
+  - identifier: https://ror.org/0190ak572
+    name: New York University
+    schemaKey: Affiliation
+  identifier: 0000-0002-6036-9278
   includeInCitation: true
   name: Zempolich, Grant
   roleName:
   - dcite:Author
   schemaKey: Person
-- email: ds5577@nyu.edu
+- affiliation:
+  - identifier: https://ror.org/0190ak572
+    name: New York University
+    schemaKey: Affiliation
+  email: ds5577@nyu.edu
   identifier: 0000-0002-8945-2024
   includeInCitation: true
   name: Schneider, David
@@ -103,6 +123,11 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
   url: http://nyscf.org/
+- identifier: https://ror.org/01d35cw23
+  name: Burroughs Wellcome Fund
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2024-11-21T01:48:54.166898+00:00'
 description: 'The ability to detect and correct errors is central to learning and
   executing skilled behaviors such as speech and musical performance. Accordingly,
@@ -141,6 +166,10 @@ keywords:
 - predictive coding
 - optogenetics
 - motor dynamics
+- auditory feedback
+- sensorimotor learning
+- neural manifold
+- forelimb movement
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
@@ -159,6 +188,13 @@ relatedResource:
   resourceType: dcite:ComputationalNotebook
   schemaKey: Resource
   url: https://github.com/dandi/example-notebooks/pull/106
+- identifier: doi:10.64898/2026.08.02.742317
+  name: A shared cortical manifold links sensory error to motor planning
+  relation: dcite:IsDescribedBy
+  repository: bioRxiv
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://doi.org/10.64898/2026.08.02.742317
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.8

@@ -2,8 +2,11 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Anaclet, Christelle'', ''email'': ''canaclet@health.ucdavis.edu'',
-    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
-    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+    ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
+    ''0000-0001-9749-3814'', ''affiliation'': [{''name'': ''University of California
+    Davis'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05rrcem69''}],
+    ''awardNumber'': ''NIH R01NS119597, BrightFocus Foundation '', ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -15,8 +18,64 @@
     - items
     - type
     message: '{''name'': ''Anaclet, Christelle'', ''email'': ''canaclet@health.ucdavis.edu'',
-      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''affiliation'':
-      [], ''includeInCitation'': True} is not of type ''string'''
+      ''roleName'': [''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0001-9749-3814'', ''affiliation'': [{''name'': ''University of California
+      Davis'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05rrcem69''}],
+      ''awardNumber'': ''NIH R01NS119597, BrightFocus Foundation '', ''includeInCitation'':
+      True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Lasky, Danny J'', ''email'': ''djlasky@health.ucdavis.edu'',
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-1814-5713'', ''affiliation'':
+    [{''name'': ''University of California Davis'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/05rrcem69''}], ''awardNumber'': ''NRT Award
+    #2152260, NIH F31NS149760'', ''includeInCitation'': True} is not of type ''string''
+    in /contributor/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 1
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Lasky, Danny J'', ''email'': ''djlasky@health.ucdavis.edu'',
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-1814-5713'', ''affiliation'':
+      [{''name'': ''University of California Davis'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/05rrcem69''}], ''awardNumber'': ''NRT Award
+      #2152260, NIH F31NS149760'', ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Gompf, Heinrich S'', ''email'': ''heinrich.gompf@gmail.com'',
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8749-5776'', ''affiliation'':
+    [{''name'': ''University of California Davis'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/05rrcem69''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 2
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Gompf, Heinrich S'', ''email'': ''heinrich.gompf@gmail.com'',
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-8749-5776'', ''affiliation'':
+      [{''name'': ''University of California Davis'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/05rrcem69''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

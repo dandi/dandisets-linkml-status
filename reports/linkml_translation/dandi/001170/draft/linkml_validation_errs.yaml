@@ -84,12 +84,35 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''Main olfactory bulb, glomerular layer'', ''schemaKey'': ''Anatomy'',
+    ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_212''} is not
+    of type ''string'' in /about/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 4
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Main olfactory bulb, glomerular layer'', ''schemaKey'':
+      ''Anatomy'', ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_212''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Moss, Elizabeth H.'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
     ''dcite:Methodology'', ''dcite:Investigation'', ''dcite:DataCollector'', ''dcite:FormalAnalysis'',
     ''dcite:DataCurator'', ''dcite:Visualization'', ''dcite:FundingAcquisition''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5150-8926'', ''affiliation'':
-    [{''name'': ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation''}],
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+    [{''name'': ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/02pttbw34''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -105,7 +128,8 @@
       ''dcite:DataCollector'', ''dcite:FormalAnalysis'', ''dcite:DataCurator'', ''dcite:Visualization'',
       ''dcite:FundingAcquisition''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5150-8926'',
       ''affiliation'': [{''name'': ''Baylor College of Medicine'', ''schemaKey'':
-      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
+      ''Affiliation'', ''identifier'': ''https://ror.org/02pttbw34''}], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -115,8 +139,8 @@
   message: '{''name'': ''Ling, Doris'', ''roleName'': [''dcite:Author'', ''dcite:Methodology'',
     ''dcite:FormalAnalysis'', ''dcite:Investigation'', ''dcite:DataCurator'', ''dcite:Visualization''],
     ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Washington University
-    in St. Louis'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True}
-    is not of type ''string'' in /contributor/1'
+    in St. Louis'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01yc7t268''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -130,8 +154,8 @@
     message: '{''name'': ''Ling, Doris'', ''roleName'': [''dcite:Author'', ''dcite:Methodology'',
       ''dcite:FormalAnalysis'', ''dcite:Investigation'', ''dcite:DataCurator'', ''dcite:Visualization''],
       ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''Washington University
-      in St. Louis'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True}
-      is not of type ''string'''
+      in St. Louis'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/01yc7t268''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -139,9 +163,10 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Smith, Cameron L.'', ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis'',
-    ''dcite:DataCurator''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
-    ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/2'
+    ''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2079-4667'',
+    ''affiliation'': [{''name'': ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/02pttbw34''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -153,8 +178,9 @@
     - items
     - type
     message: '{''name'': ''Smith, Cameron L.'', ''roleName'': [''dcite:Author'', ''dcite:FormalAnalysis'',
-      ''dcite:DataCurator''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
-      ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+      ''dcite:DataCurator''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-2079-4667'',
+      ''affiliation'': [{''name'': ''Baylor College of Medicine'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/02pttbw34''}], ''includeInCitation'':
       True} is not of type ''string'''
     validator: type
     validator_value: string
@@ -212,8 +238,8 @@
   instantiates: Dandiset
   message: '{''name'': ''Pirhayati, Delaram'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
     ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
-    ''Rice University'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/5'
+    ''Rice University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/008zs3103''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/5'
   severity: ERROR
   source:
     absolute_path:
@@ -226,8 +252,9 @@
     - type
     message: '{''name'': ''Pirhayati, Delaram'', ''roleName'': [''dcite:Author'',
       ''dcite:Conceptualization'', ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'',
-      ''affiliation'': [{''name'': ''Rice University'', ''schemaKey'': ''Affiliation''}],
-      ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''Rice University'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/008zs3103''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -260,8 +287,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Pfaffinger, Paul'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
     ''dcite:FormalAnalysis'', ''dcite:FundingAcquisition''], ''schemaKey'': ''Person'',
-    ''affiliation'': [{''name'': ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation''}],
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/7'
+    ''identifier'': ''0000-0003-3108-7797'', ''affiliation'': [{''name'': ''Baylor
+    College of Medicine'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -274,8 +302,9 @@
     - type
     message: '{''name'': ''Pfaffinger, Paul'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
       ''dcite:FormalAnalysis'', ''dcite:FundingAcquisition''], ''schemaKey'': ''Person'',
-      ''affiliation'': [{''name'': ''Baylor College of Medicine'', ''schemaKey'':
-      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
+      ''identifier'': ''0000-0003-3108-7797'', ''affiliation'': [{''name'': ''Baylor
+      College of Medicine'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -312,8 +341,9 @@
     [''dcite:Author'', ''dcite:ContactPerson'', ''dcite:Conceptualization'', ''dcite:Methodology'',
     ''dcite:DataCurator'', ''dcite:Supervision'', ''dcite:FundingAcquisition''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0003-4364-8846'', ''affiliation'': [{''name'':
-    ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/9'
+    ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/02pttbw34''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/9'
   severity: ERROR
   source:
     absolute_path:
@@ -328,8 +358,9 @@
       [''dcite:Author'', ''dcite:ContactPerson'', ''dcite:Conceptualization'', ''dcite:Methodology'',
       ''dcite:DataCurator'', ''dcite:Supervision'', ''dcite:FundingAcquisition''],
       ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-4364-8846'', ''affiliation'':
-      [{''name'': ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation''}],
-      ''includeInCitation'': True} is not of type ''string'''
+      [{''name'': ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/02pttbw34''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -339,9 +370,10 @@
   message: '{''name'': ''Raman, Baranidharan'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
     ''dcite:Methodology'', ''dcite:FormalAnalysis'', ''dcite:DataCurator'', ''dcite:Supervision'',
     ''dcite:ProjectAdministration'', ''dcite:FundingAcquisition''], ''schemaKey'':
-    ''Person'', ''affiliation'': [{''name'': ''Washington University in St. Louis'',
-    ''schemaKey'': ''Affiliation''}], ''includeInCitation'': True} is not of type
-    ''string'' in /contributor/10'
+    ''Person'', ''identifier'': ''0000-0002-7866-155X'', ''affiliation'': [{''name'':
+    ''Washington University in St. Louis'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/01yc7t268''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/10'
   severity: ERROR
   source:
     absolute_path:
@@ -355,8 +387,9 @@
     message: '{''name'': ''Raman, Baranidharan'', ''roleName'': [''dcite:Author'',
       ''dcite:Conceptualization'', ''dcite:Methodology'', ''dcite:FormalAnalysis'',
       ''dcite:DataCurator'', ''dcite:Supervision'', ''dcite:ProjectAdministration'',
-      ''dcite:FundingAcquisition''], ''schemaKey'': ''Person'', ''affiliation'': [{''name'':
-      ''Washington University in St. Louis'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+      ''dcite:FundingAcquisition''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-7866-155X'',
+      ''affiliation'': [{''name'': ''Washington University in St. Louis'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/01yc7t268''}], ''includeInCitation'':
       True} is not of type ''string'''
     validator: type
     validator_value: string
@@ -367,8 +400,9 @@
   message: '{''name'': ''Arenkiel, Benjamin R.'', ''roleName'': [''dcite:Author'',
     ''dcite:Conceptualization'', ''dcite:Methodology'', ''dcite:Supervision'', ''dcite:FundingAcquisition''],
     ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9047-2420'', ''affiliation'':
-    [{''name'': ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation''}],
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/11'
+    [{''name'': ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/02pttbw34''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/11'
   severity: ERROR
   source:
     absolute_path:
@@ -382,8 +416,9 @@
     message: '{''name'': ''Arenkiel, Benjamin R.'', ''roleName'': [''dcite:Author'',
       ''dcite:Conceptualization'', ''dcite:Methodology'', ''dcite:Supervision'', ''dcite:FundingAcquisition''],
       ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9047-2420'', ''affiliation'':
-      [{''name'': ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation''}],
-      ''includeInCitation'': True} is not of type ''string'''
+      [{''name'': ''Baylor College of Medicine'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/02pttbw34''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -391,9 +426,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Trapani, Alessandra'', ''roleName'': [''dcite:DataCurator''],
-    ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
-    ''Affiliation''}], ''includeInCitation'': False} is not of type ''string'' in
-    /contributor/12'
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-5182-0541'', ''affiliation'':
+    [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/12'
   severity: ERROR
   source:
     absolute_path:
@@ -405,8 +440,9 @@
     - items
     - type
     message: '{''name'': ''Trapani, Alessandra'', ''roleName'': [''dcite:DataCurator''],
-      ''schemaKey'': ''Person'', ''affiliation'': [{''name'': ''CatalystNeuro'', ''schemaKey'':
-      ''Affiliation''}], ''includeInCitation'': False} is not of type ''string'''
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-5182-0541'', ''affiliation'':
+      [{''name'': ''CatalystNeuro'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
+      False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

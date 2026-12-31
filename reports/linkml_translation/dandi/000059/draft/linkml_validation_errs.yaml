@@ -43,6 +43,50 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''spatial memory'', ''schemaKey'': ''GenericType'', ''identifier'':
+    ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b1d5''} is not of type
+    ''string'' in /about/2'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 2
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''spatial memory'', ''schemaKey'': ''GenericType'', ''identifier'':
+      ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b1d5''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''navigation'', ''schemaKey'': ''GenericType'', ''identifier'':
+    ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0aa00''} is not of type
+    ''string'' in /about/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 3
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''navigation'', ''schemaKey'': ''GenericType'', ''identifier'':
+      ''https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0aa00''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Petersen, Peter'', ''email'': ''petersen.peter@gmail.com'',
     ''roleName'': [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'',
     ''identifier'': ''0000-0002-2092-4791'', ''affiliation'': [{''name'': ''New York
@@ -103,7 +147,7 @@
   instantiates: Dandiset
   message: '{''url'': ''http://www.nsf.gov/'', ''name'': ''National Science Foundation'',
     ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
-    ''https://ror.org/021nxhr62'', ''awardNumber'': ''NeuroNex 1707316'', ''contactPoint'':
+    ''https://ror.org/021nxhr62'', ''awardNumber'': ''1707316'', ''contactPoint'':
     [], ''includeInCitation'': False} is not of type ''string'' in /contributor/2'
   severity: ERROR
   source:
@@ -117,7 +161,7 @@
     - type
     message: '{''url'': ''http://www.nsf.gov/'', ''name'': ''National Science Foundation'',
       ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
-      ''https://ror.org/021nxhr62'', ''awardNumber'': ''NeuroNex 1707316'', ''contactPoint'':
+      ''https://ror.org/021nxhr62'', ''awardNumber'': ''1707316'', ''contactPoint'':
       [], ''includeInCitation'': False} is not of type ''string'''
     validator: type
     validator_value: string
@@ -127,8 +171,8 @@
   instantiates: Dandiset
   message: '{''name'': ''Lundbeck Foundation'', ''roleName'': [''dcite:Funder''],
     ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03hz8wd80'',
-    ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string''
-    in /contributor/3'
+    ''awardNumber'': ''R271-2017-1687'', ''contactPoint'': [], ''includeInCitation'':
+    False} is not of type ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -141,7 +185,8 @@
     - type
     message: '{''name'': ''Lundbeck Foundation'', ''roleName'': [''dcite:Funder''],
       ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/03hz8wd80'',
-      ''contactPoint'': [], ''includeInCitation'': False} is not of type ''string'''
+      ''awardNumber'': ''R271-2017-1687'', ''contactPoint'': [], ''includeInCitation'':
+      False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -285,6 +330,72 @@
       ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
       ''awardNumber'': ''U19 NS104590'', ''includeInCitation'': False} is not of type
       ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Danmarks Frie Forskningsfond'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05svhj534'',
+    ''awardNumber'': ''DFF-5053-00279''} is not of type ''string'' in /contributor/10'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 10
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Danmarks Frie Forskningsfond'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/05svhj534'',
+      ''awardNumber'': ''DFF-5053-00279''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''U01NS090583''} is not of type ''string'' in /contributor/11'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 11
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institutes of Health'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''U01NS090583''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+    ''awardNumber'': ''1545858''} is not of type ''string'' in /contributor/12'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 12
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Science Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/021nxhr62'',
+      ''awardNumber'': ''1545858''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

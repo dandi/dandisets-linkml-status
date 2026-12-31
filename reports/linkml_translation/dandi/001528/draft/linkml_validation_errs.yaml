@@ -97,9 +97,137 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': "Parkinson''s disease", ''schemaKey'': ''Disorder'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/DOID_14330''} is not of type ''string'' in /about/5'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 5
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': "Parkinson''s disease", ''schemaKey'': ''Disorder'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/DOID_14330''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Substantia nigra, reticular part'', ''schemaKey'': ''Anatomy'',
+    ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_381''} is not
+    of type ''string'' in /about/6'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 6
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Substantia nigra, reticular part'', ''schemaKey'': ''Anatomy'',
+      ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_381''} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Substantia nigra, compact part'', ''schemaKey'': ''Anatomy'',
+    ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_374''} is not
+    of type ''string'' in /about/7'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 7
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Substantia nigra, compact part'', ''schemaKey'': ''Anatomy'',
+      ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_374''} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Subthalamic nucleus'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_470''} is not of type ''string''
+    in /about/8'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 8
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Subthalamic nucleus'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_470''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Pedunculopontine nucleus'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_1052''} is not of type ''string''
+    in /about/9'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 9
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Pedunculopontine nucleus'', ''schemaKey'': ''Anatomy'',
+      ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_1052''} is
+      not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Caudoputamen'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_672''} is not of type ''string''
+    in /about/10'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 10
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Caudoputamen'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_672''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
-    ''schemaKey'': ''Organization'', ''awardNumber'': ''1 R01 NS 138598-01A1''} is
-    not of type ''string'' in /contributor/0'
+    ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+    ''awardNumber'': ''1 R01 NS 138598-01A1''} is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -111,8 +239,8 @@
     - items
     - type
     message: '{''name'': ''National Institutes of Health (NIH)'', ''roleName'': [''dcite:Funder''],
-      ''schemaKey'': ''Organization'', ''awardNumber'': ''1 R01 NS 138598-01A1''}
-      is not of type ''string'''
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cwqze88'',
+      ''awardNumber'': ''1 R01 NS 138598-01A1''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -147,7 +275,9 @@
     ''Hadjas, Lotfi'', ''email'': ''lhadjas@health.ucsd.edu'', ''roleName'': [''dcite:Author'',
     ''dcite:DataCollector'', ''dcite:ContactPerson'', ''dcite:Methodology'', ''dcite:Conceptualization'',
     ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-1605-3601'',
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
+    ''affiliation'': [{''name'': ''University of California San Diego'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/0168r3w48''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -162,7 +292,9 @@
       ''Hadjas, Lotfi'', ''email'': ''lhadjas@health.ucsd.edu'', ''roleName'': [''dcite:Author'',
       ''dcite:DataCollector'', ''dcite:ContactPerson'', ''dcite:Methodology'', ''dcite:Conceptualization'',
       ''dcite:FormalAnalysis''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-1605-3601'',
-      ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''University of California San Diego'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/0168r3w48''}], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -173,7 +305,9 @@
     Nick'', ''email'': ''nghollon@ucsd.edu'', ''roleName'': [''dcite:Author'', ''dcite:ContactPerson'',
     ''dcite:FormalAnalysis'', ''dcite:Conceptualization'', ''dcite:Methodology'',
     ''dcite:Investigation''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-4827-1582'',
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
+    ''affiliation'': [{''name'': ''University of California San Diego'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/0168r3w48''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -188,7 +322,9 @@
       Nick'', ''email'': ''nghollon@ucsd.edu'', ''roleName'': [''dcite:Author'', ''dcite:ContactPerson'',
       ''dcite:FormalAnalysis'', ''dcite:Conceptualization'', ''dcite:Methodology'',
       ''dcite:Investigation''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-4827-1582'',
-      ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''University of California San Diego'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/0168r3w48''}], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -198,8 +334,11 @@
   message: '{''url'': ''https://profiles.ucsd.edu/thomas.hnasko'', ''name'': ''Hnasko,
     Thomas'', ''email'': ''thnasko@ucsd.edu'', ''roleName'': [''dcite:Author'', ''dcite:Conceptualization'',
     ''dcite:ContactPerson'', ''dcite:Methodology'', ''dcite:FundingAcquisition''],
-    ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6176-8513'', ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/4'
+    ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6176-8513'', ''affiliation'':
+    [{''name'': ''University of California San Diego'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/0168r3w48''}, {''name'': ''VA San Diego Healthcare
+    System'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/00znqwq11''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/4'
   severity: ERROR
   source:
     absolute_path:
@@ -214,7 +353,11 @@
       Thomas'', ''email'': ''thnasko@ucsd.edu'', ''roleName'': [''dcite:Author'',
       ''dcite:Conceptualization'', ''dcite:ContactPerson'', ''dcite:Methodology'',
       ''dcite:FundingAcquisition''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6176-8513'',
-      ''includeInCitation'': True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''University of California San Diego'', ''schemaKey'':
+      ''Affiliation'', ''identifier'': ''https://ror.org/0168r3w48''}, {''name'':
+      ''VA San Diego Healthcare System'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/00znqwq11''}], ''includeInCitation'': True} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

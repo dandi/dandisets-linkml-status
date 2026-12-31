@@ -1,6 +1,49 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''cerebral cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''http://purl.obolibrary.org/obo/UBERON_0000956''} is not of type ''string'' in
+    /about/0'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 0
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''cerebral cortex'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''http://purl.obolibrary.org/obo/UBERON_0000956''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Interictal epileptiform activity'', ''schemaKey'': ''Disorder'',
+    ''identifier'': ''http://purl.obolibrary.org/obo/HP_0011182''} is not of type
+    ''string'' in /about/1'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 1
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Interictal epileptiform activity'', ''schemaKey'': ''Disorder'',
+      ''identifier'': ''http://purl.obolibrary.org/obo/HP_0011182''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Dichter, Benjamin'', ''email'': ''ben.dichter@gmail.com'',
     ''roleName'': [''dcite:DataCurator''], ''schemaKey'': ''Person'', ''affiliation'':
     [], ''includeInCitation'': False} is not of type ''string'' in /contributor/0'
@@ -76,7 +119,7 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Khanna, Arjun R'', ''email'': ''AKHANNA@mgh.harvard.edu'',
-    ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0677-5598'',
+    ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0677-5598'',
     ''affiliation'': [{''name'': ''Massachusetts General Hospital'', ''schemaKey'':
     ''Affiliation'', ''identifier'': ''https://ror.org/002pd6e78''}], ''includeInCitation'':
     True} is not of type ''string'' in /contributor/3'
@@ -91,10 +134,10 @@
     - items
     - type
     message: '{''name'': ''Khanna, Arjun R'', ''email'': ''AKHANNA@mgh.harvard.edu'',
-      ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-0677-5598'',
-      ''affiliation'': [{''name'': ''Massachusetts General Hospital'', ''schemaKey'':
-      ''Affiliation'', ''identifier'': ''https://ror.org/002pd6e78''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0003-0677-5598'', ''affiliation'': [{''name'': ''Massachusetts General
+      Hospital'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/002pd6e78''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -181,7 +224,7 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Stavisky, Sergey D'', ''email'': ''sstavisky@ucdavis.edu'',
-    ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5238-0573'',
+    ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5238-0573'',
     ''affiliation'': [{''name'': ''University of California, Davis'', ''schemaKey'':
     ''Affiliation'', ''identifier'': ''https://ror.org/05rrcem69''}], ''includeInCitation'':
     True} is not of type ''string'' in /contributor/7'
@@ -196,10 +239,10 @@
     - items
     - type
     message: '{''name'': ''Stavisky, Sergey D'', ''email'': ''sstavisky@ucdavis.edu'',
-      ''roleName'': [], ''schemaKey'': ''Person'', ''identifier'': ''0000-0002-5238-0573'',
-      ''affiliation'': [{''name'': ''University of California, Davis'', ''schemaKey'':
-      ''Affiliation'', ''identifier'': ''https://ror.org/05rrcem69''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
+      ''0000-0002-5238-0573'', ''affiliation'': [{''name'': ''University of California,
+      Davis'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05rrcem69''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -208,8 +251,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Welkenhuysen, Marleen'', ''email'': ''Marleen.Welkenhuysen@imec.be'',
     ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-6729-9391'',
-    ''affiliation'': [{''name'': ''Imec'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/8'
+    ''affiliation'': [{''name'': ''Imec'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/02kcbn207''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/8'
   severity: ERROR
   source:
     absolute_path:
@@ -223,7 +267,8 @@
     message: '{''name'': ''Welkenhuysen, Marleen'', ''email'': ''Marleen.Welkenhuysen@imec.be'',
       ''roleName'': [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'':
       ''0000-0001-6729-9391'', ''affiliation'': [{''name'': ''Imec'', ''schemaKey'':
-      ''Affiliation''}], ''includeInCitation'': True} is not of type ''string'''
+      ''Affiliation'', ''identifier'': ''https://ror.org/02kcbn207''}], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -232,8 +277,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Dutta, Barundeb'', ''email'': ''dutta@imec.be'', ''roleName'':
     [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-4781-9630'',
-    ''affiliation'': [{''name'': ''Imec'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/9'
+    ''affiliation'': [{''name'': ''Imec'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/02kcbn207''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/9'
   severity: ERROR
   source:
     absolute_path:
@@ -246,8 +292,9 @@
     - type
     message: '{''name'': ''Dutta, Barundeb'', ''email'': ''dutta@imec.be'', ''roleName'':
       [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0003-4781-9630'',
-      ''affiliation'': [{''name'': ''Imec'', ''schemaKey'': ''Affiliation''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''affiliation'': [{''name'': ''Imec'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/02kcbn207''}], ''includeInCitation'': True} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -378,6 +425,124 @@
       ''0000-0002-4557-6391'', ''affiliation'': [{''name'': ''Massachusetts General
       Hospital'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/002pd6e78''}],
       ''includeInCitation'': True} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''U01NS121616''} is not of type
+    ''string'' in /contributor/15'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 15
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''U01NS121616''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''K24NS088568''} is not of type
+    ''string'' in /contributor/16'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 16
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''K24NS088568''} is not of type
+      ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01s5ya894'', ''awardNumber'': ''R01NS11662301''} is not of type
+    ''string'' in /contributor/17'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 17
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute of Neurological Disorders and Stroke'',
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01s5ya894'', ''awardNumber'': ''R01NS11662301''} is not of
+      type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''National Institute on Deafness and Other Communication Disorders'',
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/04mhx6838'', ''awardNumber'': ''R01DC01403406''} is not of type
+    ''string'' in /contributor/18'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 18
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''National Institute on Deafness and Other Communication
+      Disorders'', ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'',
+      ''identifier'': ''https://ror.org/04mhx6838'', ''awardNumber'': ''R01DC01403406''}
+      is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Simons Foundation'', ''roleName'': [''dcite:Funder''], ''schemaKey'':
+    ''Organization'', ''identifier'': ''https://ror.org/01cmst727'', ''awardNumber'':
+    ''543045''} is not of type ''string'' in /contributor/19'
+  severity: ERROR
+  source:
+    absolute_path:
+    - contributor
+    - 19
+    absolute_schema_path:
+    - properties
+    - contributor
+    - items
+    - type
+    message: '{''name'': ''Simons Foundation'', ''roleName'': [''dcite:Funder''],
+      ''schemaKey'': ''Organization'', ''identifier'': ''https://ror.org/01cmst727'',
+      ''awardNumber'': ''543045''} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

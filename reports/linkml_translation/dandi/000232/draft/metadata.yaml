@@ -1,4 +1,19 @@
-about: []
+about:
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_322
+  name: Primary somatosensory area
+  schemaKey: Anatomy
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_378
+  name: Supplemental somatosensory area
+  schemaKey: Anatomy
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_993
+  name: Secondary motor area
+  schemaKey: Anatomy
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b613
+  name: task switching
+  schemaKey: GenericType
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0af71
+  name: response selection
+  schemaKey: GenericType
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -44,7 +59,10 @@ citation: Chang, Yi-Ting; OConnor, Daniel H (2026) Rule-based modulation of a se
   transformation across cortical areas (Version draft) [Data set]. DANDI Archive.
   https://dandiarchive.org/dandiset/000232/draft
 contributor:
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/00za53h95
+    name: Johns Hopkins University
+    schemaKey: Affiliation
   email: ychang73@jhmi.edu
   identifier: 0000-0001-5327-250X
   includeInCitation: true
@@ -53,7 +71,10 @@ contributor:
   - dcite:Author
   - dcite:ContactPerson
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/00za53h95
+    name: Johns Hopkins University
+    schemaKey: Affiliation
   email: dan.oconnor@jhmi.edu
   identifier: 0000-0002-9193-6714
   includeInCitation: true
@@ -63,7 +84,8 @@ contributor:
   - dcite:ContactPerson
   schemaKey: Person
 - affiliation:
-  - name: CatalystNeuro
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
     schemaKey: Affiliation
   email: luiz_tauffer@hotmail.com
   includeInCitation: false
@@ -72,7 +94,8 @@ contributor:
   - dcite:DataCurator
   schemaKey: Person
 - affiliation:
-  - name: CatalystNeuro
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
     schemaKey: Affiliation
   email: ben.dichter@gmail.com
   identifier: 0000-0001-5725-6910
@@ -136,7 +159,17 @@ description: 'Flexible responses to sensory stimuli based on changing rules are 
 ethicsApproval: []
 id: DANDI:000232/draft
 identifier: DANDI:000232
-keywords: []
+keywords:
+- cross-modal sensory selection
+- preparatory activity
+- anterolateral motor cortex (ALM)
+- medial motor cortex (MM)
+- neural subspaces
+- population decoding
+- optogenetic disruption
+- tactile stimulus
+- visual stimulus
+- licking
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
@@ -176,6 +209,13 @@ relatedResource:
   resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://elifesciences.org/reviewed-preprints/92620v1
+- identifier: doi:10.7554/elife.92620
+  name: Rule-based modulation of a sensorimotor transformation across cortical areas
+  relation: dcite:IsDescribedBy
+  repository: eLife
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.7554/elife.92620
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.2

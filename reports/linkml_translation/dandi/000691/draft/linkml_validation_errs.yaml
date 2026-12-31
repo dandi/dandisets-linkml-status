@@ -64,11 +64,56 @@
 - context: []
   instance_index: 0
   instantiates: Dandiset
+  message: '{''name'': ''Primary visual area'', ''schemaKey'': ''Anatomy'', ''identifier'':
+    ''https://purl.brain-bican.org/ontology/mbao/MBA_385''} is not of type ''string''
+    in /about/3'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 3
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Primary visual area'', ''schemaKey'': ''Anatomy'', ''identifier'':
+      ''https://purl.brain-bican.org/ontology/mbao/MBA_385''} is not of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
+  message: '{''name'': ''Primary somatosensory area'', ''schemaKey'': ''Anatomy'',
+    ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_322''} is not
+    of type ''string'' in /about/4'
+  severity: ERROR
+  source:
+    absolute_path:
+    - about
+    - 4
+    absolute_schema_path:
+    - properties
+    - about
+    - items
+    - type
+    message: '{''name'': ''Primary somatosensory area'', ''schemaKey'': ''Anatomy'',
+      ''identifier'': ''https://purl.brain-bican.org/ontology/mbao/MBA_322''} is not
+      of type ''string'''
+    validator: type
+    validator_value: string
+  type: jsonschema validation
+- context: []
+  instance_index: 0
+  instantiates: Dandiset
   message: '{''name'': ''Scherrer, Joseph R.'', ''email'': ''joebob@mit.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
     ''0000-0003-0424-3483'', ''affiliation'': [{''name'': ''Massachusetts Institute
-    of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''}],
-    ''includeInCitation'': True} is not of type ''string'' in /contributor/0'
+    of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''},
+    {''name'': ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'',
+    ''identifier'': ''https://ror.org/05ymca674''}], ''includeInCitation'': True}
+    is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -82,8 +127,10 @@
     message: '{''name'': ''Scherrer, Joseph R.'', ''email'': ''joebob@mit.edu'', ''roleName'':
       [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
       ''0000-0003-0424-3483'', ''affiliation'': [{''name'': ''Massachusetts Institute
-      of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''}],
-      ''includeInCitation'': True} is not of type ''string'''
+      of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''},
+      {''name'': ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'',
+      ''identifier'': ''https://ror.org/05ymca674''}], ''includeInCitation'': True}
+      is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -93,8 +140,9 @@
   message: '{''name'': ''Lynch, Galen F.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0003-4307-0247'', ''affiliation'': [{''name'':
     ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
-    ''https://ror.org/042nb2s44''}], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/1'
+    ''https://ror.org/042nb2s44''}, {''name'': ''McGovern Institute for Brain Research'',
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05ymca674''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -108,8 +156,9 @@
     message: '{''name'': ''Lynch, Galen F.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
       ''Person'', ''identifier'': ''0000-0003-4307-0247'', ''affiliation'': [{''name'':
       ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
-      ''https://ror.org/042nb2s44''}], ''includeInCitation'': True} is not of type
-      ''string'''
+      ''https://ror.org/042nb2s44''}, {''name'': ''McGovern Institute for Brain Research'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05ymca674''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -119,8 +168,9 @@
   message: '{''name'': ''Zhang, Jie J.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
     ''Person'', ''identifier'': ''0000-0002-9089-1462'', ''affiliation'': [{''name'':
     ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
-    ''https://ror.org/042nb2s44''}], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/2'
+    ''https://ror.org/042nb2s44''}, {''name'': ''McGovern Institute for Brain Research'',
+    ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05ymca674''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/2'
   severity: ERROR
   source:
     absolute_path:
@@ -134,8 +184,9 @@
     message: '{''name'': ''Zhang, Jie J.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
       ''Person'', ''identifier'': ''0000-0002-9089-1462'', ''affiliation'': [{''name'':
       ''Massachusetts Institute of Technology'', ''schemaKey'': ''Affiliation'', ''identifier'':
-      ''https://ror.org/042nb2s44''}], ''includeInCitation'': True} is not of type
-      ''string'''
+      ''https://ror.org/042nb2s44''}, {''name'': ''McGovern Institute for Brain Research'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05ymca674''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -145,8 +196,10 @@
   message: '{''name'': ''Fee, Michale S.'', ''email'': ''fee@mit.edu'', ''roleName'':
     [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-7539-1745'',
     ''affiliation'': [{''name'': ''Massachusetts Institute of Technology'', ''schemaKey'':
-    ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''}], ''includeInCitation'':
-    True} is not of type ''string'' in /contributor/3'
+    ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''}, {''name'': ''McGovern
+    Institute for Brain Research'', ''schemaKey'': ''Affiliation'', ''identifier'':
+    ''https://ror.org/05ymca674''}], ''includeInCitation'': True} is not of type ''string''
+    in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -160,8 +213,10 @@
     message: '{''name'': ''Fee, Michale S.'', ''email'': ''fee@mit.edu'', ''roleName'':
       [''dcite:Author''], ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-7539-1745'',
       ''affiliation'': [{''name'': ''Massachusetts Institute of Technology'', ''schemaKey'':
-      ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''}], ''includeInCitation'':
-      True} is not of type ''string'''
+      ''Affiliation'', ''identifier'': ''https://ror.org/042nb2s44''}, {''name'':
+      ''McGovern Institute for Brain Research'', ''schemaKey'': ''Affiliation'', ''identifier'':
+      ''https://ror.org/05ymca674''}], ''includeInCitation'': True} is not of type
+      ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -240,8 +295,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Harold and Ruth Newman Family Hertz Graduate Fellowship'',
-    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''contactPoint'':
-    [], ''includeInCitation'': False} is not of type ''string'' in /contributor/7'
+    ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+    ''https://ror.org/01ycgxf29'', ''contactPoint'': [], ''includeInCitation'': False}
+    is not of type ''string'' in /contributor/7'
   severity: ERROR
   source:
     absolute_path:
@@ -253,8 +309,9 @@
     - items
     - type
     message: '{''name'': ''Harold and Ruth Newman Family Hertz Graduate Fellowship'',
-      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''contactPoint'':
-      [], ''includeInCitation'': False} is not of type ''string'''
+      ''roleName'': [''dcite:Funder''], ''schemaKey'': ''Organization'', ''identifier'':
+      ''https://ror.org/01ycgxf29'', ''contactPoint'': [], ''includeInCitation'':
+      False} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

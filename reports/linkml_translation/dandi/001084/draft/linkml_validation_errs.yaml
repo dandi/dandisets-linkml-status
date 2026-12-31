@@ -1,45 +1,3 @@
-- context:
-  - '{''id'': ''urn:uuid:88d7cfee-4aee-41e4-87ed-5ed9bf63e896'', ''name'': ''DANDI
-    publish'', ''endDate'': ''2024-10-23T20:11:48.114699+00:00'', ''schemaKey'': ''PublishActivity'',
-    ''startDate'': ''2024-10-23T20:11:48.114699+00:00'', ''wasAssociatedWith'': [{''id'':
-    ''urn:uuid:a11a8934-6287-404b-87a1-6af492e85090'', ''name'': ''DANDI API'', ''version'':
-    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''string'''
-  - '{''id'': ''urn:uuid:a11a8934-6287-404b-87a1-6af492e85090'', ''name'': ''DANDI
-    API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}
-    is not of type ''string'''
-  - '{''id'': ''urn:uuid:88d7cfee-4aee-41e4-87ed-5ed9bf63e896'', ''name'': ''DANDI
-    publish'', ''endDate'': ''2024-10-23T20:11:48.114699+00:00'', ''schemaKey'': ''PublishActivity'',
-    ''startDate'': ''2024-10-23T20:11:48.114699+00:00'', ''wasAssociatedWith'': [{''id'':
-    ''urn:uuid:a11a8934-6287-404b-87a1-6af492e85090'', ''name'': ''DANDI API'', ''version'':
-    ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'': ''RRID:SCR_017571''}]}
-    is not of type ''null'''
-  instance_index: 0
-  instantiates: Dandiset
-  message: '{''id'': ''urn:uuid:a11a8934-6287-404b-87a1-6af492e85090'', ''name'':
-    ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-    ''RRID:SCR_017571''} is not of type ''string'' in /publishedBy/wasAssociatedWith/0'
-  severity: ERROR
-  source:
-    absolute_path:
-    - publishedBy
-    - wasAssociatedWith
-    - 0
-    absolute_schema_path:
-    - properties
-    - publishedBy
-    - anyOf
-    - 1
-    - properties
-    - wasAssociatedWith
-    - items
-    - type
-    message: '{''id'': ''urn:uuid:a11a8934-6287-404b-87a1-6af492e85090'', ''name'':
-      ''DANDI API'', ''version'': ''0.1.0'', ''schemaKey'': ''Software'', ''identifier'':
-      ''RRID:SCR_017571''} is not of type ''string'''
-    validator: type
-    validator_value: string
-  type: jsonschema validation
 - context: []
   instance_index: 0
   instantiates: Dandiset
@@ -85,8 +43,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Vu, Mai-Anh T.'', ''email'': ''maianhvu@bu.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
-    ''0000-0003-4766-1159'', ''affiliation'': [], ''includeInCitation'': True} is
-    not of type ''string'' in /contributor/0'
+    ''0000-0003-4766-1159'', ''affiliation'': [{''name'': ''Boston University'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/05qwgg493''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/0'
   severity: ERROR
   source:
     absolute_path:
@@ -99,8 +58,9 @@
     - type
     message: '{''name'': ''Vu, Mai-Anh T.'', ''email'': ''maianhvu@bu.edu'', ''roleName'':
       [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
-      ''0000-0003-4766-1159'', ''affiliation'': [], ''includeInCitation'': True} is
-      not of type ''string'''
+      ''0000-0003-4766-1159'', ''affiliation'': [{''name'': ''Boston University'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05qwgg493''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -108,8 +68,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Brown, Eleanor H.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/1'
+    ''Person'', ''identifier'': ''0000-0001-9564-9213'', ''affiliation'': [], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/1'
   severity: ERROR
   source:
     absolute_path:
@@ -121,8 +81,8 @@
     - items
     - type
     message: '{''name'': ''Brown, Eleanor H.'', ''roleName'': [''dcite:Author''],
-      ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'': True}
-      is not of type ''string'''
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-9564-9213'', ''affiliation'':
+      [], ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -152,8 +112,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Noggle, Christian A.'', ''roleName'': [''dcite:Author''],
-    ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'': True} is
-    not of type ''string'' in /contributor/3'
+    ''schemaKey'': ''Person'', ''identifier'': ''0009-0003-0225-3677'', ''affiliation'':
+    [], ''includeInCitation'': True} is not of type ''string'' in /contributor/3'
   severity: ERROR
   source:
     absolute_path:
@@ -165,8 +125,8 @@
     - items
     - type
     message: '{''name'': ''Noggle, Christian A.'', ''roleName'': [''dcite:Author''],
-      ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'': True}
-      is not of type ''string'''
+      ''schemaKey'': ''Person'', ''identifier'': ''0009-0003-0225-3677'', ''affiliation'':
+      [], ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -218,8 +178,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Bouabid, Safa'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/6'
+    ''Person'', ''identifier'': ''0000-0003-4184-3795'', ''affiliation'': [], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/6'
   severity: ERROR
   source:
     absolute_path:
@@ -231,8 +191,8 @@
     - items
     - type
     message: '{''name'': ''Bouabid, Safa'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type
-      ''string'''
+      ''Person'', ''identifier'': ''0000-0003-4184-3795'', ''affiliation'': [], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -284,8 +244,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Zhuo, Yizhou'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/9'
+    ''Person'', ''identifier'': ''0000-0001-5359-8489'', ''affiliation'': [], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/9'
   severity: ERROR
   source:
     absolute_path:
@@ -297,8 +257,8 @@
     - items
     - type
     message: '{''name'': ''Zhuo, Yizhou'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type
-      ''string'''
+      ''Person'', ''identifier'': ''0000-0001-5359-8489'', ''affiliation'': [], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -306,8 +266,9 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Li, Yulong'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/10'
+    ''Person'', ''identifier'': ''0000-0002-9166-9919'', ''affiliation'': [{''name'':
+    ''Peking University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02v51f717''}],
+    ''includeInCitation'': True} is not of type ''string'' in /contributor/10'
   severity: ERROR
   source:
     absolute_path:
@@ -319,8 +280,9 @@
     - items
     - type
     message: '{''name'': ''Li, Yulong'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type
-      ''string'''
+      ''Person'', ''identifier'': ''0000-0002-9166-9919'', ''affiliation'': [{''name'':
+      ''Peking University'', ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/02v51f717''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -328,8 +290,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Otchy, Timothy M.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/11'
+    ''Person'', ''identifier'': ''0000-0001-8259-3628'', ''affiliation'': [], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/11'
   severity: ERROR
   source:
     absolute_path:
@@ -341,8 +303,8 @@
     - items
     - type
     message: '{''name'': ''Otchy, Timothy M.'', ''roleName'': [''dcite:Author''],
-      ''schemaKey'': ''Person'', ''affiliation'': [], ''includeInCitation'': True}
-      is not of type ''string'''
+      ''schemaKey'': ''Person'', ''identifier'': ''0000-0001-8259-3628'', ''affiliation'':
+      [], ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -350,8 +312,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Tian, Lin'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/12'
+    ''Person'', ''identifier'': ''0000-0001-7012-6926'', ''affiliation'': [], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/12'
   severity: ERROR
   source:
     absolute_path:
@@ -363,8 +325,8 @@
     - items
     - type
     message: '{''name'': ''Tian, Lin'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type
-      ''string'''
+      ''Person'', ''identifier'': ''0000-0001-7012-6926'', ''affiliation'': [], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -372,8 +334,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Davison, Ian G.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/13'
+    ''Person'', ''identifier'': ''0000-0003-0998-7676'', ''affiliation'': [], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/13'
   severity: ERROR
   source:
     absolute_path:
@@ -385,8 +347,8 @@
     - items
     - type
     message: '{''name'': ''Davison, Ian G.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type
-      ''string'''
+      ''Person'', ''identifier'': ''0000-0003-0998-7676'', ''affiliation'': [], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -394,8 +356,8 @@
   instance_index: 0
   instantiates: Dandiset
   message: '{''name'': ''Boas, David A.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-    ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type ''string''
-    in /contributor/14'
+    ''Person'', ''identifier'': ''0000-0002-6709-7711'', ''affiliation'': [], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/14'
   severity: ERROR
   source:
     absolute_path:
@@ -407,8 +369,8 @@
     - items
     - type
     message: '{''name'': ''Boas, David A.'', ''roleName'': [''dcite:Author''], ''schemaKey'':
-      ''Person'', ''affiliation'': [], ''includeInCitation'': True} is not of type
-      ''string'''
+      ''Person'', ''identifier'': ''0000-0002-6709-7711'', ''affiliation'': [], ''includeInCitation'':
+      True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation
@@ -417,8 +379,9 @@
   instantiates: Dandiset
   message: '{''name'': ''Howe, Mark W.'', ''email'': ''mwhowe@bu.edu'', ''roleName'':
     [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
-    ''0000-0002-6865-5084'', ''affiliation'': [], ''includeInCitation'': True} is
-    not of type ''string'' in /contributor/15'
+    ''0000-0002-6865-5084'', ''affiliation'': [{''name'': ''Boston University'', ''schemaKey'':
+    ''Affiliation'', ''identifier'': ''https://ror.org/05qwgg493''}], ''includeInCitation'':
+    True} is not of type ''string'' in /contributor/15'
   severity: ERROR
   source:
     absolute_path:
@@ -431,8 +394,9 @@
     - type
     message: '{''name'': ''Howe, Mark W.'', ''email'': ''mwhowe@bu.edu'', ''roleName'':
       [''dcite:Author'', ''dcite:ContactPerson''], ''schemaKey'': ''Person'', ''identifier'':
-      ''0000-0002-6865-5084'', ''affiliation'': [], ''includeInCitation'': True} is
-      not of type ''string'''
+      ''0000-0002-6865-5084'', ''affiliation'': [{''name'': ''Boston University'',
+      ''schemaKey'': ''Affiliation'', ''identifier'': ''https://ror.org/05qwgg493''}],
+      ''includeInCitation'': True} is not of type ''string'''
     validator: type
     validator_value: string
   type: jsonschema validation

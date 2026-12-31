@@ -1,4 +1,10 @@
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0000956
+  name: cerebral cortex
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/HP_0011182
+  name: Interictal epileptiform activity
+  schemaKey: Disorder
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -29,8 +35,8 @@ assetsSummary:
 citation: Paulk, Angelique C; Kfir, Yoav; Khanna, Arjun R; Mustroph, Martina L; Trautmann,
   Eric M; Soper, Dan J; Stavisky, Sergey D; Welkenhuysen, Marleen; Dutta, Barundeb;
   Shenoy, Krisha V; Hochberg, Leigh R; Richardson, R. Mark; Williams, Ziv M; Cash,
-  Sydney S (2024) Large-scale neural recordings with single neuron resolution using
-  Neuropixels probes in human cortex (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000397/draft
+  Sydney S (2026) Large-scale neural recordings with single neuron resolution using
+  Neuropixels probes in human cortex (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000397/draft
 contributor:
 - affiliation: []
   email: ben.dichter@gmail.com
@@ -70,7 +76,8 @@ contributor:
   identifier: 0000-0003-0677-5598
   includeInCitation: true
   name: Khanna, Arjun R
-  roleName: []
+  roleName:
+  - dcite:Author
   schemaKey: Person
 - affiliation:
   - identifier: https://ror.org/04b6nzv94
@@ -113,10 +120,12 @@ contributor:
   identifier: 0000-0002-5238-0573
   includeInCitation: true
   name: Stavisky, Sergey D
-  roleName: []
+  roleName:
+  - dcite:Author
   schemaKey: Person
 - affiliation:
-  - name: Imec
+  - identifier: https://ror.org/02kcbn207
+    name: Imec
     schemaKey: Affiliation
   email: Marleen.Welkenhuysen@imec.be
   identifier: 0000-0001-6729-9391
@@ -126,7 +135,8 @@ contributor:
   - dcite:Author
   schemaKey: Person
 - affiliation:
-  - name: Imec
+  - identifier: https://ror.org/02kcbn207
+    name: Imec
     schemaKey: Affiliation
   email: dutta@imec.be
   identifier: 0000-0003-4781-9630
@@ -190,6 +200,36 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
+- awardNumber: U01NS121616
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: K24NS088568
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01NS11662301
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01DC01403406
+  identifier: https://ror.org/04mhx6838
+  name: National Institute on Deafness and Other Communication Disorders
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: '543045'
+  identifier: https://ror.org/01cmst727
+  name: Simons Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2022-11-29T20:11:25.048041+00:00'
 description: 'Recent advances in multi-electrode array technology have made it possible
   to monitor large neuronal ensembles at cellular resolution in animal models. In
@@ -208,7 +248,11 @@ description: 'Recent advances in multi-electrode array technology have made it p
 ethicsApproval: []
 id: DANDI:000397/draft
 identifier: DANDI:000397
-keywords: []
+keywords:
+- intraoperative recording
+- burst suppression
+- extracellular waveforms
+- high-density silicon probes
 license:
 - spdx:CC0-1.0
 manifestLocation:
