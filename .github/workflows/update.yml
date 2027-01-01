@@ -6,89 +6,113 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write  # to push the updated reports
-  issues: write  # to report a failure
+  contents: read
+
+concurrency:
+  group: status-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  update-repo:
+  generate:
     runs-on: ubuntu-26.04
     steps:
-      # First, so that a failure of any later step can be reported
-      - name: Check out repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Ensure pip is installed
-        run: python -m ensurepip --upgrade
-
-      - name: Configure git environment
+      - name: Install the tools and original DANDI models
         run: |
           git config --global user.email "team@dandiarchive.org"
           git config --global user.name "DANDI Bot"
-
-      - name: Get dandisets-linkml-status-tools submodule content
-        run: git submodule update --init --recursive --remote
-
-      - name: Commit of the update of submodule if there is a change
-        run: |
-          if git diff --quiet -- "./tools"; then
-            echo "There is no change in the dandisets-linkml-status-tools submodule."
-          else
-            git add ./tools
-            git commit -m "Update dandisets-linkml-status-tools submodule"
-            git push
-            echo "The dandisets-linkml-status-tools submodule has been updated."
+          git submodule update --init --remote tools
+          if ! git diff --quiet -- tools; then
+            git add tools
+            git commit -m "build: update the reporting tools"
           fi
-      - name: Install dependencies
-        run: |
           sudo apt-get update
           sudo apt-get install -y datalad
-          python -m pip install con-duct
-          python -m pip install ./tools
+          git clone --single-branch --branch linkml-auto-converted https://github.com/dandi/dandi-schema.git ../converted
+          # The second parent contains the original models before conversion patches.
+          source=$(git -C ../converted rev-parse HEAD^2)
+          python -m pip install con-duct ./tools "dandischema @ git+file://$(realpath ../converted)@$source"
 
-      # Update this repo with the latest validation reports
-      - name: datalad run dandisets-linkml-status with con-duct
-        # Takes ~10 minutes.  Timing out, unlike hitting the timeout of the job,
-        # is a failure, and so gets reported
+      - name: Compare Dandiset versions
         timeout-minutes: 120
         run: |
-          datalad run -m "Get latest validation reports with a summary" duct dandisets-report-tools -l INFO linkml-translation --include-unpublished --dandi-instance dandi
-          git push
-          echo "The repository has been updated with the latest validation reports."
+          datalad run -m "Compare Dandiset validators" duct dandisets-report-tools -l INFO \
+            linkml-translation --include-unpublished --dandi-instance dandi --converted-dir ../converted
+          git diff --binary --no-renames "$GITHUB_SHA" HEAD -- reports/linkml_translation/dandi .duct tools > "$RUNNER_TEMP/report.patch"
+          git log -1 --format=%B > "$RUNNER_TEMP/message.txt"
 
-      # A failed run commits nothing -- its logs included -- and the logs of the
-      # job (as the artifact below) expire, so keep the essentials of a failure
-      # somewhere lasting: an issue.  See .github/scripts/failed-run
-      - name: Collect the con-duct logs of the failed run
+      - uses: actions/upload-artifact@v7
+        with:
+          name: report
+          path: |
+            ${{ runner.temp }}/report.patch
+            ${{ runner.temp }}/message.txt
+          retention-days: 1
+          overwrite: true
+
+      - name: Collect the logs of a failed run
         if: failure()
         run: .github/scripts/failed-run collect "$RUNNER_TEMP/failed-run-logs"
 
-      - name: Upload the con-duct logs of the failed run
+      - uses: actions/upload-artifact@v7
         if: failure()
-        uses: actions/upload-artifact@v4
         with:
           name: failed-run-logs-${{ github.run_attempt }}
           path: ${{ runner.temp }}/failed-run-logs
           retention-days: 90
 
-      - name: Report the failure in an issue
-        # Not for manual runs on other branches.  (The payload of a scheduled
-        # run, always on the default branch, may lack `default_branch`.)
-        if: failure() && (github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch)
-        env:
-          GH_TOKEN: ${{ github.token }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: .github/scripts/failed-run report "$RUNNER_TEMP/failed-run-logs"
+  publish:
+    needs: generate
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v8
+        with:
+          name: report
+          path: ${{ runner.temp }}/report
+      - name: Publish reports without executing generated code
+        run: |
+          git apply --cached --include='reports/linkml_translation/dandi/*' --include='.duct/*' --include='tools' "$RUNNER_TEMP/report/report.patch"
+          git config user.email "team@dandiarchive.org"
+          git config user.name "DANDI Bot"
+          git commit -F "$RUNNER_TEMP/report/message.txt"
+          git push
 
-      - name: Close the issue about failures, if open
-        if: success() && (github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch)
-        # The reports are updated by now: do not fail the run over this
+  notify:
+    needs: [generate, publish]
+    if: always() && !cancelled() && (github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch)
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        if: needs.generate.result == 'failure'
         continue-on-error: true
+        with:
+          name: failed-run-logs-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/failed-run-logs
+      - name: Update the workflow failure issue
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: .github/scripts/failed-run recovered
+          RESULT: ${{ needs.publish.result }}
+        run: |
+          if [ "$RESULT" = success ]; then
+            .github/scripts/failed-run recovered || echo "::warning::Could not close the failure issue"
+          else
+            mkdir -p "$RUNNER_TEMP/failed-run-logs"
+            .github/scripts/failed-run report "$RUNNER_TEMP/failed-run-logs"
+          fi
